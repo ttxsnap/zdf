@@ -1,35 +1,35 @@
 DE,ZDF HD
 PN,41401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Tischtennis    D 1/2
 OL,2,D]G  Sport  D]G      1.Bundesliga
 OL,4,B11.Spieltag
 OL,6,BFreitag, 18.Dezember
-OL,7,GGrenzau       -GBad Homburg  B18:30 Uhr
-OL,9,GSaarbr}cken   -GFulda-Maberz.B19:00 Uhr
+OL,7,GGrenzau       -GBad Homburg        G3:1
+OL,9,GSaarbr}cken   -GFulda-Maberz.      G3:1
 OL,11,BSamstag, 19.Dezember
 OL,12,GBad K|nigshof.-GDortmund TT  B14:30 Uhr
 OL,14,GM}hlhausen    -GBremen       B15:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Tischtennis    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
-OL,4,BStand: 16.Dezember
+OL,4,BStand: 18.Dezember
 OL,5,B 1.D}sseldorf        10   10:0    30:7
 OL,6,B 2.Bremen            10    7:3    24:17
 OL,7,B 3.Ochsenhausen      10    7:3    22:16
-OL,8,B 4.Saarbr}cken       10    6:4    22:17
-OL,9,G 5.Bad Homburg       10    6:4    22:20
+OL,8,B 4.Saarbr}cken       11    7:4    25:18
+OL,9,G 5.Bad Homburg       11    6:5    23:23
 OL,10,G 6.Dortmund TT       10    5:5    20:20
 OL,11,G 7.M}hlhausen        10    5:5    20:22
 OL,12,G 8.Bergneustadt      10    4:6    22:24
-OL,13,G 9.Fulda-Maberzell   10    3:7    20:23
-OL,14,G10.Grenzau           10    3:7    18:27
+OL,13,G 9.Grenzau           11    4:7    21:28
+OL,14,G10.Fulda-Maberzell   11    3:8    21:26
 OL,15,B11.Bad K|nigshofen   10    2:8    16:27
 OL,16,B12.Gr}nwettersbach   10    2:8    12:28
 OL,23,D]G400 <-     Frauen Bundesliga -> 415

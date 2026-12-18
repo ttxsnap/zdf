@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,24301
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]DConference League D 1/4
 OL,2,D]G  Sport  D]G       Spieltag 3
@@ -24,7 +24,7 @@ OL,20,GGetafe CF     -GBrighton     G0:1G(0:0)
 OL,23,D]G230 <-                    weiter ->
 PN,24302
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]DConference League D 2/4
 OL,2,D]G  Sport  D]G       Spieltag 3
@@ -37,7 +37,7 @@ OL,10,GRiga FC       -GFK Jablonec  G1:1G(1:0)
 OL,23,D]G230 <-                Spieltag 4 ->
 PN,24303
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]DConference League D 3/4
 OL,2,D]G  Sport  D]G       Spieltag 4
@@ -60,7 +60,7 @@ OL,20,GInter Escaldes-GFC KopenhagenG2:0G(1:0)
 OL,23,D]G230 <-                    weiter ->
 PN,24304
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]DConference League D 4/4
 OL,2,D]G  Sport  D]G       Spieltag 4

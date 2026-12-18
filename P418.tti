@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,41801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Badminton     D 1/2
 OL,2,D]G  Sport  D]G      1.Bundesliga
@@ -13,7 +13,7 @@ OL,10,GL}dinghausen  -GWipperfeld   B15:00 Uhr
 OL,23,D]G400 <-                 Badminton ->
 PN,41802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Badminton     D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle

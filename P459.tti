@@ -1,13 +1,13 @@
 DE,ZDF HD
 PN,45901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GNiederlande - Eredivisie
 OL,4,B17.Spieltag
 OL,6,BFreitag, 18.Dezember
-OL,7,GTelstar       -GWillem II    B20:00 Uhr
+OL,7,GTelstar       -GWillem II    G2:0G(2:0)
 OL,9,BSamstag, 19.Dezember
 OL,10,GExcelsior     -GAZ Alkmaar   B16:30 Uhr
 OL,11,GSittard       -GSp.Rotterdam B18:45 Uhr
@@ -21,11 +21,11 @@ OL,19,GPSV Eindhoven -GPEC Zwolle   B20:00 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,45902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GNiederlande - Eredivisie
-OL,4,BStand: 13.Dezember
+OL,4,BStand: 18.Dezember
 OL,5,G 1.PSV Eindhoven 16 12  2  2  54:18  38
 OL,6,B 2.Ajax          16 10  5  1  42:17  35
 OL,7,G 3.Heerenveen    16 10  3  3  34:19  33
@@ -40,8 +40,8 @@ OL,15,G11.Go Ahead Eag. 16  5  5  6  27:37  20
 OL,16,G12.SC Cambuur    16  5  4  7  32:35  19
 OL,17,G13.FC Utrecht    16  5  3  8  28:44  18
 OL,18,G14.PEC Zwolle    16  4  5  7  17:28  17
-OL,19,G15.Sp.Rotterdam  15  3  4  8  24:39  13
-OL,20,B16.Telstar       16  2  5  9  21:34  11
+OL,19,G15.Telstar       17  3  5  9  23:34  14
+OL,20,B16.Sp.Rotterdam  15  3  4  8  24:39  13
 OL,21,G17.ADO Den Haag  15  2  4  9  19:32  10
-OL,22,G18.Willem II     16  1  5 10  14:43   8
+OL,22,G18.Willem II     17  1  5 11  14:45   8
 OL,23,D]G450 <-            Schottland -> 460

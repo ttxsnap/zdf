@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,41701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Wasserball    D 1/2
 OL,2,D]G  Sport  D]G       Bundesliga
@@ -15,7 +15,7 @@ OL,13,GNeuk|lln      -GPotsdam      B18:00 Uhr
 OL,23,D]G400 <-         Frauen Bundesliga ->
 PN,41702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Wasserball    D 2/2
 OL,2,D]G  Sport  D]G  Bundesliga - Frauen

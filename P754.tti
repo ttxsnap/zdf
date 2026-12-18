@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,75401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Rallye-WM     D 1/4
 OL,2,D]G  Sport  D]G       Ergebnisse
@@ -22,7 +22,7 @@ OL,17,G10.G.Greensmith GBR/G.Gree.    +13:02,2
 OL,23,D]G750 <-                    weiter ->
 PN,75402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Rallye-WM     D 2/4
 OL,2,D]G  Sport  D]G       Ergebnisse
@@ -43,7 +43,7 @@ OL,17,G10.T.Suninen    FIN/            +9:46,6
 OL,23,D]G750 <-                    weiter ->
 PN,75403
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Rallye-WM     D 3/4
 OL,2,D]G  Sport  D]G       Ergebnisse
@@ -64,7 +64,7 @@ OL,17,G10.M.Sesks      LAT/M-Spor.     +3:39,9
 OL,23,D]G750 <-                    weiter ->
 PN,75404
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Rallye-WM     D 4/4
 OL,2,D]G  Sport  D]G       Ergebnisse

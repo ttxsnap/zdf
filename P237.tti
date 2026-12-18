@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,23701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 1/4
 OL,2,D]G  Sport  D]G       Spieltag 5
@@ -24,7 +24,7 @@ OL,20,GTorreense     -GCel.Glasgow  G1:2G(1:1)
 OL,23,D]G230 <-                    weiter ->
 PN,23702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 2/4
 OL,2,D]G  Sport  D]G       Spieltag 5
@@ -37,7 +37,7 @@ OL,10,GSunderland    -GJagiellonia  G1:1G(0:0)
 OL,23,D]G230 <-                Spieltag 6 ->
 PN,23703
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 3/4
 OL,2,D]G  Sport  D]G       Spieltag 6
@@ -60,7 +60,7 @@ OL,20,GLech Posen    -GFerencvaros  G2:1G(1:1)
 OL,23,D]G230 <-                    weiter ->
 PN,23704
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 4/4
 OL,2,D]G  Sport  D]G       Spieltag 6

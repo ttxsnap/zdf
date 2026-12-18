@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,42601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Radsport   D 1/2
 OL,2,D]G  Sport  D]G    Tour of Guangxi
@@ -27,7 +27,7 @@ OL,22,C100.Emil Herzog       GER/RBH     +7:31
 OL,23,D]G420 <-                    weiter ->
 PN,42602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Radsport   D 2/2
 OL,2,D]G  Sport  D]G    Tour of Guangxi

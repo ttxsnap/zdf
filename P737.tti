@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,73701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/6
 OL,2,D]G Programm  Sonntag, 20. Dezember
@@ -26,7 +26,7 @@ OL,23,D]G300 <-       A]Gab 09:30 Uhr -> 737/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/6
 OL,2,D]G Programm  Sonntag, 20. Dezember
@@ -51,7 +51,7 @@ OL,23,D]G300 <-       A]Gab 16:15 Uhr -> 737/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73703
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/6
 OL,2,D]G Programm  Sonntag, 20. Dezember
@@ -73,7 +73,7 @@ OL,23,D]G300 <-       A]Gab 19:30 Uhr -> 737/4
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73704
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 4/6
 OL,2,D]G Programm  Sonntag, 20. Dezember
@@ -98,7 +98,7 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@ydJUOh
 PN,73705
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 5/6
 OL,2,D]G Programm  Sonntag, 20. Dezember
@@ -123,7 +123,7 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@mDO^OhsDP`Oh
 PN,73706
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 6/6
 OL,2,D]G Programm  Sonntag, 20. Dezember

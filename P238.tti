@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,23801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 1/4
 OL,2,D]G  Sport  D]G       Spieltag 7
@@ -24,7 +24,7 @@ OL,20,GCrystal Pal.  -GSparta Prag  B21:00 Uhr
 OL,23,D]G230 <-                    weiter ->
 PN,23802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 2/4
 OL,2,D]G  Sport  D]G       Spieltag 7
@@ -37,7 +37,7 @@ OL,10,GH.Beer Sheva  -GCelta Vigo   B21:00 Uhr
 OL,23,D]G230 <-                Spieltag 8 ->
 PN,23803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 3/4
 OL,2,D]G  Sport  D]G       Spieltag 8
@@ -60,7 +60,7 @@ OL,20,GBournemouth   -GH.Beer Sheva B21:00 Uhr
 OL,23,D]G230 <-                    weiter ->
 PN,23804
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 4/4
 OL,2,D]G  Sport  D]G       Spieltag 8

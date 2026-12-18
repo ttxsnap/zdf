@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,72501
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G EmpfangsparameterG 1/10
 OL,2,D]GZDFvision
@@ -21,7 +21,7 @@ OL,19,Ftechnik.zdf.de
 OL,23,D]G700 <-                A]GEmpfang ->
 PN,72502
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GEmpfangsparameter G 2/10
 OL,2,D]GZDFvision
@@ -43,7 +43,7 @@ OL,21,G       Kabelanbieter
 OL,23,D]G700 <-        A]GSD-Ausstrahlung ->
 PN,72503
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GEmpfangsparameter G 3/10
 OL,2,D]GZDFvision
@@ -65,7 +65,7 @@ OL,21, unserer InternetseiteFtechnik.zdf.de
 OL,23,D]G700 <-     A]GFAQ SD-Abschaltung ->
 PN,72504
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 4/10
 OL,2,D]GZDFvision
@@ -82,7 +82,7 @@ OL,14, Qualit{t empfangen.
 OL,23,D]G700 <-                        A]G->
 PN,72505
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 5/10
 OL,2,D]GZDFvision
@@ -106,7 +106,7 @@ OL,22, und KiKA.
 OL,23,D]G700 <-                        A]G->
 PN,72506
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 6/10
 OL,2,D]GZDFvision
@@ -125,7 +125,7 @@ OL,17, direkt an Ihren Kabelanbieter.
 OL,23,D]G700 <-                        A]G->
 PN,72507
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 7/10
 OL,2,D]GZDFvision
@@ -149,7 +149,7 @@ OL,21, sen Sie nichts tun.
 OL,23,D]G700 <-                        A]G->
 PN,72508
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 8/10
 OL,2,D]GZDFvision
@@ -171,7 +171,7 @@ OL,20, forderlich.
 OL,23,D]G700 <-                        A]G->
 PN,72509
 SC,0009
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 9/10
 OL,2,D]GZDFvision
@@ -192,7 +192,7 @@ OL,19, verschiedener Anbieter m|glich.
 OL,23,D]G700 <-                        A]G->
 PN,72510
 SC,0010
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG10/10
 OL,2,D]GZDFvision

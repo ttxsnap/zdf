@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,42801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Radsport     D 1/2
 OL,2,D]G  Sport  D]G     Weltrangliste
@@ -23,7 +23,7 @@ OL,19,C 66.M.Kanter            GER     1259,86
 OL,23,D]G420 <-                     Teams ->
 PN,42802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Radsport     D 2/2
 OL,2,D]G  Sport  D]G     Weltrangliste

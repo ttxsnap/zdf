@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,71801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
 OL,2,D]GZDFvision  Samstag, 19. Dezember
@@ -25,7 +25,7 @@ OL,20,        Der Fremde in der H}tteCUT 4:3
 OL,23,D]G             A]Gab 11:10 Uhr -> 718/2
 PN,71802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
 OL,2,D]GZDFvision  Samstag, 19. Dezember
@@ -50,7 +50,7 @@ OL,21,        der eiserne Heinrich"CUT AD 5.1
 OL,23,D]G             A]Gab 20:15 Uhr -> 718/3
 PN,71803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
 OL,2,D]GZDFvision  Samstag, 19. Dezember

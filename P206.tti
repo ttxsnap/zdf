@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,20601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Champions League D 1/2
 OL,2,D]G  Sport  D]G        Tabelle
@@ -27,7 +27,7 @@ OL,22,B18.FC Bayern       6  2  2  2  16:12  8
 OL,23,D]G204 <-                    weiter ->
 PN,20602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Champions League D 2/2
 OL,2,D]G  Sport  D]G        Tabelle

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,23601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 1/4
 OL,2,D]G  Sport  D]G       Spieltag 3
@@ -24,7 +24,7 @@ OL,20,GVikt.Pilsen   -GLevski       G1:2G(0:1)
 OL,23,D]G230 <-                    weiter ->
 PN,23602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 2/4
 OL,2,D]G  Sport  D]G       Spieltag 3
@@ -37,7 +37,7 @@ OL,10,GBesiktas      -GCrystal Pal. G2:2G(1:0)
 OL,23,D]G230 <-                Spieltag 4 ->
 PN,23603
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Europa League   D 3/4
 OL,2,D]G  Sport  D]G       Spieltag 4

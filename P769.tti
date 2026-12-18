@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,76901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel E     D 1/3
 OL,2,D]G  Sport  D]G     Fahrer-Wertung
@@ -22,7 +22,7 @@ OL,18,C18.M.G}nther       GER/DS Penske     23
 OL,23,D]G760 <-                      Team ->
 PN,76902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel E     D 2/3
 OL,2,D]G  Sport  D]G      Team-Wertung
@@ -41,7 +41,7 @@ OL,16,C10.Lola Yamaha ABT Formula E .       35
 OL,23,D]G760 <-                  Kalender ->
 PN,76903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel E     D 3/3
 OL,2,D]G  Sport  D]G    WM-Kalender 2026

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,71901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -24,7 +24,7 @@ OL,19,       CNackte Tatsache UT 4:3
 OL,23,D]G             A]Gab 12:10 Uhr -> 719/2
 PN,71902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -45,7 +45,7 @@ OL,17,       CUSA/2011
 OL,23,D]G             A]Gab 20:15 Uhr -> 719/3
 PN,71903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
 OL,2,D]GZDFvision  Sonntag, 20. Dezember

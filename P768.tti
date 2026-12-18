@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,76801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel E     D 1/2
 OL,2,D]G  Sport  D]G       Ergebnisse
@@ -25,7 +25,7 @@ OL,20,C14.P.Wehrlein   GER/Porsche     +48,737
 OL,23,D]G760 <-                    weiter ->
 PN,76802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel E     D 2/2
 OL,2,D]G  Sport  D]G       Ergebnisse

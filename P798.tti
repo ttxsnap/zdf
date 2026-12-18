@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,79801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 1/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -20,7 +20,7 @@ OL,15,G 8.Kasachstan                    +3,970
 OL,23,D]G790 <-                    weiter ->
 PN,79802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 2/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -43,7 +43,7 @@ OL,19,C17.F.Petzold         GER             43
 OL,23,D]G790 <-                    weiter ->
 PN,79803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 3/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -64,7 +64,7 @@ OL,17,G10.W.Morishige       JPN         +0,460
 OL,23,D]G790 <-                    weiter ->
 PN,79804
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 4/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -80,7 +80,7 @@ OL,12,G 5.Frankreich                    +3,580
 OL,23,D]G790 <-                    weiter ->
 PN,79805
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 5/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -101,7 +101,7 @@ OL,17,G10.T.Prochazka       CZE             19
 OL,23,D]G790 <-                    weiter ->
 PN,79806
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 6/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -124,7 +124,7 @@ OL,19,C18.M.Klein           GER         +0,730
 OL,23,D]G790 <-                    weiter ->
 PN,79807
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 7/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -147,7 +147,7 @@ OL,19,C16.G.Gro~            GER        +24,430
 OL,23,D]G790 <-                    weiter ->
 PN,79808
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 8/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -170,7 +170,7 @@ OL,19,C14.H.Dombek          GER         +2,240
 OL,23,D]G790 <-                    weiter ->
 PN,79809
 SC,0009
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 9/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -195,7 +195,7 @@ OL,21,C21.J.Flaig           GER        +15,820
 OL,23,D]G790 <-                    weiter ->
 PN,79810
 SC,0010
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D10/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -218,7 +218,7 @@ OL,19,C17.A.G|pelt          GER         +1,930
 OL,23,D]G790 <-                    weiter ->
 PN,79811
 SC,0011
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D11/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -239,7 +239,7 @@ OL,17,G10.K.Yamada          JPN         +2,920
 OL,23,D]G790 <-                    weiter ->
 PN,79812
 SC,0012
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D12/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -260,7 +260,7 @@ OL,17,G10.S.Westenbroek     NED         +0,480
 OL,23,D]G790 <-                    weiter ->
 PN,79813
 SC,0013
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D13/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -283,7 +283,7 @@ OL,19,C21.A.G|pelt          GER         +4,340
 OL,23,D]G790 <-                    weiter ->
 PN,79814
 SC,0014
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D14/14
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner

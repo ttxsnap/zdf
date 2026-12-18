@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,73101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/3
 OL,2,D]G Programm  Montag, 21. Dezember
@@ -26,7 +26,7 @@ OL,23,D]G300 <-       A]Gab 16:00 Uhr -> 731/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/3
 OL,2,D]G Programm  Montag, 21. Dezember
@@ -50,7 +50,7 @@ OL,23,D]G300 <-       A]Gab 22:15 Uhr -> 731/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73103
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/3
 OL,2,D]G Programm  Montag, 21. Dezember

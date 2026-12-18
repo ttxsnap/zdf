@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,73801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  A]G   RundfunkbeitragG 1/3
 OL,2,D]G Programm
@@ -24,7 +24,7 @@ OL,21, von allen Beteiligten geleistet.
 OL,23,D]                        A]GWeiter ->
 PN,73802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  A]G   RundfunkbeitragG 2/3
 OL,2,D]G Programm
@@ -45,7 +45,7 @@ OL,22,F        www.rundfunkbeitrag.de
 OL,23,D]                        A]GWeiter ->
 PN,73803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  A]G   RundfunkbeitragG 3/3
 OL,2,D]G Programm

@@ -1,36 +1,34 @@
 DE,ZDF HD
 PN,40101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
 OL,2,D]G  Sport  D]G          DEL
 OL,4,B27.Spieltag
-OL,6,BDonnerstag, 17.Dezember
-OL,7,GIngolstadt-GK|ln     G6:1G(4:0 1:1 1:0)
-OL,8,BFreitag, 18.Dezember
-OL,9,GAugsburg  -GKrefeld  G-:-G(-:- -:- -:-)
-OL,10,GBerlin    -GN}rnberg G-:-G(-:- -:- -:-)
-OL,11,GMannheim  -GFrankfurtG-:-G(-:- -:- -:-)
-OL,12,GIserlohn  -GM}nchen  G-:-G(-:- -:- -:-)
-OL,13,GStraubing -GBremerha.G-:-G(-:- -:- -:-)
-OL,14,GWolfsburg -GSchwenni.G-:-G(-:- -:- -:-)
-OL,16,B28.Spieltag
-OL,18,BSonntag, 20.Dezember
-OL,19,GK|ln      -GMannheim G-:-G(-:- -:- -:-)
-OL,20,GBerlin    -GIngolsta.G-:-G(-:- -:- -:-)
-OL,21,GAugsburg  -GBremerha.G-:-G(-:- -:- -:-)
-OL,22,GN}rnberg  -GStraubingG-:-G(-:- -:- -:-)
+OL,6,BFreitag, 18.Dezember
+OL,7,GAugsburg  -GKrefeld  G2:1G(0:0 2:1 0:0)
+OL,8,GBerlin    -GN}rnberg G4:1G(2:0 0:0 2:1)
+OL,9,GMannheim  -GFrank.BnVG4:3G(0:2 3:1 0:0)
+OL,10,GIserlohn  -GM}nchen  G6:3G(3:1 1:0 2:2)
+OL,11,GStraubing -GBremerha.G3:2G(0:2 3:0 0:0)
+OL,12,GWolfsburg -GSchwenni.G5:1G(2:1 1:0 2:0)
+OL,14,B28.Spieltag
+OL,16,BSonntag, 20.Dezember
+OL,17,GK|ln      -GMannheim G-:-G(-:- -:- -:-)
+OL,18,GBerlin    -GIngolsta.G-:-G(-:- -:- -:-)
+OL,19,GAugsburg  -GBremerha.G-:-G(-:- -:- -:-)
+OL,20,GN}rnberg  -GStraubingG-:-G(-:- -:- -:-)
+OL,21,GM}nchen   -GKrefeld  G-:-G(-:- -:- -:-)
+OL,22,GSchwenni. -GIserlohn G-:-G(-:- -:- -:-)
 OL,23,D]G400 <-                    weiter ->
 PN,40102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
 OL,2,D]G  Sport  D]G          DEL
 OL,4,B28.Spieltag
 OL,6,BSonntag, 20.Dezember
-OL,7,GM}nchen   -GKrefeld  G-:-G(-:- -:- -:-)
-OL,8,GSchwenni. -GIserlohn G-:-G(-:- -:- -:-)
-OL,9,GFrankfurt -GWolfsburgG-:-G(-:- -:- -:-)
+OL,7,GFrankfurt -GWolfsburgG-:-G(-:- -:- -:-)
 OL,23,D]G400 <-               Tabelle -> 402

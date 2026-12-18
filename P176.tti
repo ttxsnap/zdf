@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,17601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Samstag
@@ -11,18 +11,19 @@ OL,6,Gzeit- und gebietsweise Auflockerungen,
 OL,7,Gim S}dosten regional aber auch wieder
 OL,8,Gz{her Nebel oder Hochnebel. Im Osten
 OL,9,Gund S}dosten bis zum Abend meist
-OL,10,Gtrocken, sonst von Westen her
-OL,11,Gaufziehender Regen. H|chstwerte bei
-OL,12,GDauernebel im S}dosten nur knapp }ber
-OL,13,G0 Grad, sonst 5 bis 11, im S}dwesten
-OL,14,Gbis 13 Grad. M{~iger, im Westen, im
-OL,15,GBergland sowie auf der Nordsee
-OL,16,Gfrischer Wind um S}d, dort mit
-OL,17,Gsteifen, exponiert st}rmischen B|en.
+OL,10,Gtrocken, sonst von Westen her zeit-
+OL,11,Gund gebietsweise Regen, im Westen
+OL,12,Gabends Schauer. H|chstwerte bei
+OL,13,GDauernebel im S}dosten nur knapp }ber
+OL,14,G0 Grad, sonst 5 bis 11, im S}dwesten
+OL,15,Gbis 13 Grad. M{~iger, im Westen, im
+OL,16,GBergland sowie auf der Nordsee
+OL,17,Gfrischer Wind um S}d, dort mit
+OL,18,Gsteifen, exponiert st}rmischen B|en.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
 PN,17602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Samstag

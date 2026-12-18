@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,73901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 1/11
 OL,2,D]G DVB-T2 HD     Stand 14.01.2025
@@ -19,7 +19,7 @@ OL,17, halten Sie auf derCZDFtext-Seite 729.
 OL,23,D]G700 <-A                        ]G->
 PN,73902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 2/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -44,7 +44,7 @@ OL,21, enkopf)           23 (490 MHz)   H   50
 OL,23,D]G700 <-A                        ]G->
 PN,73903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 3/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -68,7 +68,7 @@ OL,21,FPassau            46 (674 MHz)   H    5
 OL,23,D]G700 <-A                        ]G->
 PN,73904
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 4/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -88,7 +88,7 @@ OL,19, Bremen            35 (586 MHz)   H   32
 OL,23,D]G700 <-A                        ]G->
 PN,73905
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 5/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -111,7 +111,7 @@ OL,21,FHelpterberg       23 (490 MHz)   H   20
 OL,23,D]G700 <-A                        ]G->
 PN,73906
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 6/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -135,7 +135,7 @@ OL,21,FHannover          36 (594 MHz)   H   50
 OL,23,D]G700 <-A                        ]G->
 PN,73907
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 7/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -159,7 +159,7 @@ OL,21,FDortmund          29 (538 MHz)   V   50
 OL,23,D]G700 <-A                        ]G->
 PN,73908
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 8/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -183,7 +183,7 @@ OL,20,FWuppertal         29 (538 MHz)   H   20
 OL,23,D]G700 <-A                        ]G->
 PN,73909
 SC,0009
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G 9/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -206,7 +206,7 @@ OL,21,FLeipzig           22 (482 MHz)   V  100
 OL,23,D]G700 <-A                        ]G->
 PN,73910
 SC,0010
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G10/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
@@ -229,7 +229,7 @@ OL,20,FWesterland (Sylt)I31 (554 MHz)   H    5
 OL,23,D]G700 <-A                        ]G->
 PN,73911
 SC,0011
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  Senderstandorte G11/11
 OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW

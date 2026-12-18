@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,56001
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 1/4
 OL,2,D]G Service      Ziehungen 08.12.2026
@@ -21,7 +21,7 @@ OL,20,C8.RangG       20/      5 EuroC       80
 OL,23,D]G555 <-     Ohne Gew{hr        C]D->
 PN,56002
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 2/4
 OL,2,D]G Service      Ziehungen 08.12.2026
@@ -43,7 +43,7 @@ OL,20,C2.RangG        50 EuroC             104
 OL,23,D]G555 <-     Ohne Gew{hr        C]D->
 PN,56003
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 3/4
 OL,2,D]G Service      Ziehungen 08.12.2026
@@ -66,7 +66,7 @@ OL,22, Ver|ffentlichung:C20.12.2026, 18:55 Uhr
 OL,23,D]G555 <-     Ohne Gew{hr        C]D->
 PN,56004
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 4/4
 OL,2,D]G Service      Ziehungen 24.11.2026

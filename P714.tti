@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,71401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/7
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -26,7 +26,7 @@ OL,23,D]G             A]Gab 08:20 Uhr -> 714/2
 OL,26,@tDKVrr
 PN,71402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/7
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -74,7 +74,7 @@ OL,21,       CKanzlerkrawall
 OL,23,D]G             A]Gab 16:30 Uhr -> 714/4
 PN,71404
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/7
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -95,7 +95,7 @@ OL,23,D]G             A]Gab 19:30 Uhr -> 714/5
 OL,26,@pDKVOhsDKVOhudLYrrvDKVOh
 PN,71405
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 5/7
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -118,7 +118,7 @@ OL,23,D]G             A]Gab 22:30 Uhr -> 714/6
 OL,26,@lDKVOhqdLYoT[oT
 PN,71406
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 6/7
 OL,2,D]GZDFvision  Sonntag, 20. Dezember
@@ -141,7 +141,7 @@ OL,19,       CEierw}rfe
 OL,23,D]G             A]Gab 03:00 Uhr -> 714/7
 PN,71407
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 7/7
 OL,2,D]GZDFvision  Sonntag, 20. Dezember

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,71601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
 OL,2,D]GZDFvision  Freitag, 18. Dezember
@@ -24,7 +24,7 @@ OL,19,        Peters famose HoseCUT 4:3
 OL,23,D]G             A]Gab 08:30 Uhr -> 716/2
 PN,71602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
 OL,2,D]GZDFvision  Freitag, 18. Dezember

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,79301
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 1/4
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
@@ -24,7 +24,7 @@ OL,19,C13.C.Candrix         GER         +1,410
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79302
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 2/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -49,7 +49,7 @@ OL,22,C15.Charlotte Candrix      GER       200
 OL,23,D]G790 <-                    weiter ->
 PN,79303
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 3/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -65,7 +65,7 @@ OL,12,C18.C.Candrix            GER         112
 OL,23,D]G790 <-                   Termine ->
 PN,79304
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 4/4
 OL,2,D]G  Sport  D]G    Termine - Frauen

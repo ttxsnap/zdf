@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,41201
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 1/5
 OL,2,D]G  Sport  D]G    Champions League
@@ -22,7 +22,7 @@ OL,22,G 4.Panathinaikos     1  0  1   0:3    0
 OL,23,D]G400 <-                  Gruppe B ->
 PN,41202
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 2/5
 OL,2,D]G  Sport  D]G    Champions League
@@ -41,7 +41,7 @@ OL,22,G 4.Dinamo Bucuresti  1  0  1   0:3    0
 OL,23,D]G400 <-                  Gruppe C ->
 PN,41203
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 3/5
 OL,2,D]G  Sport  D]G    Champions League
@@ -61,7 +61,7 @@ OL,22,G 4.L}neburg          1  0  1   0:3    0
 OL,23,D]G400 <-                  Gruppe D ->
 PN,41204
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 4/5
 OL,2,D]G  Sport  D]G    Champions League

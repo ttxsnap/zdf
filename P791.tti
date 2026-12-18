@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,79101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 1/9
 OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
@@ -22,7 +22,7 @@ OL,17,G10.S}dkorea          KOR         +4,214
 OL,23,D]G790 <-                    weiter ->
 PN,79102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 2/9
 OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
@@ -40,7 +40,7 @@ OL,14,G 7.Italien 2                        DNF
 OL,23,D]G790 <-                    weiter ->
 PN,79103
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 3/9
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
@@ -63,7 +63,7 @@ OL,19,C11.A.Berreiter       GER         +1,020
 OL,23,D]G790 <-                    weiter ->
 PN,79104
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 4/9
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
@@ -81,7 +81,7 @@ OL,14,G 7.Jung/Park         KOR         +2,140
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79105
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 5/9
 OL,2,D]G  Sport  D]G     Weltcupst{nde
@@ -101,7 +101,7 @@ OL,17,C11.A.J{nicke            GER          75
 OL,23,D]G790 <-           Doppelsitzer(F) ->
 PN,79106
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 6/9
 OL,2,D]G  Sport  D]G     Weltcupst{nde
@@ -119,7 +119,7 @@ OL,15,G 9.Jung, H./ Park, S.                46
 OL,23,D]G790 <-              Team-Staffel ->
 PN,79107
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 7/9
 OL,2,D]G  Sport  D]G     Weltcupst{nde
@@ -132,7 +132,7 @@ OL,10,G 5.Lettland                          55
 OL,23,D]G790 <-                   Termine ->
 PN,79108
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 8/9
 OL,2,D]G  Sport  D]G    Termine - Frauen
@@ -158,7 +158,7 @@ OL,22,B20.02. La Plagne/FRA    Doppelsitzer
 OL,23,D]G790 <-                    weiter ->
 PN,79109
 SC,0009
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 9/9
 OL,2,D]G  Sport  D]G    Termine - Frauen

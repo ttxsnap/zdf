@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,22301
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Champions League D 1/2
 OL,2,D]G  Sport  D]G       Spieltag 3
@@ -19,7 +19,7 @@ OL,15,GParis SG      -GFC Barcelona G4:2G(1:0)
 OL,23,D]G204 <-                    weiter ->
 PN,22302
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Champions League D 2/2
 OL,2,D]G  Sport  D]G       Spieltag 3

@@ -12,7 +12,6 @@ OL,7,GSchottland    -GNiederlande
 OL,8,
 OL,9,BMittwoch, 3.M{rz
 OL,10,GSchweden      -CDeutschland
-OL,11,
 OL,12,BSamstag, 6.M{rz
 OL,13,CDeutschland   -GSchottland
 OL,14,GNiederlande   -GSchweden
@@ -27,3 +26,4 @@ OL,22,B 1.Schweden       0  0  0  0   0:0    0
 OL,23,D]G470 <-              Gruppe 1 -> 488
 OL,24,
 OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

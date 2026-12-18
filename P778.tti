@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,77801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 1/7
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
@@ -27,7 +27,7 @@ OL,22,C27.A.Holz       GER    99,2  72,4 171,6
 OL,23,D]G770 <-                    weiter ->
 PN,77802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 2/7
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
@@ -52,7 +52,7 @@ OL,21,C26.A.Scharfenb. GER   112,5 107,2 219,7
 OL,23,D]G770 <-                     Mixed ->
 PN,77803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 3/7
 OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
@@ -73,7 +73,7 @@ OL,17,G10.Frankreich                     248,9
 OL,23,D]G770 <-             Weltcupst{nde ->
 PN,77804
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 4/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -96,7 +96,7 @@ OL,20,C34.J.Seyfarth           GER          23
 OL,23,D]G770 <-              Nationen (F) ->
 PN,77805
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 5/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -114,7 +114,7 @@ OL,15,G10.Frankreich                       166
 OL,23,D]G770 <-                   Termine ->
 PN,77806
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 6/7
 OL,2,D]G  Sport  D]G    Termine - Frauen
@@ -140,7 +140,7 @@ OL,22,B29.01. Willingen/GER    HS 147 Team
 OL,23,D]G770 <-                    weiter ->
 PN,77807
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 7/7
 OL,2,D]G  Sport  D]G    Termine - Frauen

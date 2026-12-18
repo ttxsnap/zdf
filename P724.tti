@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,72401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Klare Sprache G 1/4
 OL,2,D]GZDFvision
@@ -22,7 +22,7 @@ OL,23,D]G700 <-A                        ]G->
 OL,26,@lDFLOUZOUwDJTOUbOU
 PN,72402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Klare Sprache G 2/4
 OL,2,D]GZDFvision
@@ -45,7 +45,7 @@ OL,23,D]G700 <-A                        ]G->
 OL,26,@tdBEOUSOU
 PN,72403
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Klare Sprache G 3/4
 OL,2,D]GZDFvision
@@ -67,7 +67,7 @@ OL,23,D]G700 <-A                        ]G->
 OL,26,@pdDIOUWOUrdQcOUsDBDOUyDIROU`OU
 PN,72404
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Klare Sprache G 4/4
 OL,2,D]GZDFvision

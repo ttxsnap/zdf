@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,40501
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Handball     D 1/2
 OL,2,D]G  Sport  D]G    Champions League
@@ -21,7 +21,7 @@ OL,22,G 6.Berlin         6  1  1  4 191:204  3
 OL,23,D]G400 <-                 Gruppe II ->
 PN,40502
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Handball     D 2/2
 OL,2,D]G  Sport  D]G    Champions League

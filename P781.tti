@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,78101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -26,7 +26,7 @@ OL,22,C13.E.Aicher             GER          50
 OL,23,D]G770 <-                    weiter ->
 PN,78102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -50,7 +50,7 @@ OL,22,C12.J.Fritz              GER          40
 OL,23,D]G770 <-                    weiter ->
 PN,78103
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
@@ -73,7 +73,7 @@ OL,21,C 6.Deutschland                      466
 OL,23,D]G770 <-                   Termine ->
 PN,78104
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 4/5
 OL,2,D]G  Sport  D]G    Termine - Frauen
@@ -99,7 +99,7 @@ OL,22,B04.02. WM/SUI           Super-G
 OL,23,D]G770 <-                    weiter ->
 PN,78105
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 5/5
 OL,2,D]G  Sport  D]G    Termine - Frauen

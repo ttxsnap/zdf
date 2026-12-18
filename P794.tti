@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,79401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 1/5
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -23,7 +23,7 @@ OL,18,G10.Nick Gleeson                  +0,880
 OL,23,D]G790 <-                    weiter ->
 PN,79402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 2/5
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -44,7 +44,7 @@ OL,17,G10.J.Mandlbauer                  +1,160
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79403
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
@@ -63,7 +63,7 @@ OL,19,G 5.Bradley Hall           GBR       368
 OL,23,D]G790 <-                    weiter ->
 PN,79404
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 4/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
@@ -76,7 +76,7 @@ OL,9,G 5.Markus Treichl         AUT       720
 OL,23,D]G790 <-                   Termine ->
 PN,79405
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Bob        D 5/5
 OL,2,D]G  Sport  D]G    Termine - M{nner

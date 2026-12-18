@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,77501
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 1/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -27,7 +27,7 @@ OL,22,C38.A.Wellinger  GER   110,2     - 110,2
 OL,23,D]G770 <-                    weiter ->
 PN,77502
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 2/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -53,7 +53,7 @@ OL,22,C39.K.Geiger     GER   115,1     - 115,1
 OL,23,D]G770 <-                    weiter ->
 PN,77503
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 3/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner

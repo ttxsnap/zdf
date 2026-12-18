@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,42401
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 1/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
@@ -19,14 +19,14 @@ OL,15,GPittsburgh Pens         35 14 18  3  31
 OL,23,D]G420 <-                    weiter ->
 PN,42402
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
 OL,4,BStand: 18.Dezember
 OL,6,BEastern Conference - Atlantic Division
 OL,7,F                        Sp  S  N nV   P
-OL,8,GOttawa Senators         36 22  9  5  49
+OL,8,GOttawa Senators         37 22 10  5  49
 OL,9,GFlorida Panth.          35 20 10  5  45
 OL,10,GTampa B.Light.          34 19 11  4  42
 OL,11,GMontreal Canad.         35 17 12  6  40
@@ -37,7 +37,7 @@ OL,15,GDetroit Red W.          34 12 17  5  29
 OL,23,D]G420 <-                    weiter ->
 PN,42403
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
@@ -51,11 +51,11 @@ OL,11,GDallas Stars            33 20 11  2  42
 OL,12,GNashville Preda         34 17 10  7  41
 OL,13,GSt.Louis Blues          36 18 14  4  40
 OL,14,GWinnipeg Jets           36 17 14  5  39
-OL,15,GChicago Black.          34 12 20  2  26
+OL,15,GChicago Black.          35 13 20  2  28
 OL,23,D]G420 <-                    weiter ->
 PN,42404
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen

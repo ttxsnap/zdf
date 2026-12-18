@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,89101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 1/2
 OL,2,D] G Info          Nothilfe Nahost
@@ -17,7 +17,7 @@ OL,13,  sche Gebiete
 OL,23,D]G890 <-                         ]D->
 PN,89102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 2/2
 OL,2,D] G Info          Nothilfe Venezuela

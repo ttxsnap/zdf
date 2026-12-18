@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,72601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   Empfang in 16:9G 1/2
 OL,2,D]G Programm
@@ -21,7 +21,7 @@ OL,20, auf der n{chsten Seite.
 OL,23,D]G700 <-A                        ]G->
 PN,72602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   Empfang in 16:9G 2/2
 OL,2,D]G Programm

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,72901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G      DVB-T2 HD   G 1/3
 OL,2,D]G Programm
@@ -23,7 +23,7 @@ OL,21, KiKA HD.
 OL,23,D]G700 <-A                        ]G->
 PN,72902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G      DVB-T2 HD   G 2/3
 OL,2,D]G Programm
@@ -46,7 +46,7 @@ OL,21, derlich.
 OL,23,D]G700 <-A                        ]G->
 PN,72903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G      DVB-T2 HD   G 3/3
 OL,2,D]G Programm

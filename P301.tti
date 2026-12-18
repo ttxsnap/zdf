@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,30101
 SC,0001
-PS,C258
+PS,8250
 CT,8,T
 OL,1,D] GZDFtext  A]G        Heute     G 1/2
 OL,2,D]G Programm  Freitag, 18. Dezember
@@ -24,7 +24,7 @@ OL,23,D]G300 <-       A]Gab 15:05 Uhr -> 301/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,30102
 SC,0002
-PS,C258
+PS,8250
 CT,8,T
 OL,1,D] GZDFtext  A]G        Heute     G 2/2
 OL,2,D]G Programm  Freitag, 18. Dezember
@@ -35,9 +35,9 @@ OL,7,F16:00 heute - in EuropaCUTF........F314
 OL,8, 16:10 Die Rosenheim-Cops ..........G316
 OL,9,       Mozarts kleiner BruderCUT AD
 OL,10,F17:00 heuteCUT
-OL,11,C17:15 Handball-EM der Frauen
-OL,12,      CUngarn - Deutschland
-OL,13,      CHalbfinale UT AD ............C317
+OL,11, 17:15 Handball-EM der Frauen
+OL,12,       Ungarn - Deutschland
+OL,13,       HalbfinaleCUT ADG............G317
 OL,14,F18:25 heuteCUTF....................F310
 OL,15, 18:34 WetterCUT
 OL,16,F18:35 Handball-EM der Frauen

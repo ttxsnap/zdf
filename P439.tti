@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,43901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    World-Tour    D 1/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -27,7 +27,7 @@ OL,22,G10.J.Ahlers          RSA            275
 OL,23,D]G430 <-                  PGA-Tour ->
 PN,43902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     PGA Tour     D 2/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -47,7 +47,7 @@ OL,16,G 9.R.Gerard          USA            278
 OL,23,D]G430 <-             Weltrangliste ->
 PN,43903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D       Golf       D 3/3
 OL,2,D]G  Sport  D]G     Weltrangliste

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,42501
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 1/5
 OL,2,D]G  Sport  D]G    NFL - Ergebnisse
@@ -28,7 +28,7 @@ OL,22,GKansas C.Chie.-GN.England Pa.
 OL,23,D]G420 <-                  Tabellen ->
 PN,42502
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
@@ -48,7 +48,7 @@ OL,18,GBaltimore Ravs   13   4  9  0   297:353
 OL,23,D]G420 <-                    weiter ->
 PN,42503
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
@@ -68,7 +68,7 @@ OL,18,GLA Chargers      14   2 12  0   252:370
 OL,23,D]G420 <-                    weiter ->
 PN,42504
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
@@ -88,7 +88,7 @@ OL,18,GGreen Bay Pack.  13   7  6  0   309:307
 OL,23,D]G420 <-                    weiter ->
 PN,42505
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,77901
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Nord.Kombination D 1/6
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -27,29 +27,29 @@ OL,22,C20.V.Geiger          GER         102,40
 OL,23,D]G770 <-             Weltcupst{nde ->
 PN,77902
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Nord.Kombination D 2/6
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BGesamt (M)
-OL,5,G 1.S.Rettenegger        AUT         630
-OL,6,G 2.J.Oftebro            NOR         562
-OL,7,G 3.E.Oftebro            NOR         472
-OL,8,G 4.K.Ilves              EST         443
-OL,9,C 5.J.Schmid             GER         441
+OL,5,G 1.S.Rettenegger        AUT         730
+OL,6,G 2.J.Oftebro            NOR         632
+OL,7,G 3.E.Oftebro            NOR         552
+OL,8,G 4.K.Ilves              EST         483
+OL,9,C 5.J.Schmid             GER         479
 OL,10,G  .
-OL,11,C 6.V.Geiger             GER         432
-OL,12,C10.D.Mach               GER         266
+OL,11,C 7.V.Geiger             GER         454
+OL,12,C10.M.Fai~t              GER         307
 OL,14,BNationen (M)
-OL,15,G 1.Norwegen                        2537
-OL,16,G 2.\sterreich                      2019
-OL,17,C 3.Deutschland                     1949
-OL,18,G 4.Finnland                         570
-OL,19,G 5.Estland                          443
+OL,15,G 1.Norwegen                        2908
+OL,16,G 2.\sterreich                      2287
+OL,17,C 3.Deutschland                     2120
+OL,18,G 4.Finnland                         683
+OL,19,G 5.Frankreich                       517
 OL,23,D]G770 <-                   Termine ->
 PN,77903
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Nord.Kombination D 3/6
 OL,2,D]G  Sport  D]G    Termine - M{nner
@@ -73,7 +73,7 @@ OL,20,B13.03. Oslo/NOR         HS 134, 10km
 OL,23,D]G770 <-                    Frauen ->
 PN,77904
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Nord.Kombination D 4/6
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
@@ -99,29 +99,29 @@ OL,22,C25.S.Eggensberger    GER          74,20
 OL,23,D]G770 <-             Weltcupst{nde ->
 PN,77905
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Nord.Kombination D 5/6
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BGesamt (F)
-OL,5,G 1.I.Hagen              NOR         400
-OL,6,G 2.A.Brabec             USA         325
-OL,7,G 3.M.Korhonen           FIN         241
-OL,8,G 4.Y.Kasai              JPN         241
-OL,9,G 5.K.Gruber             AUT         229
+OL,5,G 1.I.Hagen              NOR         480
+OL,6,G 2.A.Brabec             USA         425
+OL,7,G 3.M.Korhonen           FIN         290
+OL,8,G 4.E.Volavsek           SLO         285
+OL,9,G 5.Y.Kasai              JPN         284
 OL,10,G  .
-OL,11,C 7.N.Armbruster         GER         204
-OL,12,C16.T.G|pfert            GER         130
+OL,11,C 6.N.Armbruster         GER         274
+OL,12,C16.J.Nowak              GER         164
 OL,14,BNationen (F)
-OL,15,G 1.Norwegen                         918
-OL,16,C 2.Deutschland                      742
-OL,17,G 3.USA                              735
-OL,18,G 4.\sterreich                       713
-OL,19,G 5.Japan                            556
+OL,15,G 1.Norwegen                        1063
+OL,16,G 2.USA                              980
+OL,17,C 3.Deutschland                      925
+OL,18,G 4.\sterreich                       829
+OL,19,G 5.Japan                            670
 OL,23,D]G770 <-                   Termine ->
 PN,77906
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D Nord.Kombination D 6/6
 OL,2,D]G  Sport  D]G    Termine - Frauen

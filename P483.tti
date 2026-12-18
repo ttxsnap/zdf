@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,48301
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     EM Quali     D 1/2
 OL,2,D]G  Sport  D]G        Gruppe K
@@ -19,7 +19,7 @@ OL,22,G 1.Italien        0  0  0  0   0:0    0
 OL,23,D]G470 <-                  Gruppe L ->
 PN,48302
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     EM Quali     D 2/2
 OL,2,D]G  Sport  D]G        Gruppe L

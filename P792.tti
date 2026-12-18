@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,79201
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 1/5
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -22,7 +22,7 @@ OL,17,G10.D.Gleirscher      AUT         +0,817
 OL,23,D]G790 <-                    weiter ->
 PN,79202
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 2/5
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
@@ -45,7 +45,7 @@ OL,19,C11.Gr}nbeck/K}hrt    GER         +0,955
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79203
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
@@ -65,7 +65,7 @@ OL,17,C14.D.N|~ler             GER          46
 OL,23,D]G790 <-           Doppelsitzer(M) ->
 PN,79204
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 4/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
@@ -85,7 +85,7 @@ OL,17,C12.Gr}nbeck, L./ K}hrt, M.           64
 OL,23,D]G790 <-                   Termine ->
 PN,79205
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 5/5
 OL,2,D]G  Sport  D]G    Termine - M{nner

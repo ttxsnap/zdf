@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,75101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel 1     D 1/2
 OL,2,D]G  Sport  D]G      Abu Dhabi GP
@@ -25,7 +25,7 @@ OL,22,FSR: Max Verstappen 1:27,335 (36)
 OL,23,D]G750 <-          Startaufstellung ->
 PN,75102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel 1     D 2/2
 OL,2,D]G  Sport  D]G      Abu Dhabi GP

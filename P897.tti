@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,89701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 1/5
 OL,2,D] G Info              Ukraine
@@ -24,7 +24,7 @@ OL,22, Stichwort: Ukraine
 OL,23,D]G890 <-                         ]D->
 PN,89702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 2/5
 OL,2,D] G Info              Ukraine
@@ -47,7 +47,7 @@ OL,22, Stichwort: Nothilfe Ukraine
 OL,23,D]G890 <-                         ]D->
 PN,89703
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 3/5
 OL,2,D] G Info              Ukraine
@@ -70,7 +70,7 @@ OL,22, Stichwort: Ukraine
 OL,23,D]G890 <-                         ]D->
 PN,89704
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 4/5
 OL,2,D] G Info              Ukraine
@@ -89,7 +89,7 @@ OL,17, Stichwort: Ukraine Nothilfe
 OL,23,D]G890 <-                         ]D->
 PN,89705
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 5/5
 OL,2,D] G Info              Ukraine

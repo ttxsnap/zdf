@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,73501
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/3
 OL,2,D]G Programm  Freitag, 25. Dezember
@@ -27,7 +27,7 @@ OL,23,D]G300 <-       A]Gab 15:40 Uhr -> 735/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73502
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/3
 OL,2,D]G Programm  Freitag, 25. Dezember
@@ -52,7 +52,7 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@wDIROh
 PN,73503
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/3
 OL,2,D]G Programm  Freitag, 25. Dezember

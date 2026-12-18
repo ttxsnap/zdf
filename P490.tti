@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,49001
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/6
 OL,2,D]G  Sport  D]G Nat.League C - Frauen
@@ -19,7 +19,7 @@ OL,22,G 1.Slowakei       0  0  0  0   0:0    0
 OL,23,D]G470 <-                  Gruppe 2 ->
 PN,49002
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/6
 OL,2,D]G  Sport  D]G Nat.League C - Frauen
@@ -37,7 +37,7 @@ OL,22,G 1.Liechtens.     0  0  0  0   0:0    0
 OL,23,D]G470 <-                  Gruppe 3 ->
 PN,49003
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 3/6
 OL,2,D]G  Sport  D]G Nat.League C - Frauen
@@ -55,7 +55,7 @@ OL,22,G 1.Nordmazedon.   0  0  0  0   0:0    0
 OL,23,D]G470 <-                  Gruppe 4 ->
 PN,49004
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 4/6
 OL,2,D]G  Sport  D]G Nat.League C - Frauen
@@ -73,7 +73,7 @@ OL,22,G 1.San Marino     0  0  0  0   0:0    0
 OL,23,D]G470 <-                  Gruppe 5 ->
 PN,49005
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 5/6
 OL,2,D]G  Sport  D]G Nat.League C - Frauen
@@ -88,7 +88,7 @@ OL,22,G 1.Zypern         0  0  0  0   0:0    0
 OL,23,D]G470 <-                  Gruppe 6 ->
 PN,49006
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 6/6
 OL,2,D]G  Sport  D]G Nat.League C - Frauen

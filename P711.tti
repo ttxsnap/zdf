@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,71101
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
 OL,2,D]GZDFvision  Freitag, 18. Dezember
@@ -24,7 +24,7 @@ OL,19,       CGesch{ft mit der ]berdosis UT
 OL,23,D]G             A]Gab 08:50 Uhr -> 711/2
 PN,71102
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
 OL,2,D]GZDFvision  Freitag, 18. Dezember
@@ -48,7 +48,7 @@ OL,20,C12:35  Wer ist Andrew Tate? UT
 OL,23,D]G             A]Gab 12:50 Uhr -> 711/3
 PN,71103
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
 OL,2,D]GZDFvision  Freitag, 18. Dezember

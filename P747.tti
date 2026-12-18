@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,74701
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/6
 OL,2,D]G Programm           Spielfilm
@@ -28,7 +28,7 @@ OL,26,@}Ha|iLmjLHfRoJPHfJ|iPsJPHfJvJQHfJ|IQxJ@
 OL,26,AHFH{JAHfB{kAHfb
 PN,74702
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 2/6
 OL,2,D]G Programm           Spielfilm
@@ -54,7 +54,7 @@ OL,26,@}Ha|IQmJPHfJ|iQpJPHfJ|IRtJKHFXtKLHF@wjQ
 OL,26,AHFP|iRzJ@HFhzKAHfj
 PN,74703
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/6
 OL,2,D]G Programm           Spielfilm
@@ -79,7 +79,7 @@ OL,26,@}Ha|iRmJIHfZpJJHfBujJHF`|ISxJ@HFhxKAHfZ
 OL,26,A
 PN,74704
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/6
 OL,2,D]G Programm           Spielfilm
@@ -106,7 +106,7 @@ OL,26,@}Ha|ISmjDHF@mKHHF`rjIHfbrkJHfItJPHfJwjP
 OL,26,AHfbzjQHFPzk@HFP
 PN,74705
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/6
 OL,2,D]G Programm           Spielfilm
@@ -125,26 +125,30 @@ OL,15,       FKrimireihe GB/2023
 OL,16,       CMontag, 28. Dezember
 OL,17, 22:55  Stockholm Bloodbath
 OL,18,        SWE/DK/2024
+OL,19,F01:15  Gropiusstadt Supernova
+OL,20,       FDrama D/2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iSmj@HFPmkAHfJqjCHfJqkDHfAsJPHfJuJQ
-OL,26,AHF@|ITyJQHfjyk@HfJ
+OL,26,AHF@|ITyJQHfj|iT{j@HfJ{KAHfR
 PN,74706
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 6/6
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 28. Dezember
-OL,5, 01:15  Gropiusstadt Supernova
-OL,6,        Drama D/2026
-OL,7,F02:25  Stockholm Bloodbath
-OL,8,       FSWE/DK/2024
-OL,9,       CDienstag, 29. Dezember
-OL,10, 23:00  James Bond 007 - Stirb an einem
-OL,11,        anderen Tag
-OL,12,        USA/2002
+OL,5, 02:25  Stockholm Bloodbath
+OL,6,        SWE/DK/2024
+OL,7,       CDienstag, 29. Dezember
+OL,8,F23:00  James Bond 007 - Stirb an einem
+OL,9,       Fanderen Tag
+OL,10,       FUSA/2002
+OL,11,       CMittwoch, 30. Dezember
+OL,12, 20:15  Der Kommissar und der See -
+OL,13,        Sp{tlese
+OL,14,        Krimi D/2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iTmj@HfJoJAHfRoKBHfbrjQHF@rk@HfB
-OL,26,A
+OL,26,@}Ha|iTmJAHfRmKBHfbpjQHF@pk@HfB|IXtJPHfJ
+OL,26,AtkPHfb

@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,74601
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 1/8
 OL,2,D]G Bouquet
@@ -17,7 +17,7 @@ OL,14,FDW (Englisch) 24 Stunden englisch
 OL,23,D]G700 <-A                 ]GWeiter ->
 PN,74602
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 2/8
 OL,2,D]G Bouquet
@@ -36,7 +36,7 @@ OL,23,D]G700 <-A                 ]GWeiter ->
 OL,26,@ydDITw
 PN,74603
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 3/8
 OL,2,D]G Bouquet
@@ -53,7 +53,7 @@ OL,15,FDW (Deutsch)  24 Stunden deutsch
 OL,23,D]G700 <-A                 ]GWeiter ->
 PN,74604
 SC,0004
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 4/8
 OL,2,D]G Bouquet
@@ -69,7 +69,7 @@ OL,14,FDW (Englisch) 24 Stunden englisch
 OL,23,D]G700 <-A                 ]GWeiter ->
 PN,74605
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 5/8
 OL,2,D]G Bouquet
@@ -86,7 +86,7 @@ OL,15,F               6 Stunden deutsch
 OL,23,D]G700 <-A                 ]GWeiter ->
 PN,74606
 SC,0006
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 6/8
 OL,2,D]G Bouquet
@@ -103,7 +103,7 @@ OL,15,F               7 Stunden englisch
 OL,23,D]G700 <-A                 ]GWeiter ->
 PN,74607
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 7/8
 OL,2,D]G Bouquet
@@ -120,7 +120,7 @@ OL,15,F               7 Stunden englisch
 OL,23,D]G700 <-A                 ]GWeiter ->
 PN,74608
 SC,0008
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G    Deutsche WelleG 8/8
 OL,2,D]G Bouquet

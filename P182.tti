@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,18201
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D      Weltwetter   D 1/3
 OL,2,D]G Wetter
@@ -49,7 +49,7 @@ OL,21,GRio de Janeiro heiter          F 33,9`C
 OL,23,D]G170 <-            ]DSt{dte S - Z ->
 PN,18203
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D      Weltwetter   D 3/3
 OL,2,D]G Wetter

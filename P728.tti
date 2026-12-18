@@ -1,7 +1,7 @@
 DE,ZDF HD
 PN,72801
 SC,0001
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G        HbbTV     G 1/3
 OL,2,D]G Programm
@@ -22,7 +22,7 @@ OL,20, EPGs und programmbegleitende Services.
 OL,23,D]G700 <-A                       A]G->
 PN,72802
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G        HbbTV     G 2/3
 OL,2,D]G Programm
@@ -43,7 +43,7 @@ OL,19, schlossen sein.
 OL,23,D]G700 <-A                       A]G->
 PN,72803
 SC,0003
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G        HbbTV     G 3/3
 OL,2,D]G Programm
