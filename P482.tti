@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,48201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe H
+OL,5,B
+OL,6,GGriechenland  -GKasachstan   B20:45 Uhr
+OL,7,GLiechtenstein -GUkraine      B20:45 Uhr
+OL,9,B
+OL,10,GKasachstan    -GLiechtensteinB16:00 Uhr
+OL,11,GUkraine       -GGriechenland B20:45 Uhr
+OL,18,G 1.Griechenland   0  0  0  0   0:0    0
+OL,19,G 1.Kasachstan     0  0  0  0   0:0    0
+OL,20,G 1.Liechtenstein  0  0  0  0   0:0    0
+OL,21,G 1.Ukraine        0  0  0  0   0:0    0
+OL,22,G 1.Ungarn         0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe J ->
+PN,48202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe J
+OL,5,B
+OL,6,GSchweiz       -GLettland     B20:45 Uhr
+OL,7,GMalta         -GSchottland   B20:45 Uhr
+OL,9,B
+OL,10,GSchweiz       -GMalta        B20:45 Uhr
+OL,11,GSchottland    -GLettland     B20:45 Uhr
+OL,18,G 1.D{nemark       0  0  0  0   0:0    0
+OL,19,G 1.Lettland       0  0  0  0   0:0    0
+OL,20,G 1.Malta          0  0  0  0   0:0    0
+OL,21,G 1.Schottland     0  0  0  0   0:0    0
+OL,22,G 1.Schweiz        0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe K -> 483

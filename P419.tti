@@ -1,0 +1,88 @@
+DE,ZDF HD
+PN,41901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Triathlon     D 1/4
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWM-Rennen - Pontevedra/ESP (26.09.)
+OL,5,BOlympische Distanz
+OL,6,BEndstand:
+OL,7,B                              Zeit/Std.
+OL,8,G 1.C.Beaugrand       FRA        1:50:52
+OL,9,G 2.G.Taylor-Brown    GBR          +1:05
+OL,10,G 3.K.Waugh           GBR          +1:31
+OL,11,G 4.B.Potter          GBR          +2:03
+OL,12,C 5.L.Lindemann       GER          +2:13
+OL,13,G 6.K.Kasper          USA          +2:18
+OL,14,G 7.D.Isakova                      +2:29
+OL,15,G 8.L.Periault        FRA          +2:55
+OL,16,C 9.L.Tertsch         GER          +3:00
+OL,17,C10.T.Neubert         GER          +3:16
+OL,18,G  .
+OL,19,C13.F.Rust            GER          +3:29
+OL,20,C37.S.Klamt           GER          +6:25
+OL,21,C49.J.Br|cker         GER         +12:47
+OL,23,D]G400 <-             Gesamtwertung ->
+PN,41902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Triathlon     D 2/4
+OL,2,D]G  Sport  D]G WM-Rangliste - Frauen
+OL,4,BFrauen
+OL,6,G 1.C.Beaugrand          FRA        5250
+OL,7,G 2.B.Potter             GBR        4764
+OL,8,G 3.G.Taylor-Brown       GBR        4302
+OL,9,C 4.L.Tertsch            GER        4231
+OL,10,G 5.L.Periault           FRA        4113
+OL,11,G 6.T.Mansson            SWE        3879
+OL,12,G 7.J.Lehair             FRA        3601
+OL,13,G 8.T.Spivey             USA        3601
+OL,14,G 9.E.Lombardi           FRA        3205
+OL,15,G10.D.Isakova                       3118
+OL,23,D]G400 <-                    M{nner ->
+PN,41903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Triathlon     D 3/4
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWM-Rennen - Pontevedra/ESP (27.09.)
+OL,5,BOlympische Distanz
+OL,6,BEndstand:
+OL,7,B                              Zeit/Std.
+OL,8,G 1.M.Hauser          AUS        1:39:31
+OL,9,G 2.V.Vilaca          POR        1:39:31
+OL,10,G 3.A.Yee             GBR             +4
+OL,11,G 4.R.Batista         POR             +5
+OL,12,G 5.H.Wilde           NZL            +55
+OL,13,G 6.D.Coninx          FRA          +1:05
+OL,14,G 7.D.McCullough      NZL          +1:07
+OL,15,G 8.R.Sanchez Mante   ESP          +1:24
+OL,16,G 9.C.Bentley         GBR          +1:36
+OL,17,G10.Y.Seguin          FRA          +1:37
+OL,18,G  .
+OL,19,C25.J.T|pper          GER          +2:45
+OL,20,C47.E.Diener          GER          +7:06
+OL,21,C53.V.Wernz           GER            DNF
+OL,22,C53.T.Hellwig         GER            DNF
+OL,23,D]G400 <-             Gesamtwertung ->
+PN,41904
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Triathlon     D 4/4
+OL,2,D]G  Sport  D]G WM-Rangliste - M{nner
+OL,4,BM{nner
+OL,6,G 1.V.Vilaca             POR        5006
+OL,7,G 2.M.Hauser             AUS        4745
+OL,8,G 3.R.Batista            POR        4071
+OL,9,G 4.D.Coninx             FRA        3865
+OL,10,G 5.M.Hidalgo            BRA        3152
+OL,11,G 6.A.Yee                GBR        3089
+OL,12,G 7.A.Gonzalez Garcia    ESP        2771
+OL,13,G 8.L.Willian            AUS        2743
+OL,14,G 9.C.Lehmann            HUN        2495
+OL,15,G10.T.Richard            FRA        2494
+OL,23,D]G400 <-      ]bersicht US/Rad -> 420

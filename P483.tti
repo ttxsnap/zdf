@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,48301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe K
+OL,5,B
+OL,6,GAndorra       -GItalien      B20:45 Uhr
+OL,7,GAlbanien      -GFinnland     B20:45 Uhr
+OL,9,B
+OL,10,GItalien       -GFinnland     B20:45 Uhr
+OL,11,GAlbanien      -GAndorra      B20:45 Uhr
+OL,18,G 1.Albanien       0  0  0  0   0:0    0
+OL,19,G 1.Andorra        0  0  0  0   0:0    0
+OL,20,G 1.Bosnien-H.     0  0  0  0   0:0    0
+OL,21,G 1.Finnland       0  0  0  0   0:0    0
+OL,22,G 1.Italien        0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe L ->
+PN,48302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe L
+OL,5,B
+OL,6,GKosovo        -G\sterreich   B20:45 Uhr
+OL,7,GMoldau        -GGibraltar    B20:45 Uhr
+OL,9,B
+OL,10,G\sterreich    -GMoldau       B20:45 Uhr
+OL,11,GGibraltar     -GKosovo       B20:45 Uhr
+OL,18,G 1.Gibraltar      0  0  0  0   0:0    0
+OL,19,G 1.Kosovo         0  0  0  0   0:0    0
+OL,20,G 1.Kroatien       0  0  0  0   0:0    0
+OL,21,G 1.Moldau         0  0  0  0   0:0    0
+OL,22,G 1.\sterreich     0  0  0  0   0:0    0
+OL,23,D]G470 <-    Nat. League Frauen -> 485

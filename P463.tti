@@ -1,0 +1,48 @@
+DE,ZDF HD
+PN,46301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]G   T}rkei - S}perLig
+OL,4,B16.Spieltag
+OL,6,BFreitag, 18.Dezember
+OL,7,GAmed SFK      -GG|ztepe IzmirB18:00 Uhr
+OL,8,GKasimpasa     -GFenerbahce   B18:00 Uhr
+OL,10,BSamstag, 19.Dezember
+OL,11,GKonyaspor     -GEy}pspor     B11:30 Uhr
+OL,12,GBasaksehir    -GErzurumspor .B14:00 Uhr
+OL,13,GGalatasaray   -GAlanyaspor   B17:00 Uhr
+OL,15,BSonntag, 20.Dezember
+OL,16,GGenclerbirl.  -GCorum FK     B11:30 Uhr
+OL,17,GSamsunspor    -GGaziantep    B14:00 Uhr
+OL,18,GBesiktas      -GRizespor     B17:00 Uhr
+OL,20,BMontag, 21.Dezember
+OL,21,GTrabzonspor   -GKocaelispor  B18:00 Uhr
+OL,23,D]G450 <-                   Tabelle ->
+PN,46302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G   T}rkei - S}perLig
+OL,4,BStand: 14.Dezember
+OL,5,G 1.Galatasaray   15 12  2  1  37:19  38
+OL,6,B 2.Trabzonspor   15 11  1  3  32:11  34
+OL,7,G 3.Besiktas      15 10  2  3  37:18  32
+OL,8,B 4.Amed SFK      15  9  3  3  35:19  30
+OL,9,G 5.Fenerbahce    15  8  3  4  39:15  27
+OL,10,G 6.Kasimpasa     15  7  6  2  23:16  27
+OL,11,G 7.Kocaelispor   15  8  3  4  20:14  27
+OL,12,G 8.Basaksehir    15  7  3  5  30:24  24
+OL,13,G 9.Rizespor      15  7  2  6  22:21  23
+OL,14,G10.G|ztepe Izmir 15  6  4  5  27:22  22
+OL,15,G11.Corum FK      15  5  1  9  23:33  16
+OL,16,G12.Genclerbirl.  15  4  3  8  15:26  15
+OL,17,G13.Erzurumspor . 15  4  3  8  12:24  15
+OL,18,G14.Konyaspor     15  4  2  9  13:22  14
+OL,19,G15.Alanyaspor    15  3  4  8  13:25  13
+OL,20,B16.Samsunspor    15  4  1 10  19:36  13
+OL,21,B17.Gaziantep     15  2  2 11  11:27   8
+OL,22,B18.Ey}pspor      15  1  1 13   4:40   4
+OL,23,D]G450 <-            \sterreich -> 464

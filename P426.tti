@@ -1,0 +1,53 @@
+DE,ZDF HD
+PN,42601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D       Radsport   D 1/2
+OL,2,D]G  Sport  D]G    Tour of Guangxi
+OL,4,B6.Etappe: 18.10.
+OL,5,BEndstand:
+OL,6,B                              Zeit/Std.
+OL,7,G  1.Jarno Widar       BEL/LOI   3:39:05
+OL,8,G  2.Thomas Pidcock    GBR/PQT        +6
+OL,9,G  3.Louis Barre       FRA/TVL       +10
+OL,10,C  4.Marco Brenner     GER/TUD       +11
+OL,11,G  5.Martin Tj|tta     NOR/UXM       +15
+OL,12,G  6.Juan Ayuso        ESP/LTK       +16
+OL,13,G  7.Peter \xenberg    DEN/INE       +19
+OL,14,G  8.Clement Braz Afo. FRA/GFC       +21
+OL,15,G  9.Afonso Eulalio    POR/TBV       +21
+OL,16,G 10.Maxim Van Gils    BEL/RBH       +23
+OL,17,G   .
+OL,18,C 39.Anton Schiffer    GER/TVL     +1:31
+OL,19,C 40.Emanuel Buchmann  GER/COF     +1:42
+OL,20,C 53.Jasha S}tterlin   GER/JAY     +2:17
+OL,21,C 99.Michel He~mann    GER/MOV     +7:31
+OL,22,C100.Emil Herzog       GER/RBH     +7:31
+OL,23,D]G420 <-                    weiter ->
+PN,42602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D       Radsport   D 2/2
+OL,2,D]G  Sport  D]G    Tour of Guangxi
+OL,4,BGesamtwertung (18.10.)
+OL,5,B                              Zeit/Std.
+OL,6,G  1.Jarno Widar       BEL/LOI  22:22:45
+OL,7,G  2.Thomas Pidcock    GBR/PQT        +9
+OL,8,G  3.Louis Barre       FRA/TVL       +16
+OL,9,C  4.Marco Brenner     GER/TUD       +21
+OL,10,G  5.Martin Tj|tta     NOR/UXM       +22
+OL,11,G  6.Juan Ayuso        ESP/LTK       +26
+OL,12,G  7.Jhonatan Narvaez  ECU/UAD       +29
+OL,13,G  8.Afonso Eulalio    POR/TBV       +31
+OL,14,G  9.Clement Braz Afo. FRA/GFC       +31
+OL,15,G 10.Maxim Van Gils    BEL/RBH       +33
+OL,16,G   .
+OL,17,C 39.Emanuel Buchmann  GER/COF     +1:52
+OL,18,C 46.Jasha S}tterlin   GER/JAY     +2:19
+OL,19,C 76.Anton Schiffer    GER/TVL     +7:21
+OL,20,C 77.Michel He~mann    GER/MOV     +7:41
+OL,21,C 78.Emil Herzog       GER/RBH     +7:41
+OL,22,C 84.Max Kanter        GER/XAT     +8:44
+OL,23,D]G420 <-        Weltranglisten -> 428

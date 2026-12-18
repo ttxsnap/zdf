@@ -1,0 +1,48 @@
+DE,ZDF HD
+PN,29301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]G   Regionalliga West
+OL,4,B20.Spieltag
+OL,6,BFreitag, 11.Dezember
+OL,7,GSiegen        -GSchalke II   G2:1G(0:0)
+OL,8,GB.Dortmund II -GBerg.Gladb.  G1:0G(1:0)
+OL,9,GSpfr.Lotte    -GBonner SC    G0:1G(0:0)
+OL,11,BSamstag, 12.Dezember
+OL,12,GFC G}tersloh  -G1.FC K|ln II BAbgesagt
+OL,13,GWiedenbr}ck   -GWestf.RhynernBAbgesagt
+OL,14,G1.FC Bocholt  -GM'gladbach IIG0:1G(0:1)
+OL,15,GWattenscheid  -GVfB 03 HildenG2:2G(1:1)
+OL,17,BSonntag, 13.Dezember
+OL,18,GPaderborn II  -GR|dinghausen G3:1G(1:1)
+OL,20,BFreitag, 5.Februar
+OL,21,GRW Oberhausen -GBochum II    B19:30 Uhr
+OL,23,D]G290 <-                   Tabelle ->
+PN,29302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G   Regionalliga West
+OL,4,BStand: 13.Dezember
+OL,5,B 1.RW Oberhausen 19 15  2  2  42:15  47
+OL,6,G 2.B.Dortmund II 20 14  5  1  40:18  47
+OL,7,G 3.Siegen        20 12  5  3  48:25  41
+OL,8,G 4.M'gladbach II 18 11  2  5  42:19  35
+OL,9,G 5.FC G}tersloh  18 10  2  6  33:26  32
+OL,10,G 6.Paderborn II  20  8  6  6  38:32  30
+OL,11,G 7.Bonner SC     18  7  6  5  34:30  27
+OL,12,G 8.1.FC K|ln II  18  6  6  6  34:33  24
+OL,13,G 9.VfB 03 Hilden 19  6  6  7  25:34  24
+OL,14,G10.1.FC Bocholt  19  5  8  6  38:41  23
+OL,15,G11.Westf.Rhynern 18  6  5  7  28:32  23
+OL,16,G12.Bochum II     19  6  4  9  32:41  22
+OL,17,G13.Schalke II    20  6  3 11  34:47  21
+OL,18,G14.Berg.Gladb.   19  6  2 11  28:42  20
+OL,19,B15.R|dinghausen  18  4  5  9  29:36  17
+OL,20,G16.Wattenscheid  18  3  6  9  24:34  15
+OL,21,G17.Wiedenbr}ck   18  3  3 12  25:43  12
+OL,22,G18.Spfr.Lotte    19  1  4 14  10:36   7
+OL,23,D]G290 <-     Regionalliga West -> 294

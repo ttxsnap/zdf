@@ -1,0 +1,53 @@
+DE,ZDF HD
+PN,24001
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 1/2
+OL,2,D]G  Sport  D]G        Tabelle
+OL,4,BStand: 17.Dezember
+OL,5,G 1.AS Monaco       6  5  1  0  18:5  16
+OL,6,G 2.SC Freiburg     6  5  0  1  11:7  15
+OL,7,G 3.Atal.Bergamo    6  4  1  1  17:7  13
+OL,8,G 4.FC Lugano       6  4  1  1  14:7  13
+OL,9,G 5.St.Truiden      6  4  1  1   8:3  13
+OL,10,G 6.Brighton        6  3  3  0  12:3  12
+OL,11,G 7.Trabzonspor     6  4  0  2  11:6  12
+OL,12,G 8.T.Enschede      6  4  0  2  10:5  12
+OL,13,B 9.Nordsj{lland    6  3  2  1  15:8  11
+OL,14,B10.FC Kopenhagen   6  3  2  1  11:6  11
+OL,15,B11.Roter Stern     6  3  2  1  10:8  11
+OL,16,B12.KAA Gent        6  3  2  1   7:5  11
+OL,17,B13.Panathinaikos   6  3  1  2  13:9  10
+OL,18,B14.Sp.Braga        6  3  1  2  10:6  10
+OL,19,B15.CSU Craiova     6  3  1  2   9:9  10
+OL,20,B16.SK Brann        6  3  1  2   9:9  10
+OL,21,B17.Ajax            6  3  0  3  14:7   9
+OL,22,B18.Aarhus GF       6  2  3  1   6:3   9
+OL,23,D]G230 <-                    weiter ->
+PN,24002
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 2/2
+OL,2,D]G  Sport  D]G        Tabelle
+OL,4,BStand: 17.Dezember
+OL,5,B19.Midtjylland     6  2  2  2   8:8   8
+OL,6,B20.FK Jablonec     6  2  2  2   6:6   8
+OL,7,B21.KF Egnatia      6  2  2  2   9:10  8
+OL,8,B22.CSKA Sofia      6  2  1  3  10:9   7
+OL,9,B23.Getafe CF       6  2  1  3   9:10  7
+OL,10,B24.Hearts FC       6  2  1  3   7:9   7
+OL,11,G25.Mj{llby AIF     6  2  1  3   5:7   7
+OL,12,G26.Hajduk          6  2  1  3   3:8   7
+OL,13,G27.Riga FC         6  1  3  2  10:11  6
+OL,14,G28.FK Kairat       6  1  2  3   4:11  5
+OL,15,G29.Iberia 1999     6  1  1  4   3:7   4
+OL,16,G30.Inter Escaldes  6  1  1  4   5:11  4
+OL,17,G31.Pafos FC        6  1  1  4   4:11  4
+OL,18,G32.FC Thun         6  1  0  5   6:14  3
+OL,19,G33.Borac BL        6  1  0  5   5:14  3
+OL,20,G34.Kauno           6  1  0  5   4:17  3
+OL,21,G35.Red Imps        6  1  0  5   4:18  3
+OL,22,G36.Kuopion PS      6  0  1  5   3:16  1
+OL,23,D]G230 <-              Freiburg -> 241

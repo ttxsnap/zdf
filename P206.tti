@@ -1,0 +1,53 @@
+DE,ZDF HD
+PN,20601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 1/2
+OL,2,D]G  Sport  D]G        Tabelle
+OL,4,BStand: 9.Dezember
+OL,5,G 1.Real Madrid     6  6  0  0  22:10 18
+OL,6,G 2.FC Barcelona    6  5  0  1  20:8  15
+OL,7,G 3.Paris SG        6  4  2  0  23:8  14
+OL,8,G 4.Como 1907       6  4  1  1  20:6  13
+OL,9,G 5.Betis Sevilla   6  4  1  1  10:6  13
+OL,10,G 6.Bor.Dortmund    6  4  1  1  10:7  13
+OL,11,G 7.FC Liverpool    6  4  0  2  18:12 12
+OL,12,G 8.Sp.Lissabon     6  3  2  1  10:6  11
+OL,13,B 9.FC Arsenal      6  3  2  1  11:8  11
+OL,14,B10.Aston Villa     6  3  1  2  13:8  10
+OL,15,B11.Manchester C.   6  3  1  2  15:11 10
+OL,16,B12.Galatasaray     6  3  1  2  12:12 10
+OL,17,B13.Inter Mailand   6  3  0  3  11:8   9
+OL,18,B14.FC Porto        6  3  0  3   9:8   9
+OL,19,B15.FC Br}gge       6  3  0  3  12:12  9
+OL,20,B16.Villarreal      6  3  0  3  13:16  9
+OL,21,B17.Fenerbahce      6  2  3  1   9:13  9
+OL,22,B18.FC Bayern       6  2  2  2  16:12  8
+OL,23,D]G204 <-                    weiter ->
+PN,20602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 2/2
+OL,2,D]G  Sport  D]G        Tabelle
+OL,4,BStand: 9.Dezember
+OL,5,B19.Atl.Madrid      6  2  2  2   7:6   8
+OL,6,B20.Manchester U.   6  2  2  2  11:11  8
+OL,7,B21.Schach.Donezk   6  2  1  3   7:5   7
+OL,8,B22.Linzer ASK      6  2  1  3  12:12  7
+OL,9,B23.VfB Stuttgart   6  2  1  3   7:7   7
+OL,10,B24.Viking          6  2  1  3  12:14  7
+OL,11,G25.SSC Neapel      6  2  1  3  10:14  7
+OL,12,G26.RB Leipzig      6  2  1  3   9:13  7
+OL,13,G27.OSC Lille       6  2  1  3   7:11  7
+OL,14,G28.Bod|/Glimt      6  2  1  3   5:13  7
+OL,15,G29.AS Rom          6  1  3  2  12:10  6
+OL,16,G30.RC Lens         6  2  0  4   9:19  6
+OL,17,G31.PSV Eindhoven   6  1  2  3   5:10  5
+OL,18,G32.Slavia Prag     6  1  1  4  10:13  4
+OL,19,G33.AEK Athen       6  1  1  4   8:15  4
+OL,20,G34.Feyenoord       6  1  0  5   6:15  3
+OL,21,G35.Sabah FK        6  1  0  5   7:18  3
+OL,22,G36.Bratislava      6  0  0  6   1:22  0
+OL,23,D]G204 <-              Schemata -> 207

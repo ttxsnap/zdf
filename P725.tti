@@ -1,0 +1,209 @@
+DE,ZDF HD
+PN,72501
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G EmpfangsparameterG 1/10
+OL,2,D]GZDFvision
+OL,4,FEmpfang des ZDF-Programmangebots
+OL,6, Das Senderangebot umfasst die Programme
+OL,7, ZDF, ZDFneo, ZDFinfo, 3sat und KiKA
+OL,8, sowie Deutschlandradio mit den H|rfunk-
+OL,9, programmen Deutschlandfunk, Deutsch-
+OL,10, landfunk Kultur und Deutschlandfunk
+OL,11, Nova.
+OL,13, Diese Programme k|nnen Sie kostenlos
+OL,14, und unverschl}sselt empfangen.
+OL,16, Weitere Informationen zu den Empfangs-
+OL,17, wegen finden Sie auf den folgenden Un-
+OL,18, terseiten und auf unserer Internetseite
+OL,19,Ftechnik.zdf.de
+OL,23,D]G700 <-                A]GEmpfang ->
+PN,72502
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GEmpfangsparameter G 2/10
+OL,2,D]GZDFvision
+OL,4,FSatellit:GASTRA 1P auf 19,2` Ost
+OL,6,CZDF HD, ZDFneo HD
+OL,7,FFrequenz:G    11,362 GHz
+OL,8,FPolarisation:Ghorizontal
+OL,9,FSymbolrate:G  22 MS/s
+OL,10,FFehlerschutz:GFEC 2/3
+OL,11,FModulation:G  DVB-S2 (8 PSK)
+OL,13,CZDFinfo HD, 3sat HD, KiKA HD
+OL,14,FFrequenz:G    11,347 GHz
+OL,15,FPolarisation:Gvertikal
+OL,16,FSymbolrate:G  22 MS/s
+OL,17,FFehlerschutz:GFEC 2/3
+OL,18,FModulation:G  DVB-S2 (8 PSK)
+OL,20,FKabel:GFrequenz abh{ngig vom
+OL,21,G       Kabelanbieter
+OL,23,D]G700 <-        A]GSD-Ausstrahlung ->
+PN,72503
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GEmpfangsparameter G 3/10
+OL,2,D]GZDFvision
+OL,4,FZDF beendet SD-Ausstrahlung
+OL,6, Der Fernsehempfang in der geringeren
+OL,7, SD-Qualit{t wird kaum noch genutzt.
+OL,8, Nahezu alle Haushalte in Deutschland
+OL,9, empfangen ihre Programme inzwischen in
+OL,10, HD-Qualit{t. Deshalb wird die doppelte
+OL,11, Ausstrahlung in SD- und HD-Qualit{t
+OL,12, nach rund 15 Jahren beendet.
+OL,14, Die Programme ZDF, ZDFneo, ZDFinfo,
+OL,15, 3sat und KiKA werdenFab 18. November
+OL,16,F2025Gausschlie~lich in HD-Qualit{t aus-
+OL,17, gestrahlt.
+OL,19, Weitere Informationen hierzu finden Sie
+OL,20, auf den folgenden Unterseiten und auf
+OL,21, unserer InternetseiteFtechnik.zdf.de
+OL,23,D]G700 <-     A]GFAQ SD-Abschaltung ->
+PN,72504
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 4/10
+OL,2,D]GZDFvision
+OL,4,FWer ist von der SD-Abschaltung betrof-
+OL,5,Ffen?GPrivathaushalte, die Fernsehpro-
+OL,6, gramme }ber Satellit bislang nur in SD-
+OL,7, Qualit{t empfangen (}ber eine eigene
+OL,8, Satellitensch}ssel oder eine Gemein-
+OL,9, schaftsanlage).
+OL,11, Gewerbliche Nutzer wie u. a. Hotels,
+OL,12, Krankenh{user, Senioren- und Pflegeein-
+OL,13, richtungen, sofern diese noch in SD-
+OL,14, Qualit{t empfangen.
+OL,23,D]G700 <-                        A]G->
+PN,72505
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 5/10
+OL,2,D]GZDFvision
+OL,4,FWoran erkenne ich, ob ich in SD emp-
+OL,5,Ffange?GDie Namen unserer SD-Programme
+OL,6, wurden vor kurzem um "SD" erg{nzt, um
+OL,7, sie eindeutig zu kennzeichnen: ZDF SD,
+OL,8, zdf_neo SD, ZDFinfo SD, 3sat SD, KiKA
+OL,9, SD.
+OL,11, Die elektronische Programmzeitschrift
+OL,12, (EPG) und die Kanal-/Senderliste des
+OL,13, jeweiligen Fernsehempfangsger{ts }ber-
+OL,14, nehmen diese Namens{nderungen in der
+OL,15, Regel automatisch (kein Sendersuchlauf
+OL,16, erforderlich).
+OL,18, F}r den Fall, dass die Namens{nderungen
+OL,19, nicht automatisch erfolgen, fehlt die
+OL,20, Erg{nzung "SD" in den Programmnamen. Es
+OL,21, bleibt bei: ZDF, zdf_neo, ZDFinfo, 3sat
+OL,22, und KiKA.
+OL,23,D]G700 <-                        A]G->
+PN,72506
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 6/10
+OL,2,D]GZDFvision
+OL,4,FBin ich als Kabelkunde/Kabelkundin
+OL,5,Febenfalls betroffen?GDie Abschaltung
+OL,6, der SD-Ausstrahlung betrifft vor allem
+OL,7, diejenigen, die ihre Fernsehprogramme
+OL,8, }ber Satellit empfangen.
+OL,10, Allerdings haben bereits einige Kabel-
+OL,11, netzbetreiber angek}ndigt, die Verbrei-
+OL,12, tung der ZDF-Programme in SD-Qualit{t
+OL,13, ebenfalls am 18. November 2025 einzu-
+OL,14, stellen.
+OL,16, Bei Fragen hierzu wenden Sie sich bitte
+OL,17, direkt an Ihren Kabelanbieter.
+OL,23,D]G700 <-                        A]G->
+PN,72507
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 7/10
+OL,2,D]GZDFvision
+OL,4,FWoran erkenne ich, ob ich HD empfange?
+OL,5, In der Kanal-/Senderliste, im EPG
+OL,6, (elektronische Programmzeitschrift) und
+OL,7, }ber die Info-Taste Ihres Fernsehemp-
+OL,8, fangsger{ts sowie in der kurzen Ein-
+OL,9, blendung bei jedem Programmwechsel wird
+OL,10, der jeweilige Programmname mit dem Zu-
+OL,11, satz "HD" angezeigt.
+OL,13,FWas muss ich tun, um in HD zu empfan-
+OL,14,Fgen?GWenn Sie bereits ein Satelliten-
+OL,15, empfangsger{t f}r den HDTV-Empfang ver-
+OL,16, wenden und die Programme in der Kanal-/
+OL,17, Senderliste, im EPG (elektronischer
+OL,18, Programmf}hrer) oder }ber die Info-
+OL,19, Taste Ihres Fernsehempfangsger{ts mit
+OL,20, dem Zusatz "HD" angezeigt werden, m}s-
+OL,21, sen Sie nichts tun.
+OL,23,D]G700 <-                        A]G->
+PN,72508
+SC,0008
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 8/10
+OL,2,D]GZDFvision
+OL,4, Werden die Programme nicht mit dem Zu-
+OL,5, satz "HD" angezeigt, f}hren Sie }ber
+OL,6, das Men} Ihres Fernsehempfangsger{ts
+OL,7, gegebenenfalls einen (manuellen) Sen-
+OL,8, dersuchlauf durch.
+OL,10, Sollten Sie noch kein Satellitenemp-
+OL,11, fangsger{t f}r den HDTV-Empfang verwen-
+OL,12, den und die Programme demzufolge nicht
+OL,13, mit dem Zusatz "HD" angezeigt werden,
+OL,14, m}ssen Sie handeln.
+OL,16, F}r den Empfang der Programme }ber Sa-
+OL,17, tellit in HD ist ein Fernseher mit in-
+OL,18, tegriertem DVB-S2 Tuner oder ein sepa-
+OL,19, rater DVB-S2 Receiver/Set-Top-Box er-
+OL,20, forderlich.
+OL,23,D]G700 <-                        A]G->
+PN,72509
+SC,0009
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG 9/10
+OL,2,D]GZDFvision
+OL,4, Bei weiteren Fragen hierzu wenden Sie
+OL,5, sich bei Bedarf am besten an Ihren
+OL,6, Fernsehfachhandel.
+OL,8, Wenn Sie }ber eine Gemeinschafts-Satel-
+OL,9, litenempfangsanlage empfangen, wenden
+OL,10, Sie sich bei weiteren Fragen zum Fern-
+OL,11, sehempfang zun{chst an Ihre Hausverwal-
+OL,12, tung/Ihren Vermieter.
+OL,14,FWelche alternativen Empfangswege gibt
+OL,15,Fes?GDas ZDF-Programmangebot ist linear
+OL,16, }ber Satellit, Kabel oder Terrestrik zu
+OL,17, empfangen. Des Weiteren ist ein Empfang
+OL,18, }ber IPTV oder Streaming-Plattformen
+OL,19, verschiedener Anbieter m|glich.
+OL,23,D]G700 <-                        A]G->
+PN,72510
+SC,0010
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]GFAQ SD-AbschaltungG10/10
+OL,2,D]GZDFvision
+OL,4, Zudem stehen unsere Programme auch als
+OL,5, Livestreams im ZDF-Streaming-Portal zur
+OL,6, Verf}gung, das }ber das Internet emp-
+OL,7, fangen werden kann, zum Beispiel auf
+OL,8, einem Smart TV mit Internetverbindung,
+OL,9, Streaming-Boxen oder -Sticks sowie }ber
+OL,10, PC/Laptop, Tablet oder Smartphone.
+OL,12, Weitere Informationen zu den Empfangs-
+OL,13, wegen finden Sie auf unserer Internet-
+OL,14, seiteFtechnik.zdf.de
+OL,23,D]G700 <-    A]GEmpfang in 16:9 -> 726

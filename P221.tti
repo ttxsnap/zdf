@@ -1,0 +1,38 @@
+DE,ZDF HD
+PN,22101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 1/2
+OL,2,D]G  Sport  D]G       Spieltag 1
+OL,4,B1.Spieltag
+OL,6,BDienstag, 8.September
+OL,7,GFC Br}gge     -GAston Villa  G2:3G(1:3)
+OL,8,GAEK Athen     -GLinzer ASK   G1:0G(1:0)
+OL,9,GReal Madrid   -GInter MailandG2:1G(2:0)
+OL,10,GFC Porto      -GManchester C.G0:2G(0:0)
+OL,11,CBor.Dortmund  -GVillarreal   G3:2G(0:0)
+OL,12,GOSC Lille     -GBetis SevillaG2:3G(2:1)
+OL,14,BMittwoch, 9.September
+OL,15,GFC Barcelona  -GFeyenoord    G5:1G(2:0)
+OL,16,CVfB Stuttgart -GViking       G3:1G(3:1)
+OL,17,GFC Liverpool  -GAtl.Madrid   G2:1G(1:1)
+OL,18,GParis SG      -GBratislava   G6:1G(3:0)
+OL,19,GSSC Neapel    -GFC Arsenal   G0:1G(0:0)
+OL,20,GSp.Lissabon   -GGalatasaray  G3:1G(1:1)
+OL,23,D]G204 <-                    weiter ->
+PN,22102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 2/2
+OL,2,D]G  Sport  D]G       Spieltag 1
+OL,4,B1.Spieltag
+OL,6,BDonnerstag, 10.September
+OL,7,GFenerbahce    -GAS Rom       G1:1G(0:1)
+OL,8,GPSV Eindhoven -GSchach.DonezkG1:1G(0:1)
+OL,9,CFC Bayern     -GBod|/Glimt   G5:0G(0:0)
+OL,10,GManchester U. -GSabah FK     G4:0G(3:0)
+OL,11,GComo 1907     -CRB Leipzig   G4:1G(2:0)
+OL,12,GSlavia Prag   -GRC Lens      G2:3G(0:0)
+OL,23,D]G204 <-            Spieltag 2 -> 222

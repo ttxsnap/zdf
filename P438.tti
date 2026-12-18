@@ -1,0 +1,131 @@
+DE,ZDF HD
+PN,43801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 1/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BFinals - Viertelfinale
+OL,5,G\sterreich                -G0
+OL,6,GSpanien                   -G2
+OL,7,BTschechien                -B2
+OL,8,BKanada                    -B0
+OL,9,GGro~britannien            -G2
+OL,10,GDeutschland               -G1
+OL,11,BItalien                   -B2
+OL,12,BS}dkorea                  -B1
+OL,14,BFinals - Halbfinale
+OL,15,GGro~britannien            -G0
+OL,16,GSpanien                   -G2
+OL,17,BItalien                   -B2
+OL,18,BTschechien                -B1
+OL,20,BFinals - Finale
+OL,21,GItalien                   -G2
+OL,22,GSpanien                   -G1
+OL,23,D]G430 <-                    weiter ->
+PN,43802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 2/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BViertelfinale - GBR vs. GER (2:1)
+OL,6,BDonnerstag, 26.November
+OL,7,BC.Norrie      GBR -B6 B3 B6
+OL,8,CJ.Struff      GER  B3 B6 B2
+OL,9,CA.Zverev      GER -B6 B6
+OL,10,BA.Fery        GBR  B3 B2
+OL,11,BPatten/Skups. GBR -B6 B7
+OL,12,CKrawietz/P}tz GER  B2 B6
+OL,22,BStand: 26.November
+OL,23,D]G430 <-                    weiter ->
+PN,43803
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 3/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BViertelfinale - AUT vs. ESP (0:2)
+OL,6,BDonnerstag, 26.November
+OL,7,BD.Merida Agu. ESP -B6 B6
+OL,8,BJ.Schw{rzler  AUT  B4 B4
+OL,9,BR.Jodar       ESP -B2 B6 B6
+OL,10,BJ.Rodionov    AUT  B6 B0 B1
+OL,22,BStand: 26.November
+OL,23,D]G430 <-                    weiter ->
+PN,43804
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 4/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BViertelfinale - CZE vs. CAN (2:0)
+OL,6,BDienstag, 24.November
+OL,7,BT.Machac      CZE -B6 B3 B6
+OL,8,BL.Draxl       CAN  B2 B6 B2
+OL,9,BJ.Lehecka     CZE -B7 B6
+OL,10,BF.Auger-Alia. CAN  B6 B2
+OL,22,BStand: 24.November
+OL,23,D]G430 <-                    weiter ->
+PN,43805
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 5/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BViertelfinale - ITA vs. KOR (2:1)
+OL,6,BMittwoch, 25.November
+OL,7,BL.Musetti     ITA -B6 B7
+OL,8,BS.Hong        KOR  B0 B6
+OL,9,BS.Kwon        KOR -B3 B7 B7
+OL,10,BF.Cobolli     ITA  B6 B6 B6
+OL,11,BBerret./Vava. ITA -B7 B7
+OL,12,BChung/Kwon    KOR  B6 B6
+OL,22,BStand: 25.November
+OL,23,D]G430 <-                    weiter ->
+PN,43806
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 6/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BHalbfinale - GBR vs. ESP (0:2)
+OL,6,BSamstag, 28.November
+OL,7,BR.Jodar       ESP -B6 B7
+OL,8,BC.Norrie      GBR  B2 B5
+OL,9,BC.Alcaraz     ESP -B6 B6
+OL,10,BA.Fery        GBR  B2 B1
+OL,22,BStand: 28.November
+OL,23,D]G430 <-                    weiter ->
+PN,43807
+SC,0007
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 7/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BHalbfinale - ITA vs. CZE (2:1)
+OL,6,BFreitag, 27.November
+OL,7,BL.Musetti     ITA -B6 B6
+OL,8,BJ.Mensik      CZE  B3 B4
+OL,9,BJ.Lehecka     CZE -B6 B1 B6
+OL,10,BF.Cobolli     ITA  B2 B6 B3
+OL,11,BMusetti/Vava. ITA -B3 B6 B7
+OL,12,BLehecka/Mach. CZE  B6 B1 B6
+OL,22,BStand: 27.November
+OL,23,D]G430 <-                    weiter ->
+PN,43808
+SC,0008
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 8/8
+OL,2,D]G  Sport  D]G Davis Cup - Ergebnisse
+OL,4,BFinale - ITA vs. ESP (2:1)
+OL,6,BSonntag, 29.November
+OL,7,BL.Musetti     ITA -B6 B6 B6
+OL,8,BR.Jodar       ESP  B7 B2 B1
+OL,9,BC.Alcaraz     ESP -B6 B7
+OL,10,BF.Cobolli     ITA  B2 B6
+OL,11,BMusetti/Vava. ITA -B6 B7
+OL,12,BAlcar./Grano. ESP  B2 B5
+OL,22,BStand: 29.November
+OL,23,D]G430 <-                  Golf -> 439

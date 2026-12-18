@@ -1,0 +1,56 @@
+DE,ZDF HD
+PN,72801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G        HbbTV     G 1/3
+OL,2,D]G Programm
+OL,4,FWas bedeutet HbbTV?
+OL,6, HbbTV ist die Abk}rzung f}r den euro-
+OL,7, p{ischen Standard "Hybrid broadcast
+OL,8, broadband TV". Er vereint seit 2010 die
+OL,9, Vorteile von Fernsehen und Internet.
+OL,11, Dabei kann der Nutzer sowohl klassi-
+OL,12, sches lineares Fernsehen als auch spe-
+OL,13, ziell f}r den TV-Bildschirm angepasste
+OL,14, Online-Inhalte }ber das Internet direkt
+OL,15, am TV-Ger{t nutzen.
+OL,17, Abh{ngig vom jeweiligen Sender z{hlen
+OL,18, dazu Video-On-Demand-Angebote und die
+OL,19, Nutzung von Mediatheken, Streaming,
+OL,20, EPGs und programmbegleitende Services.
+OL,23,D]G700 <-A                       A]G->
+PN,72802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G        HbbTV     G 2/3
+OL,2,D]G Programm
+OL,4, Ebenso moderne, individualisierbare Te-
+OL,5, letexte sowie interaktive Spiele und
+OL,6, Votings.
+OL,8, Der HbbTV-Standard ist in Deutschland
+OL,9, in nahezu jedem Smart-TV integriert und
+OL,10, erm|glicht }ber die rote Taste auf der
+OL,11, Fernbedienung, den "Red Button", jeder-
+OL,12, zeit den kostenfreien Zugang zu den zu-
+OL,13, s{tzlich abrufbaren Inhalten der TV-
+OL,14, Sender.
+OL,16, Dazu muss der HbbTV-konforme Fernseher,
+OL,17, auch Smart-TV genannt, am Internet mit
+OL,18, mindestens 3Mbit/s Bandbreite ange-
+OL,19, schlossen sein.
+OL,23,D]G700 <-A                       A]G->
+PN,72803
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G        HbbTV     G 3/3
+OL,2,D]G Programm
+OL,4, Die HbbTV-Version des ZDF-Streamings
+OL,5, stellt den Zuschauern knapp zwei Drit-
+OL,6, tel des ZDF-Programms zur Verf}gung und
+OL,7, erm|glicht ein Abspielen der gew}nsch-
+OL,8, ten Inhalte rund um die Uhr auf dem ge-
+OL,9, wohnten TV-Empfangsger{t.
+OL,23,D]G700 <-          A]GDVB-T2 HD -> 729

@@ -1,0 +1,107 @@
+DE,ZDF HD
+PN,79901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 1/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,B500 Meter (M)
+OL,5,G 1.Z.Lian               CHN         361
+OL,6,G 2.T.Gao                CHN         350
+OL,7,G 3.J.Stolz              USA         300
+OL,8,G 4.K.Kuratsubo          JPN         260
+OL,9,G 5.S.Diniz              NED         258
+OL,10,G  .
+OL,11,C42.H.Dombek             GER          19
+OL,12,C43.M.Klein              GER          16
+OL,14,B1000 Meter (M)
+OL,15,G 1.Z.Ning               CHN         333
+OL,16,G 2.J.Wennemars          NED         292
+OL,17,G 3.Z.Lian               CHN         287
+OL,18,G 4.J.Stolz              USA         243
+OL,19,G 5.D.Zurek              POL         213
+OL,20,G  .
+OL,21,C15.H.Dombek             GER         161
+OL,22,C25.S.Emele              GER          96
+OL,23,D]G790 <-                    weiter ->
+PN,79902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 2/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,B1500 Meter (M)
+OL,5,G 1.Z.Ning               CHN         360
+OL,6,G 2.P.Kongshaug          NOR         249
+OL,7,G 3.K.Nuis               NED         244
+OL,8,G 4.M.Jilek              CZE         236
+OL,9,G 5.J.Stolz              USA         227
+OL,10,G  .
+OL,11,C21.H.Dombek             GER         117
+OL,12,C26.S.Emele              GER          95
+OL,14,BLangstrecke (M)
+OL,15,G 1.M.Jilek              CZE         342
+OL,16,G 2.S.Eitrem             NOR         317
+OL,17,G 3.V.Semirunniy         POL         267
+OL,18,G 4.R.Lorello            ITA         262
+OL,19,G 5.D.Ghiotto            ITA         255
+OL,20,G  .
+OL,21,C 8.G.Gro~               GER         209
+OL,22,C22.M.Stibenz            GER          91
+OL,23,D]G790 <-                    weiter ->
+PN,79903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 3/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BMassenstart (M)
+OL,5,G 1.J.ten Cate           NED         302
+OL,6,G 2.M.Jilek              CZE         263
+OL,7,G 3.L.Wenger             SUI         237
+OL,8,G 4.D.di Stefano         ITA         230
+OL,9,G 5.B.Swings             BEL         214
+OL,10,G  .
+OL,11,C17.F.Petzold            GER         127
+OL,12,C24.J.Flaig              GER          83
+OL,14,BTeam Verfolgung
+OL,15,G 1.Italien                          114
+OL,16,G 2.Neutrale Athleten II             100
+OL,17,G 3.Japan                             88
+OL,18,G 4.Polen - Teamsprint                84
+OL,19,G 5.USA - Teamsprint                  84
+OL,20,G  .
+OL,21,C 8.Deutschland - Teamsprint          78
+OL,23,D]G790 <-                    weiter ->
+PN,79904
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 4/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BTeam Sprint (M)
+OL,5,G 1.China - Teamsprint                60
+OL,6,G 2.USA - Teamsprint                  54
+OL,7,G 3.Norwegen - Teamsprint             48
+OL,8,G 4.Polen - Teamsprint                43
+OL,9,G 5.Kanada - Teamsprint               40
+OL,10,G  .
+OL,11,C12.Deutschland - Teamsprint          29
+OL,23,D]G790 <-                   Termine ->
+PN,79905
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 5/5
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,B08.01. Sprint-EM/NED    Gesamtwertung
+OL,5,G09.01. Mehrkampf-EM/NED Gesamtwertung
+OL,6,B29.01. Salt Lake C./USA 500m (B)
+OL,7,G31.01. Salt Lake C./USA Teamsprint
+OL,8,B05.02. Calgary/CAN      1000 Meter
+OL,9,G05.02. Calgary/CAN      5000 Meter
+OL,10,B06.02. Calgary/CAN      1500 Meter
+OL,11,G06.02. Calgary/CAN      500 Meter I
+OL,12,B07.02. Calgary/CAN      Teamverfolgung
+OL,13,G07.02. Calgary/CAN      Massenstart
+OL,23,D]G790 <-           Handball EM -> 800

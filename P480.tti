@@ -1,0 +1,35 @@
+DE,ZDF HD
+PN,48001
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe C
+OL,5,B
+OL,6,GIsland        -GSieger NED/P.
+OL,7,GBulgarien     -GSlowenien    B20:45 Uhr
+OL,9,B
+OL,10,GSieger NED/POR-GBulgarien
+OL,11,GIsland        -GSlowenien    B20:45 Uhr
+OL,19,G 1.Bulgarien      0  0  0  0   0:0    0
+OL,20,G 1.Island         0  0  0  0   0:0    0
+OL,21,G 1.Sieger NED/P.  0  0  0  0   0:0    0
+OL,22,G 1.Slowenien      0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe D ->
+PN,48002
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe D
+OL,5,B
+OL,6,GVerl.NOR/ENG  -GEstland
+OL,7,GSerbien       -GIsrael       B20:45 Uhr
+OL,9,B
+OL,10,GSerbien       -GVerl.NOR/ENG
+OL,11,GIsrael        -GEstland      B20:45 Uhr
+OL,19,G 1.Estland        0  0  0  0   0:0    0
+OL,20,G 1.Israel         0  0  0  0   0:0    0
+OL,21,G 1.Serbien        0  0  0  0   0:0    0
+OL,22,G 1.Verl.NOR/ENG   0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe E -> 481

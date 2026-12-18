@@ -1,0 +1,65 @@
+DE,ZDF HD
+PN,43901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    World-Tour    D 1/3
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BAfrAsia Bank Mauritius Open/MRI (13.12.
+OL,5,BGesamt
+OL,6,B                                Schl{ge
+OL,7,G 1.J.Sale            FRA            268
+OL,8,G 2.A.Bautista        AUS            269
+OL,9,G 3.W.Ding            CHN            270
+OL,10,G 4.A.Del Rey         ESP            271
+OL,11,G 5.M.Potgieter       RSA            272
+OL,12,G 6.G.Coetzee         RSA            273
+OL,13,G 6.O.Guillamoundeg   FRA            273
+OL,14,G 8.G.Forrest         SCO            274
+OL,15,G 8.D.v.Tonder        RSA            274
+OL,16,G10.M.Giboudot        FRA            275
+OL,17,G10.L.Carrera         MEX            275
+OL,18,G10.R.Lumsden         SCO            275
+OL,19,C10.P.Katich          GER            275
+OL,20,G10.D.Burmester       RSA            275
+OL,21,G10.N.Kimsey          ENG            275
+OL,22,G10.J.Ahlers          RSA            275
+OL,23,D]G430 <-                  PGA-Tour ->
+PN,43902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     PGA Tour     D 2/3
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BHero World Challenge/BAH (07.12.)
+OL,5,BGesamt
+OL,6,B                                Schl{ge
+OL,7,G 1.S.Scheffler       USA            266
+OL,8,G 2.C.Young           USA            268
+OL,9,G 3.S.Burns           USA            274
+OL,10,G 3.X.Schauffele      USA            274
+OL,11,G 3.S.W.Kim           KOR            274
+OL,12,G 6.J.Spaun           USA            275
+OL,13,G 6.M.Fitzpatrick     ENG            275
+OL,14,G 8.J.Bridgeman       USA            276
+OL,15,G 9.M.Brennan         USA            278
+OL,16,G 9.R.Gerard          USA            278
+OL,23,D]G430 <-             Weltrangliste ->
+PN,43903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D       Golf       D 3/3
+OL,2,D]G  Sport  D]G     Weltrangliste
+OL,4,BStand: 16. Dezember
+OL,6,G 1.S.Scheffler          USA     15,2322
+OL,7,G 2.R.McIlroy            NIR      7,3295
+OL,8,G 3.C.Young              USA      6,6171
+OL,9,G 4.M.Fitzpatrick        ENG      6,3291
+OL,10,G 5.W.Clark              USA      5,6112
+OL,11,G 6.J.Rahm               ESP      4,7211
+OL,12,G 7.X.Schauffele         USA      4,7043
+OL,13,G 8.S.Burns              USA      4,6352
+OL,14,G 9.C.Gotterup           USA      4,4891
+OL,15,G10.T.Fleetwood          ENG      4,4232
+OL,23,D]G430 <-   ]bersicht Fu~ball V -> 450

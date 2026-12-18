@@ -1,0 +1,43 @@
+DE,ZDF HD
+PN,49401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    WM Frauen     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe F
+OL,4,BSonntag, 27.Juni
+OL,5,GFrankreich    -GIsland       B20:30 Uhr
+OL,6,GKamerun       -GJamaika      B23:00 Uhr
+OL,7,BFreitag, 2.Juli
+OL,8,GJamaika       -GIsland       B18:00 Uhr
+OL,9,BSamstag, 3.Juli
+OL,10,GFrankreich    -GKamerun      B21:00 Uhr
+OL,11,BMittwoch, 7.Juli
+OL,12,GJamaika       -GFrankreich   B22:00 Uhr
+OL,13,GIsland        -GKamerun      B22:00 Uhr
+OL,19,B 1.Frankreich     0  0  0  0   0:0    0
+OL,20,B 1.Island         0  0  0  0   0:0    0
+OL,21,B 1.Jamaika        0  0  0  0   0:0    0
+OL,22,B 1.Kamerun        0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe G ->
+PN,49402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    WM Frauen     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe G
+OL,4,BMontag, 28.Juni
+OL,5,GNiederlande   -GAlgerien     B20:00 Uhr
+OL,6,GJapan         -GMexiko       B23:00 Uhr
+OL,7,BSamstag, 3.Juli
+OL,8,GAlgerien      -GMexiko       B18:00 Uhr
+OL,9,BSonntag, 4.Juli
+OL,10,GJapan         -GNiederlande  B01:00 Uhr
+OL,11,BDonnerstag, 8.Juli
+OL,12,GAlgerien      -GJapan        B21:00 Uhr
+OL,13,GMexiko        -GNiederlande  B21:00 Uhr
+OL,19,B 1.Algerien       0  0  0  0   0:0    0
+OL,20,B 1.Japan          0  0  0  0   0:0    0
+OL,21,B 1.Mexiko         0  0  0  0   0:0    0
+OL,22,B 1.Niederlande    0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe H -> 495

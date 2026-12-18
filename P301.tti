@@ -1,0 +1,47 @@
+DE,ZDF HD
+PN,30101
+SC,0001
+PS,C258
+CT,8,T
+OL,1,D] GZDFtext  A]G        Heute     G 1/2
+OL,2,D]G Programm  Freitag, 18. Dezember
+OL,4, 05:30 ARD-MorgenmagazinCUTG........G305
+OL,5,F09:00 TagesschauCUT
+OL,6, 09:05 Volle Kanne - Service t{glich
+OL,7,      CUTG..........................G306
+OL,8,F10:30 Notruf Hafenkante ...........F307
+OL,9,      FVersuchungCUT AD
+OL,10, 11:15 SOKO Wismar .................G308
+OL,11,       HochspannungCUT AD
+OL,12,C12:00 ZDF-Mittagsmagazin ..........C309
+OL,13,      Cmit ZDFheute UT
+OL,14, 14:00 heute - in Deutschland ......G311
+OL,15,F14:15 Die K}chenschlacht ..........F312
+OL,16,      FNelson M}ller sucht den
+OL,17,      FSpitzenkoch
+OL,18, 15:00 ZDFheuteCUT
+OL,23,D]G300 <-       A]Gab 15:05 Uhr -> 301/2
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,30102
+SC,0002
+PS,C258
+CT,8,T
+OL,1,D] GZDFtext  A]G        Heute     G 2/2
+OL,2,D]G Programm  Freitag, 18. Dezember
+OL,4, 15:05 Bares f}r Rares .............G313
+OL,5,       Die Tr|del-Show mit Horst Lichter
+OL,6,      CUT
+OL,7,F16:00 heute - in EuropaCUTF........F314
+OL,8, 16:10 Die Rosenheim-Cops ..........G316
+OL,9,       Mozarts kleiner BruderCUT AD
+OL,10,F17:00 heuteCUT
+OL,11, 17:15 Handball-EM der Frauen
+OL,12,       Ungarn - Deutschland
+OL,13,       HalbfinaleCUT ADG............G317
+OL,14,F18:25 heuteCUTF....................F310
+OL,15, 18:34 WetterCUT
+OL,16,F18:35 Handball-EM der Frauen
+OL,17,      FUngarn - Deutschland
+OL,18,      FHalbfinaleCUT ADF............F317
+OL,23,D]G300 <-       A]Gab 19:45 Uhr -> 302G
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

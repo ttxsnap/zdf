@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,78801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/3
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - Davos/SUI (13.12.)
+OL,5,B5km Heat Massenstart Freistil
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.A.Cyr             CAN       11:12,10
+OL,9,G 2.A.Ree             NOR          +0,40
+OL,10,G 3.D.Graz            ITA          +0,80
+OL,11,C 4.F.Moch            GER          +3,60
+OL,12,G 5.B.Moser           AUT          +4,50
+OL,13,G 6.J.Tuz             CZE          +4,70
+OL,14,G 7.L.Heggen          NOR          +4,90
+OL,15,G 8.S.Korostelev      AIN          +5,00
+OL,16,G 9.M.Desloges        FRA          +5,40
+OL,17,G10.J.Schoonmaker     USA          +5,40
+OL,18,G  .
+OL,19,C14.J.Moch            GER          +6,20
+OL,20,C31.J.St|lben         GER          +9,40
+OL,21,C37.T.Buschek         GER         +14,50
+OL,22,C42.J.Brugger         GER         +16,00
+OL,23,D]G770 <-                    weiter ->
+PN,78802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/3
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - Davos/SUI (12.12.)
+OL,5,BSprint Freistil
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.L.Heggen          NOR        2:24,39
+OL,9,G 2.J.H.Kl{bo         NOR          +0,08
+OL,10,G 3.G.Schumacher      USA          +0,43
+OL,11,G 4.D.Graz            ITA          +1,13
+OL,12,G 5.O.Vike            NOR          +3,10
+OL,13,G 6.V.Grond           SUI          +3,85
+OL,14,G 7.F.Skari           NOR          +1,62
+OL,15,G 8.J.Riebli          SUI          +1,93
+OL,16,G 9.R.Alder           SUI          +3,53
+OL,17,G10.N.N{ff            SUI          +3,68
+OL,18,G  .
+OL,19,C23.J.St|lben         GER          +0,76
+OL,23,D]G770 <-                    weiter ->
+PN,78803
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/3
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - Davos/SUI (11.12.)
+OL,5,BTeamsprint Freistil
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.NOR I                       16:10,10
+OL,9,G 2.ITA I                          +2,30
+OL,10,G 3.SUI I                          +2,50
+OL,11,G 4.FRA I                          +4,80
+OL,12,G 5.FRA II                         +4,80
+OL,13,G 6.NOR II                        +11,40
+OL,14,G 7.SUI II                        +16,00
+OL,15,G 8.USA I                         +17,70
+OL,16,G 9.CZE I                         +21,70
+OL,17,G10.POL I                         +25,00
+OL,18,G  .
+OL,19,C11.Deutschland                   +29,40
+OL,23,D]G770 <-         Weltcupst{nde -> 789

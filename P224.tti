@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,22401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 1/2
+OL,2,D]G  Sport  D]G       Spieltag 4
+OL,4,B4.Spieltag
+OL,6,BDienstag, 3.November
+OL,7,GSchach.Donezk -GSp.Lissabon  G0:1G(0:0)
+OL,8,GGalatasaray   -CVfB StuttgartG2:0G(2:0)
+OL,9,GFeyenoord     -GInter MailandG0:3G(0:2)
+OL,10,GFC Barcelona  -GAston Villa  G3:0G(1:0)
+OL,11,GAtl.Madrid    -CFC Bayern    G0:2G(0:0)
+OL,12,GVillarreal    -GParis SG     G0:6G(0:4)
+OL,13,GManchester U. -GAS Rom       G3:2G(0:2)
+OL,14,GBod|/Glimt    -GOSC Lille    G0:0
+OL,15,GLinzer ASK    -GBratislava   G4:0G(3:0)
+OL,23,D]G204 <-                    weiter ->
+PN,22402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 2/2
+OL,2,D]G  Sport  D]G       Spieltag 4
+OL,4,B4.Spieltag
+OL,6,BMittwoch, 4.November
+OL,7,GAEK Athen     -GReal Madrid  G2:3G(1:1)
+OL,8,GFenerbahce    -GFC Liverpool G3:2G(1:1)
+OL,9,CRB Leipzig    -GManchester C.G2:3G(0:1)
+OL,10,GSlavia Prag   -GFC Arsenal   G1:2G(0:2)
+OL,11,GPSV Eindhoven -GFC Br}gge    G1:2G(0:1)
+OL,12,CBor.Dortmund  -GBetis SevillaG2:1G(0:0)
+OL,13,GFC Porto      -GSSC Neapel   G4:1G(1:1)
+OL,14,GRC Lens       -GComo 1907    G1:9G(0:3)
+OL,15,GViking        -GSabah FK     G4:1G(1:1)
+OL,23,D]G204 <-            Spieltag 5 -> 225

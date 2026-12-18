@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,22501
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 1/2
+OL,2,D]G  Sport  D]G       Spieltag 5
+OL,4,B5.Spieltag
+OL,6,BDienstag, 24.November
+OL,7,GGalatasaray   -GAston Villa  G1:0G(0:0)
+OL,8,GBod|/Glimt    -GLinzer ASK   G1:0G(0:0)
+OL,9,GReal Madrid   -GPSV EindhovenG5:1G(0:1)
+OL,10,GManchester C. -GSSC Neapel   G2:2G(0:0)
+OL,11,GFC Arsenal    -CBor.Dortmund G1:1G(1:0)
+OL,12,GFeyenoord     -GFC Porto     G0:1G(0:1)
+OL,13,GBratislava    -GBetis SevillaG0:2G(0:1)
+OL,14,CRB Leipzig    -GRC Lens      G3:1G(2:0)
+OL,15,GComo 1907     -GAEK Athen    G1:0G(0:0)
+OL,23,D]G204 <-                    weiter ->
+PN,22502
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 2/2
+OL,2,D]G  Sport  D]G       Spieltag 5
+OL,4,B5.Spieltag
+OL,6,BMittwoch, 25.November
+OL,7,GSabah FK      -GFC Barcelona G1:4G(0:1)
+OL,8,GSlavia Prag   -GVillarreal   G0:1G(0:0)
+OL,9,GInter Mailand -CVfB StuttgartG2:0G(0:0)
+OL,10,GAtl.Madrid    -GViking       G2:0G(2:0)
+OL,11,GParis SG      -GAS Rom       G2:2G(1:1)
+OL,12,GFC Br}gge     -GFC Liverpool G0:3G(0:1)
+OL,13,GOSC Lille     -CFC Bayern    G2:1G(0:1)
+OL,14,GSp.Lissabon   -GManchester U.G2:2G(1:0)
+OL,15,GSchach.Donezk -GFenerbahce   G0:1G(0:0)
+OL,23,D]G204 <-            Spieltag 6 -> 226

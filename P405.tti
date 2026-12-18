@@ -1,0 +1,41 @@
+DE,ZDF HD
+PN,40501
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Handball     D 1/2
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BHauptrunde I
+OL,6,BMittwoch, 9.Dezember
+OL,7,CMelsungen     -GAalborg HB       G31:28
+OL,9,BDonnerstag, 10.Dezember
+OL,10,GWisla Plock   -CBerlin           G29:29
+OL,11,GParis HB      -GVeszprem         G29:38
+OL,16,BStand: 10.Dezember
+OL,17,G 1.Veszprem       6  5  1  0 201:177 11
+OL,18,G 2.Paris HB       6  3  2  1 196:192  8
+OL,19,G 3.Aalborg HB     6  2  2  2 183:189  6
+OL,20,G 4.Melsungen      6  2  0  4 175:178  4
+OL,21,B 5.Wisla Plock    6  1  2  3 169:175  4
+OL,22,G 6.Berlin         6  1  1  4 191:204  3
+OL,23,D]G400 <-                 Gruppe II ->
+PN,40502
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Handball     D 2/2
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BHauptrunde II
+OL,6,BMittwoch, 9.Dezember
+OL,7,GBarcelona     -CMagdeburg        G32:34
+OL,9,BDonnerstag, 10.Dezember
+OL,10,GKS Kielce     -GSporting         G34:33
+OL,11,GDin.Bukarest  -GGOG Handbold     G30:30
+OL,16,BStand: 10.Dezember
+OL,17,G 1.Magdeburg      6  6  0  0 210:186 12
+OL,18,G 2.Barcelona      6  5  0  1 202:167 10
+OL,19,G 3.Sporting       6  3  0  3 212:199  6
+OL,20,G 4.KS Kielce      6  2  0  4 179:189  4
+OL,21,B 5.GOG Handbold   6  1  1  4 195:213  3
+OL,22,G 6.Din.Bukarest   6  0  1  5 162:206  1
+OL,23,D]G400 <-     Frauen Bundesliga -> 406

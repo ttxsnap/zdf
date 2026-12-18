@@ -1,0 +1,87 @@
+DE,ZDF HD
+PN,56001
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  C]D    Aktion Mensch D 1/4
+OL,2,D]G Service      Ziehungen 08.12.2026
+OL,4,CGeldziehungG(5 Sterne-Lose)
+OL,6,C1.RangG2.000.000/500.000 EuroC7 327 758
+OL,7,C2.RangG1.000.000/250.000 EuroC4 914 555
+OL,8,                              C7 709 044
+OL,10,C3.RangG  500.000/125.000 EuroC3 613 604
+OL,11,C                              4 604 404
+OL,12,C                              1 286 489
+OL,13,                              C8 430 785
+OL,14,C4.RangG  200.000/ 50.000 EuroC  169 737
+OL,16,C5.RangG   20.000/  5.000 EuroC   37 311
+OL,17,C6.RangG    2.000/    500 EuroC    5 923
+OL,19,C7.RangG      200/     50 EuroC      472
+OL,20,C8.RangG       20/      5 EuroC       80
+OL,23,D]G555 <-     Ohne Gew{hr        C]D->
+PN,56002
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  C]D    Aktion Mensch D 2/4
+OL,2,D]G Service      Ziehungen 08.12.2026
+OL,4,CSupergewinnG(5 Sterne-Lose und Xtra-
+OL,5, Superlose) 2 Millionen EuroC  4 434 369
+OL,7,CTraumhausziehungG(5 Sterne-Lose und
+OL,8, Xtra-Superlose)
+OL,9,C1.RangG 1.000.000 Euro/C      4 813 094
+OL,10,           500.000 Euro
+OL,11,C2.RangG    50.000 EuroC         839 704
+OL,12,C3.RangG     5.000 EuroC          30 630
+OL,13,C4.RangG       500 EuroC           7 465
+OL,14,C5.RangG      7,50 EuroC              75
+OL,15,C5.RangG      7,50 EuroC              91
+OL,17,CHaushaltsgeldziehungG(5 Sterne-Lose und
+OL,18, Xtra-Superlose)
+OL,19,C1.RangG     6.000 EuroC       5 634 601
+OL,20,C2.RangG        50 EuroC             104
+OL,23,D]G555 <-     Ohne Gew{hr        C]D->
+PN,56003
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  C]D    Aktion Mensch D 3/4
+OL,2,D]G Service      Ziehungen 08.12.2026
+OL,4,CRentenziehungG(5 Sterne-Lose)
+OL,5,C1.RangG     5.000 EuroC     8 405 071
+OL,6,C                            0 672 877
+OL,7,C2.RangG       100 EuroC           593
+OL,9,CGl}cks-Los
+OL,10,CRangG Sofort-,   Kombi-,    Dauergewinn
+OL,11,C1.    0 107 439  9 517 299  8 864 921
+OL,12,C2.      107 439    517 299    864 921
+OL,13,C3.       07 439     17 299     64 921
+OL,14,C4.        7 439      7 299      4 921
+OL,15,C5.          439        299        921
+OL,16,C6.           39         99         21
+OL,18,CGl}cks-LosGZusatzspiel
+OL,19,C1. RangG          12.500 EuroC 12 608
+OL,21, N{chste Ziehung: C15.12.2026
+OL,22, Ver|ffentlichung:C20.12.2026, 18:55 Uhr
+OL,23,D]G555 <-     Ohne Gew{hr        C]D->
+PN,56004
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  C]D    Aktion Mensch D 4/4
+OL,2,D]G Service      Ziehungen 24.11.2026
+OL,4,CLetzte Geldziehung im NovemberG(Alle
+OL,5,GAktion Mensch-Lose, au~er Gl}ckslose)
+OL,7,C1.RangG2.000.000/500.000 EuroC8 243 656
+OL,8,C2.RangG1.000.000/250.000 EuroC7 895 941
+OL,9,                              C7 563 978
+OL,11,C3.RangG  500.000/125.000 EuroC0 372 905
+OL,12,C                              5 219 271
+OL,13,C                              8 289 656
+OL,14,                              C5 591 009
+OL,15,C4.RangG  200.000/ 50.000 EuroC  995 314
+OL,17,C5.RangG   20.000/  5.000 EuroC   12 273
+OL,18,C6.RangG    2.000/    500 EuroC    3 480
+OL,20,C7.RangG      200/     50 EuroC      225
+OL,21,C8.RangG       20/      5 EuroC       28
+OL,23,D]G555 <-     Ohne Gew{hr        C]D->

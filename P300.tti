@@ -1,0 +1,30 @@
+DE,ZDF HD
+PN,30000
+SC,0000
+PS,8250
+OL,1,D]G ZDFtext  A]G       ]bersicht
+OL,2,D]G Programm
+OL,3,
+OL,4,FHeute ........ 301G Morgen ........ 350
+OL,5,FBegleitung ... 305G Begleitung .... 354
+OL,6,
+OL,7, Jetzt im Programm ................. 333
+OL,8,
+OL,9,FEinschaltquoten ................... 444
+OL,10,
+OL,11, ZDFinfo ........................... 710
+OL,12,
+OL,13, ZDFneo ............................ 715
+OL,14,
+OL,15,FZDF Programmwoche ................. 730
+OL,16,
+OL,17, Spielfilme ........................ 747
+OL,18,
+OL,19, H|rfilme (AD) ..................... 748
+OL,20,
+OL,21, Untertitel (UT) ................... 749
+OL,22,
+OL,23,D]G200 <- Sport       A]GWeiter -> 301
+OL,24,
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

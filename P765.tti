@@ -1,0 +1,30 @@
+DE,ZDF HD
+PN,76500
+SC,0000
+PS,8240
+OL,1,D]G ZDFtext  B]D     Motorrad-WM
+OL,2,D]G  Sport  D]G   Ergebnisse - Moto3
+OL,3,
+OL,4,BValencia/ESP (29.11.)
+OL,5,BRennen
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,G 1.D.Almansa    ESP/Liqui .   32:36,808
+OL,9,G 2.A.Carpe      ESP/RB KTM.      +0,337
+OL,10,G 3.M.Quiles     ESP/Aspar .      +0,386
+OL,11,G 4.B.Uriarte    ESP/RB KTM.      +0,480
+OL,12,G 5.R.Salmela    FIN/RB Tec.      +0,923
+OL,13,G 6.M.Morelli    ARG/Aspar .     +10,995
+OL,14,G 7.A.Fernandez  ESP/Leopard     +11,050
+OL,15,G 8.J.Rios       ESP/Sniper.     +11,192
+OL,16,G 9.A.Cruces     ESP/CIP-Gr.     +11,441
+OL,17,G10.J.Esteban    ESP/MTA         +14,500
+OL,18,G11.C.O'Gorman   IRL/SIC58       +16,891
+OL,19,G12.V.Pratama    IDN/Honda .     +21,534
+OL,20,G13.H.Danish     MAS/MT Hel.     +21,721
+OL,21,G14.M.Bertelle   ITA/MTA         +21,954
+OL,22,G15.S.Ogden      GBR/CIP-Gr.     +25,647
+OL,23,D]G760 <-             Wertungen -> 766
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

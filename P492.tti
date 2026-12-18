@@ -1,0 +1,43 @@
+DE,ZDF HD
+PN,49201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    WM Frauen     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe A
+OL,4,BDonnerstag, 24.Juni
+OL,5,GBrasilien     -GNeuseeland   B21:00 Uhr
+OL,6,BSamstag, 26.Juni
+OL,7,GNordkorea     -GAUT/SLV      B01:00 Uhr
+OL,8,BDienstag, 29.Juni
+OL,9,GAUT/SLV       -GNeuseeland   B18:00 Uhr
+OL,10,BMittwoch, 30.Juni
+OL,11,GBrasilien     -GNordkorea    B01:00 Uhr
+OL,12,BMontag, 5.Juli
+OL,13,GAUT/SLV       -GBrasilien    B00:00 Uhr
+OL,14,GNeuseeland    -GNordkorea    B00:00 Uhr
+OL,19,B 1.AUT/SLV        0  0  0  0   0:0    0
+OL,20,B 1.Brasilien      0  0  0  0   0:0    0
+OL,21,B 1.Neuseeland     0  0  0  0   0:0    0
+OL,22,B 1.Nordkorea      0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe B ->
+PN,49202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    WM Frauen     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe B
+OL,5,BFreitag, 25.Juni
+OL,6,GKolumbien     -GD{nemark     B18:00 Uhr
+OL,7,GEngland       -GMarokko      B21:00 Uhr
+OL,9,BMittwoch, 30.Juni
+OL,10,GD{nemark      -GMarokko      B20:00 Uhr
+OL,11,GEngland       -GKolumbien    B23:00 Uhr
+OL,13,BMontag, 5.Juli
+OL,14,GD{nemark      -GEngland      B21:00 Uhr
+OL,15,GMarokko       -GKolumbien    B21:00 Uhr
+OL,19,B 1.D{nemark       0  0  0  0   0:0    0
+OL,20,B 1.England        0  0  0  0   0:0    0
+OL,21,B 1.Kolumbien      0  0  0  0   0:0    0
+OL,22,B 1.Marokko        0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe C -> 493

@@ -1,0 +1,85 @@
+DE,ZDF HD
+PN,75401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Rallye-WM     D 1/4
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,B13.Lauf: Italien
+OL,5,BEndstand (04.10.)
+OL,6,B
+OL,7,B                                   Zeit
+OL,8,G 1.O.Solberg    SWE/Toyota    3:24:57,0
+OL,9,G 2.S.Ogier      FRA/Toyota        +57,6
+OL,10,G 3.S.Pajari     FIN/Toyota.     +1:37,4
+OL,11,G 4.A.Fourmaux   FRA/Hyunda.     +2:38,6
+OL,12,G 5.E.Evans      GBR/Toyota      +4:48,1
+OL,13,G 6.T.Katsuta    JPN/Toyota      +6:02,4
+OL,14,G 7.J.Armstrong  IRL/M-Spor.     +7:32,2
+OL,15,G 8.R.Korhonen   FIN/Rautio     +12:10,4
+OL,16,G 9.R.Virves     EST/Tokspo.    +12:11,1
+OL,17,G10.G.Greensmith GBR/G.Gree.    +13:02,2
+OL,23,D]G750 <-                    weiter ->
+PN,75402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Rallye-WM     D 2/4
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,B13.Lauf: Italien
+OL,5,B3.Etappe (03.10.)
+OL,6,B
+OL,7,B                                   Zeit
+OL,8,G 1.O.Solberg    SWE/Toyota    2:42:33,2
+OL,9,G 2.S.Ogier      FRA/Toyota        +33,6
+OL,10,G 3.S.Pajari     FIN/Toyota.     +1:39,9
+OL,11,G 4.A.Fourmaux   FRA/Hyunda.     +2:32,0
+OL,12,G 5.E.Evans      GBR/Toyota      +2:38,4
+OL,13,G 6.T.Katsuta    JPN/Toyota      +5:43,9
+OL,14,G 7.J.Armstrong  IRL/M-Spor.     +6:01,2
+OL,15,G 8.R.Korhonen   FIN/Rautio      +8:23,0
+OL,16,G 9.G.Greensmith GBR/G.Gree.     +8:42,6
+OL,17,G10.T.Suninen    FIN/            +9:46,6
+OL,23,D]G750 <-                    weiter ->
+PN,75403
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Rallye-WM     D 3/4
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,B13.Lauf: Italien
+OL,5,B2.Etappe (02.10.)
+OL,6,B
+OL,7,B                                   Zeit
+OL,8,G 1.T.Neuville   BEL/Hyunda.   1:25:04,9
+OL,9,G 2.A.Fourmaux   FRA/Hyunda.        +0,4
+OL,10,G 3.O.Solberg    SWE/Toyota        +12,3
+OL,11,G 4.S.Ogier      FRA/Toyota        +37,4
+OL,12,G 5.S.Pajari     FIN/Toyota.       +40,2
+OL,13,G 6.E.Evans      GBR/Toyota      +1:08,9
+OL,14,G 7.J.McErlean   IRL/M-Spor.     +1:21,1
+OL,15,G 8.J.Armstrong  IRL/M-Spor.     +3:26,5
+OL,16,G 9.T.Katsuta    JPN/Toyota      +3:27,2
+OL,17,G10.M.Sesks      LAT/M-Spor.     +3:39,9
+OL,23,D]G750 <-                    weiter ->
+PN,75404
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Rallye-WM     D 4/4
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,B13.Lauf: Italien
+OL,5,B1.Etappe (01.10.)
+OL,6,B
+OL,7,B                                   Zeit
+OL,8,G 1.O.Solberg    SWE/Toyota       2:01,4
+OL,9,G 2.S.Ogier      FRA/Toyota         +0,8
+OL,10,G 3.E.Evans      GBR/Toyota         +1,1
+OL,11,G 4.S.Pajari     FIN/Toyota.        +1,5
+OL,12,G 5.T.Neuville   BEL/Hyunda.        +2,3
+OL,13,G 6.T.Katsuta    JPN/Toyota         +2,7
+OL,14,G 7.A.Fourmaux   FRA/Hyunda.        +3,0
+OL,15,G 8.J.Armstrong  IRL/M-Spor.        +3,7
+OL,16,G 9.J.McErlean   IRL/M-Spor.        +4,2
+OL,17,G10.T.Suninen    FIN/               +4,6
+OL,23,D]G750 <-             Wertungen -> 755

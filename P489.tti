@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,48901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/4
+OL,2,D]G  Sport  D]G Nat.League B - Frauen
+OL,4,BGruppe 1
+OL,6,BDienstag, 2.M{rz
+OL,7,GSerbien       -GBelgien
+OL,8,GAlbanien      -GRum{nien
+OL,10,BSamstag, 6.M{rz
+OL,11,GAlbanien      -GSerbien
+OL,12,GRum{nien      -GBelgien
+OL,19,B 1.Albanien       0  0  0  0   0:0    0
+OL,20,B 1.Belgien        0  0  0  0   0:0    0
+OL,21,B 1.Rum{nien       0  0  0  0   0:0    0
+OL,22,B 1.Serbien        0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 2 ->
+PN,48902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/4
+OL,2,D]G  Sport  D]G Nat.League B - Frauen
+OL,4,BGruppe 2
+OL,6,BDienstag, 2.M{rz
+OL,7,GUkraine       -GLitauen
+OL,8,GGriechenland  -GTschechien
+OL,10,BSamstag, 6.M{rz
+OL,11,GTschechien    -GUkraine
+OL,12,GGriechenland  -GLitauen
+OL,19,B 1.Griechenland   0  0  0  0   0:0    0
+OL,20,B 1.Litauen        0  0  0  0   0:0    0
+OL,21,B 1.Tschechien     0  0  0  0   0:0    0
+OL,22,B 1.Ukraine        0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 3 ->
+PN,48903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 3/4
+OL,2,D]G  Sport  D]G Nat.League B - Frauen
+OL,4,BGruppe 3
+OL,6,BDienstag, 2.M{rz
+OL,7,GBelarus       -GFinnland
+OL,8,GNordirland    -GPolen
+OL,10,BSamstag, 6.M{rz
+OL,11,GNordirland    -GBelarus
+OL,12,GPolen         -GFinnland
+OL,19,B 1.Belarus        0  0  0  0   0:0    0
+OL,20,B 1.Finnland       0  0  0  0   0:0    0
+OL,21,B 1.Nordirland     0  0  0  0   0:0    0
+OL,22,B 1.Polen          0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 4 ->
+PN,48904
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 4/4
+OL,2,D]G  Sport  D]G Nat.League B - Frauen
+OL,4,BGruppe 4
+OL,6,BDienstag, 2.M{rz
+OL,7,GSlowenien     -GT}rkei
+OL,8,GUngarn        -GKosovo
+OL,10,BSamstag, 6.M{rz
+OL,11,GT}rkei        -GKosovo
+OL,12,GUngarn        -GSlowenien
+OL,19,B 1.Kosovo         0  0  0  0   0:0    0
+OL,20,B 1.Slowenien      0  0  0  0   0:0    0
+OL,21,B 1.T}rkei         0  0  0  0   0:0    0
+OL,22,B 1.Ungarn         0  0  0  0   0:0    0
+OL,23,D]G470 <-                Liga C -> 490

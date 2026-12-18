@@ -1,0 +1,102 @@
+DE,ZDF HD
+PN,41201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 1/5
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BGruppe A
+OL,6,BDienstag, 8.Dezember
+OL,7,GGalatasaray   -GPanathinaikos      G3:0
+OL,9,BMittwoch, 9.Dezember
+OL,10,CBR Volleys    -GLjubilj.           G3:1
+OL,12,BMittwoch, 6.Januar
+OL,13,GPanathinaikos -CBR Volleys   B18:00 Uhr
+OL,15,BDonnerstag, 7.Januar
+OL,16,GLjubilj.      -GGalatasaray  B20:15 Uhr
+OL,18,BStand: 9.Dezember
+OL,19,G 1.Galatasaray       1  1  0   3:0    3
+OL,20,B 2.BR Volleys        1  1  0   3:1    3
+OL,21,G 3.Ljubilj.          1  0  1   1:3    0
+OL,22,G 4.Panathinaikos     1  0  1   0:3    0
+OL,23,D]G400 <-                  Gruppe B ->
+PN,41202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 2/5
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BGruppe B
+OL,6,BMittwoch, 9.Dezember
+OL,7,GZiraat Ankara -GMontpellier        G3:0
+OL,8,GPerugia       -GDinamo Bucur.      G3:0
+OL,10,BDienstag, 5.Januar
+OL,11,GDinamo Bucure.-GZiraat AnkaraB18:00 Uhr
+OL,12,GMontpellier   -GPerugia      B21:00 Uhr
+OL,18,BStand: 9.Dezember
+OL,19,G 1.Perugia           1  1  0   3:0    3
+OL,20,B 2.Ziraat Ankara     1  1  0   3:0    3
+OL,21,G 3.Montpellier       1  0  1   0:3    0
+OL,22,G 4.Dinamo Bucuresti  1  0  1   0:3    0
+OL,23,D]G400 <-                  Gruppe C ->
+PN,41203
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 3/5
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BGruppe C
+OL,6,BDienstag, 8.Dezember
+OL,7,GZawiercie     -GCV Guaguas         G3:1
+OL,9,BMittwoch, 9.Dezember
+OL,10,CL}neburg      -GCEZ Karlovar.      G0:3
+OL,12,BMittwoch, 6.Januar
+OL,13,GCEZ Karlovars.-GZawiercie    B18:00 Uhr
+OL,14,GCV Guaguas    -CL}neburg     B19:30 Uhr
+OL,18,BStand: 9.Dezember
+OL,19,G 1.CEZ Karlovarsko   1  1  0   3:0    3
+OL,20,B 2.Zawiercie         1  1  0   3:1    3
+OL,21,G 3.CV Guaguas        1  0  1   1:3    0
+OL,22,G 4.L}neburg          1  0  1   0:3    0
+OL,23,D]G400 <-                  Gruppe D ->
+PN,41204
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 4/5
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BGruppe D
+OL,6,BDienstag, 8.Dezember
+OL,7,GASV Lube      -GTrentino           G3:2
+OL,9,BDonnerstag, 10.Dezember
+OL,10,GPr.Warszawa   -GMaaseik            G3:1
+OL,12,BMittwoch, 6.Januar
+OL,13,GMaaseik       -GASV Lube     B20:30 Uhr
+OL,15,BDonnerstag, 7.Januar
+OL,16,GTrentino      -GPr.Warszawa  B20:30 Uhr
+OL,18,BStand: 10.Dezember
+OL,19,G 1.Pr.Warszawa       1  1  0   3:1    3
+OL,20,B 2.ASV Lube          1  1  0   3:2    2
+OL,21,G 3.Trentino          1  0  1   2:3    1
+OL,22,G 4.Maaseik           1  0  1   1:3    0
+OL,23,D]G400 <-                  Gruppe E ->
+PN,41205
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 5/5
+OL,2,D]G  Sport  D]G    Champions League
+OL,4,BGruppe E
+OL,6,BMittwoch, 9.Dezember
+OL,7,GLKPS Lublin   -GMladost Zagr.      G3:1
+OL,8,GVerona        -GTours VB           G3:1
+OL,10,BDienstag, 5.Januar
+OL,11,GTours VB      -GLKPS Lublin  B20:00 Uhr
+OL,13,BMittwoch, 6.Januar
+OL,14,GMladost Zagreb-GVerona       B19:00 Uhr
+OL,18,BStand: 9.Dezember
+OL,19,G 1.LKPS Lublin       1  1  0   3:1    3
+OL,20,B 2.Verona            1  1  0   3:1    3
+OL,21,G 3.Tours VB          1  0  1   1:3    0
+OL,22,G 4.Mladost Zagreb    1  0  1   1:3    0
+OL,23,D]G400 <-     Frauen Bundesliga -> 413

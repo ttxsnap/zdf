@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,78601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Davos/SUI (13.12.)
+OL,5,B5km Heat Massenstart Freistil
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,C 1.V.Carl            GER       12:35,50
+OL,9,G 2.L.Svahn           SWE          +8,20
+OL,10,G 3.J.Kern            USA          +8,40
+OL,11,G 4.K.Fosn{s          NOR          +9,00
+OL,12,G 5.A.Weber           SUI          +9,90
+OL,13,C 6.H.Hoffmann        GER         +10,50
+OL,14,G 7.S.Schmidt         CAN         +10,70
+OL,15,G 8.D.Nepryaeva       AIN         +11,20
+OL,16,G 9.J.Joensuu         FIN         +13,50
+OL,17,G10.C.Ganz            ITA         +14,30
+OL,18,G  .
+OL,19,C15.P.Fink            GER         +17,60
+OL,20,C26.T.F}rstenberg     GER         +25,80
+OL,21,C31.K.Sauerbrey       GER         +29,20
+OL,22,C34.K.Hager           GER         +33,70
+OL,23,D]G770 <-                    weiter ->
+PN,78602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Davos/SUI (12.12.)
+OL,5,BSprint Freistil
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.L.Svahn           SWE        2:43,63
+OL,9,G 2.G.Del Rio         AND          +1,45
+OL,10,G 3.S.Schmidt         CAN          +3,11
+OL,11,G 4.H.Haugen          NOR          +3,73
+OL,12,G 5.S.Sundling        SWE          +4,21
+OL,13,G 6.M.Dahlqvist       SWE         +13,63
+OL,14,G 7.L.Gagnon          CAN          +4,42
+OL,15,G 8.J.Joensuu         FIN          +4,87
+OL,16,G 9.E.Ribom           SWE          +3,15
+OL,17,G10.J.Kern            USA          +4,92
+OL,18,G  .
+OL,19,C13.V.Carl            GER          +3,17
+OL,20,C15.L.Gimmler         GER          +3,26
+OL,21,C16.C.Rydzek          GER          +4,10
+OL,23,D]G770 <-                    weiter ->
+PN,78603
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Davos/SUI (11.12.)
+OL,5,BTeamsprint Freistil
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.SWE I                       18:11,10
+OL,9,C 2.GER II                         +4,30
+OL,10,G 3.SWE II                         +4,40
+OL,11,G 4.FIN I                          +4,60
+OL,12,G 5.SUI I                          +5,20
+OL,13,G 6.ITA II                         +7,60
+OL,14,G 7.ITA I                          +7,60
+OL,15,G 8.NOR I                          +7,60
+OL,16,G 9.FRA I                         +11,40
+OL,17,C10.GER I                         +14,90
+OL,23,D]G770 <-         Weltcupst{nde -> 787

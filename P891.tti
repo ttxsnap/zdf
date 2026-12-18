@@ -1,0 +1,28 @@
+DE,ZDF HD
+PN,89101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D] GZDFtext  G]D    Spendenkonten D 1/2
+OL,2,D] G Info          Nothilfe Nahost
+OL,4,FAktionsb}ndnis Katastrophenhilfe
+OL,5, IBAN DE65 1004 0060 0100 4006 00
+OL,6, BIC COBADEFFXX
+OL,7, Stichwort: ZDF Nothilfe Nahost
+OL,9,F[rzte der Welt e.V.
+OL,10, IBAN DE06 1203 0000 1004 3336 60
+OL,11, BIC BYLADEM1001
+OL,12, Stichwort: Nothilfe Gaza/Pal{stinensi-
+OL,13,  sche Gebiete
+OL,23,D]G890 <-                         ]D->
+PN,89102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D] GZDFtext  G]D    Spendenkonten D 2/2
+OL,2,D] G Info          Nothilfe Venezuela
+OL,4,FAktionsb}ndnis Katastrophenhilfe
+OL,5, IBAN DE65 1004 0060 0100 4006 00
+OL,6, BIC COBADEFFXX
+OL,7, Stichwort: ZDF Nothilfe Venezuela
+OL,23,D]G    ]DFlutkatastrophe Libyen -> 892

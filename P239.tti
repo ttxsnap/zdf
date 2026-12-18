@@ -1,0 +1,35 @@
+DE,ZDF HD
+PN,23901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 1/2
+OL,2,D]G  Sport  D]G   Aktueller Spieltag
+OL,4,BDonnerstag, 17.Dezember, Ligaphase
+OL,5,GKauno         -CSC Freiburg  G0:3G(0:2)
+OL,6,GAtal.Bergamo  -GMj{llby AIF  G4:0G(3:0)
+OL,7,GSp.Braga      -GKF Egnatia   G4:2G(2:2)
+OL,8,GAjax          -GGetafe CF    G1:2G(1:0)
+OL,9,GAS Monaco     -GRed Imps     G6:0G(5:0)
+OL,10,GCSU Craiova   -GFC KopenhagenG0:3G(0:1)
+OL,11,GMidtjylland   -GHajduk       G0:0
+OL,12,GRoter Stern   -GTrabzonspor  G2:1G(0:1)
+OL,13,GKAA Gent      -GSK Brann     G2:0G(1:0)
+OL,14,GPafos FC      -GHearts FC    G0:2G(0:1)
+OL,15,GFC Lugano     -GSt.Truiden   G2:0G(2:0)
+OL,16,GT.Enschede    -GFK Kairat    G1:0G(1:0)
+OL,17,GBorac BL      -GRiga FC      G0:6G(0:1)
+OL,18,GFK Jablonec   -GIberia 1999  G1:0G(0:0)
+OL,19,GNordsj{lland  -GKuopion PS   G5:1G(2:0)
+OL,20,GInter Escaldes-GAarhus GF    G0:0
+OL,21,GCSKA Sofia    -GFC Thun      G4:1G(1:0)
+OL,23,D]G230 <-                    weiter ->
+PN,23902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 2/2
+OL,2,D]G  Sport  D]G   Aktueller Spieltag
+OL,4,BDonnerstag, 17.Dezember, Ligaphase
+OL,5,GPanathinaikos -GBrighton     G1:1G(0:1)
+OL,23,D]G230 <-               Tabelle -> 240

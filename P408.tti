@@ -1,0 +1,50 @@
+DE,ZDF HD
+PN,40801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
+OL,2,D]G  Sport  D]G          BBL
+OL,4,B3.Spieltag
+OL,6,BMittwoch, 16.Dezember
+OL,7,GBraunschweig  -GALBA Berlin    G 88:103
+OL,9,B12.Spieltag
+OL,11,BFreitag, 18.Dezember
+OL,12,GHamburg       -GLudwigsburg  B20:00 Uhr
+OL,13,BSamstag, 19.Dezember
+OL,14,GChemnitz      -GOldenburg    B18:30 Uhr
+OL,15,GBamberg       -GHagen        B18:30 Uhr
+OL,16,GW}rzburg      -GMitteld.BC   B20:00 Uhr
+OL,17,BSonntag, 20.Dezember
+OL,18,GTrier         -GRostock      B15:00 Uhr
+OL,19,GBonn          -GFrankfurt    B15:00 Uhr
+OL,20,GJena          -GM}nchen      B15:00 Uhr
+OL,21,GALBA Berlin   -GVechta       B16:30 Uhr
+OL,22,GBraunschweig  -GUlm          B18:00 Uhr
+OL,23,D]G400 <-                   Tabelle ->
+PN,40802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Basketball    D 2/2
+OL,2,D]G  Sport  D]G     BBL - Tabelle
+OL,4,BStand: 16.Dezember
+OL,5,G 1.M}nchen        11 10  1 1027:773  20
+OL,6,G 2.Trier          10  8  2  969:858  16
+OL,7,G 3.Rostock        11  8  3  978:888  16
+OL,8,G 4.Frankfurt      10  7  3  885:844  14
+OL,9,G 5.Ludwigsburg    11  7  4  959:935  14
+OL,10,G 6.Bonn           11  7  4  950:881  14
+OL,11,B 7.ALBA Berlin    12  7  5 1046:1028 14
+OL,12,B 8.Mitteld.BC     11  6  5  912:907  12
+OL,13,B 9.Bamberg        11  6  5  953:930  12
+OL,14,B10.Vechta         11  5  6  972:1005 10
+OL,15,G11.Oldenburg      11  4  7  823:938   8
+OL,16,G12.Hamburg        11  4  7  949:1021  8
+OL,17,G13.W}rzburg       11  4  7  910:941   8
+OL,18,G14.Ulm            11  4  7  913:963   8
+OL,19,G15.Chemnitz       11  4  7  988:967   8
+OL,20,G16.Hagen          11  3  8  921:999   6
+OL,21,B17.Braunschweig   12  3  9 1017:1168  6
+OL,22,B18.Jena           11  2  9  842:968   4
+OL,23,D]G400 <-            EuroLeague -> 409

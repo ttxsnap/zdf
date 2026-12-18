@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,23801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 1/4
+OL,2,D]G  Sport  D]G       Spieltag 7
+OL,4,B7.Spieltag
+OL,6,BDonnerstag, 21.Januar
+OL,7,GNEC Nijmegen  -GSL Benfica   B18:45 Uhr
+OL,8,GFerencvaros   -GJuv.Turin    B18:45 Uhr
+OL,9,GJagiellonia   -GOlymp.Lyon   B18:45 Uhr
+OL,10,GOlymp.Pir{us  -CHoffenheim   B18:45 Uhr
+OL,11,GSan Sebastian -GVikt.Pilsen  B18:45 Uhr
+OL,12,GBesiktas      -GSt.Gilloise  B18:45 Uhr
+OL,13,GSturm Graz    -GOFI Kreta    B18:45 Uhr
+OL,14,GLillestr|m    -GBournemouth  B18:45 Uhr
+OL,15,GArarat-Armenia-GNK Celje     B18:45 Uhr
+OL,16,CB.Leverkusen  -GFC Salzburg  B21:00 Uhr
+OL,17,GLevski        -GAC Mailand   B21:00 Uhr
+OL,18,GAZ Alkmaar    -GDin.Zagreb   B21:00 Uhr
+OL,19,GCel.Glasgow   -GMarseille    B21:00 Uhr
+OL,20,GCrystal Pal.  -GSparta Prag  B21:00 Uhr
+OL,23,D]G230 <-                    weiter ->
+PN,23802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 2/4
+OL,2,D]G  Sport  D]G       Spieltag 7
+OL,4,B7.Spieltag
+OL,6,BDonnerstag, 21.Januar
+OL,7,GStade Rennais -GOm.Nikosia   B21:00 Uhr
+OL,8,GAnderlecht    -GSunderland   B21:00 Uhr
+OL,9,GLech Posen    -GTorreense    B21:00 Uhr
+OL,10,GH.Beer Sheva  -GCelta Vigo   B21:00 Uhr
+OL,23,D]G230 <-                Spieltag 8 ->
+PN,23803
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 3/4
+OL,2,D]G  Sport  D]G       Spieltag 8
+OL,4,B8.Spieltag
+OL,6,BDonnerstag, 28.Januar
+OL,7,GOlymp.Lyon    -CB.Leverkusen B21:00 Uhr
+OL,8,GSL Benfica    -GAZ Alkmaar   B21:00 Uhr
+OL,9,GJuv.Turin     -GSan SebastianB21:00 Uhr
+OL,10,GAC Mailand    -GArarat-Armen.B21:00 Uhr
+OL,11,GTorreense     -GOlymp.Pir{us B21:00 Uhr
+OL,12,GMarseille     -GAnderlecht   B21:00 Uhr
+OL,13,CHoffenheim    -GFerencvaros  B21:00 Uhr
+OL,14,GVikt.Pilsen   -GJagiellonia  B21:00 Uhr
+OL,15,GSt.Gilloise   -GCel.Glasgow  B21:00 Uhr
+OL,16,GDin.Zagreb    -GSturm Graz   B21:00 Uhr
+OL,17,GFC Salzburg   -GCrystal Pal. B21:00 Uhr
+OL,18,GSparta Prag   -GStade RennaisB21:00 Uhr
+OL,19,GOFI Kreta     -GLech Posen   B21:00 Uhr
+OL,20,GBournemouth   -GH.Beer Sheva B21:00 Uhr
+OL,23,D]G230 <-                    weiter ->
+PN,23804
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 4/4
+OL,2,D]G  Sport  D]G       Spieltag 8
+OL,4,B8.Spieltag
+OL,6,BDonnerstag, 28.Januar
+OL,7,GSunderland    -GLevski       B21:00 Uhr
+OL,8,GNK Celje      -GNEC Nijmegen B21:00 Uhr
+OL,9,GOm.Nikosia    -GBesiktas     B21:00 Uhr
+OL,10,GCelta Vigo    -GLillestr|m   B21:00 Uhr
+OL,23,D]G230 <-     Conference League -> 239

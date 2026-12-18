@@ -1,0 +1,46 @@
+DE,ZDF HD
+PN,45701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]G  Frankreich - Ligue 1
+OL,4,B15.Spieltag
+OL,6,BSamstag, 2.Januar
+OL,7,GStade Brest   -GMarseille    B17:00 Uhr
+OL,8,GAS Monaco     -GOGC Nizza    B21:00 Uhr
+OL,9,GESTAC Troyes  -GStade RennaisB21:00 Uhr
+OL,10,GLorient       -GAuxerre      B21:00 Uhr
+OL,11,GToulouse FC   -GAngers SCO   B21:00 Uhr
+OL,13,BSonntag, 3.Januar
+OL,14,GLe Mans       -GOlymp.Lyon   B15:00 Uhr
+OL,15,GParis FC      -GLe Havre AC  B17:15 Uhr
+OL,16,GOSC Lille     -GRC Stra~burg B17:15 Uhr
+OL,17,GRC Lens       -GParis SG     B20:45 Uhr
+OL,23,D]G450 <-                   Tabelle ->
+PN,45702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G  Frankreich - Ligue 1
+OL,4,BStand: 13.Dezember
+OL,5,G 1.Paris SG      14 11  2  1  31:12  35
+OL,6,G 2.Marseille     14  9  0  5  29:18  27
+OL,7,G 3.Paris FC      14  7  3  4  21:13  24
+OL,8,B 4.Olymp.Lyon    14  7  2  5  20:15  23
+OL,9,G 5.AS Monaco     14  6  5  3  21:18  23
+OL,10,B 6.Stade Rennais 14  7  2  5  32:30  23
+OL,11,G 7.OSC Lille     14  6  4  4  16:13  22
+OL,12,G 8.Lorient       14  6  4  4  14:11  22
+OL,13,G 9.Stade Brest   14  6  3  5  23:17  21
+OL,14,G10.RC Lens       14  6  2  6  25:20  20
+OL,15,G11.OGC Nizza     14  6  2  6  22:19  20
+OL,16,G12.Toulouse FC   14  4  6  4  20:20  18
+OL,17,G13.Le Mans       14  3  6  5  17:24  15
+OL,18,G14.ESTAC Troyes  14  4  2  8  13:24  14
+OL,19,G15.RC Stra~burg  14  4  1  9  21:27  13
+OL,20,B16.Auxerre       14  3  4  7  16:29  13
+OL,21,G17.Angers SCO    14  3  2  9  13:30  11
+OL,22,G18.Le Havre AC   14  2  2 10  14:28   8
+OL,23,D]G450 <-              Portugal -> 458

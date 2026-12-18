@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,18201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  ]D      Weltwetter   D 1/3
+OL,2,D]G Wetter
+OL,4,FVorhersage                CFr 18.12.26
+OL,5,FA - K
+OL,7,GAnkara         sonnig          F  1,7`C
+OL,8,GBangkok        heiter          F 29,7`C
+OL,9,GBuenos Aires   heiter          F 27,8`C
+OL,10,GCaracas        sonnig          F 29,0`C
+OL,11,GCasablanca     sonnig          F 19,3`C
+OL,12,GChicago        heiter          F  0,2`C
+OL,13,GDaressalam     Regenschauer    F 30,4`C
+OL,14,GHanoi          sonnig          F 20,7`C
+OL,15,GHavanna        heiter          F 26,3`C
+OL,16,GHongkong       heiter          F 19,1`C
+OL,17,GIstanbul       sonnig          F 12,1`C
+OL,18,GJakarta        heiter          F 32,5`C
+OL,19,GJerusalem      sonnig          F 11,1`C
+OL,20,GKairo          sonnig          F 20,0`C
+OL,21,GKapstadt       heiter          F 24,6`C
+OL,23,D]G170 <-            ]DSt{dte K - R ->
+PN,18202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  ]D      Weltwetter   D 2/3
+OL,2,D]G Wetter
+OL,4,FVorhersage                CFr 18.12.26
+OL,5,FK - R
+OL,7,GKuala Lumpur   heiter          F 29,1`C
+OL,8,GKuwait         sonnig          F 17,5`C
+OL,9,GLima           sonnig          F 31,3`C
+OL,10,GLos Angeles    sonnig          F 25,1`C
+OL,11,GManila         sonnig          F 29,3`C
+OL,12,GMelbourne      sonnig          F 15,4`C
+OL,13,GMexico-Stadt   sonnig          F 23,8`C
+OL,14,GMiami          heiter          F 24,4`C
+OL,15,GMontreal       leichter Regen  F  2,2`C
+OL,16,GMumbai         heiter          F 26,3`C
+OL,17,GNairobi        sonnig          F 25,2`C
+OL,18,GNew York       sonnig          F  7,5`C
+OL,19,GPeking         heiter          F  0,8`C
+OL,20,GRiad           sonnig          F 20,5`C
+OL,21,GRio de Janeiro heiter          F 30,7`C
+OL,23,D]G170 <-            ]DSt{dte S - Z ->
+PN,18203
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D      Weltwetter   D 3/3
+OL,2,D]G Wetter
+OL,4,FVorhersage                CFr 18.12.26
+OL,5,FS - Z
+OL,7,GSan Francisco  sonnig          F 12,7`C
+OL,8,GSantiago       heiter          F 27,2`C
+OL,9,GSao Paulo      heiter          F 27,6`C
+OL,10,GSeoul          sonnig          F  2,1`C
+OL,11,GShanghai       leichter Regen  F  9,7`C
+OL,12,GSingapur       heiter          F 32,1`C
+OL,13,GSt.Domingo     sonnig          F 29,9`C
+OL,14,GSydney         heiter          F 22,2`C
+OL,15,GTaipeh         heiter          F 24,5`C
+OL,16,GTokio          heiter          F 16,0`C
+OL,17,GToronto        sonnig          F  3,8`C
+OL,18,GTunis          sonnig          F 19,1`C
+OL,19,GVancouver      heiter          F  7,3`C
+OL,20,GWashington DC  heiter          F  9,3`C
+OL,21,GWellington     sonnig          F 17,5`C
+OL,23,D]G170 <-                     ]D-> 200

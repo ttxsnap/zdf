@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,40601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Handball     D 1/2
+OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
+OL,4,B10.Spieltag
+OL,6,BSonntag, 27.Dezember
+OL,7,GTuS Metzingen -GOldenburg    B14:30 Uhr
+OL,9,BMittwoch, 30.Dezember
+OL,10,GSachsen Zwick.-GDortmund     B19:00 Uhr
+OL,11,GLeipzig       -GNeckarsulm   B19:00 Uhr
+OL,12,GBlomberg-Lippe-GBuxtehude    B19:00 Uhr
+OL,13,GHalle-Neustadt-GG|ppingen    B19:00 Uhr
+OL,14,GTh}ringer HC  -GBensheim-Aue.B19:00 Uhr
+OL,23,D]G400 <-                   Tabelle ->
+PN,40602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Handball     D 2/2
+OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
+OL,4,BStand: 21.November
+OL,5,B 1.Th}ringer HC      9  323:252   17:1
+OL,6,B 2.Blomberg-Lippe    9  289:235   16:2
+OL,7,B 3.Dortmund          9  297:257   14:4
+OL,8,B 4.Oldenburg         9  267:256   13:5
+OL,9,G 5.Bensheim-Auerb.   8  254:238   10:6
+OL,10,G 6.TuS Metzingen     9  286:300    9:9
+OL,11,G 7.Buxtehude         9  242:255    8:10
+OL,12,G 8.G|ppingen         9  266:280    6:12
+OL,13,B 9.Neckarsulm        9  244:281    5:13
+OL,14,B10.Halle-Neustadt    9  261:278    4:14
+OL,15,B11.Sachsen Zwickau   8  203:238    2:14
+OL,16,B12.Leipzig           9  227:289    2:16
+OL,23,D]G400 <-      Champions League -> 407

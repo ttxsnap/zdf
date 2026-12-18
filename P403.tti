@@ -1,0 +1,57 @@
+DE,ZDF HD
+PN,40301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 1/3
+OL,2,D]G  Sport  D]G          DEL2
+OL,4,B26.Spieltag
+OL,6,BFreitag, 18.Dezember
+OL,7,GBietigheim-GKassel   G-:-G(-:- -:- -:-)
+OL,8,GLandshut  -GDresden  G-:-G(-:- -:- -:-)
+OL,9,GCrimmit.  -GWei~wass.G-:-G(-:- -:- -:-)
+OL,10,GBad Nauhe.-GRosenheimG-:-G(-:- -:- -:-)
+OL,11,GRegensburg-GFreiburg G-:-G(-:- -:- -:-)
+OL,12,GWeiden    -GD}sseldo.G-:-G(-:- -:- -:-)
+OL,13,GMemmingen -GRavensbu.G-:-G(-:- -:- -:-)
+OL,15,B27.Spieltag
+OL,17,BSonntag, 20.Dezember
+OL,18,GKassel    -GCrimmit. G-:-G(-:- -:- -:-)
+OL,19,GDresden   -GBietighe.G-:-G(-:- -:- -:-)
+OL,20,GRosenheim -GD}sseldo.G-:-G(-:- -:- -:-)
+OL,21,GRavensburg-GBad Nauh.G-:-G(-:- -:- -:-)
+OL,22,GWei~wasser-GMemmingenG-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                    weiter ->
+PN,40302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 2/3
+OL,2,D]G  Sport  D]G          DEL2
+OL,4,B27.Spieltag
+OL,6,BSonntag, 20.Dezember
+OL,7,GFreiburg  -GLandshut G-:-G(-:- -:- -:-)
+OL,8,GWeiden    -GRegensbu.G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                   Tabelle ->
+PN,40303
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 3/3
+OL,2,D]G  Sport  D]G     DEL2 - Tabelle
+OL,4,BStand: 13.Dezember
+OL,5,B 1.D}sseldorf 25 14  4  3  4  92:65  53
+OL,6,B 2.Dresden    26 13  2  2  9  90:83  45
+OL,7,B 3.Rosenheim  26 13  2  0 11  86:66  43
+OL,8,B 4.Regensburg 25 11  3  4  7  88:74  43
+OL,9,B 5.Bietigheim 25 12  1  3  9  86:84  41
+OL,10,B 6.Landshut   25 11  2  3  9  73:76  40
+OL,11,G 7.Freiburg   25 10  2  4  9  69:72  38
+OL,12,G 8.Wei~wasser 25  8  5  3  9  73:72  37
+OL,13,G 9.Crimmit.   25 10  2  2 11  72:69  36
+OL,14,G10.Kassel     25  6  7  4  8  65:69  36
+OL,15,B11.Ravensburg 25  8  4  3 10  84:86  35
+OL,16,B12.Bad Nauhe. 25  7  4  2 12  77:73  31
+OL,17,B13.Memmingen  25  8  1  4 12  74:92  30
+OL,18,B14.Weiden     25  6  0  2 17  62:110 20
+OL,23,D]G400 <-                   HBL -> 404

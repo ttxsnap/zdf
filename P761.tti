@@ -1,0 +1,53 @@
+DE,ZDF HD
+PN,76101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 1/2
+OL,2,D]G  Sport  D]G  Ergebnisse - MotoGP
+OL,4,BValencia/ESP (29.11.)
+OL,5,BRennen
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,G 1.R.Fernandez  ESP/Trackh.   40:46,900
+OL,9,G 2.M.Marquez    ESP/Ducati.      +2,200
+OL,10,G 3.P.Acosta     ESP/KTM Fa.      +2,418
+OL,11,G 4.M.Bezzecchi  ITA/Aprilia      +3,660
+OL,12,G 5.J.Martin     ESP/Aprilia      +7,555
+OL,13,G 6.A.Ogura      JPN/Trackh.     +10,309
+OL,14,G 7.F.Aldeguer   ESP/Gresini     +11,687
+OL,15,G 8.E.Bastianini ITA/GASGAS.     +16,274
+OL,16,G 9.F.Di Gianna. ITA/VR46        +18,593
+OL,17,G10.J.Mir        ESP/Repsol.     +20,308
+OL,18,G11.P.Espargaro  ESP/GASGAS.     +23,544
+OL,19,G12.D.Moreira    BRA/Honda .     +24,271
+OL,20,G13.J.Zarco      FRA/Honda .     +24,687
+OL,21,G14.F.Quartararo FRA/Monste.     +24,776
+OL,22,G15.L.Marini     ITA/Repsol.     +28,310
+OL,23,D]G760 <-                    weiter ->
+PN,76102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - MotoGP
+OL,4,BValencia/ESP (28.11.)
+OL,5,BSprintrennen
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,G 1.M.Bezzecchi  ITA/Aprilia   18:01,139
+OL,9,G 2.J.Martin     ESP/Aprilia      +2,924
+OL,10,G 3.E.Bastianini ITA/GASGAS.      +3,759
+OL,11,G 4.A.Ogura      JPN/Trackh.      +3,946
+OL,12,G 5.F.Di Gianna. ITA/VR46         +5,062
+OL,13,G 6.A.Marquez    ESP/Gresini      +5,375
+OL,14,G 7.P.Acosta     ESP/KTM Fa.      +8,030
+OL,15,G 8.B.Binder     RSA/KTM Fa.      +9,404
+OL,16,G 9.P.Espargaro  ESP/GASGAS.     +10,664
+OL,17,G10.J.Mir        ESP/Repsol.     +11,365
+OL,18,G11.F.Quartararo FRA/Monste.     +11,959
+OL,19,G12.D.Moreira    BRA/Honda .     +12,534
+OL,20,G13.M.Marquez    ESP/Ducati.     +12,697
+OL,21,G14.L.Marini     ITA/Repsol.     +13,081
+OL,22,G15.J.Zarco      FRA/Honda .     +13,210
+OL,23,D]G760 <-             Wertungen -> 762

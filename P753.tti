@@ -1,0 +1,41 @@
+DE,ZDF HD
+PN,75301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel 1     D 1/2
+OL,2,D]G  Sport  D]G    WM-Kalender 2026
+OL,4,B    Sieger      Zweiter     Dritter
+OL,5,BAUSGG.Russell  GK.AntonelliGC.Leclerc
+OL,6,BCHNGK.AntonelliGG.Russell  GL.Hamilton
+OL,7,BJPNGK.AntonelliGO.Piastri  GC.Leclerc
+OL,8,BKSAG.          G.          G.
+OL,9,BUSAGK.AntonelliGL.Norris   GO.Piastri
+OL,10,BCANGK.AntonelliGL.Hamilton GM.Verstapp.
+OL,11,BMCOGK.AntonelliGL.Hamilton GI.Hadjar
+OL,12,BESPGL.Hamilton GG.Russell  GL.Norris
+OL,13,BAUTGG.Russell  GM.Verstapp.GK.Antonelli
+OL,14,BGBRGC.Leclerc  GG.Russell  GL.Hamilton
+OL,15,BBELGK.AntonelliGC.Leclerc  GM.Verstapp.
+OL,16,BHUNGL.Norris   GM.Verstapp.GK.Antonelli
+OL,17,BNEDGL.Norris   GK.AntonelliGG.Russell
+OL,18,BITAGK.AntonelliGG.Russell  GM.Verstapp.
+OL,19,BESPGK.AntonelliGM.Verstapp.GL.Norris
+OL,20,BAZEGG.Russell  GM.Verstapp.GI.Hadjar
+OL,21,BBHRGM.Verstapp.GK.AntonelliGL.Hamilton
+OL,22,BSGPGM.Verstapp.GC.Leclerc  GK.Antonelli
+OL,23,D]G750 <-                    weiter ->
+PN,75302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel 1     D 2/2
+OL,2,D]G  Sport  D]G    WM-Kalender 2026
+OL,4,B    Sieger      Zweiter     Dritter
+OL,5,BUSAGK.AntonelliGC.Leclerc  GM.Verstapp.
+OL,6,BMEXGM.Verstapp.GL.Hamilton GK.Antonelli
+OL,7,BBRAGL.Norris   GM.Verstapp.GI.Hadjar
+OL,8,BUSAGM.Verstapp.GL.Norris   GO.Piastri
+OL,9,BQATGK.AntonelliGG.Russell  GO.Piastri
+OL,10,BUAEGM.Verstapp.GO.Piastri  GK.Antonelli
+OL,23,D]G750 <-             Rallye-WM -> 754

@@ -1,0 +1,47 @@
+DE,ZDF HD
+PN,75101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel 1     D 1/2
+OL,2,D]G  Sport  D]G      Abu Dhabi GP
+OL,4,BAbu Dhabi (06.12.)
+OL,5,BRennen - Endstand
+OL,6,B                              Zeit/Std.
+OL,7,G 1.M.Verstappen    NED/RBR  1:27:36,635
+OL,8,B                  Schnitt: 209,768 km/h
+OL,9,G 2.O.Piastri       AUS/MCL       +1,672
+OL,10,G 3.K.Antonelli     ITA/MER       +2,315
+OL,11,G 4.G.Russell       GBR/MER       +9,533
+OL,12,G 5.L.Norris        GBR/MCL      +13,790
+OL,13,G 6.L.Hamilton      GBR/FER      +15,802
+OL,14,G 7.C.Leclerc       MON/FER      +17,050
+OL,15,G 8.I.Hadjar        FRA/RBR      +23,772
+OL,16,G 9.P.Gasly         FRA/ALP    +1:14,443
+OL,17,G10.O.Bearman       GBR/HAA    +1:23,174
+OL,18,G  .
+OL,19,C12.N.H}lkenberg    GER/AUD    +1:26,310
+OL,22,FSR: Max Verstappen 1:27,335 (36)
+OL,23,D]G750 <-          Startaufstellung ->
+PN,75102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel 1     D 2/2
+OL,2,D]G  Sport  D]G      Abu Dhabi GP
+OL,4,BAbu Dhabi (06.12.)
+OL,5,BStartaufstellung
+OL,6,B
+OL,7,G 1.I.Hadjar        FRA/RBR
+OL,8,G 2.K.Antonelli     ITA/MER
+OL,9,G 3.G.Russell       GBR/MER
+OL,10,G 4.M.Verstappen    NED/RBR
+OL,11,G 5.O.Piastri       AUS/MCL
+OL,12,G 6.L.Hamilton      GBR/FER
+OL,13,G 7.L.Norris        GBR/MCL
+OL,14,G 8.C.Leclerc       MON/FER
+OL,15,G 9.A.Lindblad      GBR/RBF
+OL,16,G10.L.Lawson        NZL/RBF
+OL,17,G  .
+OL,18,C12.N.H}lkenberg    GER/AUD
+OL,23,D]G750 <-             Wertungen -> 752

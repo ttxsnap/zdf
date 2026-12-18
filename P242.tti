@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,24201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 1/4
+OL,2,D]G  Sport  D]G       Spieltag 1
+OL,4,B1.Spieltag
+OL,6,BDonnerstag, 15.Oktober
+OL,7,GHajduk        -GAjax         G2:1G(1:0)
+OL,8,GCSKA Sofia    -GAS Monaco    G1:2G(0:2)
+OL,9,GKF Egnatia    -GMidtjylland  G1:1G(1:1)
+OL,10,GFC Lugano     -GRoter Stern  G3:2G(1:1)
+OL,11,GKAA Gent      -GAarhus GF    G1:0G(0:0)
+OL,12,GPanathinaikos -GBorac BL     G2:1G(1:0)
+OL,13,GRiga FC       -GFK Kairat    G1:1G(1:1)
+OL,14,GKuopion PS    -GTrabzonspor  G2:4G(0:2)
+OL,15,GCSU Craiova   -GGetafe CF    G1:1G(0:0)
+OL,16,GMj{llby AIF   -GInter Escald.G2:0G(0:0)
+OL,17,GAtal.Bergamo  -GPafos FC     G3:1G(3:0)
+OL,18,GFC Kopenhagen -GSp.Braga     G3:0G(0:0)
+OL,19,CSC Freiburg   -GFK Jablonec  G3:2G(1:1)
+OL,20,GBrighton      -GKauno        G4:0G(2:0)
+OL,23,D]G230 <-                    weiter ->
+PN,24202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 2/4
+OL,2,D]G  Sport  D]G       Spieltag 1
+OL,4,B1.Spieltag
+OL,6,BDonnerstag, 15.Oktober
+OL,7,GSt.Truiden    -GIberia 1999  G2:0G(1:0)
+OL,8,GSK Brann      -GRed Imps     G2:1G(0:0)
+OL,9,GHearts FC     -GNordsj{lland G1:1G(1:0)
+OL,10,GT.Enschede    -GFC Thun      G1:0G(0:0)
+OL,23,D]G230 <-                Spieltag 2 ->
+PN,24203
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 3/4
+OL,2,D]G  Sport  D]G       Spieltag 2
+OL,4,B2.Spieltag
+OL,6,BDonnerstag, 22.Oktober
+OL,7,GFK Kairat     -GPanathinaikosG1:5G(0:2)
+OL,8,GRoter Stern   -GFC KopenhagenG2:2G(2:1)
+OL,9,GPafos FC      -GRiga FC      G1:1G(0:0)
+OL,10,GFK Jablonec   -GBrighton     G0:0
+OL,11,GKauno         -GSK Brann     G1:4G(1:3)
+OL,12,GTrabzonspor   -GHearts FC    G2:0G(1:0)
+OL,13,GInter Escaldes-GCSU Craiova  G1:3G(0:2)
+OL,14,GNordsj{lland  -GCSKA Sofia   G2:2G(0:1)
+OL,15,GIberia 1999   -GMj{llby AIF  G1:1G(0:0)
+OL,16,GGetafe CF     -GFC Lugano    G2:5G(1:3)
+OL,17,GAjax          -GAtal.Bergamo G2:0G(0:0)
+OL,18,GSp.Braga      -GKAA Gent     G2:0G(1:0)
+OL,19,GAS Monaco     -CSC Freiburg  G3:0G(1:0)
+OL,20,GMidtjylland   -GSt.Truiden   G0:1G(0:1)
+OL,23,D]G230 <-                    weiter ->
+PN,24204
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 4/4
+OL,2,D]G  Sport  D]G       Spieltag 2
+OL,4,B2.Spieltag
+OL,6,BDonnerstag, 22.Oktober
+OL,7,GFC Thun       -GHajduk       G0:1G(0:1)
+OL,8,GAarhus GF     -GKF Egnatia   G1:1G(0:1)
+OL,9,GBorac BL      -GKuopion PS   G2:0G(1:0)
+OL,10,GRed Imps      -GT.Enschede   G1:4G(1:2)
+OL,23,D]G230 <-            Spieltag 3 -> 243

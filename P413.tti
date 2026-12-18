@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,41301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 1/2
+OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
+OL,4,B11.Spieltag
+OL,6,BSamstag, 19.Dezember
+OL,7,GMTV Stuttgart -GSchwerin     B17:45 Uhr
+OL,9,GETV Hamburg   -GDresdner SC  B18:00 Uhr
+OL,11,GBorken        -GSW Erfurt    B19:30 Uhr
+OL,12,GUSC M}nster   -GAachen       B19:30 Uhr
+OL,14,BSonntag, 20.Dezember
+OL,15,GWiesbaden     -GVfB Suhl     B15:00 Uhr
+OL,17,GVilsbiburg    -GFlacht       B17:00 Uhr
+OL,23,D]G400 <-                   Tabelle ->
+PN,41302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
+OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
+OL,4,BStand: 13.Dezember
+OL,5,B 1.Schwerin              10  30:2    30
+OL,6,B 2.MTV Stuttgart         10  29:8    27
+OL,7,B 3.Wiesbaden             10  25:13   21
+OL,8,B 4.USC M}nster           10  22:13   21
+OL,9,B 5.Dresdner SC           10  23:13   20
+OL,10,B 6.VfB Suhl              10  20:13   18
+OL,11,B 7.Aachen                10  16:21   12
+OL,12,B 8.Vilsbiburg            10  14:23   11
+OL,13,G 9.SW Erfurt             10  11:25    7
+OL,14,G10.Flacht                10   8:26    6
+OL,15,B11.Borken                10   6:27    4
+OL,16,B12.ETV Hamburg           10   7:27    3
+OL,23,D]G400 <-           Tischtennis -> 414

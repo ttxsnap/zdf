@@ -1,0 +1,35 @@
+DE,ZDF HD
+PN,47901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe A
+OL,5,B
+OL,6,GTschechien    -GSieger ESP/F.
+OL,7,GF{r|er        -GPolen        B20:45 Uhr
+OL,9,B
+OL,10,GF{r|er        -GSieger ESP/F.
+OL,11,GPolen         -GTschechien   B20:45 Uhr
+OL,19,G 1.F{r|er         0  0  0  0   0:0    0
+OL,20,G 1.Polen          0  0  0  0   0:0    0
+OL,21,G 1.Sieger ESP/F.  0  0  0  0   0:0    0
+OL,22,G 1.Tschechien     0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe B ->
+PN,47902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe B
+OL,5,B
+OL,6,GVerl.ESP/FRA  -GNordmazedon.
+OL,7,GArmenien      -GIrland       B18:00 Uhr
+OL,9,B
+OL,10,GVerl.ESP/FRA  -GArmenien
+OL,11,GIrland        -GNordmazedon. B20:45 Uhr
+OL,19,G 1.Armenien       0  0  0  0   0:0    0
+OL,20,G 1.Irland         0  0  0  0   0:0    0
+OL,21,G 1.Nordmazedon.   0  0  0  0   0:0    0
+OL,22,G 1.Verl.ESP/FRA   0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe C -> 480

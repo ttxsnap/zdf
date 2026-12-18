@@ -1,0 +1,30 @@
+DE,ZDF HD
+PN,72700
+SC,0000
+PS,8240
+OL,1,D]G ZDFtext  A]GDVB-Untertitel-Empfang
+OL,2,D]G Programm
+OL,3,
+OL,4,FDVB-Untertitel }ber Kabel und Satellit
+OL,5,
+OL,6, Die Zuschaltung der klassischen Tele-
+OL,7, text-Untertitel, die das ZDF seit 1983
+OL,8, anbietet, ist nach wie vor m|glich. Da-
+OL,9, f}r rufen sie bei untertitelten Sendun-
+OL,10, gen im ZDFtext Seite 777 auf.
+OL,11,
+OL,12, ZDFvision ist das digitale Programman-
+OL,13, gebot des ZDF. Voraussetzung f}r den
+OL,14, Empfang ist eine Set-Top-Box. Im Kabel
+OL,15, wird ZDFvision }ber den Sonderkanal 32
+OL,16, verbreitet.
+OL,17,
+OL,18,FEmpfangsparameter }ber Satellit:GAstra
+OL,19, 1H, Transportstream 1079, Original Net-
+OL,20, work ID 1, Frequenz 11.95359 GHz, Orbit
+OL,21, 19.02, Polarisation horizontal, Symbol
+OL,22, Rate 27.5, FEC 3/4.
+OL,23,D]G700 <-A              ]GHbbTV -> 728
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

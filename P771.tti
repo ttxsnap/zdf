@@ -1,0 +1,79 @@
+DE,ZDF HD
+PN,77101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 1/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Annecy/FRA (13.12.)
+OL,5,B12.5km Massenstart
+OL,6,BEndstand:
+OL,7,B                           Zeit/Min. FS
+OL,8,G 1.L.Jeanmonnot      FRA    32:15,30  0
+OL,9,G 2.M.Kirkeeide       NOR      +10,70  1
+OL,10,G 3.A.Baserga         SUI      +18,80  1
+OL,11,G 4.E.\berg           SWE      +31,50  3
+OL,12,G 5.L.Vittozzi        ITA      +31,70  1
+OL,13,G 6.O.Michelon        FRA      +32,60  2
+OL,14,G 7.T.Vobornikova     CZE      +33,80  1
+OL,15,G 8.M.Johansen        NOR      +34,80  1
+OL,16,G 9.S.Andersson       SWE      +51,40  1
+OL,17,G10.D.Zdouc           AUT      +55,00  0
+OL,18,G  .
+OL,19,C13.J.Hettich-Walz    GER    +1:03,40  3
+OL,20,C22.J.Kink            GER    +1:59,80  4
+OL,21,C28.M.Fichtner        GER    +3:50,20  5
+OL,22,FFS = Fehlsch}sse
+OL,23,D]G770 <-                    weiter ->
+PN,77102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 2/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Annecy/FRA (12.12.)
+OL,5,B10km Verfolgung
+OL,6,BEndstand:
+OL,7,B                           Zeit/Min. FS
+OL,8,G 1.M.Kirkeeide       NOR    27:14,30  0
+OL,9,G 2.E.\berg           SWE      +18,00  3
+OL,10,G 3.O.Michelon        FRA      +24,50  0
+OL,11,G 4.L.Vittozzi        ITA      +34,10  1
+OL,12,G 5.L.Jeanmonnot      FRA      +44,10  1
+OL,13,G 6.K.Knotten         NOR    +1:02,60  3
+OL,14,G 7.J.Simon           FRA    +1:06,50  2
+OL,15,G 8.J.Arnekleiv       NOR    +1:12,60  1
+OL,16,G 9.T.Vobornikova     CZE    +1:14,10  0
+OL,17,G10.G.Guigonnat       FRA    +1:16,70  2
+OL,18,G  .
+OL,19,C15.M.Fichtner        GER    +1:36,00  1
+OL,20,C21.J.Hettich-Walz    GER    +2:07,00  2
+OL,21,C29.J.Kink            GER    +2:48,90  7
+OL,22,FFS = Fehlsch}sse
+OL,23,D]G770 <-                    weiter ->
+PN,77103
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 3/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Annecy/FRA (10.12.)
+OL,5,B7.5km Sprint
+OL,6,BEndstand:
+OL,7,B                           Zeit/Min. FS
+OL,8,G 1.E.\berg           SWE    19:52,40  0
+OL,9,G 2.L.Vittozzi        ITA      +20,50  0
+OL,10,G 3.K.Knotten         NOR      +24,30  0
+OL,11,G 4.M.Kirkeeide       NOR      +29,80  1
+OL,12,C 5.J.Kink            GER      +38,30  1
+OL,13,G 6.O.Michelon        FRA      +40,40  1
+OL,14,G 7.S.Leinamo         FIN      +44,50  0
+OL,15,G 8.A.Gandler         AUT      +47,20  1
+OL,16,G 9.D.Zdouc           AUT      +47,50  0
+OL,17,G10.A.Gasparin        SUI      +47,80  0
+OL,18,G  .
+OL,19,C22.M.Fichtner        GER    +1:14,00  0
+OL,20,C47.J.Tannheimer      GER    +1:52,70  2
+OL,21,C48.J.Hettich-Walz    GER    +1:52,90  3
+OL,22,FFS = Fehlsch}sse
+OL,23,D]G770 <-         Weltcupst{nde -> 772

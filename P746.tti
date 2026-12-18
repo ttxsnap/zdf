@@ -1,0 +1,136 @@
+DE,ZDF HD
+PN,74601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 1/8
+OL,2,D]G Bouquet
+OL,4,CNordamerika, Karibik
+OL,6, AMC-1         103` West
+OL,7, Transponder   2
+OL,8, Frequenz      3,740 GHz
+OL,9, Polarisation  vertikal
+OL,10, Fernsehnorm   NTSC
+OL,11, Symbolrate    29,270 Msym/s
+OL,12, FEC           7/8
+OL,14,FDW (Englisch) 24 Stunden englisch
+OL,23,D]G700 <-A                 ]GWeiter ->
+PN,74602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 2/8
+OL,2,D]G Bouquet
+OL,4,CNord-, Mittel-, S}damerika
+OL,6, Intelsat-21   58` West
+OL,7, Transponder   8C
+OL,8, Frequenz      3,840 GHz
+OL,9, Polarisation  horizontal
+OL,10, Fernsehnorm   NTSC
+OL,11, Symbolrate    27,69 Msym/s
+OL,12, FEC           7/8
+OL,14,FDW (Deutsch+) 20 Stunden deutsch
+OL,15,F               4 Stunden englisch
+OL,17,FDW (Espanol) 24 Stunden spanisch
+OL,23,D]G700 <-A                 ]GWeiter ->
+OL,26,@ydDITw
+PN,74603
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 3/8
+OL,2,D]G Bouquet
+OL,4,CAsien
+OL,6, Asiasat 7     105,5` Ost
+OL,7, Transponder   4H
+OL,8, Frequenz      3,760 GHz
+OL,9, Polarisation  horizontal
+OL,10, Fernsehnorm   PAL
+OL,11, Symbolrate    26,000 Msym/s
+OL,12, FEC           7/8
+OL,14,FDW (Englisch) 24 Stunden englisch
+OL,15,FDW (Deutsch)  24 Stunden deutsch
+OL,23,D]G700 <-A                 ]GWeiter ->
+PN,74604
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 4/8
+OL,2,D]G Bouquet
+OL,4,CIndien
+OL,6, Insat 4B      93,5` Ost
+OL,7, Transponder   n/a
+OL,8, Frequenz      11,490 GHz
+OL,9, Polarisation  vertikal
+OL,10, Fernsehnorm   PAL
+OL,11, Symbolrate    27,5 Msym/s
+OL,12, FEC           3/4
+OL,14,FDW (Englisch) 24 Stunden englisch
+OL,23,D]G700 <-A                 ]GWeiter ->
+PN,74605
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 5/8
+OL,2,D]G Bouquet
+OL,4,CEuropa, Naher Osten, Nordafrika
+OL,6, Hotbird 13B   13` Ost
+OL,7, Transponder   155
+OL,8, Frequenz      11,604 GHz
+OL,9, Polarisation  horizontal
+OL,10, Fernsehnorm   PAL
+OL,11, Symbolrate    27,5 Msym/s
+OL,12, FEC           5/6
+OL,14,FDW (Englisch) 18 Stunden englisch
+OL,15,F               6 Stunden deutsch
+OL,23,D]G700 <-A                 ]GWeiter ->
+PN,74606
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 6/8
+OL,2,D]G Bouquet
+OL,4,CNordafrika, Naher Osten, Europa
+OL,6, BADR4         26` Ost
+OL,7, Transponder   15
+OL,8, Frequenz      11,996 GHz
+OL,9, Polarisation  horizontal
+OL,10, Fernsehnorm   PAL
+OL,11, Symbolrate    27,5 Msym/s
+OL,12, FEC           3/4
+OL,14,FDW (Arabia)   17 Stunden arabisch
+OL,15,F               7 Stunden englisch
+OL,23,D]G700 <-A                 ]GWeiter ->
+PN,74607
+SC,0007
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 7/8
+OL,2,D]G Bouquet
+OL,4,CNordafrika, Naher Osten
+OL,6, Nilesat 102   7` West
+OL,7, Transponder   10
+OL,8, Frequenz      11,900 GHz
+OL,9, Polarisation  vertikal
+OL,10, Fernsehnorm   PAL
+OL,11, Symbolrate    27,5 Msym/s
+OL,12, FEC           5/6
+OL,14,FDW (Arabia)   17 Stunden arabisch
+OL,15,F               7 Stunden englisch
+OL,23,D]G700 <-A                 ]GWeiter ->
+PN,74608
+SC,0008
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G    Deutsche WelleG 8/8
+OL,2,D]G Bouquet
+OL,4,CAfrika (Subsahara)
+OL,6, SES-5         5` Ost
+OL,7, Transponder   BSS16
+OL,8, Frequenz      12,015 GHz
+OL,9, Polarisation  vertikal
+OL,10, Fernsehnorm   PAL
+OL,11, Symbolrate    29,950 Msym/s
+OL,12, FEC           3/4
+OL,14,FDW (Englisch) 24 Stunden englisch
+OL,23,D]G700 <- A]GSpielfilm-Vorschau -> 747

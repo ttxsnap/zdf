@@ -1,0 +1,47 @@
+DE,ZDF HD
+PN,29101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]G   Regionalliga Nord
+OL,4,B21.Spieltag
+OL,6,BFreitag, 4.Dezember
+OL,7,GVfB L}beck    -G1.FC Ph|nix  G1:1G(1:1)
+OL,8,GW.Bremen II   -GDrocht./AsselG0:1G(0:1)
+OL,10,BSamstag, 5.Dezember
+OL,11,GHSC Hannover  -GVfB OldenburgG1:2G(0:1)
+OL,12,GEmden         -GA.DelmenhorstG3:1G(2:0)
+OL,13,GSSV Jeddeloh  -GEimsb}ttel   G2:0G(1:0)
+OL,14,GHannov.96 II  -GBremer SV    G4:1G(2:0)
+OL,16,BSonntag, 6.Dezember
+OL,17,GHSV II        -GW.Flensburg  G5:1G(3:1)
+OL,18,GE.Norderstedt -GSt.Pauli II  G1:1G(0:1)
+OL,19,GSV Todesfelde -GSch|ningen   BAbgesagt
+OL,23,D]G290 <-                   Tabelle ->
+PN,29102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G   Regionalliga Nord
+OL,4,BStand: 11.Dezember
+OL,5,B 1.Hannov.96 II  20 13  4  3  48:29  43
+OL,6,G 2.VfB Oldenburg 19 13  2  4  51:25  41
+OL,7,G 3.Drocht./Assel 21 12  4  5  57:30  40
+OL,8,G 4.W.Flensburg   20 12  2  6  50:29  38
+OL,9,G 5.1.FC Ph|nix   19 10  6  3  45:19  36
+OL,10,G 6.Sch|ningen    18 10  3  5  29:29  33
+OL,11,G 7.HSV II        21  9  1 11  41:46  28
+OL,12,G 8.Emden         20  7  6  7  47:47  27
+OL,13,G 9.VfB L}beck    19  6  8  5  29:30  26
+OL,14,G10.SSV Jeddeloh  20  7  4  9  33:39  25
+OL,15,G11.A.Delmenhorst 18  5  7  6  24:29  22
+OL,16,G12.Bremer SV     20  6  3 11  19:36  21
+OL,17,G13.Eimsb}ttel    19  5  5  9  28:44  20
+OL,18,G14.St.Pauli II   18  5  3 10  31:32  18
+OL,19,G15.W.Bremen II   20  5  3 12  29:39  18
+OL,20,G16.HSC Hannover  20  4  6 10  26:44  18
+OL,21,B17.SV Todesfelde 19  4  5 10  28:53  17
+OL,22,B18.E.Norderstedt 19  3  6 10  33:48  15
+OL,23,D]G290 <-  Regionalliga Nordost -> 292

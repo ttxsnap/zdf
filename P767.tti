@@ -1,0 +1,39 @@
+DE,ZDF HD
+PN,76701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 1/2
+OL,2,D]G  Sport  D]G     Kalender 2026
+OL,3,B    Moto3       Moto2       MotoGP
+OL,4,BTHABD.Almansa  GM.Gonzalez BM.Bezzecchi
+OL,5,BBRABM.Quiles   GD.Holgado  BM.Bezzecchi
+OL,6,BUSABG.Pini     GS.Agius    BM.Bezzecchi
+OL,7,BESPBM.Quiles   GS.Agius    BA.Marquez
+OL,8,BFRABM.Quiles   GI.Guevara  BJ.Martin
+OL,9,BESPBM.Quiles   GM.Gonzalez BF.Di Giann.
+OL,10,BITABB.Uriarte  GM.Gonzalez BM.Bezzecchi
+OL,11,BHUNBM.Quiles   GM.Gonzalez BM.Marquez
+OL,12,BCZEBH.Danish   GI.Ortola   BM.Marquez
+OL,13,BNEDBM.Quiles   GD.Alonso   BA.Ogura
+OL,14,BGERBB.Uriarte  GI.Ortola   BM.Marquez
+OL,15,BENGBD.Almansa  GF.Salac    BR.Fernandez
+OL,16,BESPBM.Quiles   GA.Lopez    BM.Marquez
+OL,17,BITABM.Quiles   GM.Gonzalez BM.Marquez
+OL,18,BAUTBM.Quiles   GI.Guevara  BP.Acosta
+OL,19,BJPNBD.Almansa  GI.Guevara  BM.Marquez
+OL,20,BIDNBM.Quiles   GI.Guevara  BM.Bezzecchi
+OL,21,BAUSB.          G.          B.
+OL,22,BMASBM.Quiles   GD.Alonso   BM.Marquez
+OL,23,D]G760 <-                    weiter ->
+PN,76702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 2/2
+OL,2,D]G  Sport  D]G     Kalender 2026
+OL,3,B    Moto3       Moto2       MotoGP
+OL,4,BQATBD.Almansa  GD.Holgado  BM.Bezzecchi
+OL,5,BPORBM.Quiles   GD.Munoz    BM.Bezzecchi
+OL,6,BESPBD.Almansa  GS.Agius    BR.Fernandez
+OL,23,D]G760 <-              Formel E -> 768

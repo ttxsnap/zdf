@@ -1,0 +1,48 @@
+DE,ZDF HD
+PN,76801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel E     D 1/2
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,BLondon/GBR (16.08.)
+OL,5,BRennen II
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,G 1.T.Barnard    GBR/DS Pen.   42:19,363
+OL,9,G 2.N.de Vries   NED/Mahind.      +0,614
+OL,10,G 3.E.Mortara    SUI/Mahind.      +6,087
+OL,11,G 4.M.Evans      NZL/Jaguar.      +7,722
+OL,12,G 5.S.Buemi      SUI/Envisi.     +16,754
+OL,13,G 6.N.Cassidy    NZL/Citroen     +17,205
+OL,14,G 7.J.Vergne     FRA/Citroen     +17,864
+OL,15,G 8.J.Marti      ESP/Cupra .     +18,312
+OL,16,G 9.O.Rowland    GBR/Nissan      +19,363
+OL,17,G10.N.Nato       FRA/Nissan      +24,990
+OL,18,G  .
+OL,19,C11.M.G}nther    GER/DS Pen.     +31,219
+OL,20,C14.P.Wehrlein   GER/Porsche     +48,737
+OL,23,D]G760 <-                    weiter ->
+PN,76802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel E     D 2/2
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,BLondon/GBR (15.08.)
+OL,5,BRennen I
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,C 1.P.Wehrlein   GER/Porsche   49:48,354
+OL,9,G 2.J.Dennis     GBR/Andret.      +5,777
+OL,10,G 3.A.da Costa   POR/Jaguar.     +22,308
+OL,11,G 4.S.Buemi      SUI/Envisi.     +23,729
+OL,12,G 5.T.Barnard    GBR/DS Pen.     +24,480
+OL,13,G 6.D.Ticktum    GBR/Cupra .     +27,579
+OL,14,G 7.E.Mortara    SUI/Mahind.     +23,969
+OL,15,G 8.M.Evans      NZL/Jaguar.     +30,540
+OL,16,G 9.N.Cassidy    NZL/Citroen     +31,547
+OL,17,G10.O.Rowland    GBR/Nissan      +33,880
+OL,18,G  .
+OL,19,C12.M.G}nther    GER/DS Pen.     +41,964
+OL,23,D]G760 <-             Wertungen -> 769

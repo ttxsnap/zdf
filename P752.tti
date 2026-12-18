@@ -1,0 +1,41 @@
+DE,ZDF HD
+PN,75201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel 1     D 1/2
+OL,2,D]G  Sport  D]G     Fahrer-Wertung
+OL,4,BStand - 24 von 24 Rennen (06.12.)
+OL,5,BFahrer
+OL,7,G 1.K.Antonelli     ITA/Mercedes     442
+OL,8,G 2.M.Verstappen    NED/Red Bull     341
+OL,9,G 3.G.Russell       GBR/Mercedes     294
+OL,10,G 4.L.Norris        GBR/McLaren      284
+OL,11,G 5.L.Hamilton      GBR/Ferrari      283
+OL,12,G 6.C.Leclerc       MON/Ferrari      262
+OL,13,G 7.O.Piastri       AUS/McLaren      200
+OL,14,G 8.I.Hadjar        FRA/Red Bull     130
+OL,15,G 9.L.Lawson        NZL/Racing Bulls  91
+OL,16,G10.P.Gasly         FRA/Alpine        54
+OL,17,G  .
+OL,18,C15.N.H}lkenberg    GER/Audi          14
+OL,23,D]G750 <-                      Team ->
+PN,75202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Formel 1     D 2/2
+OL,2,D]G  Sport  D]G      Team-Wertung
+OL,4,BStand - 24 von 24 Rennen (06.12.)
+OL,5,BTeam
+OL,7,C 1.Mercedes AMG F1 Team             736
+OL,8,G 2.Ferrari                          545
+OL,9,G 3.Red Bull Racing                  485
+OL,10,G 4.McLaren F1 Team                  484
+OL,11,G 5.Racing Bulls F1 Team             116
+OL,12,G 6.Alpine F1 Team                    89
+OL,13,G 7.Haas F1 Team                      32
+OL,14,C 8.Audi F1 Team                      29
+OL,15,G 9.Williams Racing                   16
+OL,16,G10.Aston Martin F1 Team               7
+OL,23,D]G750 <-              Kalender -> 753

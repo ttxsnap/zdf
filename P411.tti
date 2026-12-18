@@ -1,0 +1,40 @@
+DE,ZDF HD
+PN,41101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 1/2
+OL,2,D]G  Sport  D]G      1.Bundesliga
+OL,4,B9.Spielwoche
+OL,6,BFreitag, 18.Dezember
+OL,7,GKarlsruhe     -GGiesen       B20:00 Uhr
+OL,9,BSamstag, 19.Dezember
+OL,10,GRottenburg    -GL}neburg     B19:00 Uhr
+OL,12,GVolleys M}nch.-GOl.Berlin    B19:30 Uhr
+OL,14,BSonntag, 20.Dezember
+OL,15,GVolleys M}nch.-GVolley Goats B16:00 Uhr
+OL,17,GNetzhoppers   -GBR Volleys   B17:00 Uhr
+OL,18,GSV Warnem}nde -GFT Freiburg  B17:00 Uhr
+OL,23,D]G400 <-                   Tabelle ->
+PN,41102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
+OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
+OL,4,BStand: 13.Dezember
+OL,5,B 1.BR Volleys            11  33:4    32
+OL,6,B 2.D}ren                 12  32:9    29
+OL,7,B 3.L}neburg              10  27:6    26
+OL,8,B 4.Friedrichshafen       12  27:19   24
+OL,9,B 5.Ludwigsburg           11  26:16   21
+OL,10,B 6.Karlsruhe             11  20:21   16
+OL,11,B 7.Volley Goats          11  20:22   16
+OL,12,B 8.Giesen                10  19:19   15
+OL,13,G 9.Netzhoppers           11  17:25   12
+OL,14,G10.Volleys M}nchen       10  14:23   11
+OL,15,G11.FT Freiburg           10  12:25    8
+OL,16,G12.Rottenburg            11  12:31    6
+OL,17,B13.SV Warnem}nde         10  10:27    6
+OL,18,B14.Ol.Berlin             12   8:30    6
+OL,23,D]G400 <-      Champions League -> 412

@@ -1,0 +1,85 @@
+DE,ZDF HD
+PN,41601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Feldhockey    D 1/4
+OL,2,D]G  Sport  D]G      1.Bundesliga
+OL,4,B7.Spielwoche
+OL,6,BSamstag, 31.Oktober
+OL,7,GM}nchner SC   -GPolo Club        G 4:6
+OL,8,GBerliner HC   -GClub Alster      G 3:4
+OL,9,GMannheim      -GRW K|ln          G 2:3
+OL,10,GHTHC          -GM}lheim          G 2:0
+OL,11,GMannheim      -GCrefelder HTC    G 2:2
+OL,12,GHamburg       -GDSD              G 4:1
+OL,14,BSonntag, 1.November
+OL,15,GBerliner HC   -GPolo Club     BnPG 6:5
+OL,16,GMannheim      -GCrefelder HTC BnPG 5:6
+OL,17,GM}nchner SC   -GClub Alster      G 3:2
+OL,18,GHTHC          -GDSD           BnPG 8:6
+OL,19,GMannheim      -GRW K|ln       BnPG 6:7
+OL,20,GHamburg       -GM}lheim          G 5:2
+OL,23,D]G400 <-                   Tabelle ->
+PN,41602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Feldhockey    D 2/4
+OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
+OL,4,BStand: 1.November
+OL,5,G 1.Polo Club  10  8  1  1  0  39:24  27
+OL,6,G 2.RW K|ln    10  7  2  1  0  33:16  26
+OL,7,G 3.Hamburg    11  6  2  1  2  43:29  23
+OL,8,G 4.Mannheim   11  6  1  1  3  34:22  21
+OL,9,G 5.Crefelder. 11  5  1  3  1  32:22  21
+OL,10,G 6.Club Alst. 11  4  1  2  4  34:27  16
+OL,11,G 7.HTHC       11  4  2  0  5  29:24  16
+OL,12,G 8.Mannheim   11  3  2  1  4  28:34  15
+OL,13,B 9.Berliner . 11  3  1  0  7  18:35  11
+OL,14,B10.M}lheim    11  2  0  1  8  19:34   7
+OL,15,B11.M}nchner . 11  2  0  1  8  19:43   7
+OL,16,B12.DSD        11  1  0  1  9  22:40   4
+OL,23,D]G400 <-         Frauen Bundesliga ->
+PN,41603
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Feldhockey    D 3/4
+OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
+OL,4,B7.Spielwoche
+OL,6,BSamstag, 31.Oktober
+OL,7,GM}nchner SC   -GGro~flottbek.    G 0:3
+OL,8,GBerliner HC   -GAlster           G 2:1
+OL,9,GMannheimer HC -GRW K|ln          G 3:0
+OL,10,GHTHC          -GD}sseld.HC       G 1:0
+OL,11,GTSV Mannheim  -GBremer HC        G 0:1
+OL,12,GUHC Hamburg   -GDSD D}sseldo. BnPG 6:3
+OL,14,BSonntag, 1.November
+OL,15,GBerliner HC   -GGro~flottbek.    G 2:4
+OL,16,GMannheimer HC -GBremer HC     BnPG 2:1
+OL,17,GM}nchner SC   -GAlster        BnPG 1:2
+OL,18,GHTHC          -GDSD D}sseldo.    G 0:1
+OL,19,GTSV Mannheim  -GRW K|ln          G 0:5
+OL,20,GUHC Hamburg   -GD}sseld.HC       G 0:2
+OL,23,D]G400 <-                   Tabelle ->
+PN,41604
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Feldhockey    D 4/4
+OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
+OL,4,BStand: 1.November
+OL,5,G 1.Mannheime. 11  9  1  0  1  27:6   29
+OL,6,G 2.RW K|ln    11  6  1  2  2  21:9   22
+OL,7,G 3.D}sseld.HC 11  5  3  1  2  14:7   22
+OL,8,G 4.Bremer HC  11  5  2  3  1  20:15  22
+OL,9,G 5.Berliner . 11  6  0  2  3  21:14  20
+OL,10,G 6.Gro~flott. 11  5  2  1  3  22:19  20
+OL,11,G 7.Alster     11  4  2  1  4  18:15  17
+OL,12,G 8.HTHC       11  4  1  2  4  10:13  16
+OL,13,B 9.DSD D}sse. 11  3  0  1  7  11:17  10
+OL,14,B10.UHC Hambu. 11  1  3  0  7  13:25   9
+OL,15,B11.M}nchner . 11  2  1  1  7   9:23   9
+OL,16,B12.TSV Mannh. 11  0  0  2  9   8:31   2
+OL,23,D]G400 <-            Wasserball -> 417

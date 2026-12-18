@@ -1,0 +1,173 @@
+DE,ZDF HD
+PN,79101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 1/9
+OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
+OL,4,BWeltcup - PyeongChang/KOR (13.12.)
+OL,5,BMixed-Einsitzer
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,C 1.Deutschland 1     GER       1:38,997
+OL,9,G 2.\sterreich 1      AUT         +0,004
+OL,10,C 3.Deutschland 2     GER         +0,076
+OL,11,G 4.Italien 1         ITA         +0,082
+OL,12,G 5.\sterreich 2      AUT         +0,131
+OL,13,G 6.USA 1             USA         +0,148
+OL,14,G 7.Italien 2         ITA         +0,908
+OL,15,G 8.USA 2             USA         +2,122
+OL,16,G 9.Kanada            CAN         +2,166
+OL,17,G10.S}dkorea          KOR         +4,214
+OL,23,D]G790 <-                    weiter ->
+PN,79102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 2/9
+OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
+OL,4,BWeltcup - PyeongChang/KOR (13.12.)
+OL,5,BMixed-Doppels.
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,G 1.USA 1                       1:37,748
+OL,9,G 2.Italien 1                     +0,570
+OL,10,C 3.Deutschland                   +0,678
+OL,11,G 4.Lettland                      +1,109
+OL,12,G 5.USA 2                         +1,690
+OL,13,G 6.AUT/KOR                       +1,909
+OL,14,G 7.Italien 2                        DNF
+OL,23,D]G790 <-                    weiter ->
+PN,79103
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 3/9
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - PyeongChang/KOR (12.12.)
+OL,5,BEinsitzer
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,G 1.A.Farquharson     USA       1:32,407
+OL,9,G 2.M.Egle            AUT         +0,082
+OL,10,C 3.J.Taubitz         GER         +0,172
+OL,11,G 4.L.Schulte         AUT         +0,255
+OL,12,C 5.M.Fr{bel          GER         +0,420
+OL,13,G 6.D.Schwarz         AUT         +0,442
+OL,14,G 7.V.Hofer           ITA         +0,732
+OL,15,G 8.K.Aparjode        LAT         +0,830
+OL,16,G 9.H.Prock           AUT         +0,927
+OL,17,C10.A.J{nicke         GER         +0,975
+OL,18,G  .
+OL,19,C11.A.Berreiter       GER         +1,020
+OL,23,D]G790 <-                    weiter ->
+PN,79104
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 4/9
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - PyeongChang/KOR (12.12.)
+OL,5,BDoppelsitzer
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,G 1.Forgan/Kirkby     USA       1:33,918
+OL,9,G 2.V|tter/Oberhofe   ITA         +0,391
+OL,10,G 3.Falkenst/Huber    ITA         +1,175
+OL,11,C 4.Storch/Patz       GER         +1,241
+OL,12,G 5.Robezn./Bogdan.   LAT         +1,665
+OL,13,G 6.Chan/Gordon       USA         +1,981
+OL,14,G 7.Jung/Park         KOR         +2,140
+OL,23,D]G790 <-             Weltcupst{nde ->
+PN,79105
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 5/9
+OL,2,D]G  Sport  D]G     Weltcupst{nde
+OL,4,BEinsitzer (F)
+OL,6,C 1.J.Taubitz            GER         155
+OL,7,G 1.M.Egle               AUT         155
+OL,8,G 3.D.Schwarz            AUT         150
+OL,9,G 3.A.Farquharson        USA         150
+OL,10,C 5.M.Fr{bel             GER         115
+OL,11,G 5.L.Schulte            AUT         115
+OL,12,G 7.H.Prock              AUT          85
+OL,13,G 8.V.Hofer              ITA          78
+OL,14,C 9.A.Berreiter          GER          76
+OL,15,G 9.K.Aparjode           LAT          76
+OL,16,G  .
+OL,17,C11.A.J{nicke            GER          75
+OL,23,D]G790 <-           Doppelsitzer(F) ->
+PN,79106
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 6/9
+OL,2,D]G  Sport  D]G     Weltcupst{nde
+OL,4,BDoppelsitzer(F)
+OL,6,G 1.Forgan, C./ Kirkby, S.           170
+OL,7,C 2.Storch, E./ Patz, P.             145
+OL,8,G 2.V|tter, A./ Oberhofer, M.        145
+OL,9,G 4.Falkensteiner, N./ Huber, .      112
+OL,10,G 5.Chan, M./ Gordon, S.             105
+OL,11,G 6.Egle, S./ Kipp, L.               100
+OL,12,G 7.Robezniece, M./ Bogdanova,.       94
+OL,13,C 8.Fischer, M./ Matschina, M.        50
+OL,14,G 9.Riedl, L./ Lerch, A.              46
+OL,15,G 9.Jung, H./ Park, S.                46
+OL,23,D]G790 <-              Team-Staffel ->
+PN,79107
+SC,0007
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 7/9
+OL,2,D]G  Sport  D]G     Weltcupst{nde
+OL,4,BTeam-Staffel
+OL,6,G 1.\sterreich                       100
+OL,7,G 2.USA                               85
+OL,8,C 3.Deutschland                       70
+OL,9,G 4.Italien                           60
+OL,10,G 5.Lettland                          55
+OL,23,D]G790 <-                   Termine ->
+PN,79108
+SC,0008
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 8/9
+OL,2,D]G  Sport  D]G    Termine - Frauen
+OL,4,B19.12. Yanqing/CHN      Doppelsitzer
+OL,5,G19.12. Yanqing/CHN      Einsitzer
+OL,6,B20.12. Yanqing/CHN      Mixed Doppels.
+OL,7,G20.12. Yanqing/CHN      Mixed Einsitz.
+OL,8,B09.01. Sigulda/LAT      Doppelsitzer
+OL,9,G09.01. Sigulda/LAT      Einsitzer
+OL,10,B10.01. Sigulda/LAT      Einsitzer 2.D.
+OL,11,G10.01. Sigulda/LAT      Team-Staffel
+OL,12,B16.01. Altenberg/GER    Einsitzer
+OL,13,G17.01. Altenberg/GER    Doppelsitzer
+OL,14,B17.01. Altenberg/GER    Team-Staffel
+OL,15,G23.01. Oberhof/GER      Doppelsitzer
+OL,16,B24.01. Oberhof/GER      Team-Staffel
+OL,17,G24.01. Oberhof/GER      Einsitzer
+OL,18,B13.02. Cortina/ITA      Einsitzer
+OL,19,G13.02. Cortina/ITA      Doppelsitzer
+OL,20,B14.02. Cortina/ITA      Mixed-Doppels.
+OL,21,G14.02. Cortina/ITA      Mixed-Einsitz.
+OL,22,B20.02. La Plagne/FRA    Doppelsitzer
+OL,23,D]G790 <-                    weiter ->
+PN,79109
+SC,0009
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 9/9
+OL,2,D]G  Sport  D]G    Termine - Frauen
+OL,4,G20.02. La Plagne/FRA    Einsitzer
+OL,5,B21.02. La Plagne/FRA    Einsitzer 2.D.
+OL,6,G05.03. K|nigssee/GER    Mixed-Doppels.
+OL,7,B05.03. K|nigssee/GER    Mixed-Einsitz.
+OL,8,G06.03. K|nigssee/GER    Einsitzer
+OL,9,B06.03. K|nigssee/GER    Doppelsitzer
+OL,10,G07.03. K|nigssee/GER    Einsitzer 2.D.
+OL,11,B07.03. K|nigssee/GER    Team-Staffel
+OL,23,D]G790 <-                M{nner -> 792

@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,23701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 1/4
+OL,2,D]G  Sport  D]G       Spieltag 5
+OL,4,B5.Spieltag
+OL,6,BDonnerstag, 26.November
+OL,7,GDin.Zagreb    -CB.Leverkusen G0:2G(0:2)
+OL,8,GVikt.Pilsen   -GSL Benfica   G4:0G(3:0)
+OL,9,GOlymp.Pir{us  -GAC Mailand   G2:4G(1:0)
+OL,10,GMarseille     -GLevski       G1:0G(1:0)
+OL,11,GSt.Gilloise   -GLech Posen   G2:2G(0:2)
+OL,12,GFC Salzburg   -GArarat-Armen.G2:0G(0:0)
+OL,13,GCelta Vigo    -GBournemouth  G1:2G(1:0)
+OL,14,GBesiktas      -GH.Beer Sheva G2:1G(0:0)
+OL,15,GJuv.Turin     -GOm.Nikosia   G4:1G(2:1)
+OL,16,GOlymp.Lyon    -GLillestr|m   G0:0
+OL,17,GSparta Prag   -GAZ Alkmaar   G2:4G(2:0)
+OL,18,GCrystal Pal.  -GSan SebastianG2:1G(0:0)
+OL,19,GFerencvaros   -GNK Celje     G0:0
+OL,20,GTorreense     -GCel.Glasgow  G1:2G(1:1)
+OL,23,D]G230 <-                    weiter ->
+PN,23702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 2/4
+OL,2,D]G  Sport  D]G       Spieltag 5
+OL,4,B5.Spieltag
+OL,6,BDonnerstag, 26.November
+OL,7,GNEC Nijmegen  -GStade RennaisG3:1G(1:1)
+OL,8,GOFI Kreta     -GAnderlecht   G1:3G(0:2)
+OL,9,CHoffenheim    -GSturm Graz   G3:1G(0:1)
+OL,10,GSunderland    -GJagiellonia  G1:1G(0:0)
+OL,23,D]G230 <-                Spieltag 6 ->
+PN,23703
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 3/4
+OL,2,D]G  Sport  D]G       Spieltag 6
+OL,4,B6.Spieltag
+OL,6,BDonnerstag, 10.Dezember
+OL,7,GH.Beer Sheva  -GJuv.Turin    G1:5G(0:3)
+OL,8,GAZ Alkmaar    -GSturm Graz   G1:0G(0:0)
+OL,9,GNK Celje      -GOlymp.Pir{us G1:1G(1:0)
+OL,10,GMarseille     -GCelta Vigo   G1:1G(0:0)
+OL,11,GStade Rennais -GDin.Zagreb   G2:1G(0:1)
+OL,12,GOm.Nikosia    -GCel.Glasgow  G2:3G(2:1)
+OL,13,GAnderlecht    -CHoffenheim   G1:4G(0:3)
+OL,14,GJagiellonia   -GCrystal Pal. G2:2G(2:1)
+OL,15,GArarat-Armenia-GNEC Nijmegen G2:3G(2:1)
+OL,16,GSL Benfica    -GOFI Kreta    G6:1G(3:0)
+OL,17,GAC Mailand    -GSunderland   G3:0G(3:0)
+OL,18,GOlymp.Lyon    -GSt.Gilloise  G2:2G(1:1)
+OL,19,GSan Sebastian -GTorreense    G3:2G(0:1)
+OL,20,GLech Posen    -GFerencvaros  G2:1G(1:1)
+OL,23,D]G230 <-                    weiter ->
+PN,23704
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 4/4
+OL,2,D]G  Sport  D]G       Spieltag 6
+OL,4,B6.Spieltag
+OL,6,BDonnerstag, 10.Dezember
+OL,7,GBournemouth   -GVikt.Pilsen  G2:3G(2:1)
+OL,8,GFC Salzburg   -GSparta Prag  G1:0G(1:0)
+OL,9,GLevski        -GLillestr|m   G3:3G(1:1)
+OL,10,CB.Leverkusen  -GBesiktas     G4:0G(1:0)
+OL,23,D]G230 <-            Spieltag 7 -> 238

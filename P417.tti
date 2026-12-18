@@ -1,0 +1,26 @@
+DE,ZDF HD
+PN,41701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Wasserball    D 1/2
+OL,2,D]G  Sport  D]G       Bundesliga
+OL,4,B10.Spieltag
+OL,6,BSamstag, 19.Dezember
+OL,7,GASC Duisb.    -GCannstatt    B16:00 Uhr
+OL,8,GWS Hannover   -GW.Hannover   B16:00 Uhr
+OL,10,GSV Krefeld    -GSpandau 04   B17:00 Uhr
+OL,12,BSamstag, 20.Februar
+OL,13,GNeuk|lln      -GPotsdam      B18:00 Uhr
+OL,23,D]G400 <-         Frauen Bundesliga ->
+PN,41702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Wasserball    D 2/2
+OL,2,D]G  Sport  D]G  Bundesliga - Frauen
+OL,4,B5.Spieltag
+OL,6,BSamstag, 9.Januar
+OL,7,GBW Bochum     -GSpandau 04   B16:00 Uhr
+OL,9,GEsslingen     -GHamburg      B18:00 Uhr
+OL,23,D]G400 <-             Badminton -> 418

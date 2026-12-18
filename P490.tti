@@ -1,0 +1,103 @@
+DE,ZDF HD
+PN,49001
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 1
+OL,6,BDienstag, 2.M{rz
+OL,7,GGibraltar     -GBulgarien
+OL,8,GSlowakei      -GKroatien
+OL,10,BSamstag, 6.M{rz
+OL,11,GBulgarien     -GSlowakei
+OL,12,GKroatien      -GGibraltar
+OL,19,G 1.Bulgarien      0  0  0  0   0:0    0
+OL,20,G 1.Gibraltar      0  0  0  0   0:0    0
+OL,21,G 1.Kroatien       0  0  0  0   0:0    0
+OL,22,G 1.Slowakei       0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 2 ->
+PN,49002
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 2
+OL,6,BDienstag, 2.M{rz
+OL,7,GAserbaidschan -GLiechtens.
+OL,8,GGeorgien      -GLettland
+OL,10,BSamstag, 6.M{rz
+OL,11,GGeorgien      -GAserbaidschan
+OL,12,GLiechtens.    -GLettland
+OL,19,G 1.Aserbaidschan  0  0  0  0   0:0    0
+OL,20,G 1.Georgien       0  0  0  0   0:0    0
+OL,21,G 1.Lettland       0  0  0  0   0:0    0
+OL,22,G 1.Liechtens.     0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 3 ->
+PN,49003
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 3/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 3
+OL,6,BDienstag, 2.M{rz
+OL,7,GIsrael        -GF{r|er
+OL,8,GNordmazedon.  -GAndorra
+OL,10,BSamstag, 6.M{rz
+OL,11,GIsrael        -GAndorra
+OL,12,GNordmazedon.  -GF{r|er
+OL,19,G 1.Andorra        0  0  0  0   0:0    0
+OL,20,G 1.F{r|er         0  0  0  0   0:0    0
+OL,21,G 1.Israel         0  0  0  0   0:0    0
+OL,22,G 1.Nordmazedon.   0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 4 ->
+PN,49004
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 4/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 4
+OL,6,BDienstag, 2.M{rz
+OL,7,GLuxemburg     -GBosnien-H.
+OL,8,GSan Marino    -GEstland
+OL,10,BSamstag, 6.M{rz
+OL,11,GBosnien-H.    -GEstland
+OL,12,GSan Marino    -GLuxemburg
+OL,19,G 1.Bosnien-H.     0  0  0  0   0:0    0
+OL,20,G 1.Estland        0  0  0  0   0:0    0
+OL,21,G 1.Luxemburg      0  0  0  0   0:0    0
+OL,22,G 1.San Marino     0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 5 ->
+PN,49005
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 5/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 5
+OL,6,BDienstag, 2.M{rz
+OL,7,GZypern        -GMoldau
+OL,9,BSamstag, 6.M{rz
+OL,10,GZypern        -GMalta
+OL,20,G 1.Malta          0  0  0  0   0:0    0
+OL,21,G 1.Moldau         0  0  0  0   0:0    0
+OL,22,G 1.Zypern         0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 6 ->
+PN,49006
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 6/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 6
+OL,6,BDienstag, 2.M{rz
+OL,7,GArmenien      -GKasachstan
+OL,9,BSamstag, 6.M{rz
+OL,10,GMontenegro    -GArmenien
+OL,20,G 1.Armenien       0  0  0  0   0:0    0
+OL,21,G 1.Kasachstan     0  0  0  0   0:0    0
+OL,22,G 1.Montenegro     0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe E -> 491

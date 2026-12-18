@@ -1,0 +1,108 @@
+DE,ZDF HD
+PN,79201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 1/5
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - PyeongChang/KOR (13.12.)
+OL,5,BEinsitzer
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,C 1.M.Langenhan       GER       1:36,451
+OL,9,G 2.D.Fischnaller     ITA         +0,141
+OL,10,C 3.F.Loch            GER         +0,266
+OL,11,G 4.K.Aparjods        LAT         +0,341
+OL,12,G 5.J.E.Gustafson     USA         +0,381
+OL,13,C 6.T.Grancagnolo     GER         +0,456
+OL,14,C 7.D.N|~ler          GER         +0,743
+OL,15,G 8.N.Gleirscher      AUT         +0,796
+OL,16,G 9.G.Berzins         LAT         +0,802
+OL,17,G10.D.Gleirscher      AUT         +0,817
+OL,23,D]G790 <-                    weiter ->
+PN,79202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 2/5
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - PyeongChang/KOR (12.12.)
+OL,5,BDoppelsitzer
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,G 1.Mueller/Haugsj.   USA       1:32,214
+OL,9,G 2.Steu/Kindl        AUT         +0,333
+OL,10,G 3.Di Greg./Holl.    USA         +0,504
+OL,11,C 4.Wendl/Arlt        GER         +0,555
+OL,12,G 5.Bots/Plume        LAT         +0,603
+OL,13,G 6.Rieder/Kainzwa.   ITA         +0,637
+OL,14,G 7.Nagler/Malleier   ITA         +0,684
+OL,15,G 8.SevicsM./Krasts   LAT         +0,766
+OL,16,G 9.M}ller/Frausch.   AUT         +0,783
+OL,17,C10.Orlam./Gubitz     GER         +0,879
+OL,18,G  .
+OL,19,C11.Gr}nbeck/K}hrt    GER         +0,955
+OL,23,D]G790 <-             Weltcupst{nde ->
+PN,79203
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 3/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BEinsitzer (M)
+OL,6,C 1.M.Langenhan          GER         170
+OL,7,C 2.F.Loch               GER         155
+OL,8,G 3.N.Gleirscher         AUT         142
+OL,9,G 4.K.Aparjods           LAT         106
+OL,10,C 5.T.Grancagnolo        GER         105
+OL,11,G 6.D.Gleirscher         AUT          96
+OL,12,G 7.G.Berzins            LAT          89
+OL,13,G 8.J.Gustafson          USA          87
+OL,14,G 9.D.Fischnaller        ITA          85
+OL,15,G10.W.Kindl              AUT          72
+OL,16,G  .
+OL,17,C14.D.N|~ler             GER          46
+OL,23,D]G790 <-           Doppelsitzer(M) ->
+PN,79204
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 4/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BDoppelsitzer(M)
+OL,6,G 1.Mueller, M./ Haugsjaa, A.        185
+OL,7,G 2.Bots, M./ Plume, R.              155
+OL,8,G 3.Steu, T./ Kindl, W.              145
+OL,9,G 4.Di Gregorio, Z./ Hollander.      125
+OL,10,G 5.Nagler, I./ Malleier, F.         116
+OL,11,C 6.Wendl, T./ Arlt, T.              110
+OL,12,G 7.Rieder, E./ Kainzwaldner, .       86
+OL,13,C 8.Orlam}nder, H./ Gubitz, P.        82
+OL,14,G 9.M}ller, Y./ Frauscher, A.         78
+OL,15,G10.Sevics-Mikelsevics, E./ Kr.       74
+OL,16,G  .
+OL,17,C12.Gr}nbeck, L./ K}hrt, M.           64
+OL,23,D]G790 <-                   Termine ->
+PN,79205
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 5/5
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,B19.12. Yanqing/CHN      Doppelsitzer
+OL,5,G20.12. Yanqing/CHN      Einsitzer
+OL,6,B09.01. Sigulda/LAT      Einsitzer
+OL,7,G09.01. Sigulda/LAT      Doppelsitzer
+OL,8,B10.01. Sigulda/LAT      Einsitzer 2.D.
+OL,9,G16.01. Altenberg/GER    Einsitzer
+OL,10,B17.01. Altenberg/GER    Doppelsitzer
+OL,11,G23.01. Oberhof/GER      Doppelsitzer
+OL,12,B23.01. Oberhof/GER      Einsitzer
+OL,13,G13.02. Cortina/ITA      Doppelsitzer
+OL,14,B14.02. Cortina/ITA      Einsitzer
+OL,15,G20.02. La Plagne/FRA    Doppelsitzer
+OL,16,B21.02. La Plagne/FRA    Einsitzer
+OL,17,G06.03. K|nigssee/GER    Einsitzer
+OL,18,B06.03. K|nigssee/GER    Doppelsitzer
+OL,19,G07.03. K|nigssee/GER    Einsitzer 2.D.
+OL,23,D]G790 <-                   Bob -> 793

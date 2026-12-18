@@ -1,0 +1,129 @@
+DE,ZDF HD
+PN,77401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 1/6
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BGesamt (M)
+OL,5,G 1.C.Wright             USA         451
+OL,6,G 2.E.Perrot             FRA         425
+OL,7,G 3.S.L{greid            NOR         354
+OL,8,G 4.J.Botn               NOR         331
+OL,9,G 5.M.Uldal              NOR         294
+OL,10,G  .
+OL,11,C 8.P.Nawrath            GER         258
+OL,12,C 9.J.Strelow            GER         245
+OL,14,BSprint (M)
+OL,15,G 1.E.Perrot             FRA         200
+OL,16,G 2.C.Wright             USA         200
+OL,17,G 3.S.Samuelsson         SWE         174
+OL,18,C 4.P.Nawrath            GER         161
+OL,19,G 5.J.Botn               NOR         141
+OL,20,G  .
+OL,21,C 7.J.Strelow            GER         101
+OL,22,C16.P.Horn               GER          70
+OL,23,D]G770 <-                    weiter ->
+PN,77402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 2/6
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BVerfolgung (M)
+OL,5,G 1.S.L{greid            NOR         165
+OL,6,G 2.E.Perrot             FRA         145
+OL,7,G 3.C.Wright             USA         106
+OL,8,G 4.M.Ponsiluoma         SWE         100
+OL,9,G 5.J.Botn               NOR          90
+OL,10,G  .
+OL,11,C12.P.Nawrath            GER          58
+OL,12,C15.P.Horn               GER          53
+OL,14,BMassenstart (M)
+OL,15,G 1.M.Uldal              NOR          90
+OL,16,G 2.J.Botn               NOR          75
+OL,17,G 3.E.Claude             FRA          65
+OL,18,G 4.C.Wright             USA          55
+OL,19,G 5.E.Perrot             FRA          50
+OL,20,G  .
+OL,21,C12.P.Horn               GER          29
+OL,22,C17.J.Strelow            GER          24
+OL,23,D]G770 <-                    weiter ->
+PN,77403
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 3/6
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BEinzel (M)
+OL,5,G 1.C.Wright             USA          90
+OL,6,C 2.J.Strelow            GER          75
+OL,7,G 3.V.Christiansen       NOR          65
+OL,8,G 4.S.L{greid            NOR          55
+OL,9,G 5.N.Hartweg            SUI          50
+OL,10,G  .
+OL,11,C 6.P.Horn               GER          45
+OL,12,C12.F.Kaskel             GER          29
+OL,14,BNationen (M)
+OL,15,G 1.Norwegen                        2476
+OL,16,C 2.Deutschland                     2315
+OL,17,G 3.Frankreich                      2304
+OL,18,G 4.Schweden                        2195
+OL,19,G 5.Italien                         2009
+OL,23,D]G770 <-                    weiter ->
+PN,77404
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 4/6
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BStaffel (M)
+OL,5,G 1.Norwegen                          90
+OL,6,G 2.Italien                           75
+OL,7,G 3.Schweden                          65
+OL,8,C 4.Deutschland                       55
+OL,9,G 5.Frankreich                        50
+OL,23,D]G770 <-                   Termine ->
+PN,77405
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 5/6
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,B02.01. Pokljuka/SLO     10km Sprint
+OL,5,G03.01. Pokljuka/SLO     Staffel 4x7.5.
+OL,6,B07.01. Ruhpolding/GER   Staffel 4x7.5.
+OL,7,G09.01. Ruhpolding/GER   10km Sprint
+OL,8,B10.01. Ruhpolding/GER   12.5km Verfol.
+OL,9,G14.01. Antholz/ITA      20km Einzel
+OL,10,B16.01. Antholz/ITA      Staffel Sgl-M.
+OL,11,G16.01. Antholz/ITA      Staffel Mixed
+OL,12,B17.01. Antholz/ITA      15km Massenst.
+OL,13,G22.01. Nove Mesto/CZE   10km Sprint
+OL,14,B23.01. Nove Mesto/CZE   Staffel 4x7.5.
+OL,15,G24.01. Nove Mesto/CZE   15km Massenst.
+OL,16,B10.02. WM/EST           Staffel Mixed
+OL,17,G12.02. WM/EST           10km Sprint
+OL,18,B14.02. WM/EST           12.5km Verfol.
+OL,19,G16.02. WM/EST           Staffel Sgl-M.
+OL,20,B17.02. WM/EST           20km Einzel
+OL,21,G19.02. WM/EST           Staffel 4x7.5.
+OL,22,B21.02. WM/EST           15km Massenst.
+OL,23,D]G770 <-                    weiter ->
+PN,77406
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Biathlon     D 6/6
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,G04.03. Oberhof/GER      10km Sprint
+OL,5,B06.03. Oberhof/GER      12.5km Verfol.
+OL,6,G07.03. Oberhof/GER      Staffel 4x7.5.
+OL,7,B12.03. \stersund/SWE    20km Einzel
+OL,8,G13.03. \stersund/SWE    Staffel Sgl-M.
+OL,9,B13.03. \stersund/SWE    Staffel Mixed
+OL,10,G14.03. \stersund/SWE    15km Massenst.
+OL,11,B18.03. Oslo/NOR         10km Sprint
+OL,12,G20.03. Oslo/NOR         12.5km Verfol.
+OL,13,B21.03. Oslo/NOR         15km Massenst.
+OL,23,D]G770 <-           Skispringen -> 775

@@ -1,0 +1,40 @@
+DE,ZDF HD
+PN,72601
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G   Empfang in 16:9G 1/2
+OL,2,D]G Programm
+OL,4,FEmpfehlung f}r korrekten 16:9-Empfang
+OL,6, Das ZDF strahlt alle Fernsehsendungen
+OL,7, im 16:9-Breitbild-Format aus.
+OL,9, In einigen F{llen k|nnen bei fehlerhaf-
+OL,10, ter Ger{teeinstellung links und rechts
+OL,11, Bilder, Grafiken oder Schriftz}ge abge-
+OL,12, schnitten erscheinen.
+OL,14, Das Signal kann allerdings ohne Proble-
+OL,15, me komplett empfangen werden, sofern an
+OL,16, Ihrem Receiver oder Fernsehger{t einige
+OL,17, Einstellungen richtig vorgenommen sind.
+OL,19, Was Sie beachten sollten, erfahren Sie
+OL,20, auf der n{chsten Seite.
+OL,23,D]G700 <-A                        ]G->
+PN,72602
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G   Empfang in 16:9G 2/2
+OL,2,D]G Programm
+OL,4,FEmpfehlung f}r korrekten 16:9-Empfang
+OL,6, Sollten Sie die Sendungen }ber einen
+OL,7,FReceiver empfangen,G}berpr}fen Sie bit-
+OL,8, te, ob am Receiver das korrekte Format
+OL,9, (4:3 oder 16:9) des dazugeh|rigen Fern-
+OL,10, sehger{ts eingestellt ist.
+OL,12,GStellen Sie die Formateinstellung Ihres
+OL,13,FReceiversGauf "Automatik".
+OL,15,GStellen Sie die Formateinstellung Ihres
+OL,16,FFernsehersGauf "Automatik".
+OL,18,FN{here Informationen finden Sie in den
+OL,19,FBedienungsanleitungen Ihrer Ger{te.
+OL,23,D]G700 <-A     ]GDVB-Untertitel -> 727

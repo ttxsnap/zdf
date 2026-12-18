@@ -1,0 +1,27 @@
+DE,ZDF HD
+PN,1F200
+SC,0000
+PS,8270
+PF,9,4
+OL,1,A@@@@@@@Startseite  A@A@@@@@]berblick   
+OL,2,A@B@@@@@Index A-E   A@C@@@@@Index F-I   
+OL,3,A@D@@@@@Index J-R   A@E@@@@@Index S-V   
+OL,4,A@F@@@@@Index W-Z   A@I@@@@@Impressum   
+OL,5,AAA@@@@@Nachrichten AAB@@@@@]bersicht 1 
+OL,6,AAC@@@@@]bersicht 2 AAD@@@@@]bersicht 3 
+OL,7,AAE@@@@@]bersicht 4 AAF@@@@@]bersicht 5 
+OL,8,AAG@@@@@]bersicht 6 AAH@@@@@]bersicht 7 
+OL,9,AAI@@@@@]bersicht 8 AB@@@@@@Meldungen   
+OL,10,AG@@@@@@Wetter      AGC@@@@@St{dtewetter
+OL,11,AGE@@@@@Aussichten  AGI@@@@@Pollenflug  
+OL,12,AH@@@@@@UV-Index    AHA@@@@@St{dtewetter
+OL,13,B@@@@@@@Sport       B@D@@@@@]bersicht 1 
+OL,14,BC@@@@@@]bersicht 2 BE@@@@@@]bersicht 3 
+OL,15,BI@@@@@@]bersicht 4 C@@@@@@@Programm    
+OL,16,C@A@@@@@Heute 1     C@B@@@@@Heute 2     
+OL,17,C@C@@@@@Heute 3     C@D@@@@@Heute 4     
+OL,18,CCC@@@@@Jetzt im ZDFCE@@@@@@Morgen 1    
+OL,19,CEA@@@@@Morgen 2    CEB@@@@@Morgen 3    
+OL,20,CEC@@@@@Morgen 4    D@@@@@@@Sport II    
+OL,21,DB@@@@@@US Radsport DC@@@@@@Tennis Golf 
+OL,22,DDD@@@@@FS-Quoten   DE@@@@@@]bersicht 5 

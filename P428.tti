@@ -1,0 +1,41 @@
+DE,ZDF HD
+PN,42801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Radsport     D 1/2
+OL,2,D]G  Sport  D]G     Weltrangliste
+OL,4,BUCI Ranking
+OL,6,G  1.T.Pogacar           SLO     9331,75
+OL,7,G  2.R.Evenepoel         BEL     7191,61
+OL,8,G  3.I.del Toro          MEX     5606,46
+OL,9,G  4.P.Seixas            FRA     5580,38
+OL,10,G  5.T.Pidcock           GBR     4411,50
+OL,11,G  6.J.Vingegaard        DEN     4160,82
+OL,12,G  7.W.van Aert          BEL     3758,57
+OL,13,G  8.J.Philipsen         BEL     3665,62
+OL,14,G  9.F.Gall              AUT     3425,00
+OL,15,G 10.M.van der Poel      NED     3404,62
+OL,16,G  .
+OL,17,C 31.F.Lipowitz          GER     1904,61
+OL,18,C 53.M.Brenner           GER     1358,00
+OL,19,C 66.M.Kanter            GER     1259,86
+OL,23,D]G420 <-                     Teams ->
+PN,42802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Radsport     D 2/2
+OL,2,D]G  Sport  D]G     Weltrangliste
+OL,4,BUCI Teamranking
+OL,6,G 1.UAE Team Emirates - XRG     30982,10
+OL,7,C 2.Red Bull-Bora-Hansgrohe     25464,59
+OL,8,G 3.Team Visma / Lease a Bike   23129,25
+OL,9,G 4.Decathlon CMA CGM Team      20663,32
+OL,10,C 5.Lidl - Trek                 19361,68
+OL,11,G 6.XDS Astana Team             16416,71
+OL,12,G 7.Bahrain Victorious          14044,02
+OL,13,G 8.Netcompany INEOS Cycling T. 12863,59
+OL,14,G 9.Uno-X Mobility              12725,63
+OL,15,G10.Soudal Quick-Step           12481,28
+OL,23,D]G420 <-              Kalender -> 429

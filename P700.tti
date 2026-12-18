@@ -1,0 +1,30 @@
+DE,ZDF HD
+PN,70000
+SC,0000
+PS,8240
+OL,1,D]G ZDFtext  A]G      ]bersicht
+OL,2,D]G Service
+OL,3,
+OL,4, Zuschauerservice .................. 701
+OL,5, Aktenzeichen XYC*G................. 707
+OL,6,
+OL,7,FZDFinfo ........................... 710
+OL,8,FZDFneo ............................ 715
+OL,9,
+OL,10, Klare Sprache ..................... 724
+OL,11, Empfang der ZDF-Programme ......... 725
+OL,12, HbbTV ............................. 728
+OL,13, DVB-T2 HD: Das ]berallFernsehen ... 729
+OL,14,
+OL,15,FZDF-Programm: 7-Tage-Vorschau ..... 730
+OL,16,
+OL,17, Rundfunkbeitrag ................... 738
+OL,18, Deutschlandradio .................. 740
+OL,19,
+OL,20,FVorschau SpielfilmeG747F ADG748F UTG749
+OL,21,
+OL,22,C * nicht immer im Programm
+OL,23,D]G600 <- A]GZuschauerredaktion -> 701
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

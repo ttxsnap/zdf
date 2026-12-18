@@ -1,0 +1,45 @@
+DE,ZDF HD
+PN,24101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 1/2
+OL,2,D]G  Sport  D]G Teamseite SC Freiburg
+OL,4,FSC Freiburg
+OL,5,BDonnerstag, 15.Oktober
+OL,6,CSC Freiburg   -GFK Jablonec  G3:2G(1:1)
+OL,7,BDonnerstag, 22.Oktober
+OL,8,GAS Monaco     -CSC Freiburg  G3:0G(1:0)
+OL,9,BDonnerstag, 5.November
+OL,10,GTrabzonspor   -CSC Freiburg  G0:1G(0:1)
+OL,11,BDonnerstag, 26.November
+OL,12,CSC Freiburg   -GT.Enschede   G2:1G(1:0)
+OL,13,BDonnerstag, 10.Dezember
+OL,14,CSC Freiburg   -GPanathinaikosG2:1G(0:1)
+OL,15,BDonnerstag, 17.Dezember
+OL,16,GKauno         -CSC Freiburg  G0:3G(0:2)
+OL,23,D]G230 <-                  Schemata ->
+PN,24102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G   Conference League
+OL,4,BKauno - Freiburg             G0:3G(0:2)
+OL,5,                                 FKaunas
+OL,7,BTore:G0:1 Ginter (43.)
+OL,8,G      0:2 Grifo (45.)
+OL,9,G      0:3 Rosenfelder (90.)
+OL,11,BKauno:GSvedkauskasG(13.Mikelionis)G-
+OL,12,GMoutachy,GLekiatas,GTolordava,
+OL,13,GHernandez,GEdokpolorG(77.Konatar)G-
+OL,14,GKalikG(77.SirgWdas),GKarashima,GSlivka
+OL,15,G-GBurbaG(30.Krekovic),GDebeljuhG(46.
+OL,16,COliveira)
+OL,17,BSC Freiburg:GBackhausG-GTreu
+OL,18,G(57.K}bler),GGinter,GRosenfelder,
+OL,19,GMakengoG(57.G}nter)G-GEggestein,
+OL,20,GEngelhardt,GIrie,CSuzukiG(57.Goto),
+OL,21,GGrifoG(77.Beste)G-GH|lerG(67.Yamamoto)
+OL,22,BZ:G__.___   BSR:GSchnyder (SUI)
+OL,23,D]G230 <-            Spieltag 1 -> 242

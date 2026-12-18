@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,23101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 1/2
+OL,2,D]G  Sport  D]G   Aktueller Spieltag
+OL,4,BDonnerstag, 21.Januar, Ligaphase
+OL,5,GOlymp.Pir{us  -CHoffenheim   B18:45 Uhr
+OL,6, B-> 233
+OL,7,CB.Leverkusen  -GFC Salzburg  B21:00 Uhr
+OL,8, B-> 233
+OL,9,GNEC Nijmegen  -GSL Benfica   B18:45 Uhr
+OL,10,GFerencvaros   -GJuv.Turin    B18:45 Uhr
+OL,11,GJagiellonia   -GOlymp.Lyon   B18:45 Uhr
+OL,12,GSan Sebastian -GVikt.Pilsen  B18:45 Uhr
+OL,13,GBesiktas      -GSt.Gilloise  B18:45 Uhr
+OL,14,GSturm Graz    -GOFI Kreta    B18:45 Uhr
+OL,15,GLillestr|m    -GBournemouth  B18:45 Uhr
+OL,16,GArarat-Armenia-GNK Celje     B18:45 Uhr
+OL,17,GLevski        -GAC Mailand   B21:00 Uhr
+OL,18,GAZ Alkmaar    -GDin.Zagreb   B21:00 Uhr
+OL,19,GCel.Glasgow   -GMarseille    B21:00 Uhr
+OL,20,GCrystal Pal.  -GSparta Prag  B21:00 Uhr
+OL,21,GStade Rennais -GOm.Nikosia   B21:00 Uhr
+OL,22,GAnderlecht    -GSunderland   B21:00 Uhr
+OL,23,D]G230 <-                    weiter ->
+PN,23102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 2/2
+OL,2,D]G  Sport  D]G   Aktueller Spieltag
+OL,4,BDonnerstag, 21.Januar, Ligaphase
+OL,5,GLech Posen    -GTorreense    B21:00 Uhr
+OL,6,GH.Beer Sheva  -GCelta Vigo   B21:00 Uhr
+OL,23,D]G230 <-               Tabelle -> 232

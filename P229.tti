@@ -1,0 +1,36 @@
+DE,ZDF HD
+PN,22901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 1/2
+OL,2,D]G  Sport  D]G        Torj{ger
+OL,4,BTorj{ger (Stand 9.Dezember)        Tore
+OL,6,G 1.Mbappe         Real Madrid         8
+OL,8,B 2.Douvikas       Como 1907           6
+OL,9,B  .Haaland        Manchester C.       6
+OL,10,B  .Suarez         Sp.Lissabon         6
+OL,11,B  .Tresoldi       FC Br}gge           6
+OL,13,G 6.Guirassy       Bor.Dortmund        5
+OL,14,G  .Malen          AS Rom              5
+OL,15,G  .Raphinha       FC Barcelona        5
+OL,17,B 9.Batrakov       Galatasaray         4
+OL,18,B  .Bruno Fernand. Manchester U.       4
+OL,19,B  .Dembele        Paris SG            4
+OL,20,B  .Demirovic      VfB Stuttgart       4
+OL,21,B  .Fabian Ruiz    Paris SG            4
+OL,22,B  .Kane           FC Bayern           4
+OL,23,D]G204 <-                   Sperren ->
+PN,22902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 2/2
+OL,2,D]G  Sport  D]G   Gesperrte Spieler
+OL,4,BGesperrte Spieler
+OL,5,BDienstag, 8.Dezember
+OL,6,GA.McCarthy          Sabah FK
+OL,7,GH.Falchener         Viking
+OL,8,GY.Tielemans         Manchester U.
+OL,9,GA.Koita             AEK Athen
+OL,23,D]G204 <-  ]bersicht Fu~ball II -> 230

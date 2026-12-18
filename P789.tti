@@ -1,0 +1,85 @@
+DE,ZDF HD
+PN,78901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/4
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BGesamt (M)
+OL,5,G 1.J.Kl{bo              NOR         779
+OL,6,G 2.L.Heggen             NOR         606
+OL,7,G 3.D.Graz               ITA         486
+OL,8,G 4.G.Schumacher         USA         440
+OL,9,G 5.M.Nyenget            NOR         410
+OL,10,G  .
+OL,11,C20.J.St|lben            GER         206
+OL,12,C23.F.Moch               GER         201
+OL,14,BDistanz (M)
+OL,15,G 1.J.Kl{bo              NOR         478
+OL,16,G 2.M.Nyenget            NOR         410
+OL,17,G 3.A.Ree                NOR         400
+OL,18,G 4.E.Iversen            NOR         355
+OL,19,G 5.D.Graz               ITA         309
+OL,20,G  .
+OL,21,C15.F.Moch               GER         201
+OL,22,C38.J.Moch               GER          89
+OL,23,D]G770 <-                    weiter ->
+PN,78902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/4
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BSprint (M)
+OL,5,G 1.L.Heggen             NOR         306
+OL,6,G 2.J.Kl{bo              NOR         301
+OL,7,G 3.V.Grond              SUI         223
+OL,8,G 4.L.Chanavat           FRA         204
+OL,9,G 5.H.Amundsen           NOR         196
+OL,10,G  .
+OL,11,C15.J.St|lben            GER         144
+OL,12,C78.E.Keck               GER           4
+OL,14,BNationen (M)
+OL,15,G 1.Norwegen                        2569
+OL,16,G 2.Italien                         1456
+OL,17,G 3.Frankreich                      1318
+OL,18,G 4.Schweden                        1185
+OL,19,G 5.USA                              877
+OL,20,G  .
+OL,21,C 8.Deutschland                      689
+OL,23,D]G770 <-                   Termine ->
+PN,78903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/4
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,B01.01. Tour de Ski/FRA  Sprint
+OL,5,G02.01. Tour de Ski/FRA  20km Massenst.
+OL,6,B03.01. Tour de Ski/FRA  15km Verfolg.
+OL,7,G05.01. Tour de Ski/GER  15km Massenst.
+OL,8,B06.01. Tour de Ski/GER  5km Massenst.
+OL,9,G08.01. Tour de Ski/ITA  15km Skiathlon
+OL,10,B09.01. Tour de Ski/ITA  Sprint
+OL,11,G10.01. Tour de Ski/ITA  10km Massenst.
+OL,12,B23.01. Engadin/SUI      Sprint Freist.
+OL,13,G24.01. Engadin/SUI      20km Massenst.
+OL,14,B29.01. Toblach/ITA      10km Freistil
+OL,15,G30.01. Toblach/ITA      Sprint Freist.
+OL,16,B31.01. Toblach/ITA      20km Massenst.
+OL,17,G12.02. Lahti/FIN        Sprint klassi.
+OL,18,B13.02. Lahti/FIN        20km Skiathlon
+OL,19,G14.02. Lahti/FIN        10km klassisch
+OL,20,B13.03. Oslo/NOR         50km Massenst.
+OL,21,G16.03. Drammen/NOR      Sprint klassi.
+OL,22,B19.03. Ulricehamn/SWE   10km Freistil
+OL,23,D]G770 <-                    weiter ->
+PN,78904
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 4/4
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,G20.03. Ulricehamn/SWE   Sprint Freist.
+OL,5,B21.03. Ulricehamn/SWE   20km Massenst.
+OL,23,D]G770 <-        Wintersport II -> 790

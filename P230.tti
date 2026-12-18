@@ -1,0 +1,30 @@
+DE,ZDF HD
+PN,23000
+SC,0000
+PS,8240
+OL,1,D]G ZDFtext  B]D       Fu~ball
+OL,2,D]G  Sport          ]bersicht II
+OL,3,
+OL,4,BEuropa League .....................B230
+OL,5, Aktueller Spieltag ................B231
+OL,6, Liga-Tabelle ......................B232
+OL,7, Schema deutsche SpieleF(*)G........B233
+OL,8, Teamseiten Leverkusen/Hoffenheim ..B234
+OL,9, Spieltage 1 bis 8 .............B235-238
+OL,10,BConference League:
+OL,11, Aktueller Spieltag ................B239
+OL,12, Liga-Tabelle ......................B240
+OL,13, Teamseite Freiburg/Schema .........B241
+OL,14, Spieltage 1 bis 6 .............B242-244
+OL,15,BFrauenfu~ball:
+OL,16, Bundesliga .....B245 GDFB-Pokal ...B248
+OL,17, Champ.LeagueB246-247 GSchemataF(*) B249
+OL,18,BFu~ball IIIGBL/2.Liga/3.Liga ......B250
+OL,19,BFu~ball IVGRegionalliga/Pokal .....B290
+OL,20,BFu~ball VGInternat.Ligen ..........B450
+OL,21,BFu~ball VIGNationen-Wettbewerbe ...B470
+OL,22,F* Seiten nicht immer auf Sendung
+OL,23,D]G204 <-          Akt.Spieltag -> 231
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

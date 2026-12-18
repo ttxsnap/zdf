@@ -1,0 +1,45 @@
+DE,ZDF HD
+PN,40701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Handball     D 1/2
+OL,2,D]G  Sport  D]GChampions League - Frauen
+OL,4,BGruppe A
+OL,6,BSamstag, 9.Januar
+OL,7,GBrest Bretagne-GEsbjerg
+OL,8,GCSM Bukarest  -GFerencvaros
+OL,9,GRK Krim       -CDortmund
+OL,10,GSola HK       -GBuducnost
+OL,14,BStand: 15.November
+OL,15,G 1.Esbjerg        8  7  0  1 252:215 14
+OL,16,G 2.Ferencvaros    8  6  0  2 247:211 12
+OL,17,B 3.Brest Bretag.  8  5  0  3 242:223 10
+OL,18,B 4.CSM Bukarest   8  4  0  4 243:245  8
+OL,19,B 5.Dortmund       8  4  0  4 227:246  8
+OL,20,B 6.Sola HK        8  3  0  5 220:211  6
+OL,21,G 7.Buducnost      8  2  0  6 185:215  4
+OL,22,G 8.RK Krim        8  1  0  7 218:268  2
+OL,23,D]G400 <-                  Gruppe B ->
+PN,40702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Handball     D 2/2
+OL,2,D]G  Sport  D]GChampions League - Frauen
+OL,4,BGruppe B
+OL,6,BSamstag, 9.Januar
+OL,7,GGy|ri ETO     -GOdense
+OL,8,GNyk|bing      -GKoprivnica
+OL,9,CBlomberg-Lippe-GMetz
+OL,10,GStorhamar     -GGloria Bistr.
+OL,14,BStand: 15.November
+OL,15,G 1.Metz           8  7  1  0 284:216 15
+OL,16,G 2.Gy|ri ETO      8  7  1  0 270:210 15
+OL,17,B 3.Gloria Bistr.  8  5  0  3 253:253 10
+OL,18,B 4.Storhamar      8  4  0  4 204:217  8
+OL,19,B 5.Koprivnica     8  3  0  5 228:249  6
+OL,20,B 6.Odense         8  2  1  5 236:231  5
+OL,21,G 7.Nyk|bing       8  2  1  5 220:244  5
+OL,22,G 8.Blomberg-Lip.  8  0  0  8 188:263  0
+OL,23,D]G400 <-            Basketball -> 408

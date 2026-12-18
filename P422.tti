@@ -1,0 +1,67 @@
+DE,ZDF HD
+PN,42201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 1/3
+OL,2,D]G  Sport  D]G     NBA - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BEastern Conference - Atlantic Division
+OL,7,F                      Sp   S   N    PCT
+OL,8,GBoston Celt.          27  19   8   .704
+OL,9,GPhilad.76ers          28  19   9   .679
+OL,10,GN.Y.Knicks            27  15  12   .556
+OL,11,GToronto Rapt.         26  10  16   .385
+OL,12,GBrooklyn Nets         26   9  17   .346
+OL,14,BEastern Conference - Central Division
+OL,15,F                      Sp   S   N    PCT
+OL,16,GDetroit Pist.         26  15  11   .577
+OL,17,GChicago Bulls         26  11  15   .423
+OL,18,GCleveland C.          27  11  16   .407
+OL,19,GIndiana Pac.          27  11  16   .407
+OL,20,GMilwauk.Bucks         28   5  23   .179
+OL,23,D]G420 <-                    weiter ->
+PN,42202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 2/3
+OL,2,D]G  Sport  D]G     NBA - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BEastern Conference - Southeast Division
+OL,7,F                      Sp   S   N    PCT
+OL,8,GMiami Heat            26  17   9   .654
+OL,9,GAtlanta Hawks         26  16  10   .615
+OL,10,GOrlando Magic         25  13  12   .520
+OL,11,GWashington W.         27   9  18   .333
+OL,12,GCharl.Hornets         25   8  17   .320
+OL,14,BWestern Conference - Northwest Division
+OL,15,F                      Sp   S   N    PCT
+OL,16,GMinn.Timberw.         28  20   8   .714
+OL,17,GPortl.Blazers         27  16  11   .593
+OL,18,GDenver Nuggets        25  14  11   .560
+OL,19,GOklahoma Th.          26  14  12   .538
+OL,20,GUtah Jazz             28   7  21   .250
+OL,23,D]G420 <-                    weiter ->
+PN,42203
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 3/3
+OL,2,D]G  Sport  D]G     NBA - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BWestern Conference - Pacific Division
+OL,7,F                      Sp   S   N    PCT
+OL,8,GL.A.Lakers            26  20   6   .769
+OL,9,GG.S.Warriors          26  14  12   .538
+OL,10,GPhoenix Suns          26  12  14   .462
+OL,11,GL.A.Clippers          25   5  20   .200
+OL,12,GSacramento K.         25   3  22   .120
+OL,14,BWestern Conference - Southwest Division
+OL,15,F                      Sp   S   N    PCT
+OL,16,GS.Antonio Sp.         28  23   5   .821
+OL,17,GHouston Rock.         27  20   7   .741
+OL,18,GMemphis Griz.         28  19   9   .679
+OL,19,GDallas Mavs           26  15  11   .577
+OL,20,GN.Orleans P.          28   8  20   .286
+OL,23,D]G420 <-                   NHL -> 423

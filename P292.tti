@@ -1,0 +1,47 @@
+DE,ZDF HD
+PN,29201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]G  Regionalliga Nordost
+OL,4,B20.Spieltag
+OL,6,BFreitag, 11.Dezember
+OL,7,GBFC Dynamo    -GErzgeb.Aue   G0:0
+OL,8,GLok Leipzig   -GBFC Preussen G2:0G(1:0)
+OL,9,GGreifswald    -GHertha BSC IIG4:1G(0:0)
+OL,10,GFSV Zwickau   -GChemnitzer FCG0:0
+OL,12,BSamstag, 12.Dezember
+OL,13,GRSV Eintracht -GCZ Jena      BAbgesagt
+OL,14,GLuckenwalde   -GMagdeburg II G5:1G(4:0)
+OL,15,GHallescher FC -GCh.Leipzig   G1:0G(0:0)
+OL,17,BSonntag, 13.Dezember
+OL,18,GSV Tasmania   -GRW Erfurt    BAbgesagt
+OL,19,GAltglienicke  -GBabelsberg 03BAbgesagt
+OL,23,D]G290 <-                   Tabelle ->
+PN,29202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G  Regionalliga Nordost
+OL,4,BStand: 12.Dezember
+OL,5,B 1.RW Erfurt     19 13  4  2  54:21  43
+OL,6,G 2.Chemnitzer FC 19 12  4  3  38:17  40
+OL,7,G 3.Hallescher FC 20 11  7  2  29:16  40
+OL,8,G 4.Greifswald    20 11  5  4  44:26  38
+OL,9,G 5.Erzgeb.Aue    19 11  4  4  34:20  37
+OL,10,G 6.BFC Dynamo    20  9  7  4  27:18  34
+OL,11,G 7.Lok Leipzig   20  9  6  5  40:30  33
+OL,12,G 8.Altglienicke  17  9  3  5  32:23  30
+OL,13,G 9.CZ Jena       18  8  4  6  27:19  28
+OL,14,G10.Magdeburg II  20  8  4  8  39:42  28
+OL,15,G11.FSV Zwickau   19  5  6  8  21:33  21
+OL,16,G12.BFC Preussen  19  4  6  9  22:27  18
+OL,17,G13.Ch.Leipzig    20  4  6 10  22:31  18
+OL,18,G14.Babelsberg 03 19  4  5 10  20:35  17
+OL,19,B15.Luckenwalde   20  4  2 14  24:43  14
+OL,20,B16.Hertha BSC II 18  2  7  9  19:37  13
+OL,21,B17.SV Tasmania   19  3  3 13  28:58  12
+OL,22,G18.RSV Eintracht 18  2  3 13  16:40   9
+OL,23,D]G290 <-     Regionalliga West -> 293

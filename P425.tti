@@ -1,0 +1,108 @@
+DE,ZDF HD
+PN,42501
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 1/5
+OL,2,D]G  Sport  D]G    NFL - Ergebnisse
+OL,3,B17.12.
+OL,4,GLA Chargers   -GS.F.49ers        G21:31
+OL,5,B19.12.
+OL,6,GPhil.Eagles   -GSeattle Seah.
+OL,7,GBuffalo Bills -GChicago Bears
+OL,8,B20.12.
+OL,9,GCarolina Pant.-GCincin.Benga.
+OL,10,GGreen Bay Pac.-GMiami Dolphi.
+OL,11,GHouston Texans-GJacksonville.
+OL,12,GN.Y.Giants    -GCleveland B.
+OL,13,GPittsburgh St.-GBaltimore Ra.
+OL,14,GTampa Bay Buc.-GN.Orleans St.
+OL,15,GTennessee Tit.-GIndianap.Col.
+OL,16,GWashington    -GAtlanta Falc.
+OL,17,GArizona Card. -GN.Y.Jets
+OL,18,GLA Rams       -GDallas Cowbo.
+OL,19,GLas Vegas Rai.-GDenver Bronc.
+OL,20,GMinnesota Vik.-GDetroit Lions
+OL,21,B21.12.
+OL,22,GKansas C.Chie.-GN.England Pa.
+OL,23,D]G420 <-                  Tabellen ->
+PN,42502
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
+OL,2,D]G  Sport  D]G     NFL - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BAFC East
+OL,7,F                 Sp   S  N  U    Punkte
+OL,8,GBuffalo Bills    13  11  2  0   390:281
+OL,9,GN.England Pat.   13   7  6  0   291:286
+OL,10,GN.Y.Jets         13   4  9  0   266:314
+OL,11,GMiami Dolphins   13   1 12  0   202:343
+OL,13,BAFC North
+OL,14,F                 Sp   S  N  U    Punkte
+OL,15,GCincin.Bengals   13   9  4  0   357:271
+OL,16,GCleveland B.     13   8  5  0   255:259
+OL,17,GPittsburgh St.   13   8  5  0   263:243
+OL,18,GBaltimore Ravs   13   4  9  0   297:353
+OL,23,D]G420 <-                    weiter ->
+PN,42503
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
+OL,2,D]G  Sport  D]G     NFL - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BAFC South
+OL,7,F                 Sp   S  N  U    Punkte
+OL,8,GJacksonville J.  13   9  4  0   360:223
+OL,9,GHouston Texans   13   5  8  0   314:280
+OL,10,GIndianap.Colts   13   4  9  0   268:331
+OL,11,GTennessee Tit.   13   2 11  0   268:378
+OL,13,BAFC West
+OL,14,F                 Sp   S  N  U    Punkte
+OL,15,GDenver Broncos   13  10  3  0   306:269
+OL,16,GKansas C.Chiefs  13   9  4  0   318:216
+OL,17,GLas Vegas Raid.  13   5  8  0   309:381
+OL,18,GLA Chargers      14   2 12  0   252:370
+OL,23,D]G420 <-                    weiter ->
+PN,42504
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
+OL,2,D]G  Sport  D]G     NFL - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BNFC East
+OL,7,F                 Sp   S  N  U    Punkte
+OL,8,GN.Y.Giants       13   7  5  1   293:315
+OL,9,GWashington       13   6  6  1   287:306
+OL,10,GDallas Cowboys   13   5  8  0   385:387
+OL,11,GPhil.Eagles      13   4  9  0   244:341
+OL,13,BNFC North
+OL,14,F                 Sp   S  N  U    Punkte
+OL,15,GChicago Bears    13  11  2  0   357:264
+OL,16,GDetroit Lions    13  10  3  0   374:295
+OL,17,GMinnesota Vik.   13  10  3  0   254:201
+OL,18,GGreen Bay Pack.  13   7  6  0   309:307
+OL,23,D]G420 <-                    weiter ->
+PN,42505
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
+OL,2,D]G  Sport  D]G     NFL - Tabellen
+OL,4,BStand: 18.Dezember
+OL,6,BNFC South
+OL,7,F                 Sp   S  N  U    Punkte
+OL,8,GCarolina Panth.  13   7  6  0   361:354
+OL,9,GTampa Bay Buc.   13   5  8  0   296:291
+OL,10,GAtlanta Falcons  13   3 10  0   240:333
+OL,11,GN.Orleans St.    13   3 10  0   279:361
+OL,13,BNFC West
+OL,14,F                 Sp   S  N  U    Punkte
+OL,15,GS.F.49ers        14  13  1  0   427:279
+OL,16,GSeattle Seah.    13   8  5  0   314:215
+OL,17,GLA Rams          13   7  6  0   296:244
+OL,18,GArizona Card.    13   4  9  0   247:388
+OL,23,D]G420 <-            Ergebnisse -> 426

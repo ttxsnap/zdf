@@ -1,0 +1,108 @@
+DE,ZDF HD
+PN,79701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 1/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
+OL,4,B500 Meter (F)
+OL,5,G 1.A.Daleman            NED         391
+OL,6,G 2.F.Kok                NED         390
+OL,7,G 3.S.Schulting          NED         328
+OL,8,G 4.K.Inagawa            JPN         259
+OL,9,G 5.R.Tian               CHN         252
+OL,10,G  .
+OL,11,C33.S.Adeberg            GER          63
+OL,12,C36.A.Ostlender          GER          42
+OL,14,B1000 Meter (F)
+OL,15,G 1.A.Daleman            NED         342
+OL,16,G 2.I.Grevelt            NED         282
+OL,17,G 3.W.Dabrowska          POL         246
+OL,18,G 4.K.Shumekova          KAZ         233
+OL,19,G 5.S.Thorup             DEN         230
+OL,20,G  .
+OL,21,C15.A.Ostlender          GER         160
+OL,22,C28.S.Adeberg            GER          83
+OL,23,D]G790 <-                    weiter ->
+PN,79702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 2/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
+OL,4,B1500 Meter (F)
+OL,5,G 1.R.Wiklund            NOR         360
+OL,6,G 2.J.Beune              NED         315
+OL,7,G 3.V.Maltais            CAN         257
+OL,8,G 4.M.Han                CHN         251
+OL,9,G 5.G.Lancee             NED         243
+OL,10,G  .
+OL,11,C14.A.Ostlender          GER         156
+OL,12,C38.M.Ehseluns           GER          38
+OL,14,BLangstrecke (F)
+OL,15,G 1.R.Wiklund            NOR         351
+OL,16,G 2.M.Conijn             NED         290
+OL,17,G 3.V.Maltais            CAN         239
+OL,18,G 4.L.Rossi              ITA         233
+OL,19,G 5.J.Beune              NED         216
+OL,20,G  .
+OL,21,C10.M.Jasch              GER         190
+OL,22,C26.A.V|lker             GER          88
+OL,23,D]G790 <-                    weiter ->
+PN,79703
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 3/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
+OL,4,BMassenstart (F)
+OL,5,G 1.M.Groenewoud         NED         324
+OL,6,G 2.V.Maltais            CAN         269
+OL,7,G 3.M.Conijn             NED         221
+OL,8,G 4.F.Vanhoutte          BEL         203
+OL,9,G 5.L.Lim                KOR         194
+OL,10,G  .
+OL,11,C10.M.Jasch              GER         182
+OL,12,C14.A.V|lker             GER         142
+OL,14,BTeam Verfolgung
+OL,15,G 1.Niederlande - Teamsprint         114
+OL,16,G 2.China                            102
+OL,17,G 3.Neutrale Athleten II             100
+OL,18,G 4.Kanada - Teamsprint               84
+OL,19,G 5.Japan                             83
+OL,20,G  .
+OL,21,C 6.Deutschland - Teamsprint          83
+OL,23,D]G790 <-                    weiter ->
+PN,79704
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 4/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
+OL,4,BTeam Sprint (F)
+OL,5,G 1.Niederlande - Teamsprint          60
+OL,6,G 2.Polen - Teamsprint                54
+OL,7,G 3.Kanada - Teamsprint               48
+OL,8,G 4.Norwegen - Teamsprint             43
+OL,9,G 5.Japan                             40
+OL,10,G  .
+OL,11,C 6.Deutschland - Teamsprint          40
+OL,23,D]G790 <-                   Termine ->
+PN,79705
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Eisschnelllauf  D 5/5
+OL,2,D]G  Sport  D]G    Termine - Frauen
+OL,4,B08.01. Sprint-EM/NED    Gesamtwertung
+OL,5,G09.01. Mehrkampf-EM/NED Gesamtwertung
+OL,6,B29.01. Salt Lake C./USA 500m (B)
+OL,7,G31.01. Salt Lake C./USA Teamsprint
+OL,8,B31.01. Salt Lake C./USA Staffel
+OL,9,G05.02. Calgary/CAN      1000 Meter
+OL,10,B05.02. Calgary/CAN      3000 Meter
+OL,11,G06.02. Calgary/CAN      1500 Meter
+OL,12,B06.02. Calgary/CAN      500 Meter I
+OL,13,G07.02. Calgary/CAN      Teamverfolgung
+OL,14,B07.02. Calgary/CAN      Massenstart
+OL,23,D]G790 <-                M{nner -> 798

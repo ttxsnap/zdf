@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,23501
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 1/4
+OL,2,D]G  Sport  D]G       Spieltag 1
+OL,4,B1.Spieltag
+OL,6,BMittwoch, 16.September
+OL,7,GArarat-Armenia-GSparta Prag  G1:4G(0:2)
+OL,8,GOm.Nikosia    -GCelta Vigo   G1:0G(0:0)
+OL,9,CB.Leverkusen  -GNK Celje     G2:0G(1:0)
+OL,10,GAC Mailand    -GSL Benfica   G0:2G(0:1)
+OL,11,GAnderlecht    -GOlymp.Lyon   G1:2G(0:2)
+OL,12,GSunderland    -GAZ Alkmaar   G1:0G(0:0)
+OL,13,GOlymp.Pir{us  -GJagiellonia  G2:1G(1:1)
+OL,14,GH.Beer Sheva  -GDin.Zagreb   G0:0
+OL,15,GSturm Graz    -GStade RennaisG0:0
+OL,23,D]G230 <-                    weiter ->
+PN,23502
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 2/4
+OL,2,D]G  Sport  D]G       Spieltag 1
+OL,4,B1.Spieltag
+OL,6,BDonnerstag, 17.September
+OL,7,GLevski        -GFC Salzburg  G0:1G(0:1)
+OL,8,GOFI Kreta     -CHoffenheim   G2:0G(1:0)
+OL,9,GJuv.Turin     -GNEC Nijmegen G5:0G(3:0)
+OL,10,GSan Sebastian -GBournemouth  G1:2G(0:2)
+OL,11,GBesiktas      -GMarseille    G4:1G(1:1)
+OL,12,GCel.Glasgow   -GFerencvaros  G1:3G(1:2)
+OL,13,GVikt.Pilsen   -GSt.Gilloise  G0:3G(0:2)
+OL,14,GCrystal Pal.  -GLech Posen   G4:0G(3:0)
+OL,15,GLillestr|m    -GTorreense    G1:2G(0:1)
+OL,23,D]G230 <-                Spieltag 2 ->
+PN,23503
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 3/4
+OL,2,D]G  Sport  D]G       Spieltag 2
+OL,4,B2.Spieltag
+OL,6,BDonnerstag, 15.Oktober
+OL,7,GLech Posen    -CB.Leverkusen G0:4G(0:3)
+OL,8,GFC Salzburg   -GAC Mailand   G0:4G(0:2)
+OL,9,GOlymp.Lyon    -GCrystal Pal. G3:2G(2:0)
+OL,10,GAZ Alkmaar    -GH.Beer Sheva G2:1G(0:0)
+OL,11,GSt.Gilloise   -GSan SebastianG1:1G(0:0)
+OL,12,GSparta Prag   -GLillestr|m   G1:1G(0:0)
+OL,13,GTorreense     -GSunderland   G1:2G(1:0)
+OL,14,GNK Celje      -GOm.Nikosia   G0:3G(0:1)
+OL,15,GSL Benfica    -GCel.Glasgow  G4:1G(3:0)
+OL,16,GCelta Vigo    -GJuv.Turin    G1:2G(1:0)
+OL,17,GMarseille     -GOlymp.Pir{us G0:1G(0:1)
+OL,18,GDin.Zagreb    -GAnderlecht   G1:0G(0:0)
+OL,19,GFerencvaros   -GVikt.Pilsen  G2:1G(0:0)
+OL,20,GStade Rennais -GOFI Kreta    G2:1G(0:1)
+OL,23,D]G230 <-                    weiter ->
+PN,23504
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 4/4
+OL,2,D]G  Sport  D]G       Spieltag 2
+OL,4,B2.Spieltag
+OL,6,BDonnerstag, 15.Oktober
+OL,7,GBournemouth   -GSturm Graz   G3:0G(1:0)
+OL,8,GJagiellonia   -GArarat-Armen.G3:1G(2:1)
+OL,9,CHoffenheim    -GBesiktas     G2:3G(0:0)
+OL,10,GNEC Nijmegen  -GLevski       G1:1G(0:1)
+OL,23,D]G230 <-            Spieltag 3 -> 236

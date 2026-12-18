@@ -1,0 +1,49 @@
+DE,ZDF HD
+PN,23401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 1/2
+OL,2,D]G  Sport  D]G Teamseite B.Leverkusen
+OL,4,FBayer Leverkusen
+OL,5,BMittwoch, 16.September
+OL,6,CB.Leverkusen  -GNK Celje     G2:0G(1:0)
+OL,7,BDonnerstag, 15.Oktober
+OL,8,GLech Posen    -CB.Leverkusen G0:4G(0:3)
+OL,9,BDonnerstag, 22.Oktober
+OL,10,GOFI Kreta     -CB.Leverkusen G0:2G(0:2)
+OL,11,BDonnerstag, 5.November
+OL,12,CB.Leverkusen  -GMarseille    G0:1G(0:0)
+OL,13,BDonnerstag, 26.November
+OL,14,GDin.Zagreb    -CB.Leverkusen G0:2G(0:2)
+OL,15,BDonnerstag, 10.Dezember
+OL,16,CB.Leverkusen  -GBesiktas     G4:0G(1:0)
+OL,17,BDonnerstag, 21.Januar
+OL,18,CB.Leverkusen  -GFC Salzburg  B21:00 Uhr
+OL,19,BDonnerstag, 28.Januar
+OL,20,GOlymp.Lyon    -CB.Leverkusen B21:00 Uhr
+OL,23,D]G230 <-                Hoffenheim ->
+PN,23402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 2/2
+OL,2,D]G  Sport  D]G  Teamseite Hoffenheim
+OL,4,F1899 Hoffenheim
+OL,5,BDonnerstag, 17.September
+OL,6,GOFI Kreta     -CHoffenheim   G2:0G(1:0)
+OL,7,BDonnerstag, 15.Oktober
+OL,8,CHoffenheim    -GBesiktas     G2:3G(0:0)
+OL,9,BDonnerstag, 22.Oktober
+OL,10,CHoffenheim    -GOlymp.Lyon   G3:0G(1:0)
+OL,11,BDonnerstag, 5.November
+OL,12,GCrystal Pal.  -CHoffenheim   G1:1G(0:1)
+OL,13,BDonnerstag, 26.November
+OL,14,CHoffenheim    -GSturm Graz   G3:1G(0:1)
+OL,15,BDonnerstag, 10.Dezember
+OL,16,GAnderlecht    -CHoffenheim   G1:4G(0:3)
+OL,17,BDonnerstag, 21.Januar
+OL,18,GOlymp.Pir{us  -CHoffenheim   B18:45 Uhr
+OL,19,BDonnerstag, 28.Januar
+OL,20,CHoffenheim    -GFerencvaros  B21:00 Uhr
+OL,23,D]G230 <-            Spieltag 1 -> 235

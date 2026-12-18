@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,24401
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 1/4
+OL,2,D]G  Sport  D]G       Spieltag 5
+OL,4,B5.Spieltag
+OL,6,BDonnerstag, 10.Dezember
+OL,7,GFK Kairat     -GCSU Craiova  G0:3G(0:2)
+OL,8,GRiga FC       -GAtal.Bergamo G1:6G(0:2)
+OL,9,GSK Brann      -GSp.Braga     G1:0G(0:0)
+OL,10,CSC Freiburg   -GPanathinaikosG2:1G(0:1)
+OL,11,GFC Kopenhagen -GFC Lugano    G1:1G(1:1)
+OL,12,GRed Imps      -GMidtjylland  G0:4G(0:1)
+OL,13,GIberia 1999   -GRoter Stern  G0:1G(0:0)
+OL,14,GTrabzonspor   -GFK Jablonec  G2:0G(1:0)
+OL,15,GGetafe CF     -GInter Escald.G4:1G(0:1)
+OL,16,GKuopion PS    -GCSKA Sofia   G0:1G(0:1)
+OL,17,GSt.Truiden    -GAjax         G2:0G(0:0)
+OL,18,GBrighton      -GAS Monaco    G2:2G(1:0)
+OL,19,GFC Thun       -GKAA Gent     G2:3G(2:2)
+OL,20,GMj{llby AIF   -GPafos FC     G0:1G(0:1)
+OL,23,D]G230 <-                    weiter ->
+PN,24402
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 2/4
+OL,2,D]G  Sport  D]G       Spieltag 5
+OL,4,B5.Spieltag
+OL,6,BDonnerstag, 10.Dezember
+OL,7,GHearts FC     -GBorac BL     G1:0G(0:0)
+OL,8,GHajduk        -GNordsj{lland G0:4G(0:2)
+OL,9,GAarhus GF     -GT.Enschede   G1:0G(0:0)
+OL,10,GKF Egnatia    -GKauno        G3:1G(1:0)
+OL,23,D]G230 <-                Spieltag 6 ->
+PN,24403
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 3/4
+OL,2,D]G  Sport  D]G       Spieltag 6
+OL,4,B6.Spieltag
+OL,6,BDonnerstag, 17.Dezember
+OL,7,GAtal.Bergamo  -GMj{llby AIF  G4:0G(3:0)
+OL,8,GSp.Braga      -GKF Egnatia   G4:2G(2:2)
+OL,9,GAjax          -GGetafe CF    G1:2G(1:0)
+OL,10,GKauno         -CSC Freiburg  G0:3G(0:2)
+OL,11,GAS Monaco     -GRed Imps     G6:0G(5:0)
+OL,12,GCSU Craiova   -GFC KopenhagenG0:3G(0:1)
+OL,13,GMidtjylland   -GHajduk       G0:0
+OL,14,GRoter Stern   -GTrabzonspor  G2:1G(0:1)
+OL,15,GKAA Gent      -GSK Brann     G2:0G(1:0)
+OL,16,GPafos FC      -GHearts FC    G0:2G(0:1)
+OL,17,GFC Lugano     -GSt.Truiden   G2:0G(2:0)
+OL,18,GT.Enschede    -GFK Kairat    G1:0G(1:0)
+OL,19,GBorac BL      -GRiga FC      G0:6G(0:1)
+OL,20,GFK Jablonec   -GIberia 1999  G1:0G(0:0)
+OL,23,D]G230 <-                    weiter ->
+PN,24404
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 4/4
+OL,2,D]G  Sport  D]G       Spieltag 6
+OL,4,B6.Spieltag
+OL,6,BDonnerstag, 17.Dezember
+OL,7,GNordsj{lland  -GKuopion PS   G5:1G(2:0)
+OL,8,GInter Escaldes-GAarhus GF    G0:0
+OL,9,GCSKA Sofia    -GFC Thun      G4:1G(1:0)
+OL,10,GPanathinaikos -GBrighton     G1:1G(0:1)
+OL,23,D]G230 <-     Bundesliga Frauen -> 245

@@ -1,0 +1,43 @@
+DE,ZDF HD
+PN,49301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    WM Frauen     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe C
+OL,5,BSamstag, 26.Juni
+OL,6,GSpanien       -GAustralien   B20:00 Uhr
+OL,7,GMalawi        -GArgentinien  B23:00 Uhr
+OL,9,BDonnerstag, 1.Juli
+OL,10,GArgentinien   -GAustralien   B02:00 Uhr
+OL,11,GSpanien       -GMalawi       B19:00 Uhr
+OL,13,BDienstag, 6.Juli
+OL,14,GArgentinien   -GSpanien      B00:00 Uhr
+OL,15,GAustralien    -GMalawi       B00:00 Uhr
+OL,19,B 1.Argentinien    0  0  0  0   0:0    0
+OL,20,B 1.Australien     0  0  0  0   0:0    0
+OL,21,B 1.Malawi         0  0  0  0   0:0    0
+OL,22,B 1.Spanien        0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe D ->
+PN,49302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    WM Frauen     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe D
+OL,4,BSamstag, 26.Juni
+OL,5,GItalien       -GVEN/RSA      B17:30 Uhr
+OL,6,BSonntag, 27.Juni
+OL,7,GKanada        -GChina        B02:00 Uhr
+OL,8,BDonnerstag, 1.Juli
+OL,9,GKanada        -GItalien      B22:00 Uhr
+OL,10,BFreitag, 2.Juli
+OL,11,GVEN/RSA       -GChina        B01:00 Uhr
+OL,12,BMittwoch, 7.Juli
+OL,13,GVEN/RSA       -GKanada       B01:00 Uhr
+OL,14,GChina         -GItalien      B01:00 Uhr
+OL,19,B 1.China          0  0  0  0   0:0    0
+OL,20,B 1.Italien        0  0  0  0   0:0    0
+OL,21,B 1.Kanada         0  0  0  0   0:0    0
+OL,22,B 1.VEN/RSA        0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe F -> 494

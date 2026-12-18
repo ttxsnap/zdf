@@ -1,0 +1,28 @@
+DE,ZDF HD
+PN,41801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Badminton     D 1/2
+OL,2,D]G  Sport  D]G      1.Bundesliga
+OL,4,B8.Spieltag
+OL,6,BSonntag, 20.Dezember
+OL,7,GBW Wittorf    -G1.BV M}lheim B14:00 Uhr
+OL,9,GDortelweil    -GBischmisheim B15:00 Uhr
+OL,10,GL}dinghausen  -GWipperfeld   B15:00 Uhr
+OL,23,D]G400 <-                 Badminton ->
+PN,41802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Badminton     D 2/2
+OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
+OL,4,BStand: 29.November
+OL,5,B 1.Bischmisheim       6  5  1  30:12 14
+OL,6,B 2.Wipperfeld         6  4  2  31:11 13
+OL,7,B 3.Dortelweil         6  4  2  28:14 11
+OL,8,B 4.BW Wittorf         6  3  3  22:20  8
+OL,9,G 5.L}dinghausen       6  3  3  20:22  8
+OL,10,G 6.TV Refrath         6  2  4  14:28  5
+OL,11,G 7.1.BV M}lheim       6  0  6   2:40  0
+OL,23,D]G400 <-             Triathlon -> 419

@@ -1,0 +1,40 @@
+DE,ZDF HD
+PN,46201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]GGriechenland - Super Le.
+OL,4,B15.Spieltag
+OL,6,BSamstag, 19.Dezember
+OL,7,GVolos NFC     -GLevadiakos   B16:00 Uhr
+OL,8,GAsteras       -GPAOK         B18:30 Uhr
+OL,9,GAE Kifisias   -GAtromitos    B19:00 Uhr
+OL,11,BSonntag, 20.Dezember
+OL,12,GOlymp.Pir{us  -GPanetolikos  B16:00 Uhr
+OL,13,GPanathinaikos -GIraklis      B16:30 Uhr
+OL,14,GOFI Kreta     -GKalamata     B17:30 Uhr
+OL,15,GAris Saloniki -GAEK Athen    B18:30 Uhr
+OL,23,D]G450 <-                   Tabelle ->
+PN,46202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]GGriechenland - Super Le.
+OL,4,BStand: 16.Dezember
+OL,5,B 1.Panathinaikos 14 13  0  1  32:6   39
+OL,6,B 2.AEK Athen     13 10  2  1  34:8   32
+OL,7,B 3.Olymp.Pir{us  13 10  2  1  26:8   32
+OL,8,B 4.PAOK          14  8  1  5  28:18  25
+OL,9,G 5.Aris Saloniki 14  8  1  5  19:22  25
+OL,10,G 6.OFI Kreta     14  7  3  4  19:16  24
+OL,11,G 7.AE Kifisias   14  5  4  5  23:24  19
+OL,12,G 8.Kalamata      14  5  4  5  22:24  19
+OL,13,B 9.Panetolikos   14  5  0  9  12:26  15
+OL,14,B10.Iraklis       14  3  4  7  17:24  13
+OL,15,B11.Asteras       14  1  6  7  11:24   9
+OL,16,B12.Levadiakos    14  1  5  8   7:19   8
+OL,17,B13.Atromitos     14  1  4  9  12:24   7
+OL,18,B14.Volos NFC     14  0  4 10   7:26   4
+OL,23,D]G450 <-                T}rkei -> 463

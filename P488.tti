@@ -1,0 +1,55 @@
+DE,ZDF HD
+PN,48801
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/3
+OL,2,D]G  Sport  D]G Nat.League A - Frauen
+OL,4,BGruppe 1
+OL,6,BDienstag, 2.M{rz
+OL,7,GIrland        -GSchweiz
+OL,8,GSpanien       -GNorwegen
+OL,10,BSamstag, 6.M{rz
+OL,11,GIrland        -GNorwegen
+OL,12,GSchweiz       -GSpanien
+OL,19,B 1.Irland         0  0  0  0   0:0    0
+OL,20,B 1.Norwegen       0  0  0  0   0:0    0
+OL,21,B 1.Schweiz        0  0  0  0   0:0    0
+OL,22,B 1.Spanien        0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 2 ->
+PN,48802
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/3
+OL,2,D]G  Sport  D]G Nat.League A - Frauen
+OL,4,BGruppe 2
+OL,6,BDienstag, 2.M{rz
+OL,7,GFrankreich    -G\sterreich
+OL,8,GPortugal      -GEngland
+OL,10,BSamstag, 6.M{rz
+OL,11,GEngland       -GFrankreich
+OL,12,G\sterreich    -GPortugal
+OL,19,B 1.England        0  0  0  0   0:0    0
+OL,20,B 1.Frankreich     0  0  0  0   0:0    0
+OL,21,B 1.\sterreich     0  0  0  0   0:0    0
+OL,22,B 1.Portugal       0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe 3 ->
+PN,48803
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 3/3
+OL,2,D]G  Sport  D]G Nat.League A - Frauen
+OL,4,BGruppe 3
+OL,6,BDienstag, 2.M{rz
+OL,7,GD{nemark      -GItalien
+OL,8,GWales         -GIsland
+OL,10,BSamstag, 6.M{rz
+OL,11,GItalien       -GIsland
+OL,12,GWales         -GD{nemark
+OL,19,B 1.D{nemark       0  0  0  0   0:0    0
+OL,20,B 1.Island         0  0  0  0   0:0    0
+OL,21,B 1.Italien        0  0  0  0   0:0    0
+OL,22,B 1.Wales          0  0  0  0   0:0    0
+OL,23,D]G470 <-                Liga B -> 489

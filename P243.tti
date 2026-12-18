@@ -1,0 +1,73 @@
+DE,ZDF HD
+PN,24301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 1/4
+OL,2,D]G  Sport  D]G       Spieltag 3
+OL,4,B3.Spieltag
+OL,6,BDonnerstag, 5.November
+OL,7,GAtal.Bergamo  -GFK Kairat    G1:1G(0:0)
+OL,8,GAarhus GF     -GSp.Braga     G0:0
+OL,9,GMidtjylland   -GAjax         G1:6G(1:1)
+OL,10,GTrabzonspor   -CSC Freiburg  G0:1G(0:1)
+OL,11,GRoter Stern   -GInter Escald.G2:1G(0:0)
+OL,12,GKuopion PS    -GKAA Gent     G0:0
+OL,13,GFC Thun       -GHearts FC    G3:1G(2:0)
+OL,14,GRed Imps      -GHajduk       G1:0G(0:0)
+OL,15,GMj{llby AIF   -GBorac BL     G2:0G(0:0)
+OL,16,GAS Monaco     -GNordsj{lland G2:0G(1:0)
+OL,17,GFC Kopenhagen -GIberia 1999  G2:1G(2:1)
+OL,18,GPanathinaikos -GCSKA Sofia   G2:1G(1:1)
+OL,19,GT.Enschede    -GPafos FC     G3:1G(0:1)
+OL,20,GGetafe CF     -GBrighton     G0:1G(0:0)
+OL,23,D]G230 <-                    weiter ->
+PN,24302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 2/4
+OL,2,D]G  Sport  D]G       Spieltag 3
+OL,4,B3.Spieltag
+OL,6,BDonnerstag, 5.November
+OL,7,GSt.Truiden    -GSK Brann     G1:1G(0:0)
+OL,8,GCSU Craiova   -GKF Egnatia   G2:0G(2:0)
+OL,9,GFC Lugano     -GKauno        G3:0G(3:0)
+OL,10,GRiga FC       -GFK Jablonec  G1:1G(1:0)
+OL,23,D]G230 <-                Spieltag 4 ->
+PN,24303
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 3/4
+OL,2,D]G  Sport  D]G       Spieltag 4
+OL,4,B4.Spieltag
+OL,6,BDonnerstag, 26.November
+OL,7,GFK Kairat     -GMj{llby AIF  G1:0G(1:0)
+OL,8,GAjax          -GFC Thun      G4:0G(2:0)
+OL,9,GHearts FC     -GAS Monaco    G2:3G(2:2)
+OL,10,GPafos FC      -GMidtjylland  G0:2G(0:1)
+OL,11,GBrighton      -GCSU Craiova  G4:0G(2:0)
+OL,12,GSK Brann      -GAarhus GF    G1:4G(0:2)
+OL,13,GKauno         -GRiga FC      G2:0G(0:0)
+OL,14,GFK Jablonec   -GFC Lugano    G2:0G(0:0)
+OL,15,GIberia 1999   -GGetafe CF    G1:0G(1:0)
+OL,16,GKF Egnatia    -GRed Imps     G2:1G(0:0)
+OL,17,GBorac BL      -GAtal.Bergamo G2:3G(2:0)
+OL,18,GSp.Braga      -GKuopion PS   G4:0G(2:0)
+OL,19,CSC Freiburg   -GT.Enschede   G2:1G(1:0)
+OL,20,GInter Escaldes-GFC KopenhagenG2:0G(1:0)
+OL,23,D]G230 <-                    weiter ->
+PN,24304
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]DConference League D 4/4
+OL,2,D]G  Sport  D]G       Spieltag 4
+OL,4,B4.Spieltag
+OL,6,BDonnerstag, 26.November
+OL,7,GKAA Gent      -GRoter Stern  G1:1G(1:0)
+OL,8,GNordsj{lland  -GPanathinaikosG3:2G(0:1)
+OL,9,GHajduk        -GSt.Truiden   G0:2G(0:1)
+OL,10,GCSKA Sofia    -GTrabzonspor  G1:2G(1:0)
+OL,23,D]G230 <-            Spieltag 5 -> 244

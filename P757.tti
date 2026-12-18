@@ -1,0 +1,53 @@
+DE,ZDF HD
+PN,75701
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D       DTM        D 1/2
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,BHockenheim/GER (11.10.)
+OL,5,B2.Rennen
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,C 1.M.Engel      GER/Team M.   57:21,106
+OL,9,G 2.R.Feller     SUI/Manthey      +3,058
+OL,10,G 3.T.Preining   AUT/Manthey      +3,698
+OL,11,G 4.B.Buus       DEN/Land-M.      +3,994
+OL,12,C 5.B.D|rr       GER/D|rr M.     +10,139
+OL,13,G 6.M.Cairoli    ITA/Emil F.     +10,818
+OL,14,C 7.M.Wittmann   GER/Schube.     +14,902
+OL,15,G 8.A.Maini      IND/HRT Fo.     +17,108
+OL,16,G 9.M.Mapelli    ITA/Abt Sp.     +24,202
+OL,17,G10.M.Bortolotti ITA/GRT         +25,659
+OL,18,G  .
+OL,19,C11.F.Wiebelhaus GER/HRT Fo.     +26,073
+OL,20,C15.T.Kalender   GER/Team L.     +33,000
+OL,21,C16.T.Glock      GER/D|rr M.     +34,646
+OL,22,C17.M.Paul       GER/GRT         +42,742
+OL,23,D]G750 <-                    weiter ->
+PN,75702
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D       DTM        D 2/2
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,BHockenheim/GER (10.10.)
+OL,5,B1.Rennen
+OL,6,BEndstand:
+OL,7,B                                   Zeit
+OL,8,G 1.L.Auer       AUT/Team L. 1:01:07,453
+OL,9,G 2.M.Bortolotti ITA/GRT          +4,777
+OL,10,C 3.M.Wittmann   GER/Schube.      +8,157
+OL,11,C 4.M.Engel      GER/Team M.      +8,533
+OL,12,G 5.T.Preining   AUT/Manthey     +17,057
+OL,13,G 6.K.van der L. RSA/Schube.     +21,562
+OL,14,G 7.J.Gounon     AND/Team M.     +22,044
+OL,15,G 8.A.Maini      IND/HRT Fo.     +23,357
+OL,16,G 9.M.Mapelli    ITA/Abt Sp.     +28,897
+OL,17,C10.F.Wiebelhaus GER/HRT Fo.     +29,635
+OL,18,G  .
+OL,19,C11.B.D|rr       GER/D|rr M.     +31,445
+OL,20,C13.M.Paul       GER/GRT         +33,189
+OL,21,C14.T.Kalender   GER/Team L.     +34,904
+OL,22,C19.T.Glock      GER/D|rr M.         DNF
+OL,23,D]G750 <-             Wertungen -> 758

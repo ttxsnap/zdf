@@ -1,0 +1,48 @@
+DE,ZDF HD
+PN,35001
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,4, 05:30 Lenas Hof ...................G354
+OL,5,F05:35 Lenas Hof ...................F355
+OL,6, 05:40 Dylans SpielkisteCUT 5.1G....G356
+OL,7,F05:50 Dylans SpielkisteCUT 5.1F....F357
+OL,8, 06:05 Shoooms abenteuerliche ReiseCUT
+OL,9,      CAD 5.1G......................G358
+OL,10,F06:30 ZoggCUT 5.1F.................F359
+OL,11, 06:40 ZoggCUT 5.1G.................G360
+OL,12,F06:50 ZoggCUT 5.1F.................F361
+OL,13, 07:05 R{uber RatteCUT AD 5.1G......G362
+OL,14,F07:30 ZoggCUT 5.1F.................F363
+OL,15, 07:40 ZoggCUT 5.1G.................G364
+OL,16,F07:50 ZoggCUT 5.1F.................F365
+OL,17, 08:00 ZoggCUT 5.1G.................G366
+OL,18,F08:15 ZoggCUT 5.1F.................F367
+OL,19, 08:25 ZoggCUT 5.1G.................G368
+OL,23,D]G300 <-       A]Gab 08:35 Uhr -> 350/2
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,35002
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,4, 08:35 ZoggCUT 5.1G.................G369
+OL,5,F08:45 Niko - Ein Rentier hebt abCUTF370
+OL,6, 10:00 PUR+ ........................G371
+OL,7,       Der perfekte PrankCUT
+OL,8,F10:25 Notruf Hafenkante ...........F372
+OL,9,      FVier Stunden LuftCUT AD
+OL,10, 11:10 SOKO Wismar .................G373
+OL,11,       LockvogelCUT AD
+OL,12,F11:55 ZDFheuteCUT
+OL,13, 12:00 einfach Mensch ..............G374
+OL,14,       Patrick Bauer: Kitesurfen f}r
+OL,15,       Geh|rloseCUT AD
+OL,16,F12:15 Die Schneek|niginCUT ADF.....F375
+OL,17, 13:40 R}bezahls SchatzCUT AD 5.1G..G376
+OL,18,F15:10 ZDFheuteCUT
+OL,23,D]G300 <-       A]Gab 15:15 Uhr -> 351G
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

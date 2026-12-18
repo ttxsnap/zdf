@@ -1,0 +1,36 @@
+DE,ZDF HD
+PN,48101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 1/2
+OL,2,D]G  Sport  D]G        Gruppe E
+OL,5,B
+OL,6,GSchweden      -GSieger NOR/E.
+OL,7,GBelarus       -GRum{nien     B20:45 Uhr
+OL,9,B
+OL,10,GSieger NOR/ENG-GRum{nien
+OL,11,GSchweden      -GBelarus      B20:45 Uhr
+OL,19,G 1.Belarus        0  0  0  0   0:0    0
+OL,20,G 1.Rum{nien       0  0  0  0   0:0    0
+OL,21,G 1.Schweden       0  0  0  0   0:0    0
+OL,22,G 1.Sieger NOR/E.  0  0  0  0   0:0    0
+OL,23,D]G470 <-                  Gruppe G ->
+PN,48102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     EM Quali     D 2/2
+OL,2,D]G  Sport  D]G        Gruppe G
+OL,5,B
+OL,6,GNordirland    -GMontenegro   B20:45 Uhr
+OL,7,GLuxemburg     -GLitauen      B20:45 Uhr
+OL,9,B
+OL,10,GLitauen       -GNordirland   B18:00 Uhr
+OL,11,GMontenegro    -GLuxemburg    B20:45 Uhr
+OL,18,G 1.Litauen        0  0  0  0   0:0    0
+OL,19,G 1.Luxemburg      0  0  0  0   0:0    0
+OL,20,G 1.Montenegro     0  0  0  0   0:0    0
+OL,21,G 1.Nordirland     0  0  0  0   0:0    0
+OL,22,G 1.Verl.NED/POR   0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe H -> 482

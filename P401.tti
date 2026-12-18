@@ -1,0 +1,36 @@
+DE,ZDF HD
+PN,40101
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
+OL,2,D]G  Sport  D]G          DEL
+OL,4,B27.Spieltag
+OL,6,BDonnerstag, 17.Dezember
+OL,7,GIngolstadt-GK|ln     G6:1G(4:0 1:1 1:0)
+OL,8,BFreitag, 18.Dezember
+OL,9,GAugsburg  -GKrefeld  G-:-G(-:- -:- -:-)
+OL,10,GBerlin    -GN}rnberg G-:-G(-:- -:- -:-)
+OL,11,GMannheim  -GFrankfurtG-:-G(-:- -:- -:-)
+OL,12,GIserlohn  -GM}nchen  G-:-G(-:- -:- -:-)
+OL,13,GStraubing -GBremerha.G-:-G(-:- -:- -:-)
+OL,14,GWolfsburg -GSchwenni.G-:-G(-:- -:- -:-)
+OL,16,B28.Spieltag
+OL,18,BSonntag, 20.Dezember
+OL,19,GK|ln      -GMannheim G-:-G(-:- -:- -:-)
+OL,20,GBerlin    -GIngolsta.G-:-G(-:- -:- -:-)
+OL,21,GAugsburg  -GBremerha.G-:-G(-:- -:- -:-)
+OL,22,GN}rnberg  -GStraubingG-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                    weiter ->
+PN,40102
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
+OL,2,D]G  Sport  D]G          DEL
+OL,4,B28.Spieltag
+OL,6,BSonntag, 20.Dezember
+OL,7,GM}nchen   -GKrefeld  G-:-G(-:- -:- -:-)
+OL,8,GSchwenni. -GIserlohn G-:-G(-:- -:- -:-)
+OL,9,GFrankfurt -GWolfsburgG-:-G(-:- -:- -:-)
+OL,23,D]G400 <-               Tabelle -> 402

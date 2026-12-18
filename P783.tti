@@ -1,0 +1,126 @@
+DE,ZDF HD
+PN,78301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BGesamt (M)
+OL,5,G 1.L.Pinheiro Braathen  BRA         580
+OL,6,G 2.M.Odermatt           SUI         492
+OL,7,G 3.L.Meillard           SUI         300
+OL,8,G 4.R.Haaser             AUT         291
+OL,9,G 5.M.Schwarz            AUT         233
+OL,10,G  .
+OL,11,C10.A.Grammel            GER         138
+OL,12,C20.F.Gratz              GER         100
+OL,14,BAbfahrt (M)
+OL,15,G 1.M.Odermatt           SUI         180
+OL,16,G 2.D.Paris              ITA         113
+OL,17,G 3.M.Schwarz            AUT          82
+OL,18,G 3.V.Kriechmayr         AUT          82
+OL,19,G 5.S.Rogentin           SUI          68
+OL,20,G  .
+OL,21,C22.L.Vogt               GER          19
+OL,22,C26.S.Jocher             GER          15
+OL,23,D]G770 <-                    weiter ->
+PN,78302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BSuper-G (M)
+OL,5,G 1.R.Haaser             AUT         100
+OL,6,G 2.M.Odermatt           SUI          80
+OL,7,G 3.V.Kriechmayr         AUT          60
+OL,8,G 4.M.Schwarz            AUT          50
+OL,9,G 5.F.von Allmen         SUI          45
+OL,10,G  .
+OL,11,C21.S.Jocher             GER          10
+OL,14,BRiesenslalom M
+OL,15,G 1.L.Pinheiro Braathen  BRA         380
+OL,16,G 2.M.Odermatt           SUI         232
+OL,17,G 3.L.Meillard           SUI         229
+OL,18,G 4.S.Brennsteiner       AUT         190
+OL,19,G 5.R.Haaser             AUT         151
+OL,20,G  .
+OL,21,C 7.A.Grammel            GER         138
+OL,22,C 9.F.Gratz              GER         100
+OL,23,D]G770 <-                    weiter ->
+PN,78303
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 3/5
+OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
+OL,4,BSlalom (M)
+OL,5,G 1.L.Pinheiro Braathen  BRA         200
+OL,6,G 2.F.Ax Swartz          SWE         119
+OL,7,G 3.T.Haugan             NOR         113
+OL,8,G 4.C.Noel               FRA         104
+OL,9,G 5.A.Azzolin            FRA          94
+OL,10,G  .
+OL,11,C22.L.Stra~er            GER          43
+OL,12,C35.N.Palamaras          GER          11
+OL,14,BNationen (M)
+OL,15,G 1.Schweiz                         1380
+OL,16,G 2.\sterreich                      1288
+OL,17,G 3.Frankreich                       934
+OL,18,G 4.Norwegen                         671
+OL,19,G 5.Brasilien                        580
+OL,20,G  .
+OL,21,C 7.Deutschland                      443
+OL,23,D]G770 <-                   Termine ->
+PN,78304
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 4/5
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,B28.11. Copper Moun./USA Super-G, ausg.
+OL,5,G03.12. Beaver Creek/USA Abfahrt, ausg.
+OL,6,B18.12. Gr|den/ITA       Super-G
+OL,7,G19.12. Gr|den/ITA       Abfahrt
+OL,8,B20.12. Alta Badia/ITA   Riesenslalom
+OL,9,G21.12. Alta Badia/ITA   Slalom
+OL,10,B23.12. Campiglio/ITA    Slalom
+OL,11,G28.12. Bormio/ITA       Abfahrt
+OL,12,B29.12. Bormio/ITA       Super-G
+OL,13,G02.01. Kranjska Go./SLO Riesenslalom
+OL,14,B03.01. Kranjska Go./SLO Slalom
+OL,15,G09.01. Adelboden/SUI    Riesenslalom
+OL,16,B10.01. Adelboden/SUI    Slalom
+OL,17,G15.01. Wengen/SUI       Super-G
+OL,18,B16.01. Wengen/SUI       Abfahrt
+OL,19,G17.01. Wengen/SUI       Slalom
+OL,20,B22.01. Kitzb}hel/AUT    Super-G
+OL,21,G23.01. Kitzb}hel/AUT    Abfahrt
+OL,22,B24.01. Kitzb}hel/AUT    Slalom
+OL,23,D]G770 <-                    weiter ->
+PN,78305
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 5/5
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,G26.01. Schladming/AUT   Riesenslalom
+OL,5,B27.01. Schladming/AUT   Slalom
+OL,6,G30.01. Chamonix/FRA     Slalom
+OL,7,B05.02. WM/SUI           Super-G
+OL,8,G07.02. WM/SUI           Abfahrt
+OL,9,B10.02. WM/SUI           Team-Kombinat.
+OL,10,G12.02. WM/SUI           Riesenslalom
+OL,11,B14.02. WM/SUI           Slalom
+OL,12,G20.02. Garmisch/GER     Abfahrt
+OL,13,B21.02. Garmisch/GER     Super-G
+OL,14,G27.02. Saalbach-Hi./AUT Abfahrt
+OL,15,B28.02. Saalbach-Hi./AUT Super-G
+OL,16,G06.03. Kvitfjell/NOR    Abfahrt
+OL,17,B07.03. Kvitfjell/NOR    Super-G
+OL,18,G13.03. Are/SWE          Riesenslalom
+OL,19,B14.03. Are/SWE          Slalom
+OL,20,G20.03. Sun Valley/USA   Abfahrt
+OL,21,B21.03. Sun Valley/USA   Super-G
+OL,22,G24.03. Sun Valley/USA   Riesenslalom
+OL,23,D]G770 <-             Snowboard -> 784

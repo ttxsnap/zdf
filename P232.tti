@@ -1,0 +1,53 @@
+DE,ZDF HD
+PN,23201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 1/2
+OL,2,D]G  Sport  D]G        Tabelle
+OL,4,BStand: 10.Dezember
+OL,5,G 1.Juv.Turin       6  5  1  0  20:6  16
+OL,6,G 2.B.Leverkusen    6  5  0  1  14:1  15
+OL,7,G 3.SL Benfica      6  5  0  1  19:8  15
+OL,8,G 4.Bournemouth     6  5  0  1  15:6  15
+OL,9,G 5.Ferencvaros     6  4  1  1  12:5  13
+OL,10,G 6.NEC Nijmegen    6  4  1  1  14:12 13
+OL,11,G 7.St.Gilloise     6  3  3  0  14:6  12
+OL,12,G 8.AZ Alkmaar      6  4  0  2  12:6  12
+OL,13,G 9.Olymp.Pir{us    6  3  2  1   7:6  11
+OL,14,G10.Hoffenheim      6  3  1  2  13:8  10
+OL,15,G11.Besiktas        6  3  1  2  13:13 10
+OL,16,G12.FC Salzburg     6  3  1  2   6:8  10
+OL,17,G13.Crystal Pal.    6  2  3  1  13:9   9
+OL,18,G14.AC Mailand      6  3  0  3  11:9   9
+OL,19,G15.Anderlecht      6  3  0  3  10:8   9
+OL,20,G16.Vikt.Pilsen     6  3  0  3  10:9   9
+OL,21,G17.Stade Rennais   6  2  3  1   7:7   9
+OL,22,G18.Olymp.Lyon      6  2  3  1   8:9   9
+OL,23,D]G230 <-                    weiter ->
+PN,23202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D  Europa League   D 2/2
+OL,2,D]G  Sport  D]G        Tabelle
+OL,4,BStand: 10.Dezember
+OL,5,G19.Cel.Glasgow     6  3  0  3  11:14  9
+OL,6,G20.San Sebastian   6  2  2  2  13:8   8
+OL,7,G21.Levski          6  2  2  2   7:7   8
+OL,8,G22.Sunderland      6  2  2  2   5:8   8
+OL,9,G23.Din.Zagreb      6  2  1  3   6:8   7
+OL,10,G24.Marseille       6  2  1  3   4:7   7
+OL,11,G25.Torreense       6  2  0  4  10:14  6
+OL,12,G26.NK Celje        6  1  3  2   6:10  6
+OL,13,G27.Om.Nikosia      6  2  0  4   9:14  6
+OL,14,G28.OFI Kreta       6  2  0  4   7:13  6
+OL,15,G29.Jagiellonia     6  1  2  3   7:10  5
+OL,16,G30.Lech Posen      6  1  2  3   6:15  5
+OL,17,G31.Sparta Prag     6  1  1  4   8:11  4
+OL,18,G32.Celta Vigo      6  1  1  4   6:9   4
+OL,19,G33.Sturm Graz      6  1  1  4   4:10  4
+OL,20,G34.Lillestr|m      6  0  3  3   5:13  3
+OL,21,G35.H.Beer Sheva    6  0  1  5   3:15  1
+OL,22,G36.Ararat-Armenia  6  0  0  6   6:19  0
+OL,23,D]G230 <-              Schemata -> 233

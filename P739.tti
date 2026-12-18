@@ -1,0 +1,241 @@
+DE,ZDF HD
+PN,73901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 1/11
+OL,2,D]G DVB-T2 HD     Stand 14.01.2025
+OL,4,FDVB-T2 HD Senderstandorte
+OL,6, Das digitale terrestrische Programman-
+OL,7, gebot des ZDF k|nnen Sie je nach Ihrer
+OL,8, |rtlichen Empfangssituation }ber Zim-
+OL,9, mer-, Au~en- oder Dachantenne empfan-
+OL,10, gen.
+OL,12, Eine alphabetische Liste der DVB-T2 HD
+OL,13, Senderstandorte finden Sie auf den fol-
+OL,14, genden Unterseiten.
+OL,16, Weitere Informationen zu DVB-T2 HD er-
+OL,17, halten Sie auf derCZDFtext-Seite 729.
+OL,23,D]G700 <-A                        ]G->
+PN,73902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 2/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CBaden-W}rttemberg
+OL,5, Aalen             23 (490 MHz)   H   50
+OL,6,FBaden-Baden       33 (570 MHz)   H   50
+OL,7, Donaueschingen    37 (602 MHz)   H   50
+OL,8,FFreiburg          33 (570 MHz)   H   50
+OL,9, Freiburg (Sch|n-
+OL,10, berg)             33 (570 MHz)   V    5
+OL,11,FHeidelberg        41 (634 MHz)   H   50
+OL,12, Heilbronn
+OL,13, (Weinsberg)       23 (490 MHz)   H    5
+OL,14,FKarlsruhe (Gr}n-
+OL,15,Fwettersbach)      41 (634 MHz)   V   20
+OL,16, Mannheim          41 (634 MHz)   H    6
+OL,17,FPforzheim         33 (570 MHz)   H   50
+OL,18, Ravensburg        37 (602 MHz)   H   50
+OL,19,FReutlingen        23 (490 MHz)   V    5
+OL,20, Stuttgart (Frau-
+OL,21, enkopf)           23 (490 MHz)   H   50
+OL,23,D]G700 <-A                        ]G->
+PN,73903
+SC,0003
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 3/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CBaden-W}rttemberg
+OL,5, Ulm               37 (602 MHz)   H   50
+OL,6,FWaldenburg        23 (490 MHz)   H   50
+OL,8,CBayern
+OL,9, Augsburg (Hotel-
+OL,10, turm)             44 (658 Mhz)   H   50
+OL,11,FBamberg           37 (602 MHz)   H   50
+OL,12, Brotjacklriegel   46 (674 MHz)   V   50
+OL,13,FDillberg          34 (578 MHz)   V   50
+OL,14, Gelbelsee         44 (658 MHz)   H   50
+OL,15,FGr}nten           40 (626 MHz)   H   50
+OL,16, Hohe Linie        36 (594 MHz)   V   50
+OL,17,FLandshut          46 (674 MHz)   H   20
+OL,18, M}nchen           34 (578 MHz)   V  100
+OL,19,FN}rnberg          34 (578 MHz)   V   50
+OL,20, Ochsenkopf        37 (602 MHz)   H   50
+OL,21,FPassau            46 (674 MHz)   H    5
+OL,23,D]G700 <-A                        ]G->
+PN,73904
+SC,0004
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 4/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CBayern
+OL,5, Rh|n              26 (514 MHz)   H   50
+OL,6,FUntersberg (A)    34 (578 MHz)   H    5
+OL,7, Wendelstein       34 (578 MHz)   V  100
+OL,8,FW}rzburg          26 (514 MHz)   H   50
+OL,10,CBerlin
+OL,11, B-Alexanderplatz  33 (570 MHz)   H   50
+OL,12,FB-Sch{ferberg     33 (570 MHz)   H   50
+OL,14,CBrandenburg
+OL,15, Cottbus (Calau)   36 (594 MHz)   H  100
+OL,16,FBoo~en            33 (570 MHz)   V   50
+OL,18,CBremen
+OL,19, Bremen            35 (586 MHz)   H   32
+OL,23,D]G700 <-A                        ]G->
+PN,73905
+SC,0005
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 5/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CHamburg
+OL,5, Hamburg           33 (570 MHz)   H   50
+OL,6,FHH (H|ltigbaum)   33 (570 MHz)   H   20
+OL,8,CHessen
+OL,9, Darmstadt         22 (482 MHz)   V   10
+OL,10,FFrankfurt         22 (482 MHz)   V   50
+OL,11, Gro~er Feldberg   22 (482 MHz)   V   50
+OL,12,FHabichtswald      35 (586 MHz)   H   20
+OL,13, Hoher Mei~ner     35 (586 MHz)   H   50
+OL,14,FHohe Wurzel       22 (482 MHz)   V  100
+OL,15, Kassel (S|hre-
+OL,16, wald)             35 (586 MHz)   V   10
+OL,17,FRimberg           22 (482 MHz)   H   50
+OL,18, W}rzberg          41 (634 MHz)   H   50
+OL,20,CMecklenburg-Vorpommern
+OL,21,FHelpterberg       23 (490 MHz)   H   20
+OL,23,D]G700 <-A                        ]G->
+PN,73906
+SC,0006
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 6/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CMecklenburg-Vorpommern
+OL,5, Heringsdorf       46 (674 MHz)   V    4
+OL,6,FRostock (Toiten-
+OL,7,Fwinkel)           46 (674 MHz)   V   40
+OL,8, Schwerin          46 (674 MHz)   H   50
+OL,9,FStralsund (Garz)  46 (674 MHz)   H   40
+OL,10,FWaren             23 (490 MHz)   H    1
+OL,12,CNiedersachsen
+OL,13, Aurich            35 (586 MHz)   H   50
+OL,14,FBad Pyrmont       38 (610 MHz)   H  0,1
+OL,15, Braunschweig      36 (594 MHz)   V    5
+OL,16,FBraunschweig (KW) 36 (594 MHz)   V    5
+OL,17, Bremerhaven
+OL,18, (Schiffdorf)      35 (586 MHz)   H    5
+OL,19,FCuxhaven (Stadt)  35 (586 MHz)   H    5
+OL,20, G|ttingen         35 (586 MHz)   H   50
+OL,21,FHannover          36 (594 MHz)   H   50
+OL,23,D]G700 <-A                        ]G->
+PN,73907
+SC,0007
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 7/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CNiedersachsen
+OL,5, Hannover (Hem-
+OL,6, mingen)           36 (594 MHz)   H    5
+OL,7,FLingen            45 (666 MHz)   H   20
+OL,8, L}neburg          33 (570 MHz)   V    5
+OL,9,FOsnabr}ck         45 (666 MHz)   H   50
+OL,10, Osnabr}ck (Stadt) 45 (666 MHz)   V    5
+OL,11,FSibbesse          36 (594 MHz)   V   40
+OL,12, Steinkimmen       35 (586 MHz)   H    5
+OL,13,FVisselh|vede      25 (506 MHz)   H   20
+OL,14, Wolfsburg         36 (594 MHz)   V   2
+OL,16,CNordrhein-Westfalen
+OL,17,FAachen (Stadt)    29 (538 MHz)   V    5
+OL,18, Aachen (Stolberg) 29 (538 MHz)   V   20
+OL,19,FBielefeld         33 (570 MHz)   H   20
+OL,20, Bonn (Venusberg)  29 (538 MHz)   V   20
+OL,21,FDortmund          29 (538 MHz)   V   50
+OL,23,D]G700 <-A                        ]G->
+PN,73908
+SC,0008
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 8/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CNordrhein-Westfalen
+OL,5, D}sseldorf        29 (538 MHz)   V   50
+OL,6,FEssen             29 (538 MHz)   V   50
+OL,7, Gummersbach       29 (538 MHz)   V  3,2
+OL,8,FHagen             29 (538 MHz)   V   10
+OL,9, Hochsauerland     30 (546 MHz)   H   50
+OL,10,FHohe Warte        29 (538 MHz)   V  3,2
+OL,11, K|ln (Colonius)   29 (538 MHz)   V   20
+OL,12,FLangenberg        29 (538 MHz)   V   50
+OL,13, Minden            33 (570 MHz)   H    5
+OL,14,FM}nster           45 (666 MHz)   V   50
+OL,15, M}nster (Stadt)   45 (666 MHz)   V    5
+OL,16,FNordhelle         30 (546 MHz)   V   50
+OL,17, Siegen (Stadt)    30 (546 MHz)   V   20
+OL,18,FTeutoburger Wald  33 (570 MHz)   V   50
+OL,19, Wesel             29 (538 MHz)   V   50
+OL,20,FWuppertal         29 (538 MHz)   H   20
+OL,23,D]G700 <-A                        ]G->
+PN,73909
+SC,0009
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G 9/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CRheinland-Pfalz
+OL,5, Donnersberg       37 (602 MHz)   H   50
+OL,6,FEifel             37 (602 MHz)   H   50
+OL,7, Kaiserslautern
+OL,8, (Dansenberg)      37 (602 MHz)   H   20
+OL,9,FKoblenz (K}hkopf) 28 (530 MHz)   V   50
+OL,10, Trier             37 (602 MHz)   H   10
+OL,12,CSaarland
+OL,13,FSaarbr}cken
+OL,14,F(Schocksberg)     37 (602 MHz)   V   50
+OL,16,CSachsen
+OL,17, Chemnitz (Geyer)  22 (482 MHz)   V   50
+OL,18,FChemnitz (Rei-
+OL,19,Fchenhain)         22 (482 MHz)   V   25
+OL,20, DresdenI          36 (594 MHz)   V  100
+OL,21,FLeipzig           22 (482 MHz)   V  100
+OL,23,D]G700 <-A                        ]G->
+PN,73910
+SC,0010
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G10/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CSachsen-Anhalt
+OL,5, Halle (Stadt)     22 (482 MHz)   V   50
+OL,6,FMagdeburg (Stadt) 37 (602 MHz)   V   50
+OL,8,CSchleswig-Holstein
+OL,9, Bredstedt         31 (554 MHz)   H    5
+OL,10,FBungsberg         21 (474 MHz)   V   50
+OL,11, Flensburg         21 (474 MHz)   V   20
+OL,12,FHeide             31 (554 MHz)   H   20
+OL,13, Helgoland         44 (658 MHz)   H 0,25
+OL,14,FKiel              21 (474 MHz)   H   20
+OL,15, L}beck (Berken-
+OL,16, thin)             33 (570 MHz)   H   20
+OL,17,FSchleswig         21 (474 MHz)   V   10
+OL,18, Stockelsdorf
+OL,19, (L}beck)          33 (570 MHz)   V   20
+OL,20,FWesterland (Sylt)I31 (554 MHz)   H    5
+OL,23,D]G700 <-A                        ]G->
+PN,73911
+SC,0011
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  A]G  Senderstandorte G11/11
+OL,2,D]G DVB-T2 HD   Kanal (Frequenz) Pol. kW
+OL,4,CTh}ringen
+OL,5, Erfurt            41 (634 MHz)   V   50
+OL,6,FGera (Rosch}tz)   22 (482 MHz)   V   50
+OL,7, Jena (Kernberge)  41 (634 MHz)   V    5
+OL,8,FWeimar            41 (634 MHz)   V   25
+OL,23,D]G700 <-   A]GDeutschlandradio -> 740

@@ -1,0 +1,39 @@
+DE,ZDF HD
+PN,47201
+SC,0001
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,2,D]G  Sport  D]G    Nations League A
+OL,4,BViertelfinale, Hinspiel
+OL,6,BDonnerstag, 25.M{rz
+OL,7,GSpanien       -GFrankreich   B20:45 Uhr
+OL,8,GBelgien       -CDeutschland  B20:45 Uhr
+OL,9,BSamstag, 27.M{rz
+OL,10,GNorwegen      -GEngland      B18:00 Uhr
+OL,11,GNiederlande   -GPortugal     B20:45 Uhr
+OL,13,BViertelfinale, R}ckspiel
+OL,15,BSonntag, 28.M{rz
+OL,16,GFrankreich    -GSpanien      B20:45 Uhr
+OL,17,CDeutschland   -GBelgien      B20:45 Uhr
+OL,18,BDienstag, 30.M{rz
+OL,19,GEngland       -GNorwegen     B20:45 Uhr
+OL,20,GPortugal      -GNiederlande  B20:45 Uhr
+OL,23,D]G470 <-                Finalrunde ->
+PN,47202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G    Nations League A
+OL,4,BHalbfinale
+OL,5,BMittwoch, 9.Juni
+OL,6,GNED/POR       -GESP/FRA
+OL,7,GBEL/GER       -GNOR/ENG
+OL,9,BSpiel um Platz 3
+OL,10,BSonntag, 13.Juni
+OL,11,GN.N.          -GN.N.
+OL,13,BFinale
+OL,14,BSonntag, 13.Juni
+OL,15,GN.N.          -GN.N.
+OL,23,D]G470 <-              Schemata -> 473

@@ -1,0 +1,41 @@
+DE,ZDF HD
+PN,76201
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 1/2
+OL,2,D]G  Sport  D]G   Wertungen - MotoGP
+OL,4,BStand - 22 von 22 Rennen (29.11.)
+OL,5,BFahrer
+OL,7,G 1.M.Marquez       ESP/Ducati Team  459
+OL,8,G 2.M.Bezzecchi     ITA/Aprilia      419
+OL,9,G 3.J.Martin        ESP/Aprilia      416
+OL,10,G 4.P.Acosta        ESP/KTM Factory  334
+OL,11,G 5.A.Ogura         JPN/Trackhouse   325
+OL,12,G 6.F.Di Giannanton.ITA/VR46         310
+OL,13,G 7.R.Fernandez     ESP/Trackhouse   308
+OL,14,G 8.A.Marquez       ESP/Gresini      208
+OL,15,G 9.F.Bagnaia       ITA/Ducati Team  173
+OL,16,G10.E.Bastianini    ITA/GASGAS Tech3 167
+OL,17,G  .
+OL,18,C30.J.Folger        GER/GASGAS Tech3   0
+OL,23,D]G760 <-                      Team ->
+PN,76202
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 2/2
+OL,2,D]G  Sport  D]G   Wertungen - MotoGP
+OL,4,BStand - 22 von 22 Rennen (29.11.)
+OL,5,BTeam
+OL,7,G 1.Aprilia Racing                   835
+OL,8,G 2.Ducati Lenovo Team               639
+OL,9,G 3.Trackhouse MotoGP Team           633
+OL,10,G 4.Red Bull KTM Factory Racing      463
+OL,11,G 5.Pertamina Enduro VR46 Raci.      381
+OL,12,G 6.BK8 Gresini Racing MotoGP        374
+OL,13,G 7.Red Bull KTM Tech3               195
+OL,14,G 8.Honda HRC Castrol                172
+OL,15,G 9.Honda LCR                        148
+OL,16,G10.Monster Energy Yamaha Moto.      118
+OL,23,D]G760 <-                 Moto2 -> 763

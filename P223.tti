@@ -1,0 +1,37 @@
+DE,ZDF HD
+PN,22301
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 1/2
+OL,2,D]G  Sport  D]G       Spieltag 3
+OL,4,B3.Spieltag
+OL,6,BDienstag, 20.Oktober
+OL,7,GSabah FK      -CBor.Dortmund G1:2G(1:1)
+OL,8,GFenerbahce    -GSlavia Prag  G2:2G(2:1)
+OL,9,GManchester C. -GAEK Athen    G5:1G(2:0)
+OL,10,CVfB Stuttgart -GAtl.Madrid   G1:1G(1:0)
+OL,11,GFC Liverpool  -GVillarreal   G4:3G(2:2)
+OL,12,GAS Rom        -GBratislava   G4:0G(2:0)
+OL,13,GFC Porto      -GPSV EindhovenG0:1G(0:0)
+OL,14,GSSC Neapel    -GBod|/Glimt   G4:3G(2:1)
+OL,15,GParis SG      -GFC Barcelona G4:2G(1:0)
+OL,23,D]G204 <-                    weiter ->
+PN,22302
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D Champions League D 2/2
+OL,2,D]G  Sport  D]G       Spieltag 3
+OL,4,B3.Spieltag
+OL,6,BMittwoch, 21.Oktober
+OL,7,GComo 1907     -GManchester U.G4:1G(1:0)
+OL,8,GOSC Lille     -GGalatasaray  G2:4G(2:2)
+OL,9,GReal Madrid   -CRB Leipzig   G4:1G(1:0)
+OL,10,GInter Mailand -GSchach.DonezkG1:0G(0:0)
+OL,11,CFC Bayern     -GFC Arsenal   G2:2G(1:1)
+OL,12,GFC Br}gge     -GRC Lens      G3:0G(1:0)
+OL,13,GAston Villa   -GViking       G3:1G(2:0)
+OL,14,GSp.Lissabon   -GLinzer ASK   G2:3G(1:1)
+OL,15,GBetis Sevilla -GFeyenoord    G1:0G(0:0)
+OL,23,D]G204 <-            Spieltag 4 -> 224
