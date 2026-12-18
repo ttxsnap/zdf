@@ -1,30 +1,51 @@
 DE,ZDF HD
-PN,42900
-SC,0000
-PS,8240
-OL,1,D]G ZDFtext  B]D       Radsport
+PN,42901
+SC,0001
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Radsport     D 1/2
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,3,
-OL,4,BKalender
-OL,5,
-OL,6,
-OL,7,
-OL,8,
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,BKalender 2027
+OL,5,G19.01.-24.01. Tour Down Under       AUS
+OL,6,B31.01.        Cadel Evans Race      AUS
+OL,7,G15.02.-21.02. UAE Tour              UAE
+OL,8,B27.02.        Omloop Het Nieuwsblad BEL
+OL,9,G06.03.        Strade Bianche        ITA
+OL,10,B07.03.-14.03. Paris-Nice            FRA
+OL,11,G08.03.-14.03. Tirreno-Adriatico     ITA
+OL,12,B20.03.        Milano-Sanremo        ITA
+OL,13,G22.03.-28.03. Katalonien-Rundfahrt  ESP
+OL,14,B24.03.        Driedaagse Brugge-De. BEL
+OL,15,G26.03.        E3 Harelbeke          BEL
+OL,16,B28.03.        In Flanders Fields    BEL
+OL,17,G31.03.        Dwars door Vlaanderen BEL
+OL,18,B04.04.        Ronde van Vlaanderen  BEL
+OL,19,G05.04.-10.04. Baskenland-Rundfahrt  ESP
+OL,20,B11.04.        Paris-Roubaix         FRA
+OL,21,G18.04.        Amstel Gold Race      NED
+OL,22,B21.04.        La Fleche Wallonne    BEL
+OL,23,D]G420 <-                    weiter ->
+PN,42902
+SC,0002
+PS,C248
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Radsport     D 2/2
+OL,2,D]G  Sport  D]G    Termine - M{nner
+OL,4,BKalender 2027
+OL,5,G25.04.        Liege-Bastogne-Liege  BEL
+OL,6,B27.04.-02.05. Tour de Romandie      SUI
+OL,7,G01.05.        Eschborn-Frankfurt    GER
+OL,8,B06.06.-13.06. Tour Auvergne-Rhone-. FRA
+OL,9,G13.06.        Copenhagen Sprint     DEN
+OL,10,B16.06.-20.06. Tour de Suisse        SUI
+OL,11,G02.07.-25.07. Tour de France        FRA
+OL,12,B31.07.        Clasica San Sebastian ESP
+OL,13,G02.08.-08.08. Tour de Pologne       POL
+OL,14,B15.08.        Cyclassics Hamburg    GER
+OL,15,G18.08.-22.08. Benelux Tour
+OL,16,B22.08.        Bretagne Classic      FRA
+OL,17,G10.09.        GP Cycliste de Quebec CAN
+OL,18,B12.09.        GP Cycliste de Montr. CAN
+OL,19,G09.10.        Il Lombardia          ITA
+OL,20,B12.10.-17.10. Tour of Guangxi       CHN
 OL,23,D]G420 <- ]bersicht Tennis/Golf -> 430
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF

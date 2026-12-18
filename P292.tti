@@ -5,19 +5,17 @@ PS,C248
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Regionalliga Nordost
-OL,4,B20.Spieltag
-OL,6,BFreitag, 11.Dezember
-OL,7,GBFC Dynamo    -GErzgeb.Aue   G0:0
-OL,8,GLok Leipzig   -GBFC Preussen G2:0G(1:0)
-OL,9,GGreifswald    -GHertha BSC IIG4:1G(0:0)
-OL,10,GFSV Zwickau   -GChemnitzer FCG0:0
-OL,12,BSamstag, 12.Dezember
-OL,13,GRSV Eintracht -GCZ Jena      BAbgesagt
-OL,14,GLuckenwalde   -GMagdeburg II G5:1G(4:0)
-OL,15,GHallescher FC -GCh.Leipzig   G1:0G(0:0)
-OL,17,BSonntag, 13.Dezember
-OL,18,GSV Tasmania   -GRW Erfurt    BAbgesagt
-OL,19,GAltglienicke  -GBabelsberg 03BAbgesagt
+OL,4,B21.Spieltag
+OL,6,BSonntag, 14.Februar
+OL,7,GBFC Preussen  -GErzgeb.Aue
+OL,8,GCh.Leipzig    -GRSV Eintracht
+OL,9,GChemnitzer FC -GHallescher FC
+OL,10,GFSV Zwickau   -GBFC Dynamo
+OL,11,GHertha BSC II -GLok Leipzig
+OL,12,GRW Erfurt     -GCZ Jena
+OL,13,GBabelsberg 03 -GMagdeburg II
+OL,14,GSV Tasmania   -GLuckenwalde
+OL,15,GAltglienicke  -GGreifswald
 OL,23,D]G290 <-                   Tabelle ->
 PN,29202
 SC,0002

@@ -1,8 +1,7 @@
 DE,ZDF HD
-PN,31801
+PN,31800
 SC,0000
 PS,8240
-CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Freitag, 18. Dezember
 OL,3,                       EX1D102X181226Xss
@@ -24,54 +23,9 @@ OL,18,
 OL,19,
 OL,20,
 OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@yd@AOh
 FL,4FF,4FF,4FF,4FF,4FF,4FF
-PN,31802
-SC,0001
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  20:15 - 21:15 Uhr          EXVPSX2015G
-OL,5,FFDie Chefin
-OL,6,FFSchwarzmondCUT AD
-OL,8, Die einsame Tote auf einem Feld in der
-OL,9, N{he M}nchens bietet den Ermittlern um
-OL,10, Vera Lanz ein makaberes Bild. V|gel ha-
-OL,11, ben der Frau postmortal die Augen aus-
-OL,12, gehackt.
-OL,14,FDie Identit{t der Toten: Prof. Neumann
-OL,15,Fwar Parapsychologin und betrieb For-
-OL,16,Fschungen zur Messbarkeit }bernat}rli-
-OL,17,Fcher Ph{nomene. Sie hatte angeblich
-OL,18,FVerbindung zum Jenseits. Stand Neumanns
-OL,19,Fn{chtlicher Ausflug mit ihren paranor-
-OL,20,Fmalen Forschungen in Verbindung?
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31803
-SC,0002
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  20:15 - 21:15 Uhr          EXVPSX2015G
-OL,5,FFDie Chefin
-OL,6,FFSchwarzmondCUT AD
-OL,8, Vera Lanz ......... Katharina B|hm
-OL,9, Paul B|hmer ....... J}rgen Tonkel
-OL,10, Korbinian Kirchner  Jonathan Hutter
-OL,11, Stefanie Weiser ... Sophie Rogall
-OL,12, Frank Weiser ...... Adrian Moskowicz
-OL,13, Lina Weiser ....... Sophie Paasch
-OL,15,FRegie: Andreas Senn
-OL,16,FBuch/Autor: Mike Viebrock
-OL,17,FKamera: Michal Grabowski
-OL,18,FSchnitt: Svenja Baumg{rtner
-OL,19,FMusik: Anna K}hlein
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

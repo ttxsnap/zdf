@@ -6,25 +6,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 18. Dezember
-OL,5, 12:00  ZDF-Mittagsmagazin
-OL,6,        mit ZDFheute
-OL,7,F15:00  ZDFheute
-OL,8, 15:05  Bares f}r Rares
-OL,9,        Die Tr|del-Show mit Horst
-OL,10,        Lichter
-OL,11,F16:00  heute - in Europa
-OL,12, 16:10  Die Rosenheim-Cops
-OL,13,        Mozarts kleiner Bruder
-OL,14,F17:00  heute
-OL,15, 17:15  Handball-EM der Frauen
-OL,16,        Ungarn - Deutschland
-OL,17,        Halbfinale
-OL,18,F18:25  heute
-OL,19, 18:34  Wetter
+OL,5, 17:15  Handball-EM der Frauen
+OL,6,        Ungarn - Deutschland
+OL,7,        Halbfinale
+OL,8,F18:25  heute
+OL,9, 18:34  Wetter
+OL,10,F18:35  Handball-EM der Frauen
+OL,11,       FUngarn - Deutschland
+OL,12,       FHalbfinale
+OL,13, 19:45  Die besten Wintersport-Momente
+OL,14,        2026
+OL,15,        Film von Henrik Diekert
+OL,16,F20:15  Die Chefin
+OL,17,       FSchwarzmond
+OL,18, 21:15  SOKO Leipzig
+OL,19,        Das Kartenhaus
+OL,20,F22:00  heute journal
+OL,21,       FWetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ILmJIHF@mKJHF@ojJHF@pjJHfBsJKHF@tJK
-OL,26,AHFHvjKHF@wjKHfJzjLHF@{jLHFP{kLHfP
+OL,26,@}Ha|ILmjKHfJpjLHF@qjLHFPrjKHfJrKLHfRujL
+OL,26,AHfbxJPHfJzjPHfJ|JQHF@|KQHFX
 PN,74902
 SC,0002
 PS,C248
@@ -32,26 +34,25 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 2/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 18. Dezember
-OL,5, 18:35  Handball-EM der Frauen
-OL,6,        Ungarn - Deutschland
-OL,7,        Halbfinale
-OL,8,F19:45  Die besten Wintersport-Momente
-OL,9,       F2026
-OL,10,       FFilm von Henrik Diekert
-OL,11, 20:15  Die Chefin
-OL,12,        Schwarzmond
-OL,13,F21:15  SOKO Leipzig
-OL,14,       FDas Kartenhaus
-OL,15, 22:00  heute journal
-OL,16,        Wetter
-OL,17,F22:30  heute-show
-OL,18,       FNachrichtensatire mit Oliver
-OL,19,       FWelke
-OL,20, 23:00  ZDF Magazin Royale
+OL,5, 22:30  heute-show
+OL,6,        Nachrichtensatire mit Oliver
+OL,7,        Welke
+OL,8,F23:00  ZDF Magazin Royale
+OL,9, 23:30  Toll! Der satirische
+OL,10,        Jahresr}ckblick
+OL,11,        von Werner Doye und Andreas
+OL,12,        Wiemers
+OL,13,F00:15  Terra X
+OL,14,       FVor der Eiszeit
+OL,15,       FJagd nach dem {ltesten Erbgut
+OL,16,       Fder Welt
+OL,17, 01:00  Terra X
+OL,18,        Europa in ...
+OL,19,        Der letzten Eiszeit
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ILmjKHfJmKLHfRpjLHfbsJPHfJujPHfJwJQ
-OL,26,AHF@yJQHFX|jQHF@|kQHFX
+OL,26,@sDKVrr}Ha|ILmJQHFXpjQHF@qjQHFX|iLuJ@HfJ
+OL,26,Ayj@HF@yk@Hfb
 PN,74903
 SC,0003
 PS,C248
@@ -59,25 +60,24 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 18. Dezember
-OL,5, 23:30  Toll! Der satirische
-OL,6,        Jahresr}ckblick
-OL,7,        von Werner Doye und Andreas
-OL,8,        Wiemers
-OL,9,F00:15  Terra X
-OL,10,       FVor der Eiszeit
-OL,11,       FJagd nach dem {ltesten Erbgut
-OL,12,       Fder Welt
-OL,13, 01:00  Terra X
-OL,14,        Europa in ...
-OL,15,        Der letzten Eiszeit
-OL,16,F01:45  Terra X
-OL,17,       FDas Eiszeit-R{tsel - Warum
-OL,18,       Fstarben die Riesentiere aus?
-OL,19,       FFilm von Florian Breier
+OL,5, 01:45  Terra X
+OL,6,        Das Eiszeit-R{tsel - Warum
+OL,7,        starben die Riesentiere aus?
+OL,8,        Film von Florian Breier
+OL,9,F02:30  Terra X
+OL,10,       FDie Dinosaurier vom S}dpol
+OL,11,       FFilm von Lorne Townend
+OL,12, 03:15  Terra X
+OL,13,        Unter Dinos - Geheimnisse der
+OL,14,        Urzeit
+OL,15,        Die gro~e Reise
+OL,16,F04:00  Terra X
+OL,17,       FTatort Steinzeit
+OL,18,       FDeutschland vor 7000 Jahren
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@oDKVrr}Ha|ILmjQHFX|iLqJ@HfJuj@HF@xj@Hfb
-OL,26,AxKAHFX
+OL,26,@}Ha|iLmj@HfbqJAHFXtjAHfJxJBHF@xKBHfb
+OL,26,A
 PN,74904
 SC,0004
 PS,C248
@@ -85,27 +85,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 18. Dezember
-OL,5, 02:30  Terra X
-OL,6,        Die Dinosaurier vom S}dpol
-OL,7,        Film von Lorne Townend
-OL,8,F03:15  Terra X
-OL,9,       FUnter Dinos - Geheimnisse der
-OL,10,       FUrzeit
-OL,11,       FDie gro~e Reise
-OL,12, 04:00  Terra X
-OL,13,        Tatort Steinzeit
-OL,14,        Deutschland vor 7000 Jahren
-OL,15,F04:45  Bares f}r Rares -
-OL,16,       FLieblingsst}cke
-OL,17,       FDie Tr|del-Show mit Horst
-OL,18,       FLichter
-OL,19,       CSamstag, 19. Dezember
-OL,20, 05:40  Dylans Spielkiste
-OL,21,        Bauarbeiter
+OL,5, 04:45  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,       CSamstag, 19. Dezember
+OL,10,F05:40  Dylans Spielkiste
+OL,11,       FBauarbeiter
+OL,12, 05:50  Dylans Spielkiste
+OL,13,        Friseursalon
+OL,14,F06:05  Shoooms abenteuerliche Reise
+OL,15, 06:30  Zogg
+OL,16,        Zoggs Bruchlandung
+OL,17,F06:40  Zogg
+OL,18,       FEine schwierige Patientin
+OL,19, 06:50  Zogg
+OL,20,        Zoggs Taxiservice
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmJAHFXpjAHfJtJBHF@wJBHfb|jBHF`|kB
-OL,26,AHFh
+OL,26,@}Ha|iLmJBHfbrjBHF`tjBHFhvJCHfBwJCHFXyJC
+OL,26,AHF`{JCHFh{kCHfB
 PN,74905
 SC,0005
 PS,C248
@@ -113,53 +112,55 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
-OL,5, 05:50  Dylans Spielkiste
-OL,6,        Friseursalon
-OL,7,F06:05  Shoooms abenteuerliche Reise
-OL,8, 06:30  Zogg
-OL,9,        Zoggs Bruchlandung
-OL,10,F06:40  Zogg
-OL,11,       FEine schwierige Patientin
-OL,12, 06:50  Zogg
-OL,13,        Zoggs Taxiservice
-OL,14,F07:05  R{uber Ratte
-OL,15,       FNach dem Kinderbuch von Julia
-OL,16,       FDonaldson und Axel Scheffler
-OL,17, 07:30  Zogg
-OL,18,        Weck Zogg nicht auf!
-OL,19,F07:40  Zogg
-OL,20,       FFifis traurige Pasteten
+OL,5, 07:05  R{uber Ratte
+OL,6,        Nach dem Kinderbuch von Julia
+OL,7,        Donaldson und Axel Scheffler
+OL,8,F07:30  Zogg
+OL,9,       FWeck Zogg nicht auf!
+OL,10, 07:40  Zogg
+OL,11,        Fifis traurige Pasteten
+OL,12,F07:50  Zogg
+OL,13,       FPerles Patienten
+OL,14, 08:00  Zogg
+OL,15,        Der Sumpftroll
+OL,16,F08:15  Zogg
+OL,17,       FDer Glutdornentrank
+OL,18, 08:25  Zogg
+OL,19,        Das Bauchgef}hl
+OL,20,F08:35  Zogg
+OL,21,       FDas Drachenduell
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmjBHFhoJCHfBpJCHFXrJCHF`tJCHFhvjC
-OL,26,AHfByjCHFX{jCHF`{kCHFh
+OL,26,@}Ha|iLmjCHfBpjCHFXrjCHF`tjCHFhvJDHF@xJD
+OL,26,AHfJzJDHfR|JDHfZ|KDHfb
 PN,74906
 SC,0006
-PS,8240
+PS,C248
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 6/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
-OL,5, 07:50  Zogg
-OL,6,        Perles Patienten
-OL,7,F08:00  Zogg
-OL,8,       FDer Sumpftroll
-OL,9, 08:15  Zogg
-OL,10,        Der Glutdornentrank
-OL,11,F08:25  Zogg
-OL,12,       FDas Bauchgef}hl
-OL,13, 08:35  Zogg
-OL,14,        Das Drachenduell
-OL,15,F08:45  Niko - Ein Rentier hebt ab
-OL,16,       F3D-Animationsspecial
-OL,17, 10:00  PUR+
-OL,18,        Der perfekte Prank
-OL,19,F10:25  Notruf Hafenkante
-OL,20,       FVier Stunden Luft
+OL,5, 08:45  Niko - Ein Rentier hebt ab
+OL,6,        3D-Animationsspecial
+OL,7,F10:00  PUR+
+OL,8,       FDer perfekte Prank
+OL,9, 10:25  Notruf Hafenkante
+OL,10,        Vier Stunden Luft
+OL,11,F11:10  SOKO Wismar
+OL,12,       FLockvogel
+OL,13, 11:55  ZDFheute
+OL,14,F12:00  einfach Mensch
+OL,15,       FPatrick Bauer: Kitesurfen f}r
+OL,16,       FGeh|rlose
+OL,17, 12:15  Die Schneek|nigin
+OL,18,        Frei nach dem M{rchen von Hans
+OL,19,        Christian Andersen
+OL,20,F13:40  R}bezahls Schatz
+OL,21, 15:10  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmjCHFhoJDHF@qJDHfJsJDHfRuJDHfZwJD
-OL,26,AHfbyJHHF@{JHHfR{kHHFH
+OL,26,@}Ha|iLmJDHfboJHHF@qJHHfRsjHHFHujHHfjvJI
+OL,26,AHF@yJIHfJ|jIHF`}jJHFH}kJHfJ
 PN,74907
 SC,0007
 PS,C248
@@ -167,27 +168,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 7/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
-OL,5, 11:10  SOKO Wismar
-OL,6,        Lockvogel
-OL,7,F11:55  ZDFheute
-OL,8, 12:00  einfach Mensch
-OL,9,        Patrick Bauer: Kitesurfen f}r
-OL,10,        Geh|rlose
-OL,11,F12:15  Die Schneek|nigin
-OL,12,       FFrei nach dem M{rchen von Hans
-OL,13,       FChristian Andersen
-OL,14, 13:40  R}bezahls Schatz
-OL,15,F15:10  ZDFheute
-OL,16, 15:15  Bares f}r Rares
-OL,17,        Die Tr|del-Show mit Horst
-OL,18,        Lichter
-OL,19,F16:10  Die Rosenheim-Cops
-OL,20,       FThors Hammer
-OL,21, 17:00  ZDFheute
+OL,5, 15:15  Bares f}r Rares
+OL,6,        Die Tr|del-Show mit Horst
+OL,7,        Lichter
+OL,8,F16:10  Die Rosenheim-Cops
+OL,9,       FThors Hammer
+OL,10, 17:00  ZDFheute
+OL,11,F17:05  L{nderspiegel
+OL,12, 17:35  ZDF.reportage
+OL,13,        Tatort Einkaufsmeile
+OL,14,        Diebe im Visier
+OL,15,F18:05  SOKO Linz
+OL,16,       FGrenzverschiebung
+OL,17, 19:00  heute
+OL,18,F19:20  Wetter
+OL,19, 19:25  Lena Lorenz - L}genbaby (1)
+OL,20,        Familienserie D/2023
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmjHHFHojHHfjpJIHF@sJIHfJvjIHF`wjJ
-OL,26,AHFHxjJHfJ{JKHFH}jKHF@}kKHfB
+OL,26,@}Ha|iLmjJHfJpJKHFHrjKHF@sjKHfBtjKHfZwJL
+OL,26,AHfByjLHF@zjLHFP{jLHfR{KPHfJ
 PN,74908
 SC,0008
 PS,C248
@@ -195,27 +195,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 8/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
-OL,5, 17:05  L{nderspiegel
-OL,6,F17:35  ZDF.reportage
-OL,7,       FTatort Einkaufsmeile
-OL,8,       FDiebe im Visier
-OL,9, 18:05  SOKO Linz
-OL,10,        Grenzverschiebung
-OL,11,F19:00  heute
-OL,12, 19:20  Wetter
-OL,13,F19:25  Lena Lorenz - L}genbaby (1)
-OL,14,       FFamilienserie D/2023
-OL,15, 20:15  M}nchen Mord - Das Recht auf
-OL,16,        Gl}ck
-OL,17,        Krimireihe D/2026
-OL,18,F21:45  heute journal
-OL,19,       FWetter
-OL,20, 22:00  Der Staatsanwalt
-OL,21,        Fl}chtige Spuren
+OL,5, 20:15  M}nchen Mord - Das Recht auf
+OL,6,        Gl}ck
+OL,7,        Krimireihe D/2026
+OL,8,F21:45  heute journal
+OL,9,       FWetter
+OL,10, 22:00  Der Staatsanwalt
+OL,11,        Fl}chtige Spuren
+OL,12,F23:00  das aktuelle sportstudio
+OL,13, 00:25  ZDFheute
+OL,14,F00:30  heute-show
+OL,15,       FNachrichtensatire mit Oliver
+OL,16,       FWelke
+OL,17, 01:00  ZDF Magazin Royale
+OL,18,F01:30  In 80 Tagen um die Welt (7)
+OL,19,       FAbenteuerserie frei nach dem
+OL,20,       FKlassiker von Jules Verne
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmjKHfBnjKHfZqJLHfBsjLHF@tjLHFPujL
-OL,26,AHfRwJPHfJzjPHfb|JQHF@|kQHF@
+OL,26,@}Ha|iLmJPHfJpjPHfbrJQHF@tjQHF@|IPuJ@HfR
+OL,26,AvJ@HFXyj@HF@zj@HFXzKAHFP
 PN,74909
 SC,0009
 PS,C248
@@ -223,54 +222,53 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 9/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
-OL,5, 23:00  das aktuelle sportstudio
-OL,6,F00:25  ZDFheute
-OL,7, 00:30  heute-show
-OL,8,        Nachrichtensatire mit Oliver
-OL,9,        Welke
-OL,10,F01:00  ZDF Magazin Royale
-OL,11, 01:30  In 80 Tagen um die Welt (7)
-OL,12,        Abenteuerserie frei nach dem
-OL,13,        Klassiker von Jules Verne
-OL,14,F02:20  In 80 Tagen um die Welt (8)
-OL,15,       FAbenteuerserie frei nach dem
-OL,16,       FKlassiker von Jules Verne
-OL,17, 03:05  L{nderspiegel
-OL,18,F03:35  Bares f}r Rares -
-OL,19,       FLieblingsst}cke
-OL,20,       FDie Tr|del-Show mit Horst
-OL,21,       FLichter
+OL,5, 02:20  In 80 Tagen um die Welt (8)
+OL,6,        Abenteuerserie frei nach dem
+OL,7,        Klassiker von Jules Verne
+OL,8,F03:05  L{nderspiegel
+OL,9, 03:35  Bares f}r Rares -
+OL,10,        Lieblingsst}cke
+OL,11,        Die Tr|del-Show mit Horst
+OL,12,        Lichter
+OL,13,F04:15  Die Kinder aus der Silberstra~e
+OL,14,       FNach dem Roman von Renee Toft
+OL,15,       FSimonsens -B|rnene fra S|lvgad
+OL,16,       CSonntag, 20. Dezember
+OL,17, 06:05  Zogg
+OL,18,        Schlagedrein, der G{rtner
+OL,19,F06:15  Zogg
+OL,20,       FVersumpft
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmjQHF@|IPnJ@HfRoJ@HFXrj@HF@sj@HFX
-OL,26,AvJAHFPyjAHfBzjAHfZzKBHfJ
+OL,26,@vDO^qrwDJTo|`o|}Ha|IPmJAHFPpjAHfBqjAHfZ
+OL,26,AuJBHfJyJCHfB{JCHfJ{KCHfR
 PN,74910
 SC,0010
 PS,C248
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G10/16
 OL,2,D]G Programm          Untertitel
-OL,4,       CSamstag, 19. Dezember
-OL,5, 04:15  Die Kinder aus der Silberstra~e
-OL,6,        Nach dem Roman von Renee Toft
-OL,7,        Simonsens -B|rnene fra S|lvgad
-OL,8,       CSonntag, 20. Dezember
-OL,9,F06:05  Zogg
-OL,10,       FSchlagedrein, der G{rtner
-OL,11, 06:15  Zogg
-OL,12,        Versumpft
-OL,13,F06:25  Zogg
-OL,14,       FAufpassen, Perle!
-OL,15, 06:40  Pettersson und Findus
-OL,16,        Pettersson bekommt
-OL,17,        Weihnachtsbesuch
-OL,18,F06:55  Die Schnecke und der Buckelwal
-OL,19,       FNach dem Kinderbuch von Julia
-OL,20,       FDonaldson und Axel Scheffler
+OL,4,       CSonntag, 20. Dezember
+OL,5, 06:25  Zogg
+OL,6,        Aufpassen, Perle!
+OL,7,F06:40  Pettersson und Findus
+OL,8,       FPettersson bekommt
+OL,9,       FWeihnachtsbesuch
+OL,10, 06:55  Die Schnecke und der Buckelwal
+OL,11,        Nach dem Kinderbuch von Julia
+OL,12,        Donaldson und Axel Scheffler
+OL,13,F07:20  Bibi Blocksberg
+OL,14,       FWeihnachten bei Familie
+OL,15,       FBlocksberg
+OL,16, 07:45  Bibi und Tina
+OL,17,        Geheimnisvolle Weihnachtszeit
+OL,18,F08:10  L|wenzahn
+OL,19,       FFossilien - Monster hinterm
+OL,20,       FBauwagen
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@nDO^qroDJTo|`o|}Ha|IPmJBHfJqJCHfBsJCHfJ
-OL,26,AuJCHfRwJCHF`zJCHfjzkCHFP
+OL,26,@{DIROh}Ha|IPmJCHfRoJCHF`rJCHfjujCHFPxjC
+OL,26,AHfbzJDHFHzKDHfZ
 PN,74911
 SC,0011
 PS,C248
@@ -278,27 +276,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G11/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
-OL,5, 07:20  Bibi Blocksberg
-OL,6,        Weihnachten bei Familie
-OL,7,        Blocksberg
-OL,8,F07:45  Bibi und Tina
-OL,9,       FGeheimnisvolle Weihnachtszeit
-OL,10, 08:10  L|wenzahn
-OL,11,        Fossilien - Monster hinterm
-OL,12,        Bauwagen
-OL,13,F08:35  1, 2 oder 3
-OL,14,       FRundum r{tselhaft
-OL,15, 09:03  37`Leben
-OL,16,        Meine Eltern - und der Hass
-OL,17,F09:30  Evangelischer Gottesdienst
-OL,18,       FMit dir f}hl ich mich sicher
-OL,19, 10:15  Die Sch|ne und das Biest
-OL,20,        Eine m{rchenhafte
-OL,21,        Liebesgeschichte
+OL,5, 08:35  1, 2 oder 3
+OL,6,        Rundum r{tselhaft
+OL,7,F09:03  37`Leben
+OL,8,       FMeine Eltern - und der Hass
+OL,9, 09:30  Evangelischer Gottesdienst
+OL,10,        Mit dir f}hl ich mich sicher
+OL,11,F10:15  Die Sch|ne und das Biest
+OL,12,       FEine m{rchenhafte
+OL,13,       FLiebesgeschichte
+OL,14, 11:45  ZDFheute
+OL,15,F11:50  Bares f}r Rares -
+OL,16,       FLieblingsst}cke
+OL,17,       FDie Tr|del-Show mit Horst
+OL,18,       FLichter
+OL,19, 14:00  Bares f}r Rares - H{ndlerst}cke
+OL,20,F14:45  Duell der Gartenprofis - Mein
+OL,21,       Fgr}nes Paradies
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@sDIROh}Ha|IPmjCHFPpjCHfbrJDHFHuJDHfZwjD
-OL,26,AHfAyjDHFX{JHHfJ{kHHfb
+OL,26,@}Ha|IPmJDHfZojDHfAqjDHFXsJHHfJvjHHfbwjH
+OL,26,AHFh{JJHF@|JJHfb|kJHfR
 PN,74912
 SC,0012
 PS,C248
@@ -306,27 +304,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G12/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
-OL,5, 11:45  ZDFheute
-OL,6,F11:50  Bares f}r Rares -
-OL,7,       FLieblingsst}cke
-OL,8,       FDie Tr|del-Show mit Horst
-OL,9,       FLichter
-OL,10, 14:00  Bares f}r Rares - H{ndlerst}cke
-OL,11,F14:45  Duell der Gartenprofis - Mein
-OL,12,       Fgr}nes Paradies
-OL,13, 15:25  ZDFheute
-OL,14,F15:30  Konsum mit Beigeschmack
-OL,15,       FParf}m: Luxus, Dupes und der
-OL,16,       Fwahre Preis
-OL,17,       FFilm von Julia Schmidt und Bernd
-OL,18,       FReufels
-OL,19, 16:15  Die Rosenheim-Cops
-OL,20,        Ein Callcenter unter Verdacht
-OL,21,F17:00  heute
+OL,5, 15:25  ZDFheute
+OL,6,F15:30  Konsum mit Beigeschmack
+OL,7,       FParf}m: Luxus, Dupes und der
+OL,8,       Fwahre Preis
+OL,9,       FFilm von Julia Schmidt und Bernd
+OL,10,       FReufels
+OL,11, 16:15  Die Rosenheim-Cops
+OL,12,        Ein Callcenter unter Verdacht
+OL,13,F17:00  heute
+OL,14, 17:15  Die Rosenheim-Cops
+OL,15,        Der Tote hinter der Tonne
+OL,16,F18:00  Ein Fall f}r zwei
+OL,17,       FEntgleist
+OL,18, 18:55  Aktion Mensch - Gl}ckszahlen der
+OL,19,        Woche
+OL,20,F19:00  heute
+OL,21,       FWetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IPmjHHfbnjHHFhrJJHF@sJJHfbujJHfRvjJ
-OL,26,AHFX{JKHfJ}jKHF@}kKHfJ
+OL,26,@}Ha|IPmjJHfRnjJHFXsJKHfJujKHF@vjKHfJxJL
+OL,26,AHF@zJLHfj|jLHF@|kLHFH
 PN,74913
 SC,0013
 PS,C248
@@ -334,26 +332,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G13/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
-OL,5, 17:15  Die Rosenheim-Cops
-OL,6,        Der Tote hinter der Tonne
-OL,7,F18:00  Ein Fall f}r zwei
-OL,8,       FEntgleist
-OL,9, 18:55  Aktion Mensch - Gl}ckszahlen der
-OL,10,        Woche
-OL,11,F19:00  heute
-OL,12,       FWetter
-OL,13, 19:10  Backstage - Dr. Nice
-OL,14,        Von Weihnachten und Wasserski
-OL,15,F19:30  Terra X
-OL,16,       FFaszination Erde - mit Hannah
-OL,17,       FEmde
-OL,18,       FSambia - W{chter der Wildnis
-OL,19, 20:15  Dr. Nice
-OL,20,        Das Weihnachtswunder
+OL,5, 19:10  Backstage - Dr. Nice
+OL,6,        Von Weihnachten und Wasserski
+OL,7,F19:30  Terra X
+OL,8,       FFaszination Erde - mit Hannah
+OL,9,       FEmde
+OL,10,       FSambia - W{chter der Wildnis
+OL,11, 20:15  Dr. Nice
+OL,12,        Das Weihnachtswunder
+OL,13,F21:45  heute journal
+OL,14,       FWetter
+OL,15, 22:15  Sportler des Jahres 2026
+OL,16,        Gala aus dem Kurhaus in Baden-
+OL,17,        Baden
+OL,18,F23:45  Terra X History
+OL,19,       FMeistermacher - Gro~e deutsche
+OL,20,       FFu~balltrainer
+OL,21, 00:30  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IPmjKHfJoJLHF@qJLHfjsjLHF@ujLHFHwjL
-OL,26,AHFX{JPHfJ{kPHfb
+OL,26,@{DKVOh}Ha|IPmjLHFHojLHFXsJPHfJujPHfbwJQ
+OL,26,AHfJzjQHfb|iP}J@HFX}K@HfZ
 PN,74914
 SC,0014
 PS,C248
@@ -361,25 +360,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G14/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
-OL,5, 21:45  heute journal
-OL,6,        Wetter
-OL,7,F22:15  Sportler des Jahres 2026
-OL,8,       FGala aus dem Kurhaus in Baden-
-OL,9,       FBaden
-OL,10, 23:45  Terra X History
-OL,11,        Meistermacher - Gro~e deutsche
-OL,12,        Fu~balltrainer
-OL,13,F00:30  ZDFheute
-OL,14, 00:35  ZDF-History
-OL,15,        Heldinnen der Leinwand - Die
-OL,16,        gro~en Filmstars
-OL,17,F01:20  Terra X History
-OL,18,       FRomy und Magda Schneider:
-OL,19,       FMutter, Tochter, Rivalinnen?
+OL,5, 00:35  ZDF-History
+OL,6,        Heldinnen der Leinwand - Die
+OL,7,        gro~en Filmstars
+OL,8,F01:20  Terra X History
+OL,9,       FRomy und Magda Schneider:
+OL,10,       FMutter, Tochter, Rivalinnen?
+OL,11, 02:05  Terra X History
+OL,12,        100 Jahre Marilyn Monroe - Ihr
+OL,13,        wahres Gesicht
+OL,14,        (vom 24.5.2026)
+OL,15,F02:50  Terra X History
+OL,16,       FFernsehlegenden - Deutschlands
+OL,17,       Fgro~e Showmaster
+OL,18, 03:35  Terra X History
+OL,19,        Krimis, Heimat und Klimbim. Das
+OL,20,        Beste aus der Glotze
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@sDKVOhwdO_Oh}Ha|IPmjPHfboJQHfJrjQHfb|iP
-OL,26,AuJ@HFXvJ@HfZyj@HFPyKAHfB
+OL,26,@ndO_OhtdPaOh}Ha|iPmJ@HfZpj@HFPsJAHfBwJA
+OL,26,AHFhzjAHfZzKBHFP
 PN,74915
 SC,0015
 PS,C248
@@ -387,27 +387,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G15/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
-OL,5, 02:05  Terra X History
-OL,6,        100 Jahre Marilyn Monroe - Ihr
-OL,7,        wahres Gesicht
-OL,8,        (vom 24.5.2026)
-OL,9,F02:50  Terra X History
-OL,10,       FFernsehlegenden - Deutschlands
-OL,11,       Fgro~e Showmaster
-OL,12, 03:35  Terra X History
-OL,13,        Krimis, Heimat und Klimbim. Das
-OL,14,        Beste aus der Glotze
-OL,15,F04:20  Bares f}r Rares -
-OL,16,       FLieblingsst}cke
-OL,17,       FDie Tr|del-Show mit Horst
-OL,18,       FLichter
-OL,19, 05:00  ZDF.reportage
-OL,20,        Tatort Einkaufsmeile
-OL,21,        Diebe im Visier
+OL,5, 04:20  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,F05:00  ZDF.reportage
+OL,10,       FTatort Einkaufsmeile
+OL,11,       FDiebe im Visier
+OL,12,       CMontag, 21. Dezember
+OL,13, 05:30  ZDF-Morgenmagazin
+OL,14,F09:00  ZDFheute
+OL,15, 09:05  Volle Kanne - Service t{glich
+OL,16,F10:30  Notruf Hafenkante
+OL,17,       FLebensm}de
+OL,18, 11:15  SOKO Wismar
+OL,19,        Klassentreffen
+OL,20,F12:00  ARD-Mittagsmagazin
+OL,21,       Fmit Tagesschau
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@ndPaOh}Ha|iPmJAHfBqJAHFhtjAHfZwJBHFP{jB
-OL,26,AHF@{kBHFX
+OL,26,@}Ha|iPmJBHFPqjBHF@ujBHFXvjDHF@wjDHfBxJH
+OL,26,AHFXzjHHfJ|JIHF@|KJHF@
 PN,74916
 SC,0016
 PS,C248
@@ -415,16 +415,16 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G16/16
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 21. Dezember
-OL,5, 05:30  ZDF-Morgenmagazin
-OL,6,F09:00  ZDFheute
-OL,7, 09:05  Volle Kanne - Service t{glich
-OL,8,F10:30  Notruf Hafenkante
-OL,9,       FLebensm}de
-OL,10, 11:15  SOKO Wismar
-OL,11,        Klassentreffen
-OL,12,F12:00  ARD-Mittagsmagazin
-OL,13,       Fmit Tagesschau
+OL,5, 15:00  ZDFheute
+OL,6,F15:05  Bares f}r Rares
+OL,7,       FDie Tr|del-Show mit Horst
+OL,8,       FLichter
+OL,9, 16:00  heute - in Europa
+OL,10,F16:10  Die Rosenheim-Cops
+OL,11,       FEine Leiche zum Bier
+OL,12, 17:00  heute
+OL,13,F17:10  hallo deutschland
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iPmjBHFXnjDHF@ojDHfBpJHHFXrjHHfJtJI
-OL,26,AHF@tKJHF@
+OL,26,@}Ha|iPmjJHF@njJHfBqJKHF@rJKHFHtjKHF@ujK
+OL,26,AHFHuKLHF@

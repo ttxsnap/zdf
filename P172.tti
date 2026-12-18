@@ -3,7 +3,7 @@ PN,17200
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Fr 18.12.26 13:00 Uhr
+OL,2,D]G Wetter     Fr 18.12.26 17:00 Uhr
 OL,3,
 OL,4,FWetter heute Nacht und Tiefstwerte
 OL,5,
@@ -13,14 +13,14 @@ OL,8,Z^V    zR}V|~=    GS}den     0` -   8`
 OL,9,Z^V "oRRRRVVVVV4   GWesten    1` -  10`
 OL,10,Z^V  ~RRRRRVVVV1
 OL,11,Z^V bRRRRRRVVVV}  _V|Gleichter Regen,
-OL,12,Z^Vh~RRRRRRVRVVR0    Gbedeckt, stark
-OL,13,Z^RzRVVVRRRRRRV?5    Gbew|lkt
+OL,12,Z^Vh~RRRRRRVVVVV0    Gstark bew|lkt,
+OL,13,Z^RzRRVRRRRRRRV?5    Gbedeckt
 OL,14,Z^RkVRRVRRVVR/' ! _R|Gwolkig
-OL,15,Z^R*VRVVVVRV}
+OL,15,Z^R*VRVVVRRV}
 OL,16,Z^V"RRRVVVVVVt0
-OL,17,Z^R   VRVVVVVR}
+OL,17,Z^R   RRVVVVVR}
 OL,18,Z^R  `VVVVVVV?%
-OL,19,Z^R  j/VVVV/o0
+OL,19,Z^V  j/VVVV/o0
 OL,20,Z^V      "!
 OL,21,
 OL,22,

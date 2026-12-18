@@ -90,12 +90,12 @@ OL,13,G15.01. Cortina d'A./ITA Abfahrt
 OL,14,B16.01. Cortina d'A./ITA Abfahrt
 OL,15,G17.01. Cortina d'A./ITA Super-G
 OL,16,B19.01. Kronplatz/ITA    Riesenslalom
-OL,17,G23.01. Jasna/SVK        Riesenslalom
-OL,18,B24.01. Jasna/SVK        Slalom
-OL,19,G29.01. Kranjska Go./SLO Riesenslalom
-OL,20,B30.01. Kranjska Go./SLO Slalom
-OL,21,G04.02. WM/SUI           Super-G
-OL,22,B06.02. WM/SUI           Abfahrt
+OL,17,G20.01. Kronplatz/ITA    Riesenslalom .
+OL,18,B23.01. Jasna/SVK        Riesenslalom
+OL,19,G24.01. Jasna/SVK        Slalom
+OL,20,B29.01. Kranjska Go./SLO Riesenslalom
+OL,21,G30.01. Kranjska Go./SLO Slalom
+OL,22,B04.02. WM/SUI           Super-G
 OL,23,D]G770 <-                    weiter ->
 PN,78105
 SC,0005
@@ -103,19 +103,20 @@ PS,C248
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 5/5
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G09.02. WM/SUI           Team-Kombinat.
-OL,5,B11.02. WM/SUI           Riesenslalom
-OL,6,G13.02. WM/SUI           Slalom
-OL,7,B20.02. Lenzerheide/SUI  Super-G
-OL,8,G21.02. Lenzerheide/SUI  Super-G
-OL,9,B27.02. Garmisch/GER     Abfahrt
-OL,10,G28.02. Garmisch/GER     Abfahrt
-OL,11,B06.03. Soldeu/AND       Riesenslalom
-OL,12,G07.03. Soldeu/AND       Slalom
-OL,13,B12.03. Kvitfjell/NOR    Abfahrt
-OL,14,G13.03. Kvitfjell/NOR    Super-G
-OL,15,B20.03. Sun Valley/USA   Abfahrt
-OL,16,G21.03. Sun Valley/USA   Super-G
-OL,17,B23.03. Sun Valley/USA   Riesenslalom
-OL,18,G25.03. Sun Valley/USA   Slalom
+OL,4,G06.02. WM/SUI           Abfahrt
+OL,5,B09.02. WM/SUI           Team-Kombinat.
+OL,6,G11.02. WM/SUI           Riesenslalom
+OL,7,B13.02. WM/SUI           Slalom
+OL,8,G20.02. Lenzerheide/SUI  Super-G
+OL,9,B21.02. Lenzerheide/SUI  Super-G
+OL,10,G27.02. Garmisch/GER     Abfahrt
+OL,11,B28.02. Garmisch/GER     Abfahrt
+OL,12,G06.03. Soldeu/AND       Riesenslalom
+OL,13,B07.03. Soldeu/AND       Slalom
+OL,14,G12.03. Kvitfjell/NOR    Abfahrt
+OL,15,B13.03. Kvitfjell/NOR    Super-G
+OL,16,G20.03. Sun Valley/USA   Abfahrt
+OL,17,B21.03. Sun Valley/USA   Super-G
+OL,18,G23.03. Sun Valley/USA   Riesenslalom
+OL,19,B25.03. Sun Valley/USA   Slalom
 OL,23,D]G770 <-                M{nner -> 782

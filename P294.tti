@@ -5,18 +5,17 @@ PS,C248
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Regionalliga S}dwest
-OL,4,B19.Spieltag
-OL,6,BSamstag, 5.Dezember
-OL,7,GHessen Kassel -GFreiburg II  BAbgesagt
-OL,9,GEintracht Tri.-GVfR Mannheim G3:1G(0:1)
-OL,10,GHomburg       -GSGV Freiberg G1:0G(0:0)
-OL,11,GFSV Frankfurt -GMainz 05 II  G3:1G(2:0)
-OL,12,GOffenbach     -GSSV Ulm 1846 G1:2G(0:0)
-OL,13,GStutt.Kickers -GFrankfurt II G4:0G(2:0)
-OL,14,GSandhausen    -GSG Barockst. G0:0
-OL,15,GVfR Aalen     -GSteinbach H. G1:2G(1:0)
-OL,17,BSonntag, 6.Dezember
-OL,18,GK'lautern II  -GFC Walldorf  G2:1G(2:0)
+OL,4,B20.Spieltag
+OL,6,BSamstag, 20.Februar
+OL,7,GFrankfurt II  -GVfR Aalen
+OL,8,GEintracht Tri.-GHessen Kassel
+OL,9,GHomburg       -GSandhausen
+OL,10,GFC Walldorf   -GFSV Frankfurt
+OL,11,GMainz 05 II   -GOffenbach
+OL,12,GFreiburg II   -GStutt.Kickers
+OL,13,GSG Barockst.  -GSSV Ulm 1846
+OL,14,GSGV Freiberg  -GVfR Mannheim
+OL,15,GSteinbach H.  -GK'lautern II
 OL,23,D]G290 <-                   Tabelle ->
 PN,29402
 SC,0002

@@ -3,62 +3,25 @@ PN,79501
 SC,0001
 PS,C248
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 1/6
+OL,1,D]G ZDFtext  B]D     Skeleton     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Innsbruck/AUT (11.12.)
+OL,4,BWeltcup - Cortina d'Ampez./ITA (18.12.)
 OL,5,BRennen
-OL,6,BEndstand nach 2 L{ufen:
-OL,7,B                                   Zeit
-OL,8,G 1.J.Erlacher        AUT       1:51,040
-OL,9,G 2.D.Zhao            CHN         +0,050
-OL,10,C 2.H.Neise           GER         +0,050
-OL,11,G 4.A.Fumagalli       ITA         +0,100
-OL,12,G 5.K.Curtis          USA         +0,120
-OL,13,G 6.J.Flock           AUT         +0,170
-OL,14,G 7.K.Bos             NED         +0,300
-OL,15,C 8.S.Kreher          GER         +0,320
-OL,16,G 9.A.Fernst{dtova    CZE         +0,370
-OL,17,G10.M.Ro              USA         +0,400
-OL,18,G10.G.Wang            CHN         +0,400
-OL,19,G  .
-OL,20,C13.C.Leipold         GER         +0,500
-OL,21,C18.V.Hansova         GER         +1,140
+OL,6,E(7 von 24)
+OL,7,B                                 1.Lauf
+OL,8,C 1.H.Neise           GER         57,930
+OL,9,G 2.K.Bos             NED         +0,230
+OL,10,C 3.C.Leipold         GER         +0,300
+OL,11,G 4.A.Fernst{dtova    CZE         +0,320
+OL,12,G 5.M.Ro              USA         +0,620
+OL,13,C 6.V.Hansova         GER         +0,650
+OL,14,G 7.J.Erlacher        AUT         +1,050
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79502
 SC,0002
 PS,C248
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 2/6
-OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
-OL,4,BWeltcup (F)
-OL,5,C 1.S.Kreher             GER         585
-OL,6,C 2.H.Neise              GER         578
-OL,7,C 3.C.Leipold            GER         545
-OL,8,G 4.D.Zhao               CHN         538
-OL,9,G 5.A.Fumagalli          ITA         520
-OL,10,G  .
-OL,11,C 7.A.Fernst{dtova       CZE         480
-OL,12,C10.V.Hansova            GER         394
-OL,23,D]G790 <-                   Termine ->
-PN,79503
-SC,0003
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 3/6
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B18.12. Cortina/ITA      Rennen
-OL,5,G15.01. K|nigssee/GER    Rennen
-OL,6,B22.01. St.Moritz/SUI    Rennen
-OL,7,G29.01. Winterberg/GER   Rennen
-OL,8,B05.02. Sigulda/LAT      Rennen
-OL,9,G18.02. WM/NOR           Lauf 1 & 2
-OL,10,B19.02. WM/NOR           Lauf 3 & 4
-OL,23,D]G790 <-                    M{nner ->
-PN,79504
-SC,0004
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 4/6
+OL,1,D]G ZDFtext  B]D     Skeleton     D 2/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Innsbruck/AUT (11.12.)
 OL,5,BRennen
@@ -75,33 +38,3 @@ OL,15,G 7.A.Florian         USA         +0,550
 OL,16,G 9.A.Schlintner      AUT         +0,690
 OL,17,C10.L.Nydegger        GER         +0,720
 OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79505
-SC,0005
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 5/6
-OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
-OL,4,BWeltcup (M)
-OL,5,C 1.F.Keisinger          GER         635
-OL,6,G 2.A.Bagnis             ITA         626
-OL,7,G 3.S.Maier              AUT         594
-OL,8,G 4.S.Jung               KOR         577
-OL,9,C 5.A.Jungk              GER         568
-OL,10,G  .
-OL,11,C 6.L.Nydegger           GER         512
-OL,12,C12.S.R|ttig             GER         328
-OL,23,D]G790 <-                   Termine ->
-PN,79506
-SC,0006
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 6/6
-OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B19.12. Cortina/ITA      Rennen
-OL,5,G15.01. K|nigssee/GER    Rennen
-OL,6,B23.01. St.Moritz/SUI    Rennen
-OL,7,G29.01. Winterberg/GER   Rennen
-OL,8,B05.02. Sigulda/LAT      Rennen
-OL,9,G18.02. WM/NOR           Lauf 1 & 2
-OL,10,B19.02. WM/NOR           Lauf 3 & 4
-OL,23,D]G790 <-        Eisschnelllauf -> 796

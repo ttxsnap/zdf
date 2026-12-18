@@ -13,8 +13,8 @@ OL,8,F10:30 Notruf Hafenkante ...........F307
 OL,9,      FVersuchungCUT AD
 OL,10, 11:15 SOKO Wismar .................G308
 OL,11,       HochspannungCUT AD
-OL,12,C12:00 ZDF-Mittagsmagazin ..........C309
-OL,13,      Cmit ZDFheute UT
+OL,12,F12:00 ZDF-Mittagsmagazin ..........F309
+OL,13,      Fmit ZDFheuteCUT
 OL,14, 14:00 heute - in Deutschland ......G311
 OL,15,F14:15 Die K}chenschlacht ..........F312
 OL,16,      FNelson M}ller sucht den
@@ -35,9 +35,9 @@ OL,7,F16:00 heute - in EuropaCUTF........F314
 OL,8, 16:10 Die Rosenheim-Cops ..........G316
 OL,9,       Mozarts kleiner BruderCUT AD
 OL,10,F17:00 heuteCUT
-OL,11, 17:15 Handball-EM der Frauen
-OL,12,       Ungarn - Deutschland
-OL,13,       HalbfinaleCUT ADG............G317
+OL,11,C17:15 Handball-EM der Frauen
+OL,12,      CUngarn - Deutschland
+OL,13,      CHalbfinale UT AD ............C317
 OL,14,F18:25 heuteCUTF....................F310
 OL,15, 18:34 WetterCUT
 OL,16,F18:35 Handball-EM der Frauen

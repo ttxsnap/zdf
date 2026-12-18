@@ -5,19 +5,17 @@ PS,C248
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G   Regionalliga Nord
-OL,4,B21.Spieltag
-OL,6,BFreitag, 4.Dezember
-OL,7,GVfB L}beck    -G1.FC Ph|nix  G1:1G(1:1)
-OL,8,GW.Bremen II   -GDrocht./AsselG0:1G(0:1)
-OL,10,BSamstag, 5.Dezember
-OL,11,GHSC Hannover  -GVfB OldenburgG1:2G(0:1)
-OL,12,GEmden         -GA.DelmenhorstG3:1G(2:0)
-OL,13,GSSV Jeddeloh  -GEimsb}ttel   G2:0G(1:0)
-OL,14,GHannov.96 II  -GBremer SV    G4:1G(2:0)
-OL,16,BSonntag, 6.Dezember
-OL,17,GHSV II        -GW.Flensburg  G5:1G(3:1)
-OL,18,GE.Norderstedt -GSt.Pauli II  G1:1G(0:1)
-OL,19,GSV Todesfelde -GSch|ningen   BAbgesagt
+OL,4,B22.Spieltag
+OL,6,BSamstag, 13.Februar
+OL,7,GBremer SV     -GSSV Jeddeloh
+OL,8,G1.FC Ph|nix   -GHannov.96 II
+OL,9,GA.Delmenhorst -GE.Norderstedt
+OL,10,GSch|ningen    -GEmden
+OL,11,GVfB Oldenburg -GW.Bremen II
+OL,12,GEimsb}ttel    -GVfB L}beck
+OL,13,GHSV II        -GHSC Hannover
+OL,14,GW.Flensburg   -GSV Todesfelde
+OL,15,GSt.Pauli II   -GDrocht./Assel
 OL,23,D]G290 <-                   Tabelle ->
 PN,29102
 SC,0002

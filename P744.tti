@@ -151,7 +151,7 @@ OL,21,GLUDWIGSHAFEN              -     97.3
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74407
 SC,0007
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 7/11
 OL,2,D]G Bouquet
@@ -176,7 +176,7 @@ OL,21,GNORDEN                    -    105.3
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74408
 SC,0008
-PS,8240
+PS,C248
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 8/11
 OL,2,D]G Bouquet

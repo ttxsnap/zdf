@@ -6,25 +6,23 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/14
 OL,2,D]G Programm
 OL,4,       CFreitag, 18. Dezember
-OL,5, 16:10  Die Rosenheim-Cops
-OL,6,        Mozarts kleiner Bruder
-OL,7,F17:15  Handball-EM der Frauen
-OL,8,       FUngarn - Deutschland
-OL,9,       FHalbfinale
-OL,10, 18:35  Handball-EM der Frauen
-OL,11,        Ungarn - Deutschland
-OL,12,        Halbfinale
-OL,13,F20:15  Die Chefin
-OL,14,       FSchwarzmond
-OL,15, 21:15  SOKO Leipzig
-OL,16,        Das Kartenhaus
-OL,17,F00:15  Terra X
-OL,18,       FVor der Eiszeit
-OL,19,       FJagd nach dem {ltesten Erbgut
-OL,20,       Fder Welt
+OL,5, 17:15  Handball-EM der Frauen
+OL,6,        Ungarn - Deutschland
+OL,7,        Halbfinale
+OL,8,F18:35  Handball-EM der Frauen
+OL,9,       FUngarn - Deutschland
+OL,10,       FHalbfinale
+OL,11, 20:15  Die Chefin
+OL,12,        Schwarzmond
+OL,13,F21:15  SOKO Leipzig
+OL,14,       FDas Kartenhaus
+OL,15, 00:15  Terra X
+OL,16,        Vor der Eiszeit
+OL,17,        Jagd nach dem {ltesten Erbgut
+OL,18,        der Welt
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|ILmJKHFHojKHfJrjKHfJrKLHfRuJPHfJwjP
-OL,26,AHfJ|iLyJ@HfJyk@HF@
+OL,26,@}Ha|ILmjKHfJpjKHfJpKLHfRsJPHfJujPHfJ|iL
+OL,26,AwJ@HfJwk@HF@
 PN,74802
 SC,0002
 PS,C248
@@ -104,7 +102,7 @@ OL,26,@tDO^qruDJTo|`o|}Ha|IPmj@HFXpJAHFPpkAHfB
 OL,26,AsJBHfJwJCHF`zJCHfjzkCHFP
 PN,74805
 SC,0005
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/14
 OL,2,D]G Programm
@@ -328,9 +326,16 @@ OL,10,       FAbenteuerfilm CH/D/2024
 OL,11, 10:40  Rapunzel und die R}ckkehr der
 OL,12,        Falken
 OL,13,F12:10  Michel in der Suppensch}ssel
+OL,14, 13:45  Eine fast perfekte Bescherung
+OL,15,        Weihnachtsfilm D/2025
+OL,16,F15:15  Inga Lindstr|m: Liebe verj{hrt
+OL,17,       Fnicht
+OL,18,       FLiebesgeschichte aus Schweden
+OL,19, 16:45  Die Rosenheim-Cops
+OL,20,        M|rderische Gesellschaft
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|ISmjCHfbnjDHF@sJHHF`uJIHFHukIHfb
-OL,26,A
+OL,26,@}Ha|ISmjCHfbnjDHF@sJHHF`uJIHFHvjIHfbxjJ
+OL,26,AHfJ{JKHfb{KLHfJ
 PN,74814
 SC,0014
 PS,C248

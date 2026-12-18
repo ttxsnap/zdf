@@ -1,39 +1,18 @@
 DE,ZDF HD
 PN,56201
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel,FSamstag, 12.12.2026
-OL,7,FLosnummer 1 Million Euro:
-OL,8, 3.584.149
-OL,10,FLosnummer je 100.000 Euro:
-OL,11, 0.294.414  2.834.489
-OL,13,FLosnummer 50.000 Euro:
-OL,14, 4.124.422
-OL,16,FLosnummer 10.000 Euro:
-OL,17, 0.428.870
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-FL,2FF,2FF,2FF,2FF,2FF,2FF
-PN,56202
 SC,0001
 PS,C248
 CT,8,T
 OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 1/8
 OL,2,D] GService              SKL
 OL,3,K
-OL,4, 18.12.2026, 13:10     CgesternG/ heute
+OL,4, 18.12.2026, 17:10     CgesternG/ heute
 OL,6,FEuro-Joker / 10.000 Euro st}ndlich
 OL,9,F01.00 G1.350.523    F13.00 G1.160.367
-OL,10,F02.00 G3.814.534    F14.00 C0.476.714
-OL,11,F03.00 G1.920.504    F15.00 C1.720.412
-OL,12,F04.00 G2.940.882    F16.00 C2.771.588
-OL,13,F05.00 G0.325.955    F17.00 C4.385.236
+OL,10,F02.00 G3.814.534    F14.00 G1.656.589
+OL,11,F03.00 G1.920.504    F15.00 G0.840.979
+OL,12,F04.00 G2.940.882    F16.00 G4.565.077
+OL,13,F05.00 G0.325.955    F17.00 G4.186.266
 OL,14,F06.00 G1.980.113    F18.00 C1.420.728
 OL,15,F07.00 G3.379.165    F19.00 C4.321.512
 OL,16,F08.00 G3.914.937    F20.00 C1.601.486
@@ -44,9 +23,9 @@ OL,20,F12.00 G4.493.935    F24.00 C1.826.922
 OL,21,       G                 - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56203
+PN,56202
 SC,0002
-PS,C248
+PS,8240
 CT,8,T
 OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 2/8
 OL,2,D] GService              SKL
@@ -61,47 +40,7 @@ OL,12, 4.482.969
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56204
-SC,0002
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 2/2
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel,FSamstag, 12.12.2026
-OL,8,FEndziffer je 1.000 Euro:
-OL,9, -.--1.004  -.--1.185  -.--4.189
-OL,10, -.--5.968  -.--7.282  -.--9.235
-OL,12,FEndziffer je 200 Euro:
-OL,13, -.---.-14  -.---.-15  -.---.-68
-OL,15,FEs sind keine Erg{nzungsz}ge
-OL,16,Fangefallen.
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56205
-SC,0003
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 3/3
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,FSKL Traum-Joker, SKL-Adventskalender
-OL,6,FMittwoch, 16.12.2026
-OL,7,FEndziffer je 2.000 Euro:
-OL,8, -.109.828  -.963.836
-OL,10,FDonnerstag, 17.12.2026
-OL,11,FLosnummer 25.000 Euro:
-OL,12, 3.845.749
-OL,14,FFreitag, 18.12.2026
-OL,15,FEndziffer je 500 Euro:
-OL,16, -.037.046  -.335.156  -.544.372
-OL,17, -.669.507  -.851.390
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56206
+PN,56203
 SC,0003
 PS,C248
 CT,8,T
@@ -122,7 +61,7 @@ OL,18, 3.950.666
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56207
+PN,56204
 SC,0004
 PS,C248
 CT,8,T
@@ -142,48 +81,7 @@ OL,17, 0.428.870
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56208
-SC,0004
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 4/4
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FTiny House im Wert von 100.000 Euro:
-OL,7, 3.156.729
-OL,9,FLosnummer je 10.000 Euro:
-OL,10, 3.384.519
-OL,12,FLosnummer je 1.000 Euro:
-OL,13, -.381.922  -.514.497
-OL,15,FLosnummer je 100 Euro:
-OL,16, -.-08.626  -.-33.816
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56209
-SC,0005
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 5/5
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FLosnummer je 50 Euro:
-OL,7, -.--4.410  -.--6.635
-OL,9,FLosnummer je 10 Euro:
-OL,10, -.---.032  -.---.072
-OL,12,FLosnummer je 5 Euro:
-OL,13, -.---.-07  -.---.-73
-OL,15,FLosnummer je 2,50 Euro:
-OL,16, -.---.079  -.---.094  -.---.391
-OL,17, -.---.402  -.---.494  -.---.-08
-OL,18, -.---.-09  -.---.-11  -.---.-17
-OL,19, -.---.--3
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56210
+PN,56205
 SC,0005
 PS,C248
 CT,8,T
@@ -202,7 +100,7 @@ OL,16,Fangefallen.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56211
+PN,56206
 SC,0006
 PS,C248
 CT,8,T
@@ -223,29 +121,7 @@ OL,17, -.669.507  -.851.390
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56212
-SC,0006
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 6/6
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FLosnummer je 50 Euro:
-OL,7, -.--4.410  -.--6.635
-OL,9,FLosnummer je 10 Euro:
-OL,10, -.---.032  -.---.072
-OL,12,FLosnummer je 5 Euro:
-OL,13, -.---.-07  -.---.-73
-OL,15,FLosnummer je 2,50 Euro:
-OL,16, -.---.079  -.---.094  -.---.391
-OL,17, -.---.402  -.---.494  -.---.-08
-OL,18, -.---.-09  -.---.-11  -.---.-17
-OL,19, -.---.--3
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56213
+PN,56207
 SC,0007
 PS,C248
 CT,8,T
@@ -264,29 +140,7 @@ OL,16, -.-08.626  -.-33.816
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56214
-SC,0007
-PS,C248
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 7/7
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 15.12.2026
-OL,6,FLosnummer je 50 Euro:
-OL,7, -.--4.410  -.--6.635
-OL,9,FLosnummer je 10 Euro:
-OL,10, -.---.032  -.---.072
-OL,12,FLosnummer je 5 Euro:
-OL,13, -.---.-07  -.---.-73
-OL,15,FLosnummer je 2,50 Euro:
-OL,16, -.---.079  -.---.094  -.---.391
-OL,17, -.---.402  -.---.494  -.---.-08
-OL,18, -.---.-09  -.---.-11  -.---.-17
-OL,19, -.---.--3
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56215
+PN,56208
 SC,0008
 PS,C248
 CT,8,T
