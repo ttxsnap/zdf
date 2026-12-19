@@ -3,50 +3,29 @@ PN,79401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 1/5
+OL,1,D]G ZDFtext  B]D       Bob        D 1/4
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Innsbruck/AUT (13.12.)
-OL,5,BViererbob
+OL,4,BWeltcup - Cortina d'Ampez./ITA (19.12.)
+OL,5,BZweierbob
 OL,6,BEndstand nach 2 L{ufen:
 OL,7,B                                   Zeit
-OL,8,C 1.F.Friedrich                 1:43,260
-OL,9,C 2.A.Ammour                      +0,160
-OL,10,G 3.M.Vogt                        +0,280
-OL,11,C 4.M.Illmann                     +0,400
-OL,12,G 5.M.Treichl                     +0,470
-OL,13,G 6.K.Sun                         +0,490
-OL,14,G 7.B.Hall                        +0,560
-OL,15,G 8.J.Kim                         +0,640
-OL,16,G 9.P.Baumgartner                 +0,840
-OL,17,G10.T.Rohner                      +0,880
-OL,18,G10.Nick Gleeson                  +0,880
-OL,23,D]G790 <-                    weiter ->
+OL,8,C 1.A.Ammour                    1:51,850
+OL,9,C 2.M.Illmann                     +0,550
+OL,10,G 3.P.Baumgartner                 +0,740
+OL,11,G 4.B.Hall                        +0,770
+OL,12,C 5.F.Friedrich                   +0,790
+OL,13,G 6.M.Tentea                      +0,850
+OL,14,G 7.J.Kim                         +0,860
+OL,15,G 8.M.Vogt                        +0,980
+OL,16,G 9.F.del Duca                    +1,210
+OL,17,G10.K.Horn                        +1,270
+OL,18,G10.K.Sun                         +1,270
+OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 2/5
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Innsbruck/AUT (12.12.)
-OL,5,BViererbob
-OL,6,BEndstand nach 2 L{ufen:
-OL,7,B                                   Zeit
-OL,8,C 1.F.Friedrich                 1:42,670
-OL,9,C 2.M.Illmann                     +0,300
-OL,10,C 3.A.Ammour                      +0,430
-OL,11,G 4.B.Hall                        +0,450
-OL,12,G 5.P.Baumgartner                 +0,570
-OL,13,G 6.J.Kim                         +0,700
-OL,14,G 7.K.Sun                         +0,720
-OL,15,G 8.M.Treichl                     +0,820
-OL,16,G 9.F.del Duca                    +1,110
-OL,17,G10.J.Mandlbauer                  +1,160
-OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79403
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 3/5
+OL,1,D]G ZDFtext  B]D       Bob        D 2/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BGesamt (M)
 OL,5,C 1.F.Friedrich          GER        1335
@@ -55,17 +34,17 @@ OL,7,C 3.M.Illmann            GER        1194
 OL,8,G 4.B.Hall               GBR        1096
 OL,9,G 5.J.Kim                KOR        1032
 OL,14,B2er Bob (M)
-OL,15,C 1.Francesco Friedrich    GER       450
-OL,16,C 2.Adam Ammour            GER       420
-OL,17,C 3.Maximilian Illmann     GER       400
-OL,18,G 4.Jinsu Kim              KOR       376
-OL,19,G 5.Bradley Hall           GBR       368
+OL,15,C 1.Adam Ammour            GER       645
+OL,16,C 2.Francesco Friedrich    GER       634
+OL,17,C 3.Maximilian Illmann     GER       610
+OL,18,G 4.Bradley Hall           GBR       560
+OL,19,G 5.Jinsu Kim              KOR       544
 OL,23,D]G790 <-                    weiter ->
-PN,79404
-SC,0004
+PN,79403
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 4/5
+OL,1,D]G ZDFtext  B]D       Bob        D 3/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,B4er Bob (M)
 OL,5,C 1.Francesco Friedrich    GER       885
@@ -74,24 +53,23 @@ OL,7,C 3.Maximilian Illmann     GER       794
 OL,8,G 4.Bradley Hall           GBR       728
 OL,9,G 5.Markus Treichl         AUT       720
 OL,23,D]G790 <-                   Termine ->
-PN,79405
-SC,0005
+PN,79404
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 5/5
+OL,1,D]G ZDFtext  B]D       Bob        D 4/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B19.12. Cortina/ITA      Zweierbob
-OL,5,G20.12. Cortina/ITA      Viererbob
-OL,6,B16.01. K|nigssee/GER    Zweierbob
-OL,7,G17.01. K|nigssee/GER    Viererbob
-OL,8,B23.01. St.Moritz/SUI    Zweierbob
-OL,9,G24.01. St.Moritz/SUI    Viererbob
-OL,10,B30.01. Winterberg/GER   Zweierbob
-OL,11,G31.01. Winterberg/GER   Viererbob
-OL,12,B06.02. Sigulda/LAT      Zweierbob
-OL,13,G07.02. Sigulda/LAT      Zweierbob
-OL,14,B20.02. WM/NOR           Zweier Lauf1&2
-OL,15,G21.02. WM/NOR           Zweier Lauf3&4
-OL,16,B27.02. WM/NOR           Vierer Lauf1&2
-OL,17,G28.02. WM/NOR           Vierer Lauf3&4
+OL,4,B20.12. Cortina/ITA      Viererbob
+OL,5,G16.01. K|nigssee/GER    Zweierbob
+OL,6,B17.01. K|nigssee/GER    Viererbob
+OL,7,G23.01. St.Moritz/SUI    Zweierbob
+OL,8,B24.01. St.Moritz/SUI    Viererbob
+OL,9,G30.01. Winterberg/GER   Zweierbob
+OL,10,B31.01. Winterberg/GER   Viererbob
+OL,11,G06.02. Sigulda/LAT      Zweierbob
+OL,12,B07.02. Sigulda/LAT      Zweierbob
+OL,13,G20.02. WM/NOR           Zweier Lauf1&2
+OL,14,B21.02. WM/NOR           Zweier Lauf3&4
+OL,15,G27.02. WM/NOR           Vierer Lauf1&2
+OL,16,B28.02. WM/NOR           Vierer Lauf3&4
 OL,23,D]G790 <-              Skeleton -> 795

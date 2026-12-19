@@ -9,7 +9,7 @@ OL,4,B17.Spieltag
 OL,6,BFreitag, 18.Dezember
 OL,7,GTelstar       -GWillem II    G2:0G(2:0)
 OL,9,BSamstag, 19.Dezember
-OL,10,GExcelsior     -GAZ Alkmaar   B16:30 Uhr
+OL,10,GExcelsior     -GAZ Alkmaar   E1:1
 OL,11,GSittard       -GSp.Rotterdam B18:45 Uhr
 OL,12,GFC Utrecht    -GHeerenveen   B21:00 Uhr
 OL,14,BSonntag, 20.Dezember
@@ -25,17 +25,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GNiederlande - Eredivisie
-OL,4,BStand: 18.Dezember
+OL,4,ELive-Tabelle
 OL,5,G 1.PSV Eindhoven 16 12  2  2  54:18  38
 OL,6,B 2.Ajax          16 10  5  1  42:17  35
 OL,7,G 3.Heerenveen    16 10  3  3  34:19  33
 OL,8,B 4.T.Enschede    15  9  3  3  35:16  30
-OL,9,B 5.AZ Alkmaar    16  8  3  5  31:21  27
+OL,9,B 5.AZ Alkmaar    17  8  4  5  32:22  28
 OL,10,B 6.Feyenoord     16  7  5  4  44:28  26
 OL,11,B 7.Sittard       16  6  6  4  22:23  24
-OL,12,G 8.Groningen     16  5  5  6  38:38  20
-OL,13,G 9.NEC Nijmegen  16  5  5  6  25:26  20
-OL,14,G10.Excelsior     15  6  2  7  22:31  20
+OL,12,G 8.Excelsior     16  6  3  7  23:32  21
+OL,13,G 9.Groningen     16  5  5  6  38:38  20
+OL,14,G10.NEC Nijmegen  16  5  5  6  25:26  20
 OL,15,G11.Go Ahead Eag. 16  5  5  6  27:37  20
 OL,16,G12.SC Cambuur    16  5  4  7  32:35  19
 OL,17,G13.FC Utrecht    16  5  3  8  28:44  18

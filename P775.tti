@@ -1,74 +1,26 @@
 DE,ZDF HD
-PN,77501
-SC,0001
+PN,77500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 1/3
+OL,1,D]G ZDFtext  B]D     Skispringen
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Titisee-Neustadt/GER (13.12.)
-OL,5,BHS 142 Einzel
-OL,6,BEndstand nach 2 Durchg{ngen:
+OL,4,BWeltcup - Engelberg/SUI (19.12.)
+OL,5,BHS 140 Einzel
+OL,6,E(10 von 30)
 OL,7,B                       1.DG  2.DG  Pkt.
-OL,8,G 1.R.Kobayashi  JPN   141,7 152,3 294,0
-OL,9,G 2.M.Ortner     AUT   141,6 146,1 287,7
-OL,10,G 3.R.Zimmermann AUT   141,4 134,6 276,0
-OL,11,G 4.R.Nikaido    JPN   136,3 139,1 275,4
-OL,12,G 5.I.Langmo     NOR   139,2 134,6 273,8
-OL,13,C 6.P.Raimund    GER   131,2 139,0 270,2
-OL,14,G 7.J.Colby      USA   128,5 139,7 268,2
-OL,15,G 8.J.Forfang    NOR   138,7 129,2 267,9
-OL,16,G 9.R.Imhof      SUI   134,9 130,9 265,8
-OL,17,G10.K.Bickner    USA   134,7 130,4 265,1
-OL,18,G  .
-OL,19,C22.L.Roth       GER   120,9 116,7 237,6
-OL,20,C25.P.Paschke    GER   115,5 112,8 228,3
-OL,21,C28.K.Geiger     GER   115,0  96,6 211,6
-OL,22,C38.A.Wellinger  GER   110,2     - 110,2
-OL,23,D]G770 <-                    weiter ->
-PN,77502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 2/3
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Titisee-Neustadt/GER (12.12.)
-OL,5,BHS 142 Einzel
-OL,6,BEndstand nach 2 Durchg{ngen:
-OL,7,B                       1.DG  2.DG  Pkt.
-OL,8,G 1.M.Lindvik    NOR   146,9 161,0 307,9
-OL,9,G 2.R.Kobayashi  JPN   145,9 157,5 303,4
-OL,10,G 3.S.Embacher   AUT   154,7 148,4 303,1
-OL,11,G 4.N.Nakamura   JPN   146,4 152,7 299,1
-OL,12,G 5.R.Zimmermann AUT   148,0 147,7 295,7
-OL,13,G 6.R.Nikaido    JPN   145,7 148,7 294,4
-OL,14,G 7.A.Lanisek    SLO   137,3 150,5 287,8
-OL,15,G 8.M.Ortner     AUT   138,7 148,5 287,2
-OL,16,G 9.K.Tomasiak   POL   141,4 145,4 286,8
-OL,17,G10.G.Deschwand. SUI   141,0 144,5 285,5
-OL,18,G  .
-OL,19,C12.P.Raimund    GER   136,1 142,9 279,0
-OL,20,C19.A.Wellinger  GER   125,5 137,2 262,7
-OL,21,C28.P.Paschke    GER   127,1 118,1 245,2
-OL,22,C39.K.Geiger     GER   115,1     - 115,1
-OL,23,D]G770 <-                    weiter ->
-PN,77503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 3/3
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Titisee-Neustadt/GER (11.12.)
-OL,5,BHS 142 Team
-OL,6,BEndstand nach 2 Durchg{ngen:
-OL,7,B                                 Punkte
-OL,8,G 1.\sterreich                    1086,9
-OL,9,G 2.Japan                         1073,1
-OL,10,G 3.Norwegen                      1031,9
-OL,11,G 4.Schweiz                        981,9
-OL,12,G 5.USA                            975,4
-OL,13,C 6.Deutschland                    932,9
-OL,14,G 7.Slowenien                      884,8
-OL,15,G 8.Polen                          867,9
-OL,16,G 9.Finnland                       427,4
-OL,17,G10.Frankreich                     338,3
+OL,8,G 1.Y.Sato       JPN   137,3 135,7 273,0
+OL,9,G 2.I.Langmo     NOR   136,7 135,7 272,4
+OL,10,G 3.K.Bickner    USA   134,7 135,7 270,4
+OL,11,G 4.R.Imhof      SUI   134,9 135,4 270,3
+OL,12,G 5.V.Foubert    FRA   138,9 130,1 269,0
+OL,13,G 6.Y.Nakamura   JPN   137,5 130,3 267,8
+OL,14,C 7.P.Paschke    GER   136,7 130,2 266,9
+OL,15,G 8.J.Forfang    NOR   134,8 130,0 264,8
+OL,16,G 9.H.Granerud   NOR   134,8 121,6 256,4
+OL,17,G10.S.Hauswirth  SUI   135,2 120,9 256,1
+OL,18,C34.A.Wellinger  GER   130,8     - 130,8
+OL,19,C37.K.Geiger     GER   128,7     - 128,7
+OL,20,C48.F.Hoffmann   GER   119,9     - 119,9
 OL,23,D]G770 <-         Weltcupst{nde -> 776
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

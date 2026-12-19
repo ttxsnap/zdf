@@ -12,9 +12,9 @@ OL,7,G1.FC N}rnberg -GOsnabr}ck    G2:2G(1:0)
 OL,8,GCottbus       -GHolstein KielG1:0G(0:0)
 OL,9,              B-> 277-278
 OL,10,BSamstag, 19.Dezember
-OL,11,GVfL Wolfsburg -GBielefeld    B13:00 Uhr
-OL,12,GFC St.Pauli   -GHertha BSC   B13:00 Uhr
-OL,13,GKarlsruher SC -GDyn.Dresden  B13:00 Uhr
+OL,11,GVfL Wolfsburg -GBielefeld    G1:1G(1:1)
+OL,12,GFC St.Pauli   -GHertha BSC   G1:4G(0:2)
+OL,13,GKarlsruher SC -GDyn.Dresden  G3:4G(1:2)
 OL,14,              B-> 279-281
 OL,15,GVfL Bochum    -GMagdeburg    B20:30 Uhr
 OL,16,              B-> 282
@@ -26,5 +26,4 @@ OL,21,              B-> 283-285
 OL,22,
 OL,23,D]G250 <-               Tabelle -> 275
 OL,24,
-OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

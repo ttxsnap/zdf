@@ -1,31 +1,22 @@
 DE,ZDF HD
-PN,25101
-SC,0001
+PN,25100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
+OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]G   Aktueller Spieltag
+OL,3,
 OL,4,BBundesliga, 14.Spieltag
-OL,6,GB.Leverkusen  -GE.Frankfurt  B15:30 Uhr
-OL,7, B-> 257
-OL,8,GFC Augsburg   -GSC Paderborn B15:30 Uhr
-OL,9,GMainz 05      -G1.FC K|ln    B15:30 Uhr
-OL,10,GSV Elversberg -GHamburger SV B15:30 Uhr
-OL,11,GRB Leipzig    -GBor.Dortmund B18:30 Uhr
-OL,23,D]G250 <-                    weiter ->
-PN,25102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
-OL,2,D]G  Sport  D]G   Aktueller Spieltag
-OL,4,B2.Bundesliga, 16.Spieltag
-OL,6,GVfL Wolfsburg -GBielefeld    B13:00 Uhr
-OL,7, B-> 279
-OL,8,GFC St.Pauli   -GHertha BSC   B13:00 Uhr
-OL,9, B-> 280
-OL,10,GKarlsruher SC -GDyn.Dresden  B13:00 Uhr
-OL,11, B-> 281
-OL,12,GVfL Bochum    -GMagdeburg    B20:30 Uhr
-OL,13, B-> 282
+OL,5,
+OL,6,GB.Leverkusen  -GE.Frankfurt  E2:0G(1:0)
+OL,7, E-> 257
+OL,8,GFC Augsburg   -GSC Paderborn E3:2G(0:1)
+OL,9, E-> 259
+OL,10,GMainz 05      -G1.FC K|ln    E2:2G(2:1)
+OL,11, E-> 261
+OL,12,GSV Elversberg -GHamburger SV E1:1G(0:0)
+OL,13, E-> 263
+OL,14,GRB Leipzig    -GBor.Dortmund B18:30 Uhr
+OL,15, B-> 265
 OL,23,D]G250 <-            Bundesliga -> 252
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

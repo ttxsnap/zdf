@@ -3,7 +3,7 @@ PN,74701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 19. Dezember
 OL,5, 19:25  Lena Lorenz - L}genbaby (1)
@@ -30,7 +30,7 @@ PN,74702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CDienstag, 22. Dezember
 OL,5, 20:15  Pretty Woman
@@ -56,7 +56,7 @@ PN,74703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CFreitag, 25. Dezember
 OL,5, 12:35  Ich hab den Weihnachtsmann
@@ -81,7 +81,7 @@ PN,74704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 09:00  Der R{uber Hotzenplotz
@@ -108,7 +108,7 @@ PN,74705
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 01:20  James Bond 007 - Der Mann mit
@@ -135,7 +135,7 @@ PN,74706
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 28. Dezember
 OL,5, 02:25  Stockholm Bloodbath
@@ -148,7 +148,29 @@ OL,11,       CMittwoch, 30. Dezember
 OL,12, 20:15  Der Kommissar und der See -
 OL,13,        Sp{tlese
 OL,14,        Krimi D/2026
+OL,15,       CDonnerstag, 31. Dezember
+OL,16,F11:20  Rosamunde Pilcher: Vollkommen
+OL,17,       Funerwartet
+OL,18,       FNach der Kurzgeschichte "The
+OL,19,       Flight"
+OL,20,       FLiebesfilm D/2015
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iTmJAHfRmKBHfbpjQHF@pk@HfB|IXtJPHfJ
-OL,26,AtkPHfb
+OL,26,A|iXxjHHFPxKIHFh
+PN,74707
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/7
+OL,2,D]G Programm           Spielfilm
+OL,4,       CDonnerstag, 31. Dezember
+OL,5, 12:50  Das Traumschiff
+OL,6,        Bali
+OL,7,        D/2012
+OL,8,F14:25  Das Traumschiff
+OL,9,       FMauritius
+OL,10,       FLiebesfilm D/2014
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iXmJIHFhpJJHfRpKKHF@

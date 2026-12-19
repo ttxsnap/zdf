@@ -12,16 +12,16 @@ OL,7,Gbis 1200 m sowie im Allg{u sp{ter
 OL,8,G]bergang in Schnee m|glich.
 OL,9,G]berwiegend trocken mit sonnigen
 OL,10,GMomenten voraussichtlich in einem
-OL,11,GStreifen vom Rheinland und
-OL,12,GRhein-Neckar-Raum bis nach
-OL,13,GSchleswig-Holstein. H|chsttemperatur 6
-OL,14,Gbis 12 Grad, in S}dostbayern um 3
-OL,15,GGrad. Schwacher bis m{~iger Wind aus
-OL,16,GS}d bis S}dost, in den Alpen anfangs
-OL,17,Gnoch F|hnsturm.  In der Nacht zum
-OL,18,GMontag teils wolkig, teils bedeckt und
-OL,19,Ggebietsweise leichter Regen, im
-OL,20,GS}dosten lokal gefrierend.
+OL,11,GStreifen vom Rheinland bis nach
+OL,12,GSchleswig-Holstein. H|chsttemperatur 6
+OL,13,Gbis 12 Grad, in S}dostbayern um 3
+OL,14,GGrad. Schwacher bis m{~iger Wind aus
+OL,15,GS}d bis S}dost, in den Alpen anfangs
+OL,16,Gnoch F|hnsturm.  In der Nacht zum
+OL,17,GMontag teils wolkig, teils bedeckt und
+OL,18,Ggebietsweise leichter Regen, im
+OL,19,GS}dosten lokal gefrierend. An den
+OL,20,GAlpen oberhalb von 1000 m Schnee.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
 PN,17602
 SC,0002
@@ -29,9 +29,8 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GAn den Alpen oberhalb von 1000 m
-OL,5,GSchnee. Im Norden und Osten sp{ter
-OL,6,Gmeist trocken und verbreitet neblig.
-OL,7,GTemperaturr}ckgang auf 6 Grad an der
-OL,8,GNordsee und bis -2 Grad in Ostbayern.
+OL,4,GIm Norden und Osten sp{ter meist
+OL,5,Gtrocken und verbreitet neblig.
+OL,6,GTemperaturr}ckgang auf 6 Grad an der
+OL,7,GNordsee und bis -2 Grad in Ostbayern.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

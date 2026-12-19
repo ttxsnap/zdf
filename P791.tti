@@ -1,20 +1,130 @@
 DE,ZDF HD
-PN,79100
-SC,0000
+PN,79101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D      Rodeln        1/1
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 1/7
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,3,
 OL,4,BWeltcup - Yanqing/CHN (19.12.)
 OL,5,BEinsitzer
-OL,6,E2. Lauf (6 von 23)
+OL,6,BEndstand nach 2 L{ufen:
 OL,7,B                                   Zeit
-OL,8,G 1.D.Schwarz         AUT       1:59,675
-OL,9,G 2.C.Nash            CAN         +0,699
-OL,10,G 3.E.Susko           CAN         +1,076
-OL,11,G 4.V.Demchenko       AIN         +1,123
-OL,12,G 5.S.Mazur           AIN         +1,575
-OL,13,G 6.P.Wang            CHN         +2,009
+OL,8,C 1.M.Fr{bel          GER       1:58,342
+OL,9,G 2.A.Farquharson     USA         +0,175
+OL,10,G 3.K.Aparjode        LAT         +0,369
+OL,11,C 4.J.Taubitz         GER         +0,518
+OL,12,G 5.M.Egle            AUT         +0,536
+OL,13,G 6.L.Schulte         AUT         +0,692
+OL,14,G 7.N.Maag            SUI         +0,903
+OL,15,G 8.H.Prock           AUT         +0,998
+OL,16,G 9.D.Schwarz         AUT         +1,333
+OL,17,C10.A.J{nicke         GER         +1,401
+OL,18,G  .
+OL,19,C13.A.Berreiter       GER         +1,737
 OL,23,D]G790 <-                    weiter ->
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,79102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 2/7
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Yanqing/CHN (19.12.)
+OL,5,BDoppelsitzer
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,G 1.V|tter/Oberhofe   ITA       2:01,302
+OL,9,C 2.Storch/Patz       GER         +1,955
+OL,10,G 3.Falkenst/Huber    ITA         +2,249
+OL,11,G 4.Gulijienaiti/Zh   CHN         +2,791
+OL,23,D]G790 <-             Weltcupst{nde ->
+PN,79103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 3/7
+OL,2,D]G  Sport  D]G     Weltcupst{nde
+OL,4,BEinsitzer (F)
+OL,6,G 1.A.Farquharson        USA         235
+OL,7,C 2.J.Taubitz            GER         215
+OL,8,C 2.M.Fr{bel             GER         215
+OL,9,G 4.M.Egle               AUT         210
+OL,10,G 5.D.Schwarz            AUT         189
+OL,11,G 6.L.Schulte            AUT         165
+OL,12,G 7.K.Aparjode           LAT         146
+OL,13,G 8.H.Prock              AUT         127
+OL,14,G 9.N.Maag               SUI         116
+OL,15,G10.V.Hofer              ITA         112
+OL,16,G  .
+OL,17,C11.A.J{nicke            GER         111
+OL,18,C12.A.Berreiter          GER         106
+OL,23,D]G790 <-           Doppelsitzer(F) ->
+PN,79104
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 4/7
+OL,2,D]G  Sport  D]G     Weltcupst{nde
+OL,4,BDoppelsitzer(F)
+OL,6,G 1.V|tter, A./ Oberhofer, M.        245
+OL,7,C 2.Storch, E./ Patz, P.             230
+OL,8,G 3.Falkensteiner, N./ Huber, .      182
+OL,9,G 4.Forgan, C./ Kirkby, S.           170
+OL,10,G 5.Chan, M./ Gordon, S.             121
+OL,11,G 6.Egle, S./ Kipp, L.               100
+OL,12,G 7.Robezniece, M./ Bogdanova,.       94
+OL,13,G 8.Gulijienaiti A./Zhao J.           60
+OL,14,C 9.Fischer, M./ Matschina, M.        50
+OL,15,G10.Riedl, L./ Lerch, A.              46
+OL,23,D]G790 <-              Team-Staffel ->
+PN,79105
+SC,0005
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 5/7
+OL,2,D]G  Sport  D]G     Weltcupst{nde
+OL,4,BTeam-Staffel
+OL,6,G 1.\sterreich                       100
+OL,7,G 2.USA                               85
+OL,8,C 3.Deutschland                       70
+OL,9,G 4.Italien                           60
+OL,10,G 5.Lettland                          55
+OL,23,D]G790 <-                   Termine ->
+PN,79106
+SC,0006
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 6/7
+OL,2,D]G  Sport  D]G    Termine - Frauen
+OL,4,B20.12. Yanqing/CHN      Mixed Doppels.
+OL,5,G20.12. Yanqing/CHN      Mixed Einsitz.
+OL,6,B09.01. Sigulda/LAT      Doppelsitzer
+OL,7,G09.01. Sigulda/LAT      Einsitzer
+OL,8,B10.01. Sigulda/LAT      Einsitzer 2.D.
+OL,9,G10.01. Sigulda/LAT      Team-Staffel
+OL,10,B16.01. Altenberg/GER    Einsitzer
+OL,11,G17.01. Altenberg/GER    Doppelsitzer
+OL,12,B17.01. Altenberg/GER    Team-Staffel
+OL,13,G23.01. Oberhof/GER      Doppelsitzer
+OL,14,B24.01. Oberhof/GER      Team-Staffel
+OL,15,G24.01. Oberhof/GER      Einsitzer
+OL,16,B13.02. Cortina/ITA      Einsitzer
+OL,17,G13.02. Cortina/ITA      Doppelsitzer
+OL,18,B14.02. Cortina/ITA      Mixed-Doppels.
+OL,19,G14.02. Cortina/ITA      Mixed-Einsitz.
+OL,20,B20.02. La Plagne/FRA    Doppelsitzer
+OL,21,G20.02. La Plagne/FRA    Einsitzer
+OL,22,B21.02. La Plagne/FRA    Einsitzer 2.D.
+OL,23,D]G790 <-                    weiter ->
+PN,79107
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 7/7
+OL,2,D]G  Sport  D]G    Termine - Frauen
+OL,4,G05.03. K|nigssee/GER    Mixed-Doppels.
+OL,5,B05.03. K|nigssee/GER    Mixed-Einsitz.
+OL,6,G06.03. K|nigssee/GER    Einsitzer
+OL,7,B06.03. K|nigssee/GER    Doppelsitzer
+OL,8,G07.03. K|nigssee/GER    Einsitzer 2.D.
+OL,9,B07.03. K|nigssee/GER    Team-Staffel
+OL,23,D]G790 <-                M{nner -> 792

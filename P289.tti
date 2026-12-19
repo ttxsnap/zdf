@@ -6,18 +6,20 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G         3.Liga
 OL,4,BSamstag, 19.Dezember
-OL,6,B1899 II - Wiesbaden     GSa., 14:00 Uhr
-OL,7,BTore:
-OL,8,BZ:G--.---   BSR:G
-OL,10,BDuisburg - Aachen       GSa., 14:00 Uhr
+OL,6,B1899 II - Wiesbaden          G1:0G(0:0)
+OL,7,BTore:G1:0 Fields (90.)
+OL,8,BZ:G555      BSR:G
+OL,10,BDuisburg - Aachen            G3:3G(2:1)
 OL,11,BTore:
-OL,12,BZ:G--.---   BSR:G
-OL,14,BRostock - M}nster       GSa., 14:00 Uhr
-OL,15,BTore:
-OL,16,BZ:G--.---   BSR:G
-OL,18,BRegensburg - Fortuna    GSa., 14:00 Uhr
-OL,19,BTore:
-OL,20,BZ:G--.---   BSR:G
+OL,12,G1:0 Schlicke (17.)G3:3 K|ster (63.)
+OL,13,G1:1 K|ster (27.)
+OL,14,G2:1 Kother (31.)
+OL,15,G2:2 Kosciers. (48.)
+OL,16,G3:2 Kother (51.)
+OL,17,BZ:G25.796   BSR:G
+OL,19,BRostock - M}nster            G0:1G(0:1)
+OL,20,BTore:G0:1 Demirhan (15.)
+OL,21,BZ:G--.---   BSR:G
 OL,23,D]G250 <-                    weiter ->
 PN,28902
 SC,0002
@@ -26,10 +28,19 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]G         3.Liga
 OL,4,BSamstag, 19.Dezember
-OL,6,BW}rzburg - Gro~asp.     GSa., 14:00 Uhr
-OL,7,BTore:
-OL,8,BZ:G--.---   BSR:G
-OL,10,BMeppen - Ingolstadt     GSa., 16:30 Uhr
-OL,11,BTore:
-OL,12,BZ:G--.---   BSR:G
+OL,6,BRegensburg - Fortuna         G1:3G(1:2)
+OL,7,BTore:G0:1 Mause (2.)
+OL,8,G      1:1 Hingerl (45.)
+OL,9,G      1:2 Afamefuna (45.)
+OL,10,G      1:3 Stanilewicz (83.)
+OL,11,BZ:G6.563    BSR:G
+OL,13,BW}rzburg - Gro~asp.          G1:3G(1:1)
+OL,14,BTore:G1:0 Franjic (13.)
+OL,15,G      1:1 Pollex (29.)
+OL,16,G      1:2 Eisele (49.)
+OL,17,G      1:3 Maier (84.)
+OL,18,BZ:G2.517    BSR:G
+OL,20,BMeppen - Ingolstadt          E0:1
+OL,21,BTore:G0:1 Ugondu (31.)
+OL,22,BZ:G--.---   BSR:G
 OL,23,D]G250 <-  ]bersicht Fu~ball IV -> 290
