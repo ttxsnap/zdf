@@ -1,25 +1,5 @@
 DE,ZDF HD
 PN,56101
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FSonntag, 13.12.2026
-OL,10, -.-02.199  -.-55.873
-OL,12,FDienstag, 15.12.2026
-OL,13, -.-49.513  -.-59.760
-OL,15,FDonnerstag, 17.12.2026
-OL,16, -.-14.169  -.-15.141
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-FL,2FF,2FF,2FF,2FF,2FF,2FF
-PN,56102
 SC,0001
 PS,8240
 CT,8,T
@@ -41,30 +21,7 @@ OL,19, statt.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56103
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FHauptziehung, Freitag, 18.12.2026
-OL,6,FLosnummer 1 Million Euro:
-OL,7, 3.433.554
-OL,9,FLosnummer je 100.000 Euro:
-OL,10, 0.505.069  2.176.885  4.840.922
-OL,12,FEndziffer je 10.000 Euro:
-OL,13, -.029.890
-OL,15,FEndziffer je 1.000 Euro:
-OL,16, -.-11.146  -.-37.786  -.-49.025
-OL,17, -.-55.681  -.-81.792  -.-95.100
-OL,19,FEndziffer je 160 Euro:
-OL,20, -.---.852
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56104
+PN,56102
 SC,0002
 PS,8240
 CT,8,T
@@ -83,7 +40,7 @@ OL,16, 0.581.904
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56105
+PN,56103
 SC,0003
 PS,8240
 CT,8,T
@@ -102,7 +59,7 @@ OL,16, -.-14.169  -.-15.141
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56106
+PN,56104
 SC,0004
 PS,8240
 CT,8,T
@@ -125,7 +82,7 @@ OL,20, -.---.852
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56107
+PN,56105
 SC,0005
 PS,8240
 CT,8,T
@@ -145,7 +102,7 @@ OL,17, -.---.189
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56108
+PN,56106
 SC,0006
 PS,8240
 CT,8,T

@@ -4,9 +4,7 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D  Handball-EM Frauen
 OL,2,D]G  Sport  D]G        Vorrunde
-OL,3,
 OL,4,BGruppe E
-OL,5,
 OL,6,BSamstag, 5.Dezember
 OL,7,GFrankreich    -GPolen            G30:17
 OL,8,GF{r|er        -GUkraine          G32:25
@@ -25,4 +23,6 @@ OL,20,B 2.Polen          3  2  0  1  84:83   4
 OL,21,G 3.F{r|er         3  1  0  2  79:98   2
 OL,22,G 4.Ukraine        3  0  0  3  75:104  0
 OL,23,D]G800 <-            Hauptrunde -> 808
+OL,24,
 OL,26,@
+FL,7FF,7FF,7FF,7FF,7FF,7FF

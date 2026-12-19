@@ -6,7 +6,6 @@ OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
 OL,4,CVormittag   G17.12.2026     CMio.  MA %
-OL,5,
 OL,6,G03:00 The True Story of Ed S 0,150  6,4
 OL,7,F03:02 The True Story of Aria 0,101  4,7
 OL,8,G03:46 The True Story of Sabr 0,066  3,4
@@ -26,3 +25,5 @@ OL,21,
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447
 OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

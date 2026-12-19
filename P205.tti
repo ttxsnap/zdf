@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D Champions League   1/2
 OL,2,D]G  Sport  D]G   Aktueller Spieltag
-OL,3,
 OL,4,BDienstag, 19.Januar, Ligaphase
 OL,5,GBod|/Glimt    -GAtl.Madrid   B18:45 Uhr
 OL,6, B-> 207
@@ -25,5 +24,6 @@ OL,20, B-> 214
 OL,21,GOSC Lille     -GBratislava   B21:00 Uhr
 OL,22, B-> 215
 OL,23,D]G204 <-               Tabelle -> 206
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

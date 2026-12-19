@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D     Motorrad-WM
 OL,2,D]G  Sport  D]G   Ergebnisse - Moto2
-OL,3,
 OL,4,BValencia/ESP (29.11.)
 OL,5,BRennen
 OL,6,BEndstand:
@@ -25,5 +24,6 @@ OL,20,G13.A.Piqueras   ESP/QJMOTOR     +20,893
 OL,21,G14.C.Veijer     NED/KTM Ajo     +20,908
 OL,22,G15.A.Canet      ESP/ELF Ma.     +21,703
 OL,23,D]G760 <-             Wertungen -> 764
+OL,24,
 OL,26,@
 FL,8FF,8FF,8FF,8FF,8FF,8FF

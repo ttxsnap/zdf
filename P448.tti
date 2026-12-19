@@ -6,7 +6,6 @@ OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
 OL,4,CAbend       G17.12.2026     CMio.  MA %
-OL,5,
 OL,6,G18:59 heute                  3,554 20,8
 OL,7,F19:21 Wetter                 3,345 19,3
 OL,8,G19:27 Notruf Hafenkante      2,985 15,4
@@ -26,3 +25,5 @@ OL,21,
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]A]GVisits & Views Abrufvideos -> 449
 OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

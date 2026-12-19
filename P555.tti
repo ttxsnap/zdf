@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  C]D     Gewinnzahlen
 OL,2,D]G Service
-OL,3,
 OL,4,GLOTTO am Samstag .................. 556
 OL,5,
 OL,6,CLOTTO am Mittwoch ................. 557
@@ -25,5 +24,6 @@ OL,20,
 OL,21,        Alle Angaben ohne Gew{hr
 OL,22,
 OL,23,D]G500 <-C   ]DLOTTO am Samstag -> 556
+OL,24,
 OL,26,@
 FL,2FF,2FF,2FF,2FF,2FF,2FF

@@ -3,51 +3,17 @@ PN,79201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 1/5
+OL,1,D]G ZDFtext  B]D      Rodeln      D 1/4
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - PyeongChang/KOR (13.12.)
-OL,5,BEinsitzer
-OL,6,BEndstand nach 2 L{ufen:
-OL,7,B                                   Zeit
-OL,8,C 1.M.Langenhan       GER       1:36,451
-OL,9,G 2.D.Fischnaller     ITA         +0,141
-OL,10,C 3.F.Loch            GER         +0,266
-OL,11,G 4.K.Aparjods        LAT         +0,341
-OL,12,G 5.J.E.Gustafson     USA         +0,381
-OL,13,C 6.T.Grancagnolo     GER         +0,456
-OL,14,C 7.D.N|~ler          GER         +0,743
-OL,15,G 8.N.Gleirscher      AUT         +0,796
-OL,16,G 9.G.Berzins         LAT         +0,802
-OL,17,G10.D.Gleirscher      AUT         +0,817
-OL,23,D]G790 <-                    weiter ->
+OL,4,BWeltcup - Yanqing/CHN (19.12.)
+OL,5,BDoppelsitzer
+OL,7,BStart um 06:36 Uhr
+OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 2/5
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - PyeongChang/KOR (12.12.)
-OL,5,BDoppelsitzer
-OL,6,BEndstand nach 2 L{ufen:
-OL,7,B                                   Zeit
-OL,8,G 1.Mueller/Haugsj.   USA       1:32,214
-OL,9,G 2.Steu/Kindl        AUT         +0,333
-OL,10,G 3.Di Greg./Holl.    USA         +0,504
-OL,11,C 4.Wendl/Arlt        GER         +0,555
-OL,12,G 5.Bots/Plume        LAT         +0,603
-OL,13,G 6.Rieder/Kainzwa.   ITA         +0,637
-OL,14,G 7.Nagler/Malleier   ITA         +0,684
-OL,15,G 8.SevicsM./Krasts   LAT         +0,766
-OL,16,G 9.M}ller/Frausch.   AUT         +0,783
-OL,17,C10.Orlam./Gubitz     GER         +0,879
-OL,18,G  .
-OL,19,C11.Gr}nbeck/K}hrt    GER         +0,955
-OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79203
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 3/5
+OL,1,D]G ZDFtext  B]D      Rodeln      D 2/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BEinsitzer (M)
 OL,6,C 1.M.Langenhan          GER         170
@@ -63,11 +29,11 @@ OL,15,G10.W.Kindl              AUT          72
 OL,16,G  .
 OL,17,C14.D.N|~ler             GER          46
 OL,23,D]G790 <-           Doppelsitzer(M) ->
-PN,79204
-SC,0004
+PN,79203
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 4/5
+OL,1,D]G ZDFtext  B]D      Rodeln      D 3/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BDoppelsitzer(M)
 OL,6,G 1.Mueller, M./ Haugsjaa, A.        185
@@ -83,11 +49,11 @@ OL,15,G10.Sevics-Mikelsevics, E./ Kr.       74
 OL,16,G  .
 OL,17,C12.Gr}nbeck, L./ K}hrt, M.           64
 OL,23,D]G790 <-                   Termine ->
-PN,79205
-SC,0005
+PN,79204
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 5/5
+OL,1,D]G ZDFtext  B]D      Rodeln      D 4/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
 OL,4,B19.12. Yanqing/CHN      Doppelsitzer
 OL,5,G20.12. Yanqing/CHN      Einsitzer

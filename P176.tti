@@ -1,39 +1,30 @@
 DE,ZDF HD
-PN,17601
-SC,0001
+PN,17600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Samstag
-OL,4,GAm Samstag }berwiegend stark bew|lkt,
-OL,5,G|stlich der Elbe sowie im Alpenvorland
-OL,6,Gzeit- und gebietsweise Auflockerungen,
-OL,7,Gim S}dosten regional aber auch wieder
-OL,8,Gz{her Nebel oder Hochnebel. Im Osten
-OL,9,Gund S}dosten bis zum Abend meist
-OL,10,Gtrocken, sonst von Westen her zeit-
-OL,11,Gund gebietsweise Regen, im Westen
-OL,12,Gabends Schauer. H|chstwerte bei
-OL,13,GDauernebel im S}dosten nur knapp }ber
-OL,14,G0 Grad, sonst 5 bis 11, im S}dwesten
-OL,15,Gbis 13 Grad. M{~iger, im Westen, im
-OL,16,GBergland sowie auf der Nordsee
-OL,17,Gfrischer Wind um S}d, dort mit
-OL,18,Gsteifen, exponiert st}rmischen B|en.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Sonntag
+OL,3,
+OL,4,GAm Sonntag wechselnd bis stark
+OL,5,Gbew|lkt, gebietsweise etwas Regen.
+OL,6,GMeist trocken voraussichtlich von der
+OL,7,Gzentralen Mitte bis nach
+OL,8,GSchleswig-Holstein. H|chsttemperatur
+OL,9,Gbei 6 bis 12 Grad, in Ostbayern teils
+OL,10,Gnur 4 Grad. Schwacher bis m{~iger Wind
+OL,11,Gaus S}d bis S}dost, in den Alpen
+OL,12,Ganfangs noch F|hn mit letzten
+OL,13,GSturmb|en in Gipfellagen, abklingend.
+OL,14,GIn der Nacht zum Montag meist bedeckt,
+OL,15,Gnur regional mal zeitweilige
+OL,16,GAuflockerungen. Im Nordosten und Osten
+OL,17,Gmeist niederschlagsfrei, sonst
+OL,18,Ggebietsweise Regen, in h|heren Lagen
+OL,19,Gder Alpen mit Schnee vermischt.
+OL,20,GTemperaturr}ckgang auf 6 bis -1 Grad.
+OL,21,
+OL,22,
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-PN,17602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Samstag
-OL,4,GIn den Alpen F|hn mit Sturmb|en in
-OL,5,GGipfellagen.  In der Nacht zum Sonntag
-OL,6,G}berwiegend stark bew|lkt, vor allem
-OL,7,Gvom S}den bis in die |stliche Mitte
-OL,8,Gausgreifend gebietsweise etwas Regen,
-OL,9,Gsonst }berwiegend trocken oder rasch
-OL,10,Gabklingender Regen. Tiefstwerte
-OL,11,Gzwischen 8 und 2 Grad, im S}dosten 1
-OL,12,Gbis -2 Grad.
-OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

@@ -3,22 +3,23 @@ PN,17800
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Montag
-OL,4,GAm Montag stark bew|lkt bis bedeckt
-OL,5,Gund gebietsweise etwas Regen, oberhalb
-OL,6,Gvon etwa 1000 m in Schnee }bergehend.
-OL,7,GMaximal 4 bis 9 Grad. Schwacher bis
-OL,8,Gm{~iger Wind aus S}d bis S}dwest.   In
-OL,9,Gder Nacht zum Dienstag bei meist
-OL,10,Gstarker Bew|lkung und nur wenigen
-OL,11,GAuflockerungen zun{chst nachlassende
-OL,12,GNiederschlagsneigung, in der Osth{lfte
-OL,13,Ggebietsweise Nebel. In den Fr}hstunden
-OL,14,Gim Westen und S}dwesten aufkommender
-OL,15,GRegen, im Bergland teils Schneefall.
-OL,16,GAbk}hlung auf 5 bis 0, in
-OL,17,GS}ddeutschland gebietsweise leichter
-OL,18,GFrost bis -3 Grad.
+OL,2,D]G Wetter      Vorhersage Dienstag
+OL,3,
+OL,4,GAm Dienstag meist stark bew|lkt bis
+OL,5,Gbedeckt und vor allem in der
+OL,6,GWesth{lfte zeitweise etwas Regen, in
+OL,7,Gden Hochlagen des Schwarzwaldes
+OL,8,GSchneefall. Nach Osten hin h{ufiger
+OL,9,GWolkenauflockerungen und etwas Sonne.
+OL,10,GH|chsttemperaturen zwischen 4 und 8
+OL,11,GGrad. Schwacher bis m{~iger Wind aus
+OL,12,Gs}dlichen Richtungen.   In der Nacht
+OL,13,Gzum Mittwoch in der S}dwesth{lfte
+OL,14,Gzeitweise etwas Regen, im h|heren
+OL,15,GBergland Schnee. Im Nordosten zun{chst
+OL,16,GAuflockerungen, sp{ter oft neblig.
+OL,17,GTiefstwerte zwischen 4 Grad an der
+OL,18,GNordsee und -2 Grad an den Alpen.
 OL,19,
 OL,20,
 OL,21,

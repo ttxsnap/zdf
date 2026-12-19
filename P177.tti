@@ -3,24 +3,25 @@ PN,17700
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GAm Sonntag wechselnd bis stark
-OL,5,Gbew|lkt, gebietsweise etwas Regen.
-OL,6,GMeist trocken voraussichtlich von der
-OL,7,Gzentralen Mitte bis nach
-OL,8,GSchleswig-Holstein. H|chsttemperatur
-OL,9,Gbei 6 bis 12 Grad, in Ostbayern teils
-OL,10,Gnur 4 Grad. Schwacher bis m{~iger Wind
-OL,11,Gaus S}d bis S}dost, in den Alpen
-OL,12,Ganfangs noch F|hn mit letzten
-OL,13,GSturmb|en in Gipfellagen, abklingend.
-OL,14,GIn der Nacht zum Montag meist bedeckt,
-OL,15,Gnur regional mal zeitweilige
-OL,16,GAuflockerungen. Im Nordosten und Osten
-OL,17,Gmeist niederschlagsfrei, sonst
-OL,18,Ggebietsweise Regen, in h|heren Lagen
-OL,19,Gder Alpen mit Schnee vermischt.
-OL,20,GTemperaturr}ckgang auf 6 bis -1 Grad.
+OL,2,D]G Wetter      Vorhersage Montag
+OL,3,
+OL,4,GAm Montag stark bew|lkt bis bedeckt
+OL,5,Gund gebietsweise etwas Regen, oberhalb
+OL,6,Gvon etwa 1000 m in Schnee }bergehend.
+OL,7,GMaximal 4 bis 9 Grad. Schwacher bis
+OL,8,Gm{~iger Wind aus S}d bis S}dwest.   In
+OL,9,Gder Nacht zum Dienstag bei meist
+OL,10,Gstarker Bew|lkung und nur wenigen
+OL,11,GAuflockerungen zun{chst nachlassende
+OL,12,GNiederschlagsneigung, in der Osth{lfte
+OL,13,Ggebietsweise Nebel. In den Fr}hstunden
+OL,14,Gim Westen und S}dwesten aufkommender
+OL,15,GRegen, im Bergland teils Schneefall.
+OL,16,GAbk}hlung auf 5 bis 0, in
+OL,17,GS}ddeutschland gebietsweise leichter
+OL,18,GFrost bis -3 Grad.
+OL,19,
+OL,20,
 OL,21,
 OL,22,
 OL,23,D]G170 <-        ]DN{chster Tag -> 178

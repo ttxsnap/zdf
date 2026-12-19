@@ -1,30 +1,35 @@
 DE,ZDF HD
-PN,28900
-SC,0000
+PN,28901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D       Fu~ball
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G         3.Liga
-OL,3,
-OL,4,BFreitag, 18.Dezember
-OL,5,
-OL,6,BVik.K|ln - Waldhof           G1:0G(0:0)
-OL,7,BTore:G1:0 Otto (60./E)
-OL,8,BZ:G4.110    BSR:G
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,BSamstag, 19.Dezember
+OL,6,B1899 II - Wiesbaden     GSa., 14:00 Uhr
+OL,7,BTore:
+OL,8,BZ:G--.---   BSR:G
+OL,10,BDuisburg - Aachen       GSa., 14:00 Uhr
+OL,11,BTore:
+OL,12,BZ:G--.---   BSR:G
+OL,14,BRostock - M}nster       GSa., 14:00 Uhr
+OL,15,BTore:
+OL,16,BZ:G--.---   BSR:G
+OL,18,BRegensburg - Fortuna    GSa., 14:00 Uhr
+OL,19,BTore:
+OL,20,BZ:G--.---   BSR:G
+OL,23,D]G250 <-                    weiter ->
+PN,28902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G         3.Liga
+OL,4,BSamstag, 19.Dezember
+OL,6,BW}rzburg - Gro~asp.     GSa., 14:00 Uhr
+OL,7,BTore:
+OL,8,BZ:G--.---   BSR:G
+OL,10,BMeppen - Ingolstadt     GSa., 16:30 Uhr
+OL,11,BTore:
+OL,12,BZ:G--.---   BSR:G
 OL,23,D]G250 <-  ]bersicht Fu~ball IV -> 290
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF
