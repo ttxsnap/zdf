@@ -1,31 +1,41 @@
 DE,ZDF HD
-PN,32100
-SC,0000
+PN,32101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  22:30 - 23:00 Uhr          EXVPSX2230G
-OL,5,FFheute-show
-OL,6,FFNachrichtensatire mit Oliver WelkeCUT
-OL,7,
-OL,8, Oliver Welke berichtet }ber erste Re-
-OL,9, gierungsversuche in Sachsen-Anhalt, die
-OL,10, }berstandene Suche nach sozialdemokra-
-OL,11, tischer F}hrung und den G20-Gastgeber
-OL,12, Donald Trump.
-OL,13,
-OL,14,FWen hat's diesmal erwischt? - Larissa
-OL,15,Fverleiht die hei~ begehrten Goldenen
-OL,16,FVollpfosten 2026.
-OL,17,FAu~erdem in Welkes Team: Gernot Hass-
-OL,18,Fknecht, Martin Klempnow, Fabian K|ster
-OL,19,Fsowie Friedemann Weise und die Zucchini
-OL,20,FSistaz.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  08:25 - 08:35 Uhr          EXVPSX0825G
+OL,5,FFZoggCUT 5.1
+OL,7, Twiggy kommt zu Perle, Zogg und
+OL,8, Schlagedrein, weil er Bauchschmerzen
+OL,9, hat, die er vor seinem Gedichtvortrag
+OL,10, am Abend auskurieren will. Perle pro-
+OL,11, biert alles, aber ohne Erfolg.
+OL,13,FDie verschiedenen Medikamente zeigen
+OL,14,Fkeine Wirkung. Zogg f{llt dabei auf,
+OL,15,Fdass Twiggys Magenschmerzen vor allem
+OL,16,Fauftreten, wenn sein Gedichtvortrag er-
+OL,17,Fw{hnt wird. Daraufhin versuchen die
+OL,18,Fdrei, Twiggy dabei zu helfen, sich zu
+OL,19,Fentspannen, indem er tief durchatmet.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  08:25 - 08:35 Uhr          EXVPSX0825G
+OL,5,FFZoggCUT 5.1
+OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
+OL,8,FBuch/Autor: Holly Lamont, Matt Baker
+OL,9,FSchnitt: Jamie Harris, Graham Silcock
+OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
+OL,11,FBrokensha
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@rdLYrr

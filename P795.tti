@@ -3,7 +3,7 @@ PN,79501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 1/6
+OL,1,D]G ZDFtext  B]D     Skeleton     D 1/4
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - Cortina d'Ampez./ITA (18.12.)
 OL,5,BRennen
@@ -24,7 +24,7 @@ PN,79502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 2/6
+OL,1,D]G ZDFtext  B]D     Skeleton     D 2/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BWeltcup (F)
 OL,5,C 1.S.Kreher             GER         785
@@ -40,7 +40,7 @@ PN,79503
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 3/6
+OL,1,D]G ZDFtext  B]D     Skeleton     D 3/4
 OL,2,D]G  Sport  D]G    Termine - Frauen
 OL,4,B15.01. K|nigssee/GER    Rennen
 OL,5,G22.01. St.Moritz/SUI    Rennen
@@ -53,50 +53,41 @@ PN,79504
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 4/6
+OL,1,D]G ZDFtext  B]D     Skeleton     D 4/4
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Innsbruck/AUT (11.12.)
+OL,4,BWeltcup - Cortina d'Ampez./ITA (19.12.)
 OL,5,BRennen
-OL,6,BEndstand nach 2 L{ufen:
-OL,7,B                                   Zeit
-OL,8,G 1.A.Bagnis          ITA       1:49,750
-OL,9,G 1.S.Jung            KOR       1:49,750
-OL,10,C 3.F.Keisinger       GER         +0,020
-OL,11,C 4.A.Jungk           GER         +0,070
-OL,12,G 5.S.Maier           AUT         +0,420
-OL,13,G 6.J.Kim             KOR         +0,430
-OL,14,G 7.P.Drovanti        ITA         +0,550
-OL,15,G 7.A.Florian         USA         +0,550
-OL,16,G 9.A.Schlintner      AUT         +0,690
-OL,17,C10.L.Nydegger        GER         +0,720
+OL,6,E(27 von 27)
+OL,7,B                                 1.Lauf
+OL,8,C 1.F.Keisinger       GER         56,510
+OL,9,C 2.A.Jungk           GER         +0,030
+OL,10,C 3.L.Nydegger        GER         +0,100
+OL,11,G 3.A.Bagnis          ITA         +0,100
+OL,12,G 5.S.Jung            KOR         +0,220
+OL,13,G 6.R.Johansen        DEN         +0,270
+OL,14,G 7.S.Maier           AUT         +0,330
+OL,15,G 8.V.Heraskevych     UKR         +0,400
+OL,16,C 9.F.Seibel          GER         +0,470
+OL,17,G10.L.Defayet         FRA         +0,500
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79505
-SC,0005
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 5/6
-OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
-OL,4,BWeltcup (M)
-OL,5,C 1.F.Keisinger          GER         635
-OL,6,G 2.A.Bagnis             ITA         626
-OL,7,G 3.S.Maier              AUT         594
-OL,8,G 4.S.Jung               KOR         577
-OL,9,C 5.A.Jungk              GER         568
-OL,10,G  .
-OL,11,C 6.L.Nydegger           GER         512
-OL,12,C12.S.R|ttig             GER         328
-OL,23,D]G790 <-                   Termine ->
-PN,79506
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Skeleton     D 6/6
-OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B19.12. Cortina/ITA      Rennen
-OL,5,G15.01. K|nigssee/GER    Rennen
-OL,6,B23.01. St.Moritz/SUI    Rennen
-OL,7,G29.01. Winterberg/GER   Rennen
-OL,8,B05.02. Sigulda/LAT      Rennen
-OL,9,G18.02. WM/NOR           Lauf 1 & 2
-OL,10,B19.02. WM/NOR           Lauf 3 & 4
-OL,23,D]G790 <-        Eisschnelllauf -> 796
+OL,1,D]G ZDFtext  B]D     Skeleton     D 4/4
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - Cortina d'Ampez./ITA (19.12.)
+OL,5,BRennen
+OL,6,E(27 von 27)
+OL,7,B                                 1.Lauf
+OL,8,C 1.F.Keisinger       GER         56,510
+OL,9,C 2.A.Jungk           GER         +0,030
+OL,10,G 3.A.Bagnis          ITA         +0,100
+OL,11,C 3.L.Nydegger        GER         +0,100
+OL,12,G 5.S.Jung            KOR         +0,220
+OL,13,G 6.R.Johansen        DEN         +0,270
+OL,14,G 7.S.Maier           AUT         +0,330
+OL,15,G 8.V.Heraskevych     UKR         +0,400
+OL,16,C 9.F.Seibel          GER         +0,470
+OL,17,G10.L.Defayet         FRA         +0,500
+OL,23,D]G790 <-             Weltcupst{nde ->

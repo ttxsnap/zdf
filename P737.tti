@@ -3,135 +3,115 @@ PN,73701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/6
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 04:15 Die Kinder aus der Silberstra~e
-OL,5,      CUT AD 5.1
-OL,6,F06:00 Lenas Hof
-OL,7, 06:05 ZoggCUT 5.1
-OL,8,F06:15 ZoggCUT 5.1
-OL,9, 06:25 ZoggCUT 5.1
-OL,10,F06:40 Pettersson und FindusCUT AD 4:3
-OL,11, 06:55 Die Schnecke und der Buckelwal
-OL,12,       Nach dem Kinderbuch von Julia
-OL,13,       Donaldson und Axel SchefflerCUT
-OL,14,      CAD 5.1
-OL,15,F07:20 Bibi BlocksbergCUT
-OL,16, 07:45 Bibi und TinaCUT
-OL,17,F08:10 L|wenzahnCUT AD
-OL,18, 08:35 1, 2 oder 3CUT
-OL,19,F09:03 37`Leben
-OL,20,      FMeine Eltern - und der HassCUT
-OL,23,D]G300 <-       A]Gab 09:30 Uhr -> 737/2
+OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/5
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 04:45 Bares f}r Rares - Lieblingsst}cke
+OL,5,       Die Tr|del-Show mit Horst Lichter
+OL,6,      CUT
+OL,7,F05:35 Bibi & Tina - M{dchen gegen Jungs
+OL,8,      CUT AD 5.1
+OL,9, 07:15 Heidi
+OL,10,       Familienfilm D/CH/FRA/2015CUT AD
+OL,11,      C5.1
+OL,12,F09:03 37`Leben
+OL,13,      FUnsere WG - unser FestCUT
+OL,14, 09:30 Katholischer Gottesdienst
+OL,15,       Freut euch! Jetzt erst recht!CUT
+OL,16,F10:15 Bares f}r Rares - Lieblingsst}cke
+OL,17,      FDie Tr|del-Show mit Horst Lichter
+OL,18,      CUT
+OL,23,D]G300 <-       A]Gab 11:55 Uhr -> 737/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/6
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 09:30 Evangelischer Gottesdienst
-OL,5,       Mit dir f}hl ich mich sicherCUT
-OL,6,F10:15 Die Sch|ne und das BiestCUT AD
-OL,7, 11:45 ZDFheuteCUT
-OL,8,F11:50 Bares f}r Rares - Lieblingsst}cke
-OL,9,      FDie Tr|del-Show mit Horst Lichter
-OL,10,      CUT
-OL,11, 14:00 Bares f}r Rares - H{ndlerst}cke
-OL,12,      CUT
-OL,13,F14:45 Duell der Gartenprofis - Mein
-OL,14,      Fgr}nes ParadiesCUT
-OL,15, 15:25 ZDFheuteCUT
-OL,16,F15:30 Konsum mit Beigeschmack
-OL,17,      FParf}m: Luxus, Dupes und der
-OL,18,      Fwahre Preis
-OL,19,      FFilm von Julia Schmidt und Bernd
-OL,20,      FReufelsCUT
-OL,23,D]G300 <-       A]Gab 16:15 Uhr -> 737/3
+OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/5
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 11:55 ZDFheuteCUT
+OL,5,F12:00 Bares f}r Rares - Lieblingsst}cke
+OL,6,      FDie Tr|del-Show mit Horst Lichter
+OL,7,      CUT
+OL,8, 14:00 Bares f}r Rares - H{ndlerst}cke
+OL,9,      CUT
+OL,10,F14:45 Duell der Gartenprofis - Mein
+OL,11,      Fgr}nes ParadiesCUT
+OL,12, 15:25 ZDFheuteCUT
+OL,13,F15:30 plan b: Ein Meer voller Zukunft
+OL,14,      FL|sungen f}r die Welt unter
+OL,15,      FWasserCUT
+OL,16, 16:15 Die Rosenheim-Cops
+OL,17,       Endlich totCUT AD
+OL,18,F17:00 heuteCUT
+OL,23,D]G300 <-       A]Gab 17:15 Uhr -> 737/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/6
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 16:15 Die Rosenheim-Cops
-OL,5,       Ein Callcenter unter VerdachtCUT
-OL,6,      CAD
-OL,7,F17:00 heuteCUT
-OL,8, 17:15 Die Rosenheim-Cops
-OL,9,       Der Tote hinter der TonneCUT AD
-OL,10,F18:00 Ein Fall f}r zwei
-OL,11,      FEntgleistCUT AD
-OL,12, 18:55 Aktion Mensch - Gl}ckszahlen der
-OL,13,       WocheCUT
-OL,14,F19:00 heute
-OL,15,      FWetterCUT
-OL,16, 19:10 Backstage - Dr. Nice
-OL,17,       Von Weihnachten und WasserskiCUT
-OL,23,D]G300 <-       A]Gab 19:30 Uhr -> 737/4
+OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/5
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 17:15 Die Rosenheim-Cops
+OL,5,       Vergiftetes Gl}ckCUT AD
+OL,6,F18:00 Ein Fall f}r zwei
+OL,7,      FAdvokaten und M|rderCUT AD
+OL,8, 18:55 Aktion Mensch - Gl}ckszahlen der
+OL,9,       WocheCUT
+OL,10,F19:00 heute
+OL,11,      FWetterCUT
+OL,12, 19:10 Backstage - Die Bergretter
+OL,13,       Film von Julia DisselmeyerCUT
+OL,14,F19:30 Terra X
+OL,15,      FDie gro~en Fragen
+OL,16,      FGibt es wahre Wunder?CUT AD
+OL,17, 20:15 Vulkanherzen
+OL,18,       Familienfilm D/2026CUT AD
+OL,23,D]G300 <-       A]Gab 21:45 Uhr -> 737/4
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G       Vorschau   G 4/6
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 19:30 Terra X
-OL,5,       Faszination Erde - mit Hannah
-OL,6,       Emde
-OL,7,       Sambia - W{chter der WildnisCUT
-OL,8,      CAD
-OL,9,F20:15 Dr. Nice
-OL,10,      FDas WeihnachtswunderCUT AD
-OL,11, 21:45 heute journal
-OL,12,       WetterCUT
-OL,13,F22:15 Sportler des Jahres 2026
-OL,14,      FGala aus dem Kurhaus in Baden-
-OL,15,      FBadenCUT
-OL,16, 23:45 Terra X History
-OL,17,       Meistermacher - Gro~e deutsche
-OL,18,       Fu~balltrainerCUT
-OL,19,F00:30 ZDFheuteCUT
-OL,23,D]G300 <-       A]Gab 00:35 Uhr -> 737/5
+OL,1,D]G ZDFtextA  ]G       Vorschau   G 4/5
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 21:45 heute journal
+OL,5,       WetterCUT
+OL,6,F22:00 Inspector Barnaby
+OL,7,      FVon Hunden und Menschen
+OL,8,      FKrimireihe GB/2023CUT AD 5.1 2K
+OL,9, 23:30 Terra X History
+OL,10,       Stra~enfeger - Unsere liebsten
+OL,11,       TV-SerienCUT
+OL,12,F00:15 ZDFheuteCUT
+OL,13, 00:20 Terra X History
+OL,14,       Krimis, Heimat und Klimbim. Das
+OL,15,       Beste aus der GlotzeCUT
+OL,16,F01:05 Terra X History
+OL,17,      FDeutschland, deine Schlager. 1945
+OL,18,      Fbis 1979CUT
+OL,23,D]G300 <-       A]Gab 01:50 Uhr -> 737/5
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@ydJUOh
+OL,26,@rDJTOh
 PN,73705
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G       Vorschau   G 5/6
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 00:35 ZDF-History
-OL,5,       Heldinnen der Leinwand - Die
-OL,6,       gro~en FilmstarsCUT
-OL,7,F01:20 Terra X History
-OL,8,      FRomy und Magda Schneider: Mutter,
-OL,9,      FTochter, Rivalinnen?CUT
-OL,10, 02:05 Terra X History
-OL,11,       100 Jahre Marilyn Monroe - Ihr
-OL,12,       wahres Gesicht
-OL,13,       (vom 24.5.2026)CUT
-OL,14,F02:50 Terra X History
-OL,15,      FFernsehlegenden - Deutschlands
-OL,16,      Fgro~e ShowmasterCUT
-OL,17, 03:35 Terra X History
-OL,18,       Krimis, Heimat und Klimbim. Das
-OL,19,       Beste aus der GlotzeCUT
-OL,23,D]G300 <-       A]Gab 04:20 Uhr -> 737/6
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@mDO^OhsDP`Oh
-PN,73706
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G       Vorschau   G 6/6
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 04:20 Bares f}r Rares - Lieblingsst}cke
-OL,5,       Die Tr|del-Show mit Horst Lichter
-OL,6,      CUT
-OL,7,F05:00 ZDF.reportage
-OL,8,      FTatort Einkaufsmeile
-OL,9,      FDiebe im VisierCUT
+OL,1,D]G ZDFtextA  ]G       Vorschau   G 5/5
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 01:50 Terra X History
+OL,5,       Deutschland, deine Schlager. 1980
+OL,6,       bis heuteCUT
+OL,7,F02:35 Terra X History
+OL,8,      FMythos Disco - Nachtleben in Ost
+OL,9,      Fund WestCUT
+OL,10, 03:20 Terra X History
+OL,11,       Neue Deutsche Welle - der Sound
+OL,12,       der 80erCUT
+OL,13,F04:05 Terra X History
+OL,14,      FHits unterm HakenkreuzCUT
+OL,15, 04:50 Bares f}r Rares - Lieblingsst}cke
+OL,16,       Die Tr|del-Show mit Horst Lichter
+OL,17,      CUT
 OL,23,D]G300 <-       A]Gab 05:30 Uhr -> 751
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@sdM[Oh

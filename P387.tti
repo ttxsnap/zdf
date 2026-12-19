@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,38701
-SC,0001
+PN,38700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  23:00 - 00:25 Uhr          EXVPSX2300G
-OL,5,FFdas aktuelle sportstudioCUT
-OL,7,V(FFu~ball-Bundesliga, 14. Spieltag
-OL,8,   Abendspiel:
-OL,9,   RB Leipzig - Bor. Dortmund
-OL,10,   Bayer Leverkusen - Eintr. Frankfurt
-OL,11,   FC Augsburg - SC Paderborn
-OL,12,   1. FSV Mainz 05 - 1. FC K|ln
-OL,13,   SV Elversberg - Hamburger SV
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  03:35 - 04:20 Uhr          EXVPSX0335G
+OL,5,FFTerra X History
+OL,6,FFKrimis, Heimat und Klimbim. Das Beste
+OL,7,FFaus der GlotzeCUT
+OL,8,
+OL,9, Krimis als "Stra~enfeger", die Idylle
+OL,10, der "Schwarzwaldklinik", aber auch Ta-
+OL,11, bubr}che a la "Klimbim": Das deutsche
+OL,12, Fernsehen war immer ein Spiegel des
+OL,13, Zeitgeistes.
+OL,14,
+OL,15,FDie Programme |ffnen Fenster zur Welt,
+OL,16,Ferf}llen Sehns}chte und das Bed}rfnis
+OL,17,Fnach Abwechslung vom Alltag. Ein steter
+OL,18,FWechsel von Illusion und Information.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDGNOhrDJTOhsdGOOhtdISOhudHQOh
-PN,38702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  23:00 - 00:25 Uhr          EXVPSX2300G
-OL,5,FFdas aktuelle sportstudioCUT
-OL,7,V(FFu~ball: Zweite Liga, 16. Spieltag
-OL,8,   Abendspiel:
-OL,9,   VfL Bochum - 1. FC Magdeburg
-OL,10,   VfL Wolfsburg - Bielefeld
-OL,11,   FC St. Pauli - Hertha BSC
-OL,12,   Karlsruher SC - Dynamo Dresden
-OL,13,V(FZu Gast: Phillip Tietz
-OL,14,   Fu~ballspieler beim 1. FSV Mainz 05
-OL,16,FModeration: Jochen Breyer
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDGNOhrdHQOhsDHPOhtdHQOh
+OL,26,@sDEJqp
+FL,4FF,4FF,4FF,4FF,4FF,4FF

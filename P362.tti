@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,36201
-SC,0001
+PN,36200
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:05 - 07:30 Uhr          EXVPSX0705G
-OL,5,FFR{uber RatteCUT AD 5.1
-OL,7, Kein Reisender ist sicher, solang "R{u-
-OL,8, ber Ratte" die Landstra~en kontrol-
-OL,9, liert. Der immer hungrige Dieb stiehlt
-OL,10, das Futter der Tiere des Waldes, sogar
-OL,11, die Strohballen seines eigenen Pferdes.
-OL,13,FWie seine Suche nach S}~igkeiten zu ei-
-OL,14,Fnem gef{hrlichen Abenteuer wird und er
-OL,15,Fsich im Lauf der Geschichte von der
-OL,16,Fruchlosen Ratte zum niedlichen Nagetier
-OL,17,Fwandelt, wird in dem aufwendig animier-
-OL,18,Ften CGI-Special erz{hlt.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  07:45 - 08:10 Uhr          EXVPSX0745G
+OL,5,FFBibi und TinaCUT
+OL,6,
+OL,7, Zu Weihnachten besucht Bibi ihre Freun-
+OL,8, din Tina. Sie will ihr Schlittschuhe
+OL,9, schenken, passend zum Eislaufwettbewerb
+OL,10, auf Schloss Falkenstein. Leider ver-
+OL,11, gisst sie am Bahnhof das Paket.
+OL,12,
+OL,13,FEs bleibt verschwunden. Auf dem Weiher
+OL,14,F}ben die Kinder mit den alten Schuhen,
+OL,15,Fals Bibi ein M{dchen entdeckt, das in
+OL,16,FTinas neuen Schuhen l{uft. Anna }bt
+OL,17,Fflei~ig ihre K}r, sie ist }berzeugt,
+OL,18,Fder Weihnachtsmann habe sie ihr ge-
+OL,19,Fbracht. Bibi und Tina sind ger}hrt.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:05 - 07:30 Uhr          EXVPSX0705G
-OL,5,FFR{uber RatteCUT AD 5.1
-OL,7, Trickfigur: ....... mit der Stimme von:
-OL,8, R{uber Ratte ...... J}rgen Vogel
-OL,9, Erz{hler / Pferd .. Herbert Knaup
-OL,10, Kaninchen ......... Anja Topf
-OL,11, Eichh|rnchen ...... Flemming Stein
-OL,12, Ente .............. K. v. Weltzien
-OL,14,FRegie: Jeroen Jaspaert
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,29 +1,51 @@
 DE,ZDF HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8240
-OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,
-OL,4, 20:15 M}nchen Mord - Das Recht auf
-OL,5,       Gl}ck .......................G384
-OL,6,       Krimireihe D/2026CUT AD
-OL,7,F21:45 heute journal ...............F385
-OL,8,      FWetterCUT
-OL,9, 22:00 Der Staatsanwalt ............G386
-OL,10,       Fl}chtige SpurenCUT AD
-OL,11,F23:00 das aktuelle sportstudioCUT  F387
-OL,12, 00:25 ZDFheuteCUT
-OL,13,F00:30 heute-show ..................F388
-OL,14,      FNachrichtensatire mit Oliver
-OL,15,      FWelkeCUT
-OL,16, 01:00 ZDF Magazin RoyaleCUTG.......G389
-OL,17,F01:30 In 80 Tagen um die Welt (7)  F390
-OL,18,      FAbenteuerserie frei nach dem
-OL,19,      FKlassiker von Jules VerneCUT AD
-OL,20,      C5.1 2K
-OL,23,D]G300 <-       A]Gab 02:20 Uhr -> 353G
-OL,24,
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,4, 19:00 heute .......................G376
+OL,5,       WetterCUT
+OL,6,F19:10 Backstage - Dr. Nice ........F377
+OL,7,      FVon Weihnachten und WasserskiCUT
+OL,8, 19:30 Terra X
+OL,9,       Faszination Erde - mit Hannah
+OL,10,       Emde ........................G378
+OL,11,       Sambia - W{chter der WildnisCUT
+OL,12,      CAD
+OL,13,F20:15 Dr. Nice ....................F379
+OL,14,      FDas WeihnachtswunderCUT AD
+OL,15, 21:45 heute journal ...............G380
+OL,16,       WetterCUT
+OL,17,F22:15 Sportler des Jahres 2026 ....F381
+OL,18,      FGala aus dem Kurhaus in Baden-
+OL,19,      FBadenCUT
+OL,23,D]G300 <-       A]Gab 23:45 Uhr -> 352/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,4, 23:45 Terra X History
+OL,5,       Meistermacher - Gro~e deutsche
+OL,6,       Fu~balltrainerCUTG...........G382
+OL,7,F00:30 ZDFheuteCUT
+OL,8, 00:35 ZDF-History .................G383
+OL,9,       Heldinnen der Leinwand - Die
+OL,10,       gro~en FilmstarsCUT
+OL,11,F01:20 Terra X History
+OL,12,      FRomy und Magda Schneider: Mutter,
+OL,13,      FTochter, Rivalinnen?CUTF.....F384
+OL,14, 02:05 Terra X History
+OL,15,       100 Jahre Marilyn Monroe - Ihr
+OL,16,       wahres Gesicht ..............G385
+OL,17,       (vom 24.5.2026)CUT
+OL,18,F02:50 Terra X History
+OL,19,      FFernsehlegenden - Deutschlands
+OL,20,      Fgro~e ShowmasterCUTF.........F386
+OL,23,D]G300 <-       A]Gab 03:35 Uhr -> 353G
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@mdJUOhqDO^OhwDP`Oh

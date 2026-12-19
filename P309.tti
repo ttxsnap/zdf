@@ -1,31 +1,44 @@
 DE,ZDF HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
-OL,5,FFZDF-Mittagsmagazin
-OL,6,FFmit ZDFheuteCUT
-OL,7,
-OL,8, Das "ZDF-Mittagsmagazin" informiert
-OL,9, }ber das Wichtigste des Tages und lie-
-OL,10, fert Hintergr}nde aus Deutschland und
-OL,11, der ganzen Welt.
-OL,12,
-OL,13,FAktuelle Berichte, ber}hrende Geschich-
-OL,14,Ften und Live-Interviews mit prominenten
-OL,15,FG{sten aus Politik, Wirtschaft und Kul-
-OL,16,Ftur sind Teil der Sendung, genauso wie
-OL,17,FSport, Service und Wetter.
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  06:05 - 06:30 Uhr          EXVPSX0605G
+OL,5,FFShoooms abenteuerliche ReiseCUT AD 5.1
+OL,7, Bei Sturm und Regen f{llt Shooom, die
+OL,8, kleine Eule, aus dem Nest. Jetzt gilt
+OL,9, es, nicht nur sich selbst, sondern auch
+OL,10, Geschwister-Ei "Pieps" vor den Gefahren
+OL,11, des Waldes zu retten.
+OL,13,FUm sie herum Mangroven, brausende Was-
+OL,14,Fsermassen und fl}chtende Tiere. Die
+OL,15,Fkleine Eule muss schnellstens eine Er-
+OL,16,Fsatzmutter f}r sich und Ei "Pieps" fin-
+OL,17,Fden. Ob Waschb{r-, Alligator- oder En-
+OL,18,Ften-Mutter, Shooom bem}ht sich um Fami-
+OL,19,Flienanschluss, aber ohne Erfolg.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  06:05 - 06:30 Uhr          EXVPSX0605G
+OL,5,FFShoooms abenteuerliche ReiseCUT AD 5.1
+OL,7, Trickfigur: ....... mit der Stimme von:
+OL,8, Walter ............ Lelio Fontanges
+OL,9, Rosie ............. Viviana Brunner
+OL,10, Viktor ............ Holger Mahlich
+OL,11, Mutter ............ K. v. Weltzien
+OL,12, Bauarbeiter ....... Matthias Klimsa
+OL,14,FRegie: Julien Bisaro
+OL,15,FBuch/Autor: Claire Paoletti, Julien
+OL,16,FBisaro
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

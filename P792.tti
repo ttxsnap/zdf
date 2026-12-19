@@ -7,7 +7,21 @@ OL,1,D]G ZDFtext  B]D      Rodeln      D 1/4
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Yanqing/CHN (19.12.)
 OL,5,BDoppelsitzer
-OL,7,BStart um 06:36 Uhr
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,G 1.Steu/Kindl        AUT       1:58,885
+OL,9,G 2.Nagler/Malleier   ITA         +0,003
+OL,10,G 3.M}ller/Frausch.   AUT         +0,063
+OL,11,G 4.Gatt/Sch|pf       AUT         +0,176
+OL,12,G 4.Rieder/Kainzwa.   ITA         +0,176
+OL,13,G 6.Mueller/Haugsj.   USA         +0,206
+OL,14,G 7.SevicsM./Krasts   LAT         +0,309
+OL,15,C 8.Wendl/Arlt        GER         +0,349
+OL,16,G 9.Di Greg./Holl.    USA         +0,374
+OL,17,G10.Bots/Plume        LAT         +1,179
+OL,18,G  .
+OL,19,C11.Gr}nbeck/K}hrt    GER         +1,226
+OL,20,C13.Orlam./Gubitz     GER         +2,142
 OL,23,D]G790 <-             Weltcupst{nde ->
 PN,79202
 SC,0002
@@ -36,18 +50,19 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 3/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BDoppelsitzer(M)
-OL,6,G 1.Mueller, M./ Haugsjaa, A.        185
-OL,7,G 2.Bots, M./ Plume, R.              155
-OL,8,G 3.Steu, T./ Kindl, W.              145
-OL,9,G 4.Di Gregorio, Z./ Hollander.      125
-OL,10,G 5.Nagler, I./ Malleier, F.         116
-OL,11,C 6.Wendl, T./ Arlt, T.              110
-OL,12,G 7.Rieder, E./ Kainzwaldner, .       86
-OL,13,C 8.Orlam}nder, H./ Gubitz, P.        82
-OL,14,G 9.M}ller, Y./ Frauscher, A.         78
-OL,15,G10.Sevics-Mikelsevics, E./ Kr.       74
+OL,6,G 1.Steu, T./ Kindl, W.              245
+OL,7,G 2.Mueller, M./ Haugsjaa, A.        235
+OL,8,G 3.Nagler, I./ Malleier, F.         201
+OL,9,G 4.Bots, M./ Plume, R.              191
+OL,10,G 5.Di Gregorio, Z./ Hollander.      164
+OL,11,C 6.Wendl, T./ Arlt, T.              152
+OL,12,G 7.M}ller, Y./ Frauscher, A.        148
+OL,13,G 8.Rieder, E./ Kainzwaldner, .      146
+OL,14,G 9.Gatt, J./ Sch|pf, R.             132
+OL,15,G10.Sevics-Mikelsevics, E./ Kr.      120
 OL,16,G  .
-OL,17,C12.Gr}nbeck, L./ K}hrt, M.           64
+OL,17,C11.Orlam}nder, H./ Gubitz, P.       112
+OL,18,C12.Gr}nbeck, L./ K}hrt, M.           98
 OL,23,D]G790 <-                   Termine ->
 PN,79204
 SC,0004
@@ -55,20 +70,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 4/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B19.12. Yanqing/CHN      Doppelsitzer
-OL,5,G20.12. Yanqing/CHN      Einsitzer
-OL,6,B09.01. Sigulda/LAT      Einsitzer
-OL,7,G09.01. Sigulda/LAT      Doppelsitzer
-OL,8,B10.01. Sigulda/LAT      Einsitzer 2.D.
-OL,9,G16.01. Altenberg/GER    Einsitzer
-OL,10,B17.01. Altenberg/GER    Doppelsitzer
-OL,11,G23.01. Oberhof/GER      Doppelsitzer
-OL,12,B23.01. Oberhof/GER      Einsitzer
-OL,13,G13.02. Cortina/ITA      Doppelsitzer
-OL,14,B14.02. Cortina/ITA      Einsitzer
-OL,15,G20.02. La Plagne/FRA    Doppelsitzer
-OL,16,B21.02. La Plagne/FRA    Einsitzer
-OL,17,G06.03. K|nigssee/GER    Einsitzer
-OL,18,B06.03. K|nigssee/GER    Doppelsitzer
-OL,19,G07.03. K|nigssee/GER    Einsitzer 2.D.
+OL,4,B20.12. Yanqing/CHN      Einsitzer
+OL,5,G09.01. Sigulda/LAT      Einsitzer
+OL,6,B09.01. Sigulda/LAT      Doppelsitzer
+OL,7,G10.01. Sigulda/LAT      Einsitzer 2.D.
+OL,8,B16.01. Altenberg/GER    Einsitzer
+OL,9,G17.01. Altenberg/GER    Doppelsitzer
+OL,10,B23.01. Oberhof/GER      Doppelsitzer
+OL,11,G23.01. Oberhof/GER      Einsitzer
+OL,12,B13.02. Cortina/ITA      Doppelsitzer
+OL,13,G14.02. Cortina/ITA      Einsitzer
+OL,14,B20.02. La Plagne/FRA    Doppelsitzer
+OL,15,G21.02. La Plagne/FRA    Einsitzer
+OL,16,B06.03. K|nigssee/GER    Einsitzer
+OL,17,G06.03. K|nigssee/GER    Doppelsitzer
+OL,18,B07.03. K|nigssee/GER    Einsitzer 2.D.
 OL,23,D]G790 <-                   Bob -> 793

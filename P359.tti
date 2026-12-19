@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,35901
-SC,0001
+PN,35900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  06:30 - 06:40 Uhr          EXVPSX0630G
-OL,5,FFZoggCUT 5.1
-OL,7, Zogg und die beiden [rzte kommen in ein
-OL,8, Unwetter und Zogg st}rzt ab. Zum Gl}ck
-OL,9, ist niemandem etwas passiert, jedoch
-OL,10, sitzt der Schock bei Zogg so tief, dass
-OL,11, er vor Angst nicht mehr fliegen kann.
-OL,13,FDa die [rzte zu weiteren Patienten
-OL,14,Ffliegen m}ssen, }bernimmt Bumm die Fl}-
-OL,15,Fge. Zogg ist verzweifelt und }bt mit
-OL,16,FFrau Drache - doch ohne Erfolg. Pl|tz-
-OL,17,Flich st}rzt Schlagedrein von einem Ab-
-OL,18,Fhang. Zogg denkt nicht nach, springt
-OL,19,Fhinterher und kann wieder fliegen.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  06:40 - 06:55 Uhr          EXVPSX0640G
+OL,5,FFPettersson und FindusCUT AD 4:3
+OL,6,
+OL,7, Ausgerechnet am Tag vor Weihnachten
+OL,8, verstaucht sich Pettersson seinen Fu~.
+OL,9, Findus bef}rchtet, dass das Fest nun
+OL,10, ausfallen muss. Aber er hat nicht mit
+OL,11, dem T}ftlergeist des Alten gerechnet.
+OL,12,
+OL,13,FDa er keinen Weihnachtsbaum heranschaf-
+OL,14,Ffen kann, baut er einfach seinen ganz
+OL,15,Feigenen. Doch auch das gro~e Essen
+OL,16,Fscheint in Gefahr. Zum Gl}ck haben Pet-
+OL,17,Ftersson und Findus Freunde, die ihnen
+OL,18,Fhelfen. Vielleicht muss das Fest dieses
+OL,19,FJahr doch nicht ausfallen.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  06:30 - 06:40 Uhr          EXVPSX0630G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Vicki Haworth
-OL,8,FBuch/Autor: Matt Baker, Hannah George
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

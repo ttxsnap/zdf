@@ -1,31 +1,42 @@
 DE,ZDF HD
-PN,32300
-SC,0000
+PN,32301
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  23:30 - 00:00 Uhr          EXVPSX2330G
-OL,5,FFToll! Der satirische Jahresr}ckblick
-OL,6,FFvon Werner Doye und Andreas WiemersCUT
-OL,7,
-OL,8, 2026 - Jahr der ]berraschungen: Trump
-OL,9, bekommt weder Gr|nland noch den Frie-
-OL,10, densnobelpreis. Die Regierung streitet.
-OL,11, Deutschland fliegt fr}h aus der WM. Wer
-OL,12, h{tte das gedacht?
-OL,13,
-OL,14,FAfD-Spitzenkandidat Siegmund verliebt
-OL,15,Fsich in sein Spiegelbild. Die Stra~e
-OL,16,Fvon Hormus wird verkehrsberuhigte Zone.
-OL,17,FAlle wollen Timmy den Wal retten, aber
-OL,18,Fniemand Jens Spahn. KI }bernimmt die
-OL,19,FWeltherrschaft und Friedrich Merz
-OL,20,Fschenkt seiner Tochter ein Holzbrett.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  08:45 - 10:00 Uhr          EXVPSX0845G
+OL,5,FFNiko - Ein Rentier hebt abCUT
+OL,7, Der kleine Rentierjunge Niko ist fest
+OL,8, davon }berzeugt, dass er fliegen kann.
+OL,9, Schlie~lich geh|rt sein Vater zu den
+OL,10, Flying Forces des Santa Claus. So er-
+OL,11, z{hlt man sich jedenfalls.
+OL,13,FLeider hat Niko seinen Vater bisher
+OL,14,Fnicht kennengelernt. Doch das h{lt ihn
+OL,15,Fnicht davon ab, unerm}dlich das Fliegen
+OL,16,Fzu }ben. Als er bei seinen Flugversu-
+OL,17,Fchen durch eine Unachtsamkeit die W|lfe
+OL,18,Fins Tal der Rentiere lockt, schw|rt er
+OL,19,Fdamit eine Katastrophe herauf.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@nDHPrrpDCFOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  08:45 - 10:00 Uhr          EXVPSX0845G
+OL,5,FFNiko - Ein Rentier hebt abCUT
+OL,7, Trickfigur: ....... mit der Stimme von:
+OL,8, Niko .............. Pete Stefanov
+OL,9, Wilma ............. B. Sch|neberger
+OL,10, und andere
+OL,12,FRegie: Michael Hegner, Kari Juusonen
+OL,13,FBuch/Autor: Hannu Toumainen, Marteinn
+OL,14,FThorisson
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

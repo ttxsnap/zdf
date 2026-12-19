@@ -3,63 +3,105 @@ PN,71901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 04:20  Die Maske des Zorro
-OL,5,        USA/1997CUT 5.1
-OL,6,C06:25  Der kleine Lord
-OL,7,       CD/ITA/1996
-OL,8, 07:55  Die Schwarzwaldklinik
-OL,9,        Sp{tes Gl}ckCUT 4:3
-OL,10,C08:35  Die Schwarzwaldklinik
-OL,11,       CBesuch aus Kanada UT 4:3
-OL,12, 09:20  Die Schwarzwaldklinik
-OL,13,        Udos EntschlussCUT 4:3
-OL,14,C10:00  Die Schwarzwaldklinik
-OL,15,       CDas Verm{chtnis UT 4:3
-OL,16, 10:45  Die Schwarzwaldklinik
-OL,17,        Die HeimkehrCUT 4:3
-OL,18,C11:30  Die Schwarzwaldklinik
-OL,19,       CNackte Tatsache UT 4:3
-OL,23,D]G             A]Gab 12:10 Uhr -> 719/2
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/5
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 04:40  The Shallows - Gefahr aus der
+OL,5,        Tiefe
+OL,6,        USA/2016C2K
+OL,7,C05:55  Lichters Reise: Wunderbares Rom
+OL,8, 06:10  H2O - Pl|tzlich Meerjungfrau
+OL,9,        Dicht auf der SpurCUT AD
+OL,10,C06:35  H2O - Pl|tzlich Meerjungfrau
+OL,11,       CIn der Falle UT AD
+OL,12, 07:00  F}nf Freunde ...
+OL,13,        erforschen die Schatzinsel (1)
+OL,14,       C4:3
+OL,15,C07:25  F}nf Freunde ...
+OL,16,       Cerforschen die Schatzinsel (2)
+OL,17,       C4:3
+OL,18, 07:50  F}nf Freunde ...
+OL,19,        geraten in SchwierigkeitenC4:3
+OL,20,C08:15  F}nf Freunde ...
+OL,21,       Cauf neuen Abenteuern 4:3
+OL,23,D]G             A]Gab 08:40 Uhr -> 719/2
 PN,71902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 12:10  Die Schwarzwaldklinik
-OL,5,        Der Tod der alten DameCUT 4:3
-OL,6,C12:55  Das tapfere Schneiderlein
-OL,7,       CFrei nach dem M{rchen der Br}der
-OL,8,       CGrimm 4:3
-OL,9, 14:20  Der Salzprinz
-OL,10,        Slowakisches M{rchenCUT 4:3
-OL,11,C15:45  Der Zauberlehrling
-OL,12,       CInspiriert durch Johann Wolfgang
-OL,13,       Cvon Goethe UT AD 5.1
-OL,14, 17:15  Schneewittchen und der Zauber
-OL,15,        der ZwergeCUT AD 5.1
-OL,16,C18:45  Arthur Weihnachtsmann
-OL,17,       CUSA/2011
-OL,23,D]G             A]Gab 20:15 Uhr -> 719/3
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/5
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 08:40  F}nf Freunde ...
+OL,5,        helfen ihren KameradenC4:3
+OL,6,C09:05  F}nf Freunde ...
+OL,7,       Cauf dem Leuchtturm 4:3
+OL,8, 09:35  F}nf Freunde ...
+OL,9,        auf der FelseninselC4:3
+OL,10,C10:00  F}nf Freunde ...
+OL,11,       Cund das Burgverlies 4:3
+OL,12, 10:25  Frau Holle
+OL,13,        Frei nach dem M{rchen der Br}der
+OL,14,        GrimmCUT 4:3
+OL,15,C11:55  H{nsel und Gretel
+OL,16,       CFrei nach dem M{rchen der Br}der
+OL,17,       CGrimm UT AD
+OL,18, 13:10  Der s}~e Brei
+OL,19,        Frei nach dem M{rchen der Br}der
+OL,20,        GrimmCUT AD 5.1
+OL,23,D]G             A]Gab 14:35 Uhr -> 719/3
 PN,71903
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 20:15  Fantomas
-OL,5,        FRA/1964
-OL,6,C21:55  Fantomas gegen Interpol
-OL,7,       CFRA/1965
-OL,8, 23:25  Fantomas bedroht die Welt
-OL,9,        FRA/1967
-OL,10,C01:05  Last Action Hero
-OL,11,       CActionkom|die USA/1993 UT 5.1
-OL,12, 03:05  Men in Black 3
-OL,13,        USA/2012CUT AD 5.1
-OL,14,C04:40  The Shallows - Gefahr aus der
-OL,15,       CTiefe
-OL,16,       CUSA/2016 2K
-OL,23,D]G             A]Gab 05:55 Uhr -> 720
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/5
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 14:35  Die Schwarzwaldklinik
+OL,5,        Die ErbschaftCUT 4:3
+OL,6,C15:20  Die Schwarzwaldklinik
+OL,7,       CDer Optimist UT 4:3
+OL,8, 16:00  Die Schwarzwaldklinik
+OL,9,        Die FreundinCUT 4:3
+OL,10,C16:45  Die Schwarzwaldklinik
+OL,11,       CGl}ck im Spiel UT 4:3
+OL,12, 17:25  Die Schwarzwaldklinik
+OL,13,        TrennungenCUT 4:3
+OL,14,C18:05  Die Schwarzwaldklinik
+OL,15,       CAlles Theater UT 4:3
+OL,16, 18:50  Die Schwarzwaldklinik
+OL,17,        Wo ist Katarina?CUT 4:3
+OL,18,C19:30  Die Schwarzwaldklinik
+OL,19,       CDer alte Herr UT 4:3
+OL,23,D]G             A]Gab 20:15 Uhr -> 719/4
+PN,71904
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 4/5
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 20:15  Inspector Barnaby
+OL,5,        Das Wolfmonster von Little
+OL,6,        Worthy
+OL,7,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,8,C21:45  Inspector Barnaby
+OL,9,       CDie Zierstich-Gesellschaft
+OL,10,       CKrimireihe GB/2021 UT AD 5.1 2K
+OL,11, 23:15  Inspector Barnaby
+OL,12,        Alles f}r die Familie
+OL,13,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,14,C00:40  Inspector Barnaby
+OL,15,       CDie Vogelscheuchen-Morde
+OL,16,       CKrimireihe GB/2021 UT AD 5.1 2K
+OL,17, 02:10  Inspector Barnaby
+OL,18,        Die Zierstich-Gesellschaft
+OL,19,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,20,C03:40  Die ]berlebensk}nstler
+OL,21,       CUSA/1983 2K
+OL,23,D]G             A]Gab 05:20 Uhr -> 719/5
+PN,71905
+SC,0005
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 5/5
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 05:20  heute-show history - Oh Mann, ..
+OL,5,        . 60 Jahre Frauen im ZDFCUT
+OL,23,D]G             A]Gab 05:45 Uhr -> 720

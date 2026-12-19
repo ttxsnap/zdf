@@ -5,21 +5,21 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Feldhockey    D 1/4
 OL,2,D]G  Sport  D]G      1.Bundesliga
-OL,4,B7.Spielwoche
-OL,6,BSamstag, 31.Oktober
-OL,7,GM}nchner SC   -GPolo Club        G 4:6
-OL,8,GBerliner HC   -GClub Alster      G 3:4
-OL,9,GMannheim      -GRW K|ln          G 2:3
-OL,10,GHTHC          -GM}lheim          G 2:0
-OL,11,GMannheim      -GCrefelder HTC    G 2:2
-OL,12,GHamburg       -GDSD              G 4:1
-OL,14,BSonntag, 1.November
-OL,15,GBerliner HC   -GPolo Club     BnPG 6:5
-OL,16,GMannheim      -GCrefelder HTC BnPG 5:6
-OL,17,GM}nchner SC   -GClub Alster      G 3:2
-OL,18,GHTHC          -GDSD           BnPG 8:6
-OL,19,GMannheim      -GRW K|ln       BnPG 6:7
-OL,20,GHamburg       -GM}lheim          G 5:2
+OL,4,B8.Spielwoche
+OL,6,BSamstag, 20.M{rz
+OL,7,GM}lheim       -GM}nchner SC
+OL,8,GClub Alster   -GCrefelder HTC
+OL,9,GDSD           -GBerliner HC
+OL,10,GPolo Club     -GRW K|ln
+OL,11,GHTHC          -GMannheim
+OL,12,GHamburg       -GMannheim
+OL,14,BSonntag, 21.M{rz
+OL,15,GM}lheim       -GBerliner HC
+OL,16,GClub Alster   -GRW K|ln
+OL,17,GDSD           -GM}nchner SC
+OL,18,GPolo Club     -GCrefelder HTC
+OL,19,GHTHC          -GMannheim
+OL,20,GHamburg       -GMannheim
 OL,23,D]G400 <-                   Tabelle ->
 PN,41602
 SC,0002
@@ -47,21 +47,21 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Feldhockey    D 3/4
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
-OL,4,B7.Spielwoche
-OL,6,BSamstag, 31.Oktober
-OL,7,GM}nchner SC   -GGro~flottbek.    G 0:3
-OL,8,GBerliner HC   -GAlster           G 2:1
-OL,9,GMannheimer HC -GRW K|ln          G 3:0
-OL,10,GHTHC          -GD}sseld.HC       G 1:0
-OL,11,GTSV Mannheim  -GBremer HC        G 0:1
-OL,12,GUHC Hamburg   -GDSD D}sseldo. BnPG 6:3
-OL,14,BSonntag, 1.November
-OL,15,GBerliner HC   -GGro~flottbek.    G 2:4
-OL,16,GMannheimer HC -GBremer HC     BnPG 2:1
-OL,17,GM}nchner SC   -GAlster        BnPG 1:2
-OL,18,GHTHC          -GDSD D}sseldo.    G 0:1
-OL,19,GTSV Mannheim  -GRW K|ln          G 0:5
-OL,20,GUHC Hamburg   -GD}sseld.HC       G 0:2
+OL,4,B8.Spielwoche
+OL,6,BSamstag, 20.M{rz
+OL,7,GUHC Hamburg   -GTSV Mannheim
+OL,8,GAlster        -GBremer HC
+OL,9,GDSD D}sseldorf-GBerliner HC
+OL,10,GD}sseld.HC    -GM}nchner SC
+OL,11,GGro~flottbeken-GRW K|ln
+OL,12,GHTHC          -GMannheimer HC
+OL,14,BSonntag, 21.M{rz
+OL,15,GD}sseld.HC    -GBerliner HC
+OL,16,GUHC Hamburg   -GMannheimer HC
+OL,17,GAlster        -GRW K|ln
+OL,18,GDSD D}sseldorf-GM}nchner SC
+OL,19,GGro~flottbeken-GBremer HC
+OL,20,GHTHC          -GTSV Mannheim
 OL,23,D]G400 <-                   Tabelle ->
 PN,41604
 SC,0004

@@ -1,46 +1,31 @@
 DE,ZDF HD
-PN,37801
-SC,0001
+PN,37800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFThors HammerCUT AD
-OL,8, Mord im Baumarkt: Zwischen mehreren Re-
-OL,9, galen findet Verk{uferin Roswitha Gress
-OL,10, morgens ihren Chef Anton Brandner  er-
-OL,11, schlagen auf. Die Rosenheimer Kommissa-
-OL,12, re Hansen und Hofer ermitteln.
-OL,14,FZun{chst konzentrieren sie sich auf das
-OL,15,Fberufliche Umfeld des Opfers. Ein am
-OL,16,FTatort gefundenes K}ndigungsschreiben
-OL,17,Fbringt die Cops auf die Spur von Lager-
-OL,18,Fvorsteher Werner Heigl. Der gibt zwar
-OL,19,Fzu, sich mit Brandner gestritten zu ha-
-OL,20,Fben, bestreitet jedoch den Mord.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  19:30 - 20:15 Uhr          EXVPSX1930G
+OL,5,FFTerra X
+OL,6,FFFaszination Erde - mit Hannah Emde
+OL,7,FFSambia - W{chter der WildnisCUT AD
+OL,8,
+OL,9, Von den tosenden Viktoriaf{llen }ber
+OL,10, weite Savannen bis tief in den Busch
+OL,11, erlebt Hannah Emde, mit welchem Einsatz
+OL,12, die Menschen in Sambia ihre Wildnis ge-
+OL,13, stalten.
+OL,14,
+OL,15,FWilderei hatte die Tierwelt Sambias
+OL,16,Feinst stark dezimiert. Heute ringen
+OL,17,FMenschen um ihre R}ckkehr. Hannah Emde
+OL,18,Fbegleitet ihren Kampf und erf{hrt, wie
+OL,19,Fwichtig es ist, dabei Grenzen zu }ber-
+OL,20,Fwinden - nicht nur die sichtbaren, son-
+OL,21,Fdern auch die in unseren K|pfen.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,37802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFThors HammerCUT AD
-OL,8, Korbinian Hofer ... J. Hannesschl{ger
-OL,9, Sven Hansen ....... Igor Jeftic
-OL,10, Miriam Stockl ..... Marisa Burger
-OL,11, Marie Hofer ....... Karin Thaler
-OL,12, Michael Mohr ...... Max M}ller
-OL,13, P. G. Achtziger ... Alexander Duda
-OL,15,FRegie: Walter Bannert
-OL,16,FBuch/Autor: Paul J. Milbers, Michael
-OL,17,FPohl
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

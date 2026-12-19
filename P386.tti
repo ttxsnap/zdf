@@ -1,48 +1,31 @@
 DE,ZDF HD
-PN,38601
-SC,0001
+PN,38600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  22:00 - 23:00 Uhr          EXVPSX2200G
-OL,5,FFDer Staatsanwalt
-OL,6,FFFl}chtige SpurenCUT AD
-OL,8, Nach einem anonymen Hinweis wird eine
-OL,9, 17-J{hrige tot in einer Ferienwohnung
-OL,10, aufgefunden. Nun liegt es an Ober-
-OL,11, staatsanwalt Reuther, herauszufinden,
-OL,12, warum das M{dchen sterben musste.
-OL,14,FRabea Finck wurde drei Tage zuvor als
-OL,15,Fvermisst gemeldet. Der Verdacht einer
-OL,16,FEntf}hrung liegt nahe, auch wenn es
-OL,17,Fkeine L|segeldforderung gab. Als Julia
-OL,18,FSchr|der und Alexander Witte dem Vater
-OL,19,Fdie Todesnachricht }berbringen, erfah-
-OL,20,Fren sie, dass er bedroht wird.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  02:50 - 03:35 Uhr          EXVPSX0250G
+OL,5,FFTerra X History
+OL,6,FFFernsehlegenden - Deutschlands gro~e
+OL,7,FFShowmasterCUT
+OL,8,
+OL,9, Ihre Sendungen sind Stra~enfeger und
+OL,10, sorgen f}r Gespr{chsstoff. Ihretwegen
+OL,11, versammeln sich ganze Familien vor der
+OL,12, Glotze: Deutschlands gro~e Showmaster -
+OL,13, unvergessene Fernsehlegenden.
+OL,14,
+OL,15,FOb "Wetten, dass..?", "Dalli Dalli",
+OL,16,F"Ein Kessel Buntes", "Einer wird gewin-
+OL,17,Fnen" oder "Am laufenden Band": "Terra X
+OL,18,FHistory" zeigt kleine und gro~e Showmo-
+OL,19,Fmente aus der Geschichte der Fernsehun-
+OL,20,Fterhaltung in Ost und West - von den
+OL,21,FAnf{ngen in den 50ern bis heute.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,38602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  22:00 - 23:00 Uhr          EXVPSX2200G
-OL,5,FFDer Staatsanwalt
-OL,6,FFFl}chtige SpurenCUT AD
-OL,8, Bernd Reuther ..... Rainer Hunold
-OL,9, Julia Schr|der .... Anika Baumann
-OL,10, Alexander Witte ... Jannik Mioducki
-OL,11, Dr. Sarah Darbandi  Shadi Hedayati
-OL,12, Stefan Schiller ... H. Schafmeister
-OL,13, Dennis Finck ...... David Bredin
-OL,15,FRegie: Steffi Doehlemann
-OL,16,FBuch/Autor: Ralf Kinder
-OL,17,FKamera: Oliver-Maximilian Kraus
-OL,18,FSchnitt: Hanka Knipper
-OL,19,FMusik: Martin Berger, Martin Rott
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@tdSgOh|DN\Oh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

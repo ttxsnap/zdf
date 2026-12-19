@@ -4,21 +4,22 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:30 - 07:40 Uhr          EXVPSX0730G
-OL,5,FFZoggCUT 5.1
-OL,7, Twiggy beschwert sich dar}ber, dass
-OL,8, Zogg nachts durch den Wald stapft und
-OL,9, alle um ihren Schlaf bringt. Sollte
-OL,10, Zogg etwa schlafwandeln? Perle und
-OL,11, Schlagedrein recherchieren den Fall.
-OL,13,FSchlagedrein und Perle halten nachts
-OL,14,FWache bei Zogg. Tats{chlich macht sich
-OL,15,Fder Drache im Schlaf auf den Weg durch
-OL,16,Fden Wald. Die Freunde l}ften das R{tsel
-OL,17,Fund finden eine L|sung, die allen
-OL,18,Fhilft.
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  08:10 - 08:35 Uhr          EXVPSX0810G
+OL,5,FFL|wenzahnCUT AD
+OL,7, Nat}rlich bekommt Ordnungsmann Kluthe
+OL,8, Panik, als er von Fritz' Plan erf{hrt.
+OL,9, Ausgerechnet jetzt will Fritz Leben aus
+OL,10, der Urzeit ansiedeln. Dabei erwartet
+OL,11, B{rstadt hohen Besuch aus England.
+OL,13,FUrzeitkrebse, Libellen, Schachtelhalme
+OL,14,Fund Ginkgos gab es hier schon in der
+OL,15,FUrzeit. In Fritz' Urzeitgarten sollen
+OL,16,Fsich die lebenden Fossilien wieder
+OL,17,Fwohlf}hlen. Und mit Hilfe von Augmented
+OL,18,FReality ziehen sogar Schildkr|te und
+OL,19,FNautilus wieder in den Elchwinkel.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,36302
@@ -26,15 +27,18 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:30 - 07:40 Uhr          EXVPSX0730G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Vicki Haworth
-OL,8,FBuch/Autor: Matt Baker
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  08:10 - 08:35 Uhr          EXVPSX0810G
+OL,5,FFL|wenzahnCUT AD
+OL,7, Fritz Fuchs ....... Guido Hammesfahr
+OL,8, Heinz Kluthe ...... Holger Handtke
+OL,9, Kim Paschulke ..... Lina H}esker
+OL,10, Marie-Ann Benning . Katja Weizenb|ck
+OL,12,FRegie: Wolfgang Ei~ler
+OL,13,FBuch/Autor: Juliane Ahrens
+OL,14,FKamera: Christian Marohl
+OL,15,FSchnitt: Henning St|ve
+OL,16,FMusik: Christian Biegai
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr

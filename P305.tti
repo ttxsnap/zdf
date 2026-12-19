@@ -4,22 +4,22 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
-OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(FMOMA-Debatte: Umgang mit der AfD
-OL,8,   Verbot oder politische Gegenrede
-OL,9,V(FZu Gast: Britta Ha~elmann
-OL,10,   Fraktionsvorsitzende der Gr}nen
-OL,11,V(FZu Gast: Peter R. Neumann
-OL,12,   Politikwissenschaftler
-OL,13,V(FSPD-Vorsitz und AfD-Ministerpr{sident
-OL,14,   Kanzler bei G20: Blick aufs neue Jahr
-OL,15,V(FR}stungsboom in Ostdeutschland
-OL,16,   Zwischen Investitionen und Protest
-OL,17,V(FGef{hrliche L}cke im Opferschutz
-OL,18,   T{ter kommen an Adressen der Opfer
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  05:30 - 05:35 Uhr          EXVPSX0530G
+OL,5,FFLenas Hof
+OL,7, Eine dicke Raupe entdeckt drei K{fer,
+OL,8, die anmutige Tanzbewegungen vollf}hren.
+OL,9, Die Raupe w}rde liebend gern mit den
+OL,10, K{fern tanzen. Doch die machen sich nur
+OL,11, lustig }ber das plumpe Tier.
+OL,13,FDer kleinste der K{fer hat Mitleid mit
+OL,14,Fder dicken Raupe und fordert sie zum
+OL,15,FTanzen auf. Ulkig sieht das ungleiche
+OL,16,FTanzpaar aus, und so machen sich die
+OL,17,Fanderen K{fer noch mehr lustig. Aber
+OL,18,Fdie Raupe ist gl}cklich, und }ber Nacht
+OL,19,Fh{lt sie eine ]berraschung bereit.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,30502
@@ -27,21 +27,13 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
-OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(FBahnstrecken wieder in Betrieb
-OL,8,   Neue Verbindungen auf dem Land
-OL,9,V(FBitcoin-Kurssturz
-OL,10,   Ende der Kryptow{hrung oder Einstieg?
-OL,11,V(FF}hrerschein im Bundesrat
-OL,12,   Aussicht auf niedrigere Kosten
-OL,13,V(FMalerbetrieb zur AfD
-OL,14,   Magdeburger Team mit vielen Migranten
-OL,15,V(FPflanzen zu Weihnachten
-OL,16,   Tipps zur Auswahl
-OL,17,V(FModeration:
-OL,18,   Anna Planken und Till Nassif
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  05:30 - 05:35 Uhr          EXVPSX0530G
+OL,5,FFLenas Hof
+OL,7,FRegie: Elena Walf
+OL,8,FBuch/Autor: Elena Walf, Simon Thummet,
+OL,9,FVarvara Kuznetsova
+OL,10,FMusik: Nicolai Krepart
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

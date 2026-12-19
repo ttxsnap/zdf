@@ -1,30 +1,48 @@
 DE,ZDF HD
-PN,37400
-SC,0000
+PN,37401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  12:00 - 12:15 Uhr          EXVPSX1200G
-OL,5,FFeinfach Mensch
-OL,6,FFPatrick Bauer: Kitesurfen f}r
-OL,7,FFGeh|rloseCUT AD
-OL,9, Weltweit eine Seltenheit: Patrick Bauer
-OL,10, ist geh|rlos und gibt auf R}gen Kites-
-OL,11, urf-Kurse in Geb{rdensprache - als Mut-
-OL,12, tersprachler motiviert er Menschen mit
-OL,13, H|rbehinderung f}r den Sport.
-OL,14,
-OL,15,FDer K|lner IT-Berater wurde 2019 im
-OL,16,FSurfparadies zwischen R}gen und Hidden-
-OL,17,Fsee ausgebildet, vom Anf{nger zum zer-
-OL,18,Ftifizierten Lehrer in nur sechs Mona-
-OL,19,Ften. Seitdem gibt Patrick im Juni und
-OL,20,FSeptember Kurse und }bernahm 2024 die
-OL,21,FKitesurf-Schule, in der er gelernt hat.
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  18:00 - 18:55 Uhr          EXVPSX1800G
+OL,5,FFEin Fall f}r zwei
+OL,6,FFEntgleistCUT AD
+OL,8, Maja Lindach wird erschlagen in ihrer
+OL,9, Wohnung aufgefunden und ihr Ex-Freund
+OL,10, Philipp Wessling in U-Haft genommen.
+OL,11, Anwalt Benni Hornberg vertritt ihn, ist
+OL,12, von seiner Unschuld }berzeugt.
+OL,14,FSein Kumpel Leo macht sich auf zur Woh-
+OL,15,Fnung des Opfers und trifft vor dem Haus
+OL,16,Fden trauernden Nachbarn Gerd Mertens.
+OL,17,FEr erz{hlt dem Privatdetektiv von Majas
+OL,18,Fzerr}ttetem Verh{ltnis zu ihrer Schw{-
+OL,19,Fgerin Katharina Lindach.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@sDO^Oh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  18:00 - 18:55 Uhr          EXVPSX1800G
+OL,5,FFEin Fall f}r zwei
+OL,6,FFEntgleistCUT AD
+OL,8, Leo Oswald ........ Wanja Mues
+OL,9, Benjamin Hornberg . Antoine Monot
+OL,10, Claudia Strauss ... Bettina Zimmermann
+OL,11, Gerd Mertens ...... Andre Hennicke
+OL,12, Anke Wessling ..... Saskia Vester
+OL,13, Philipp Wessling .. Adrian Topol
+OL,15,FRegie: Florian Eichinger
+OL,16,FBuch/Autor: Antje B{hr
+OL,17,FKamera: Timo Schwarz
+OL,18,FSchnitt: J}rgen Winkelblech
+OL,19,FMusik: Dirk Leupolz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@sdLYrr

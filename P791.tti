@@ -1,103 +1,20 @@
 DE,ZDF HD
-PN,79101
-SC,0001
+PN,79100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 1/6
+OL,1,D]G ZDFtext  B]D      Rodeln        1/1
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,3,
 OL,4,BWeltcup - Yanqing/CHN (19.12.)
-OL,5,BDoppelsitzer
-OL,7,BStart um 06:01 Uhr
-OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 2/6
-OL,2,D]G  Sport  D]G     Weltcupst{nde
-OL,4,BEinsitzer (F)
-OL,6,C 1.J.Taubitz            GER         155
-OL,7,G 1.M.Egle               AUT         155
-OL,8,G 3.D.Schwarz            AUT         150
-OL,9,G 3.A.Farquharson        USA         150
-OL,10,C 5.M.Fr{bel             GER         115
-OL,11,G 5.L.Schulte            AUT         115
-OL,12,G 7.H.Prock              AUT          85
-OL,13,G 8.V.Hofer              ITA          78
-OL,14,C 9.A.Berreiter          GER          76
-OL,15,G 9.K.Aparjode           LAT          76
-OL,16,G  .
-OL,17,C11.A.J{nicke            GER          75
-OL,23,D]G790 <-           Doppelsitzer(F) ->
-PN,79103
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 3/6
-OL,2,D]G  Sport  D]G     Weltcupst{nde
-OL,4,BDoppelsitzer(F)
-OL,6,G 1.Forgan, C./ Kirkby, S.           170
-OL,7,C 2.Storch, E./ Patz, P.             145
-OL,8,G 2.V|tter, A./ Oberhofer, M.        145
-OL,9,G 4.Falkensteiner, N./ Huber, .      112
-OL,10,G 5.Chan, M./ Gordon, S.             105
-OL,11,G 6.Egle, S./ Kipp, L.               100
-OL,12,G 7.Robezniece, M./ Bogdanova,.       94
-OL,13,C 8.Fischer, M./ Matschina, M.        50
-OL,14,G 9.Riedl, L./ Lerch, A.              46
-OL,15,G 9.Jung, H./ Park, S.                46
-OL,23,D]G790 <-              Team-Staffel ->
-PN,79104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 4/6
-OL,2,D]G  Sport  D]G     Weltcupst{nde
-OL,4,BTeam-Staffel
-OL,6,G 1.\sterreich                       100
-OL,7,G 2.USA                               85
-OL,8,C 3.Deutschland                       70
-OL,9,G 4.Italien                           60
-OL,10,G 5.Lettland                          55
-OL,23,D]G790 <-                   Termine ->
-PN,79105
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 5/6
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B19.12. Yanqing/CHN      Doppelsitzer
-OL,5,G19.12. Yanqing/CHN      Einsitzer
-OL,6,B20.12. Yanqing/CHN      Mixed Doppels.
-OL,7,G20.12. Yanqing/CHN      Mixed Einsitz.
-OL,8,B09.01. Sigulda/LAT      Doppelsitzer
-OL,9,G09.01. Sigulda/LAT      Einsitzer
-OL,10,B10.01. Sigulda/LAT      Einsitzer 2.D.
-OL,11,G10.01. Sigulda/LAT      Team-Staffel
-OL,12,B16.01. Altenberg/GER    Einsitzer
-OL,13,G17.01. Altenberg/GER    Doppelsitzer
-OL,14,B17.01. Altenberg/GER    Team-Staffel
-OL,15,G23.01. Oberhof/GER      Doppelsitzer
-OL,16,B24.01. Oberhof/GER      Team-Staffel
-OL,17,G24.01. Oberhof/GER      Einsitzer
-OL,18,B13.02. Cortina/ITA      Einsitzer
-OL,19,G13.02. Cortina/ITA      Doppelsitzer
-OL,20,B14.02. Cortina/ITA      Mixed-Doppels.
-OL,21,G14.02. Cortina/ITA      Mixed-Einsitz.
-OL,22,B20.02. La Plagne/FRA    Doppelsitzer
+OL,5,BEinsitzer
+OL,6,E2. Lauf (6 von 23)
+OL,7,B                                   Zeit
+OL,8,G 1.D.Schwarz         AUT       1:59,675
+OL,9,G 2.C.Nash            CAN         +0,699
+OL,10,G 3.E.Susko           CAN         +1,076
+OL,11,G 4.V.Demchenko       AIN         +1,123
+OL,12,G 5.S.Mazur           AIN         +1,575
+OL,13,G 6.P.Wang            CHN         +2,009
 OL,23,D]G790 <-                    weiter ->
-PN,79106
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 6/6
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G20.02. La Plagne/FRA    Einsitzer
-OL,5,B21.02. La Plagne/FRA    Einsitzer 2.D.
-OL,6,G05.03. K|nigssee/GER    Mixed-Doppels.
-OL,7,B05.03. K|nigssee/GER    Mixed-Einsitz.
-OL,8,G06.03. K|nigssee/GER    Einsitzer
-OL,9,B06.03. K|nigssee/GER    Doppelsitzer
-OL,10,G07.03. K|nigssee/GER    Einsitzer 2.D.
-OL,11,B07.03. K|nigssee/GER    Team-Staffel
-OL,23,D]G790 <-                M{nner -> 792
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

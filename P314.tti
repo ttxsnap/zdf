@@ -1,31 +1,41 @@
 DE,ZDF HD
-PN,31400
-SC,0000
+PN,31401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  16:00 - 16:10 Uhr          EXVPSX1600G
-OL,5,FFheute - in EuropaCUT
-OL,6,
-OL,7,V(FKollektives Trauma in Serbien
-OL,8,   Wiederaufbau nach Fabrik-Explosion
-OL,9,V(FNeue Vorw}rfe gegen Influencer Tate
-OL,10,   Auslieferung nach Gro~britannien?
-OL,11,V(FFrankreich: Weihnachten ohne Austern?
-OL,12,   Polizei sch}tzt begehrtes Diebesgut
-OL,13,V(FModeration:
-OL,14,   Andreas Klinner
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  07:05 - 07:30 Uhr          EXVPSX0705G
+OL,5,FFR{uber RatteCUT AD 5.1
+OL,7, Kein Reisender ist sicher, solang "R{u-
+OL,8, ber Ratte" die Landstra~en kontrol-
+OL,9, liert. Der immer hungrige Dieb stiehlt
+OL,10, das Futter der Tiere des Waldes, sogar
+OL,11, die Strohballen seines eigenen Pferdes.
+OL,13,FWie seine Suche nach S}~igkeiten zu ei-
+OL,14,Fnem gef{hrlichen Abenteuer wird und er
+OL,15,Fsich im Lauf der Geschichte von der
+OL,16,Fruchlosen Ratte zum niedlichen Nagetier
+OL,17,Fwandelt, wird in dem aufwendig animier-
+OL,18,Ften CGI-Special erz{hlt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  07:05 - 07:30 Uhr          EXVPSX0705G
+OL,5,FFR{uber RatteCUT AD 5.1
+OL,7, Trickfigur: ....... mit der Stimme von:
+OL,8, R{uber Ratte ...... J}rgen Vogel
+OL,9, Erz{hler / Pferd .. Herbert Knaup
+OL,10, Kaninchen ......... Anja Topf
+OL,11, Eichh|rnchen ...... Flemming Stein
+OL,12, Ente .............. K. v. Weltzien
+OL,14,FRegie: Jeroen Jaspaert
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

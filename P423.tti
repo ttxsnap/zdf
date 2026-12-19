@@ -11,8 +11,8 @@ OL,6,GPhiladelphia .-GDetroit Red .      G5:2
 OL,7,GPittsburgh Pe.-GSeattle Krak.   BnVG5:4
 OL,8,GBuffalo Sabres-GMontreal Can.   BnVG4:3
 OL,9,GMinnesota Wi. -GAnaheim Ducks      G3:2
-OL,10,GColorado Avs  -GCarolina Hur.      E2:2
-OL,11,GVegas G.Knigh.-GN.Y.Islanders      E0:1
+OL,10,GColorado Avs  -GCarolina Hur.   BnVG3:4
+OL,11,GVegas G.Knigh.-GN.Y.Islanders   BnVG2:3
 OL,12,B19.12.
 OL,13,GN.J.Devils    -GBoston Bruins
 OL,14,GFlorida Panth.-GCalgary Flam.
@@ -23,6 +23,8 @@ OL,18,GColumbus B.J. -GL.A.Kings
 OL,19,GToronto Leafs -GTampa B.Ligh.
 OL,20,GWashington Ca.-GSt.Louis Blu.
 OL,21,GVancouver Can.-GSan Jose Sha.
+OL,22,
 OL,23,D]G420 <-              Tabellen -> 424
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

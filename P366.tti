@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,36601
-SC,0001
+PN,36600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  08:00 - 08:15 Uhr          EXVPSX0800G
-OL,5,FFZoggCUT 5.1
-OL,7, Perle, Zogg und Schlagedrein werden von
-OL,8, Ferdinand in den Sumpf gerufen. Dort
-OL,9, stellen sie fest, dass er sie zum wie-
-OL,10, derholten Male in Anspruch nimmt, ohne
-OL,11, wirklich krank zu sein.
-OL,13,FDa Ferdinand ganz allein im Sumpf
-OL,14,Fwohnt, schl{gt Perle vor, ihm eine
-OL,15,FBegleitung zu suchen. Schlagedrein,
-OL,16,FPerle und Zogg suchen jeweils jemanden
-OL,17,Faus, allerdings passt niemand wirklich
-OL,18,Fgut zu Ferdinand. Am Ende hilft ihnen
-OL,19,Fder Zufall und eine Kr|te.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  09:30 - 10:15 Uhr          EXVPSX0930G
+OL,5,FFEvangelischer Gottesdienst
+OL,6,FFMit dir f}hl ich mich sicherCUT
+OL,7,
+OL,8, Der evangelische Gottesdienst aus der
+OL,9, Christuskirche in Boppard wird mit der
+OL,10, Polizeiseelsorge gefeiert. Im Mittel-
+OL,11, punkt steht die Frage nach Sicherheit.
+OL,12, Was kann man tun bei Hilflosigkeit?
+OL,13,
+OL,14,FPolizistinnen und Polizisten sollen Si-
+OL,15,Fcherheit geben und kennen zugleich das
+OL,16,FGef}hl, selbst nicht sicher zu sein. Im
+OL,17,FGottesdienst erz{hlen eine Streifenbe-
+OL,18,Famtin und ein Streifenbeamter aus ihrem
+OL,19,FAlltag: von Eins{tzen, die sie bis heu-
+OL,20,Fte bewegen und nicht loslassen.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  08:00 - 08:15 Uhr          EXVPSX0800G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
-OL,8,FBuch/Autor: Matt Baker
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

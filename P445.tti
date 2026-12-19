@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,4,CTop 10 ZDF  G17.12.2026     CMio.  MA %
-OL,6,G 1 Die Bergretter     20:15  4,155 18,4
-OL,7,F 2 heute              18:59  3,554 20,8
-OL,8,G 3 heute journal      21:44  3,316 16,8
-OL,9,F 4 SOKO Stuttgart     18:07  3,258 21,8
-OL,10,G 5 Notruf Hafenkante  19:27  2,985 15,4
-OL,11,F 6 Die Rosenheim-Cops 16:13  2,377 24,5
-OL,12,G 7 hallo deutschland  17:14  2,126 17,8
-OL,13,F 8 heute - in Europa  15:58  2,119 24,2
-OL,14,G 9 Bares f}r Rares    15:05  2,104 25,5
-OL,15,F10 maybrit illner     22:15  1,961 13,1
+OL,4,CTop 10 ZDF  G18.12.2026     CMio.  MA %
+OL,6,G 1 Die Chefin         20:15  4,338 19,8
+OL,7,F 2 heute-show         22:28  3,901 22,0
+OL,8,G 3 sportstudio live   17:45  3,643 22,9
+OL,9,F 4 SOKO Leipzig       21:14  3,587 16,4
+OL,10,G 5 heute              18:24  3,080 19,6
+OL,11,F 6 Die Rosenheim-Cops 16:13  2,591 24,2
+OL,12,G 7 heute - in Europa  15:58  2,452 24,7
+OL,13,F 8 heute journal      21:59  2,355 11,8
+OL,14,G 9 heute              16:59  2,336 20,6
+OL,15,F10 Bares f}r Rares    15:05  2,279 25,1
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]        A]GTop 5 ZDFneo & ZDFinfo ->
 PN,44502
@@ -24,16 +24,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CTop 5 ZDFneoG17.12.2026     CMio.  MA %
-OL,6,G1 Bares f}r Rares     19:22  0,927  4,8
-OL,7,F2 Death in Paradise   14:00  0,448  6,5
-OL,8,G3 heute-show          21:38  0,407  2,0
-OL,9,F4 Death in Paradise   14:51  0,375  4,7
-OL,10,G5 Bares f}r Rares     18:29  0,362  2,2
-OL,12,CTop 5 ZDFinfoG17.12.2026
-OL,14,G1 Gladiatoren: Carpop 22:22  0,356  2,3
-OL,15,F2 Gladiatoren: Commod 23:05  0,339  3,0
-OL,16,G3 Gladiatoren: Flamma 23:47  0,289  3,6
-OL,17,F4 ZDF History         00:28  0,265  5,1
-OL,18,G5 Gladiatoren: Attili 21:38  0,250  1,3
+OL,4,CTop 5 ZDFneoG18.12.2026     CMio.  MA %
+OL,6,G1 Bares f}r Rares     19:22  0,788  4,1
+OL,7,F2 Die Maske des Zorro 21:42  0,460  2,6
+OL,8,G3 Men in Black        20:15  0,454  2,1
+OL,9,F4 Death in Paradise   14:58  0,430  4,9
+OL,10,G5 Death in Paradise   13:20  0,419  6,0
+OL,12,CTop 5 ZDFinfoG18.12.2026
+OL,14,G1 XY gel|st           19:29  0,301  1,5
+OL,15,F2 Ermittler!          21:41  0,236  1,1
+OL,16,G3 XY gel|st           18:44  0,222  1,3
+OL,17,F4 XY gel|st           20:57  0,218  1,0
+OL,18,G5 Liebe und Sex in Me 16:30  0,213  1,9
 OL,23,D]    A]GMarktanteile Vormittag -> 446

@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,36501
-SC,0001
+PN,36500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:50 - 08:00 Uhr          EXVPSX0750G
-OL,5,FFZoggCUT 5.1
-OL,7, Perle ist voller Tatendrang. Doch an
-OL,8, diesem Tag steht kein Patient vor der
-OL,9, Praxis, um behandelt zu werden. Die
-OL,10, drei [rzte beschlie~en, sich einfach
-OL,11, mal einen Tag lang auszuruhen.
-OL,13,FPerle versucht es krampfhaft, aber es
-OL,14,Fgelingt ihr nicht. V|llig besessen
-OL,15,Fsucht sie im Wald nach Tieren, die
-OL,16,Fkrank sein k|nnten, und verarztet sie,
-OL,17,Fob diese wollen oder nicht. Mithilfe
-OL,18,Fvon Fifi gelingt es Schlagedrein und
-OL,19,FZogg, Perle zu einer Pause zu bringen.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  09:03 - 09:30 Uhr          EXVPSX0903G
+OL,5,FF37`Leben
+OL,6,FFMeine Eltern - und der HassCUT
+OL,7,
+OL,8, Vanessa ist Anfang 30. Ihr Vater war
+OL,9, ein klassischer Nazi, sagt sie. Daoui
+OL,10, (27) erz{hlt, dass ihre Mutter den IS
+OL,11, gefeiert habe. Was macht es mit Kin-
+OL,12, dern, wenn Eltern andere Werte haben?
+OL,13,
+OL,14,FAls sie acht war, hat Vanessas Vater
+OL,15,Fsie aufs Motorrad gesetzt, ihr eine Ha-
+OL,16,Fkenkreuzfahne in die Hand gedr}ckt,
+OL,17,Fdann fuhr er mit ihr durchs Dorf. "Als
+OL,18,Fich zehn wurde, musste ich einen Ganz-
+OL,19,Fk|rper-Hidschab tragen", erz{hlt Daoui.
+OL,20,F"Das war schon relativ krass."
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:50 - 08:00 Uhr          EXVPSX0750G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
-OL,8,FBuch/Autor: Matt Baker
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

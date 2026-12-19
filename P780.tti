@@ -1,10 +1,38 @@
 DE,ZDF HD
-PN,78000
+PN,78001
 SC,0000
 PS,8240
+CT,8,T
 OL,1,D]G ZDFtext  B]D      Ski Alpin
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,3,
+OL,4,BWeltcup - St.Moritz/SUI (19.12.)
+OL,5,BSuper-G
+OL,6,
+OL,7,BStart um 11:00 Uhr
+OL,8,
+OL,9,
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,23,D]G770 <-                    weiter ->
+PN,78002
+SC,0001
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - St.Moritz/SUI (19.12.)
+OL,5,BSuper-G
+OL,7,BStart um 13:00 Uhr
+OL,23,D]G770 <-                    weiter ->
+PN,78003
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - St.Moritz/SUI (18.12.)
 OL,5,BSuper-G
 OL,6,BEndstand:
@@ -15,14 +43,12 @@ OL,10,G 3.S.Goggia          ITA          +0,64
 OL,11,G 4.L.Pirovano        ITA          +0,74
 OL,12,G 5.A.Robinson        NZL          +0,99
 OL,13,G 6.C.Suter           SUI          +1,29
-OL,14,G 7.M.Bassino         ITA          +1,32
-OL,15,G 7.R.Haaser          AUT          +1,32
+OL,14,G 7.R.Haaser          AUT          +1,32
+OL,15,G 7.M.Bassino         ITA          +1,32
 OL,16,G 9.M.Shiffrin        USA          +1,34
 OL,17,G10.R.Melesi          ITA          +1,52
 OL,18,G  .
 OL,19,C24.K.Weidle-W.       GER          +4,60
 OL,20,C25.F.Dorigo          GER            DNS
 OL,21,C25.E.Aicher          GER            DNF
-OL,22,
 OL,23,D]G770 <-         Weltcupst{nde -> 781
-OL,24,

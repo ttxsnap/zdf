@@ -1,31 +1,39 @@
 DE,ZDF HD
-PN,30600
-SC,0000
+PN,30601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
-OL,3,                       EX1D102X181226Xss
-OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
-OL,5,FFVolle Kanne - Service t{glichCUT
-OL,6,
-OL,7,V(FGast: Prof. Dr. Andreas Michalsen
-OL,8,   Mediziner
-OL,9,V(FWei~e Weihnachten?
-OL,10,   So wird das Wetter an den Feiertagen
-OL,11,V(FFrida Kahlo
-OL,12,   Zwischen Kunst und Ikone
-OL,13,V(FSchr|pfen f}r zu Hause
-OL,14,   Was man dabei beachten sollte
-OL,15,
-OL,16,FModeration: Florian Weiss
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  05:35 - 05:40 Uhr          EXVPSX0535G
+OL,5,FFLenas Hof
+OL,7, Zwei junge Schnecken aus unterschiedli-
+OL,8, chen Familien verlieben sich ineinan-
+OL,9, der. Leider k|nnen sich ihre Familien
+OL,10, }berhaupt nicht ausstehen und verbieten
+OL,11, den Kontakt der beiden.
+OL,13,FDie beiden jungen Schnecken k|nnen den
+OL,14,FGroll nicht verstehen, den ihre Famili-
+OL,15,Fen gegeneinander hegen. Die jungen Ver-
+OL,16,Fliebten beschlie~en, gemeinsam durchzu-
+OL,17,Fbrennen. Dabei beachten sie nicht, dass
+OL,18,Fsie durch die pralle Sonne fl}chten.
+OL,19,FEin Ungl}ck bahnt sich an...
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  05:35 - 05:40 Uhr          EXVPSX0535G
+OL,5,FFLenas Hof
+OL,7,FRegie: Elena Walf
+OL,8,FBuch/Autor: Elena Walf, Simon Thummet,
+OL,9,FVarvara Kuznetsova
+OL,10,FMusik: Nicolai Krepart
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -5,19 +5,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
 OL,2,D]G  Sport  D]G       EuroLeague
-OL,4,B18.Spieltag
-OL,6,BDonnerstag, 17.Dezember
-OL,7,GHapoel Tel Av.-GZalgiris Kau.  G109:110
-OL,8,GFenerbahce    -GMaccabi TA     G 98:85
-OL,9,GASVEL Lyon    -GDubai          G 85:101
-OL,10,GReal Madrid   -GValencia       G107:101
-OL,12,BFreitag, 18.Dezember
-OL,13,GAnadolu Efes  -GOlimpia Mila.  G 72:77
-OL,14,GOlympiakos    -GPartizan       G 80:71
-OL,15,CM}nchen       -GPanathinaikos  G 70:85
-OL,16,GCr.Zvezda     -GBesiktas       G113:73
-OL,17,GBaskonia      -GParis Basket   G100:83
-OL,18,GFC Barcelona  -GVirtus Bolog.  G 97:106
+OL,4,B19.Spieltag
+OL,6,BDienstag, 22.Dezember
+OL,7,GBesiktas      -GFenerbahce   B18:00 Uhr
+OL,8,GHapoel Tel Av.-GPartizan     B19:45 Uhr
+OL,9,GASVEL Lyon    -GFC Barcelona B20:00 Uhr
+OL,10,CM}nchen       -GOlympiakos   B20:00 Uhr
+OL,11,GVirtus Bologna-GReal Madrid  B20:30 Uhr
+OL,13,BMittwoch, 23.Dezember
+OL,14,GDubai         -GPanathinaikosB17:00 Uhr
+OL,15,GZalgiris Kaun.-GValencia     B19:00 Uhr
+OL,16,GCr.Zvezda     -GBaskonia     B20:00 Uhr
+OL,17,GMaccabi TA    -GAnadolu Efes B20:05 Uhr
+OL,18,GOlimpia Milano-GParis Basket B20:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,40902
 SC,0002

@@ -1,31 +1,45 @@
 DE,ZDF HD
-PN,32600
-SC,0000
+PN,32601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
 OL,3,                       EX1D102X191226Xss
-OL,4,  01:00 - 01:45 Uhr          EXVPSX0100G
-OL,5,FFTerra X
-OL,6,FFEuropa in ...
-OL,7,FFDer letzten EiszeitCUT
-OL,8,
-OL,9, Die letzte Eiszeit ist sehr lange her.
-OL,10, Sie hat nicht nur Europas Landschaft
-OL,11, nachhaltig gepr{gt, sondern auch die
-OL,12, Entwicklung der Menschheit.
-OL,13,
-OL,14,FNeue Forschungsergebnisse zeigen die
-OL,15,Fletzte Eiszeit nun in einem v|llig an-
-OL,16,Fderen, neuen Licht. Mirko Drotschmann
-OL,17,Fist in Deutschland und Europa zu den
-OL,18,FHotspots der Eiszeitforschung unter-
-OL,19,Fwegs.
-OL,20,
-OL,21,
-OL,22,
+OL,4,  11:10 - 11:55 Uhr          EXVPSX1110G
+OL,5,FFSOKO Wismar
+OL,6,FFLockvogelCUT AD
+OL,8, Die Krankenschwester Maren Kranz wird
+OL,9, erdrosselt aufgefunden. Bald wird klar,
+OL,10, dass sie in ihrer Freizeit einem nicht
+OL,11, gerade allt{glichen Nebenberuf nach-
+OL,12, ging: Maren Kranz war ein Lockvogel.
+OL,14,FIm Auftrag misstrauischer Frauen f}hrte
+OL,15,Fsie deren nichts ahnenden Ehem{nner in
+OL,16,FVersuchung, um ihre Treue zu testen.
+OL,17,FIhr letztes "Opfer" war der Juwelier
+OL,18,FHenry Mengers. Ist er Maren auf die
+OL,19,FSchliche gekommen? Musste sie deswegen
+OL,20,Fsterben?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  11:10 - 11:55 Uhr          EXVPSX1110G
+OL,5,FFSOKO Wismar
+OL,6,FFLockvogelCUT AD
+OL,8, Jan Reuter ........ Udo Kroschwald
+OL,9, Nils Theede ....... Jonas Laux
+OL,10, Katrin B|rensen ... Claudia Schmutzler
+OL,11, Kai Timmermann .... Mathias Junge
+OL,12, Leena Virtanen .... Li Hagman
+OL,13, Dr. Helene Sturbeck Katharina Blaschke
+OL,15,FRegie: Hans-Christoph Blumenberg
+OL,16,FBuch/Autor: Hans-Christoph Blumenberg
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

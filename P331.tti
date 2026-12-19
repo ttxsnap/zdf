@@ -1,30 +1,46 @@
 DE,ZDF HD
-PN,33100
-SC,0000
+PN,33101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
 OL,3,                       EX1D102X191226Xss
-OL,4,  04:45 - 05:30 Uhr          EXVPSX0445G
-OL,5,FFBares f}r Rares - Lieblingsst}cke
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Horst Lichter, seine Experten und H{nd-
-OL,9, ler pr{sentieren und kommentieren ihre
-OL,10, "Lieblingsst}cke" aus den vergangenen
-OL,11, Sendungen.
-OL,12,
-OL,13,FOb antikes Rollsiegel oder skurriler
-OL,14,FSperrm}llfund: Die drei Experten von
-OL,15,F"Bares f}r Rares" bewerten alle Objekte
-OL,16,Fmit Sachverstand und Liebe zum Detail.
-OL,17,FDie sch|nsten und skurrilsten Exponate
-OL,18,Fstellen sie jetzt noch einmal vor.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFThors HammerCUT AD
+OL,8, Mord im Baumarkt: Zwischen mehreren Re-
+OL,9, galen findet Verk{uferin Roswitha Gress
+OL,10, morgens ihren Chef Anton Brandner  er-
+OL,11, schlagen auf. Die Rosenheimer Kommissa-
+OL,12, re Hansen und Hofer ermitteln.
+OL,14,FZun{chst konzentrieren sie sich auf das
+OL,15,Fberufliche Umfeld des Opfers. Ein am
+OL,16,FTatort gefundenes K}ndigungsschreiben
+OL,17,Fbringt die Cops auf die Spur von Lager-
+OL,18,Fvorsteher Werner Heigl. Der gibt zwar
+OL,19,Fzu, sich mit Brandner gestritten zu ha-
+OL,20,Fben, bestreitet jedoch den Mord.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,33102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFThors HammerCUT AD
+OL,8, Korbinian Hofer ... J. Hannesschl{ger
+OL,9, Sven Hansen ....... Igor Jeftic
+OL,10, Miriam Stockl ..... Marisa Burger
+OL,11, Marie Hofer ....... Karin Thaler
+OL,12, Michael Mohr ...... Max M}ller
+OL,13, P. G. Achtziger ... Alexander Duda
+OL,15,FRegie: Walter Bannert
+OL,16,FBuch/Autor: Paul J. Milbers, Michael
+OL,17,FPohl
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

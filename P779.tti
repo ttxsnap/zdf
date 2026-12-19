@@ -3,142 +3,49 @@ PN,77901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D Nord.Kombination D 1/6
+OL,1,D]G ZDFtext  B]D Nord.Kombination D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Ramsau/AUT (18.12.)
-OL,5,BMass.HS 98
-OL,6,BEndstand:
-OL,7,B                              Zeit/Min.
-OL,8,G 1.S.Rettenegger     AUT         138,30
-OL,9,G 2.I.Herola          FIN         127,80
-OL,10,G 3.E.Oftebro         NOR         125,90
-OL,11,G 4.J.L.Oftebro       NOR         125,80
-OL,12,G 5.T.Rettenegger     AUT         122,10
-OL,13,G 6.A.Skoglund        NOR         120,20
-OL,14,G 7.Sverre Kumar Lun. NOR         116,60
-OL,15,C 8.M.Fai~t           GER         115,50
-OL,16,G 9.A.Gfrerer         AUT         113,70
-OL,17,G10.E.Leinan Lund     NOR         111,50
+OL,4,BWeltcup - Ramsau/AUT (19.12.)
+OL,5,BHS 98, 10km
+OL,6,E(46 von 46)
+OL,7,B                                 Punkte
+OL,8,G 1.T.Rettenegger     AUT         140,70
+OL,9,G 2.S.Rettenegger     AUT         139,40
+OL,10,G 3.Sverre Kumar Lun. NOR         136,50
+OL,11,G 4.A.Gfrerer         AUT         128,10
+OL,12,C 5.J.Schmid          GER         125,50
+OL,13,C 6.D.Mach            GER         124,90
+OL,14,C 7.R.Stenzel         GER         124,30
+OL,15,G 8.K.Flatla          NOR         123,60
+OL,16,G 9.J.L.Oftebro       NOR         123,10
+OL,17,G10.L.Martin          FRA         121,60
 OL,18,G  .
-OL,19,C12.J.Schmid          GER         108,60
-OL,20,C15.R.Stenzel         GER         105,60
-OL,21,C16.D.Mach            GER         105,30
-OL,22,C20.V.Geiger          GER         102,40
-OL,23,D]G770 <-             Weltcupst{nde ->
+OL,19,C24.V.Geiger          GER         115,50
+OL,20,C34.M.Fai~t           GER         104,10
+OL,21,C38.B.Gr{bert         GER          98,20
+OL,23,D]G770 <-                    weiter ->
 PN,77902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D Nord.Kombination D 2/6
-OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
-OL,4,BGesamt (M)
-OL,5,G 1.S.Rettenegger        AUT         730
-OL,6,G 2.J.Oftebro            NOR         632
-OL,7,G 3.E.Oftebro            NOR         552
-OL,8,G 4.K.Ilves              EST         483
-OL,9,C 5.J.Schmid             GER         479
-OL,10,G  .
-OL,11,C 7.V.Geiger             GER         454
-OL,12,C10.M.Fai~t              GER         307
-OL,14,BNationen (M)
-OL,15,G 1.Norwegen                        2908
-OL,16,G 2.\sterreich                      2287
-OL,17,C 3.Deutschland                     2120
-OL,18,G 4.Finnland                         683
-OL,19,G 5.Frankreich                       517
-OL,23,D]G770 <-                   Termine ->
-PN,77903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D Nord.Kombination D 3/6
-OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B19.12. Ramsau/AUT       HS 98, 10km
-OL,5,G09.01. Klingenthal/GER  HS 140, 10km
-OL,6,B10.01. Klingenthal/GER  HS 140, 10km
-OL,7,G15.01. Otep{{/EST       Mass.HS 97
-OL,8,B16.01. Otep{{/EST       HS 97, 10km
-OL,9,G17.01. Otep{{/EST       Ind.C.HS 97
-OL,10,B23.01. Schonach/GER     HS 106, 10km
-OL,11,G24.01. Schonach/GER     Ind.C.HS 106
-OL,12,B29.01. Seefeld/AUT      Mass.HS 109
-OL,13,G30.01. Seefeld/AUT      Ind.C.HS 109
-OL,14,B31.01. Seefeld/AUT      HS 109, 12,5km
-OL,15,G05.02. Lake Placid/USA  HS 128, 10km
-OL,16,B06.02. Lake Placid/USA  Mass.HS 128
-OL,17,G12.02. Lahti/FIN        HS 130, 10km
-OL,18,B13.02. Lahti/FIN        HS 130, Teams.
-OL,19,G12.03. Oslo/NOR         Ind.C.HS 134
-OL,20,B13.03. Oslo/NOR         HS 134, 10km
-OL,23,D]G770 <-                    Frauen ->
-PN,77904
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D Nord.Kombination D 4/6
+OL,1,D]G ZDFtext  B]D Nord.Kombination D 2/2
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Ramsau/AUT (18.12.)
-OL,5,BMass.HS 98
-OL,6,BEndstand:
-OL,7,B                              Zeit/Min.
-OL,8,G 1.A.Brabec          USA         130,10
-OL,9,G 2.T.Geraghty-Moat   USA         127,70
-OL,10,G 3.I.Hagen           NOR         125,60
-OL,11,C 4.N.Armbruster      GER         121,80
-OL,12,G 5.E.Volavsek        SLO         113,40
-OL,13,G 6.A.Malacinski      USA         112,00
-OL,14,G 7.M.Hagen           NOR         107,10
-OL,15,G 8.M.Korhonen        FIN         102,30
-OL,16,C 9.J.Nowak           GER         101,20
-OL,17,G10.H.Kasai           JPN          95,40
-OL,18,G10.Y.Kasai           JPN          95,40
-OL,19,G  .
-OL,20,C15.T.G|pfert         GER          92,60
-OL,21,C22.C.Haasch          GER          80,30
-OL,22,C25.S.Eggensberger    GER          74,20
-OL,23,D]G770 <-             Weltcupst{nde ->
-PN,77905
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D Nord.Kombination D 5/6
-OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
-OL,4,BGesamt (F)
-OL,5,G 1.I.Hagen              NOR         480
-OL,6,G 2.A.Brabec             USA         425
-OL,7,G 3.M.Korhonen           FIN         290
-OL,8,G 4.E.Volavsek           SLO         285
-OL,9,G 5.Y.Kasai              JPN         284
-OL,10,G  .
-OL,11,C 6.N.Armbruster         GER         274
-OL,12,C16.J.Nowak              GER         164
-OL,14,BNationen (F)
-OL,15,G 1.Norwegen                        1063
-OL,16,G 2.USA                              980
-OL,17,C 3.Deutschland                      925
-OL,18,G 4.\sterreich                       829
-OL,19,G 5.Japan                            670
-OL,23,D]G770 <-                   Termine ->
-PN,77906
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D Nord.Kombination D 6/6
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B19.12. Ramsau/AUT       HS 98, 5km
-OL,5,G09.01. Klingenthal/GER  HS 140, 5km
-OL,6,B10.01. Klingenthal/GER  HS 140, 5km
-OL,7,G15.01. Otep{{/EST       Mass.HS 97
-OL,8,B16.01. Otep{{/EST       HS 97, 5km
-OL,9,G17.01. Otep{{/EST       Ind.C.HS 97
-OL,10,B23.01. Schonach/GER     HS 106, 5km
-OL,11,G24.01. Schonach/GER     Ind.C.HS 106
-OL,12,B29.01. Seefeld/AUT      Mass.HS 109
-OL,13,G30.01. Seefeld/AUT      Ind.C.HS 109
-OL,14,B31.01. Seefeld/AUT      HS 109, 7,5km
-OL,15,G05.02. Lake Placid/USA  HS 128, 5km
-OL,16,B06.02. Lake Placid/USA  Mass.HS 128
-OL,17,G12.02. Lahti/FIN        HS 130, 5km
-OL,18,B12.03. Oslo/NOR         Ind.C.HS 134
-OL,19,G13.03. Oslo/NOR         HS 134, 5km
-OL,23,D]G770 <-             Ski Alpin -> 780
+OL,4,BWeltcup - Ramsau/AUT (19.12.)
+OL,5,BHS 98, 5km
+OL,6,E(33 von 33)
+OL,7,B                                 Punkte
+OL,8,G 1.C.Purker          AUT         118,70
+OL,9,G 2.T.Geraghty-Moat   USA         117,60
+OL,10,G 3.A.Slamik          AUT         115,80
+OL,11,C 4.N.Armbruster      GER         113,70
+OL,12,G 5.M.Korhonen        FIN         110,00
+OL,13,C 6.T.G|pfert         GER         109,40
+OL,14,G 6.T.Malovrh         SLO         109,40
+OL,15,G 8.E.Volavsek        SLO         108,80
+OL,16,G 9.L.Hirner          AUT         107,60
+OL,17,G10.K.Gruber          AUT         107,50
+OL,18,G  .
+OL,19,C17.C.Haasch          GER         100,70
+OL,20,C21.J.Nowak           GER          94,00
+OL,21,C29.S.Eggensberger    GER            DSQ
+OL,23,D]G770 <-                    weiter ->

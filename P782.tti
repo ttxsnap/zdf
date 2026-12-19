@@ -1,10 +1,20 @@
 DE,ZDF HD
-PN,78200
-SC,0000
+PN,78201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D      Ski Alpin
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,3,
+OL,4,BWeltcup - Gr|den/ITA (19.12.)
+OL,5,BAbfahrt
+OL,7,BStart um 12:00 Uhr
+OL,23,D]G770 <-                    weiter ->
+PN,78202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Gr|den/ITA (17.12.)
 OL,5,BAbfahrt (Ersatz: Beaver Creek)
 OL,6,BEndstand nach 1 Durchgang:
@@ -25,6 +35,3 @@ OL,20,C21.S.Jocher          GER          +1,03
 OL,21,C28.F.R|sle           GER          +1,23
 OL,22,C37.B.Brandis         GER          +1,49
 OL,23,D]G770 <-         Weltcupst{nde -> 783
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

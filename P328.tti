@@ -1,31 +1,45 @@
 DE,ZDF HD
-PN,32800
-SC,0000
+PN,32801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 18. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 19. Dezember
 OL,3,                       EX1D102X191226Xss
-OL,4,  02:30 - 03:15 Uhr          EXVPSX0230G
-OL,5,FFTerra X
-OL,6,FFDie Dinosaurier vom S}dpol
-OL,7,FFFilm von Lorne TownendCUT 5.1
-OL,8,
-OL,9, Ein Team junger Wissenschaftlerinnen
-OL,10, und Wissenschaftler reist ins Herz der
-OL,11, Antarktis, um ausgerechnet an einem der
-OL,12, lebensfeindlichsten Orte der Welt nach
-OL,13, Fossilien zu graben.
-OL,14,
-OL,15,FAngetrieben vor allem von der Frage,
-OL,16,Fwie all die geheimnisvollen pr{histori-
-OL,17,Fschen Kreaturen so nah am S}dpol }ber-
-OL,18,Fleben konnten, trotzen die Forschenden
-OL,19,FWind und K{lte.
-OL,20,
-OL,21,
-OL,22,
+OL,4,  12:15 - 13:40 Uhr          EXVPSX1215G
+OL,5,FFDie Schneek|niginCUT AD
+OL,7, Gerda und Kay sind zwei Nachbarskinder,
+OL,8, die sich sehr lieb haben. An einem Win-
+OL,9, tertag entf}hrt die Schneek|nigin Kay
+OL,10, in ihren Eispalast.
+OL,12,FAlle glauben, Kay sei tot, doch Gerda
+OL,13,Fmacht sich auf, um ihren Freund zu su-
+OL,14,Fchen. Ihre Reise f}hrt Gerda in das
+OL,15,Fbl}hende Reich der Flora, in ein som-
+OL,16,Fmerliches Schloss, zu R{ubern und in
+OL,17,Fdie verschneite Welt des hohen Nordens.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 19. Dezember
+OL,3,                       EX1D102X191226Xss
+OL,4,  12:15 - 13:40 Uhr          EXVPSX1215G
+OL,5,FFDie Schneek|niginCUT AD
+OL,7, Gerda ............. Flora Li Thiemann
+OL,8, Kay ............... Kristo Ferkic
+OL,9, Schneek|nigin ..... Linda Zilliacus
+OL,10, Frau Flora ........ Annette Frier
+OL,11, Prinzessin ........ Paula Kn}pling
+OL,12, R{ubertochter ..... L. Urzendowsky
+OL,14,FRegie: Karola Hattop
+OL,15,FBuch/Autor: Anja K|mmerling, Thomas
+OL,16,FBrinx
+OL,17,FKamera: Sebastian Hattop
+OL,18,FSchnitt: Ann-Sophie Schweizer
+OL,19,FMusik: Gert Wilden jun.
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

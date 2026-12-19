@@ -6,22 +6,22 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 1/3
 OL,2,D]G Bouquet   Samstag, 19.12.2026
 OL,4,CDeutschlandfunk Nova
-OL,6,F00:00 - Deutschlandfunk Nova
-OL,7,G07:00 - Nachrichten
-OL,8,F08:00 - Deutschlandfunk Nova
-OL,9,G08:00 - Nachrichten
-OL,10,F09:00 - Nachrichten
-OL,11,G10:00 - Nachrichten
-OL,12,F11:00 - Nachrichten
-OL,13,G12:00 - Nachrichten
-OL,14,F13:00 - Deutschlandfunk Nova
-OL,15,G13:00 - Nachrichten
-OL,16,F14:00 - Nachrichten
-OL,17,G15:00 - Nachrichten
-OL,18,F16:00 - Nachrichten
-OL,19,G17:00 - Nachrichten
-OL,20,F18:00 - Deutschlandfunk Nova
-OL,21,G18:00 - Nachrichten
+OL,6,F08:00 - Deutschlandfunk Nova
+OL,7,G08:00 - Nachrichten
+OL,8,F09:00 - Nachrichten
+OL,9,G10:00 - Nachrichten
+OL,10,F11:00 - Nachrichten
+OL,11,G12:00 - Nachrichten
+OL,12,F13:00 - Deutschlandfunk Nova
+OL,13,G13:00 - Nachrichten
+OL,14,F14:00 - Nachrichten
+OL,15,G15:00 - Nachrichten
+OL,16,F16:00 - Nachrichten
+OL,17,G17:00 - Nachrichten
+OL,18,F18:00 - Deutschlandfunk Nova
+OL,19,G18:00 - Nachrichten
+OL,20,F19:00 - Club der Republik
+OL,21,G19:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74302
 SC,0002
@@ -30,22 +30,22 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
 OL,2,D]G Bouquet   Samstag, 19.12.2026
 OL,4,CDeutschlandfunk Nova
-OL,6,F20:00 - Nachrichten
-OL,7,G00:00 - Deutschlandfunk Nova
-OL,8,F07:00 - Nachrichten
-OL,9,G08:00 - Deutschlandfunk Nova
-OL,10,F08:00 - Nachrichten
-OL,11,G09:00 - Nachrichten
-OL,12,F10:00 - Nachrichten
-OL,13,G11:00 - Nachrichten
-OL,14,F12:00 - Nachrichten
-OL,15,G13:00 - Deutschlandfunk Nova
-OL,16,F13:00 - Nachrichten
-OL,17,G14:00 - Nachrichten
-OL,18,F15:00 - Nachrichten
-OL,19,G16:00 - Nachrichten
-OL,20,F17:00 - Nachrichten
-OL,21,G18:00 - Deutschlandfunk Nova
+OL,6,F07:00 - Nachrichten
+OL,7,G08:00 - Deutschlandfunk Nova
+OL,8,F08:00 - Nachrichten
+OL,9,G09:00 - Nachrichten
+OL,10,F10:00 - Nachrichten
+OL,11,G11:00 - Nachrichten
+OL,12,F12:00 - Nachrichten
+OL,13,G13:00 - Deutschlandfunk Nova
+OL,14,F13:00 - Nachrichten
+OL,15,G14:00 - Nachrichten
+OL,16,F15:00 - Nachrichten
+OL,17,G16:00 - Nachrichten
+OL,18,F17:00 - Nachrichten
+OL,19,G18:00 - Deutschlandfunk Nova
+OL,20,F18:00 - Nachrichten
+OL,21,G19:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74303
 SC,0003
@@ -54,9 +54,9 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
 OL,2,D]G Bouquet   Samstag, 19.12.2026
 OL,4,CDeutschlandfunk Nova
-OL,6,F20:00 - Nachrichten
-OL,7,G22:00 - H|rsaal
-OL,8,F23:00 - H|rsaal
+OL,6,F23:00 - H|rsaal
+OL,7,Gx
+OL,8,Gx
 OL,9,Gx
 OL,10,Gx
 OL,11,Gx
