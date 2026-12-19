@@ -2,10 +2,11 @@ DE,ZDF HD
 PN,33300
 SC,0000
 PS,8241
+OL,1,
 OL,19,DKK]G          JETZT IM ZDF
-OL,20, KKF17:05 L{nderspiegelCUTF.........F332
-OL,21, KK   P^,Q,,,,,,,,,,,S,,,,,,,,,,,,,,,,,,
-OL,22, KK 17:35 ZDF.reportage
-OL,23, KK       Tatort EinkaufsmeileCUTG..G334
-OL,26,@}Ha|iL|jKJfB~jKJfZ~KLJfB
+OL,20, KKF23:00 das aktuelle sportstudio
+OL,21, KK      CUTF.......................F338
+OL,22, KK   P^,Q,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,
+OL,23, KK 00:25 ZDFheuteCUT
+OL,26,@}Ha|iL|jQJF@|IPJ@JfRK@JFX
 FL,4FF,4FF,4FF,4FF,4FF,4FF

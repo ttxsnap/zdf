@@ -5,8 +5,9 @@ PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]GBundesliga, 14.Spieltag
 OL,3,
-OL,4,BAugsburg - Paderborn         E3:2G(0:1)
+OL,4,BAugsburg - Paderborn         G3:2G(0:1)
 OL,5,                               FAugsburg
+OL,6,
 OL,7,BTore:G0:1 Tigges (20.)
 OL,8,G      1:1 Gregoritsch (62.)
 OL,9,G      2:1 ter Horst (71./ET)
@@ -20,9 +21,8 @@ OL,16,G(78.K|m}r)G-GGregoritschG(86.GRibeiro)
 OL,17,BSC Paderborn:GNollG-GG|tze,GScheller,
 OL,18,GStickerG(78.Ulrich)G-Gter Horst,
 OL,19,GCastaneda,GBaackG(78.Philippe),
-OL,20,GObermair,GZeitlerG(62.Batista-Meier),
-OL,21,CMarinoA/85.G-GTiggesG(40.Pieringer)
+OL,20,GObermair,CMarinoA/85.,GZeitlerG(62.
+OL,21,GBatista-Meier)G-GTiggesG(40.Pieringer)
 OL,22,BZ:G28.664   BSR:GOsmers (GER)
 OL,23,D]G250 <-           Statistiken -> 260
 OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

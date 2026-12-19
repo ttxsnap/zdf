@@ -4,16 +4,24 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]G Bundesliga - Torj{ger
+OL,3,
 OL,4,BTorj{ger (Stand 19.Dezember)       Tore
+OL,5,
 OL,6,G 1.Schick         B.Leverkusen       14
+OL,7,
 OL,8,B 2.F}llkrug       Werder Bremen      11
+OL,9,
 OL,10,G 3.Tietz          Mainz 05            9
+OL,11,
 OL,12,B 4.Ebnoutalib     E.Frankfurt         8
 OL,13,B  .Gregoritsch    FC Augsburg         8
 OL,14,B  .Matanovic      SC Freiburg         8
-OL,16,G 7.El Mala        1.FC K|ln           7
-OL,17,G  .Nmecha         Bor.Dortmund        7
-OL,18,G  .Olise          FC Bayern           7
+OL,15,B  .Nkunku         RB Leipzig          8
+OL,16,
+OL,17,G 8.El Mala        1.FC K|ln           7
+OL,18,G  .Nmecha         Bor.Dortmund        7
+OL,19,G  .Olise          FC Bayern           7
 OL,23,D]G250 <-          2.Bundesliga -> 274
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

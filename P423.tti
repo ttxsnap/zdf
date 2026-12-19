@@ -4,27 +4,25 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NHL - Ergebnisse
-OL,3,B18.12.
-OL,4,GOttawa Senato.-GChicago Blac.      G1:5
-OL,5,GN.Y.Rangers   -GNashville Pr.      G1:5
-OL,6,GPhiladelphia .-GDetroit Red .      G5:2
-OL,7,GPittsburgh Pe.-GSeattle Krak.   BnVG5:4
-OL,8,GBuffalo Sabres-GMontreal Can.   BnVG4:3
-OL,9,GMinnesota Wi. -GAnaheim Ducks      G3:2
-OL,10,GColorado Avs  -GCarolina Hur.   BnVG3:4
-OL,11,GVegas G.Knigh.-GN.Y.Islanders   BnVG2:3
-OL,12,B19.12.
-OL,13,GN.J.Devils    -GBoston Bruins
-OL,14,GFlorida Panth.-GCalgary Flam.
-OL,15,GEdmonton Oile.-GUtah
-OL,16,GMinnesota Wi. -GMontreal Can.
+OL,3,B19.12.
+OL,4,GN.J.Devils    -GBoston Bruins      G5:2
+OL,5,GFlorida Panth.-GCalgary Flam.      G4:1
+OL,6,GEdmonton Oile.-GUtah               E1:0
+OL,7,GMinnesota Wi. -GMontreal Can.
+OL,8,GWinnipeg Jets -GDallas Stars
+OL,9,GColumbus B.J. -GL.A.Kings
+OL,10,GToronto Leafs -GTampa B.Ligh.
+OL,11,GWashington Ca.-GSt.Louis Blu.
+OL,12,GVancouver Can.-GSan Jose Sha.
+OL,13,B20.12.
+OL,14,GChicago Black.-GOttawa Senat.
+OL,15,GBoston Bruins -GPhiladelphia.
+OL,16,GDetroit Red W.-GTampa B.Ligh.
 OL,17,GWinnipeg Jets -GDallas Stars
-OL,18,GColumbus B.J. -GL.A.Kings
-OL,19,GToronto Leafs -GTampa B.Ligh.
-OL,20,GWashington Ca.-GSt.Louis Blu.
-OL,21,GVancouver Can.-GSan Jose Sha.
+OL,18,GBuffalo Sabres-GL.A.Kings
+OL,19,GEdmonton Oile.-GAnaheim Ducks
+OL,20,GN.J.Devils    -GNashville Pr.
+OL,21,GN.Y.Islanders -GN.Y.Rangers
 OL,22,
 OL,23,D]G420 <-              Tabellen -> 424
 OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF

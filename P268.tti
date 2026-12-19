@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D      Bundesliga
 OL,2,D]G  Sport  D]G   Live-Spielanalyse
-OL,3,
 OL,4,
 OL,5,
 OL,6,
@@ -26,4 +25,5 @@ OL,21,
 OL,22,
 OL,23,D]G250 <-      Union-Hoffenheim -> 269
 OL,24,
+OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF

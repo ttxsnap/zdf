@@ -9,11 +9,10 @@ OL,4,B16.Spieltag
 OL,5,
 OL,6,BSamstag, 19.Dezember
 OL,7,GBrentford     -GNewcastle UtdG1:4G(1:1)
-OL,8,GBournemouth   -GCoventry     E1:0G(1:0)
-OL,9,GLeeds Utd     -GFulham       E0:0G(0:0)
-OL,10,GManchester C. -GHull City    E1:0G(1:0)
-OL,11,GFC Liverpool  -GTottenham    B18:30 Uhr
-OL,12,
+OL,8,GBournemouth   -GCoventry     G1:1G(1:0)
+OL,9,GLeeds Utd     -GFulham       G3:0G(0:0)
+OL,10,GManchester C. -GHull City    G2:1G(1:0)
+OL,11,GFC Liverpool  -GTottenham    G2:1G(1:0)
 OL,13,BSonntag, 20.Dezember
 OL,14,GBrighton      -GIpswich      B15:00 Uhr
 OL,15,GNott'm Forest -GEverton      B15:00 Uhr
@@ -23,6 +22,8 @@ OL,18,
 OL,19,BMontag, 21.Dezember
 OL,20,GFC Chelsea    -GAston Villa  B21:00 Uhr
 OL,21,
+OL,22,
 OL,23,D]G450 <-               Tabelle -> 454
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

@@ -4,23 +4,26 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D     Skispringen
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,3,
 OL,4,BWeltcup - Engelberg/SUI (19.12.)
 OL,5,BHS 140 Einzel
-OL,6,E(10 von 30)
+OL,6,BEndstand nach 2 Durchg{ngen:
 OL,7,B                       1.DG  2.DG  Pkt.
-OL,8,G 1.Y.Sato       JPN   137,3 135,7 273,0
-OL,9,G 2.I.Langmo     NOR   136,7 135,7 272,4
-OL,10,G 3.K.Bickner    USA   134,7 135,7 270,4
-OL,11,G 4.R.Imhof      SUI   134,9 135,4 270,3
-OL,12,G 5.V.Foubert    FRA   138,9 130,1 269,0
-OL,13,G 6.Y.Nakamura   JPN   137,5 130,3 267,8
-OL,14,C 7.P.Paschke    GER   136,7 130,2 266,9
-OL,15,G 8.J.Forfang    NOR   134,8 130,0 264,8
-OL,16,G 9.H.Granerud   NOR   134,8 121,6 256,4
-OL,17,G10.S.Hauswirth  SUI   135,2 120,9 256,1
-OL,18,C34.A.Wellinger  GER   130,8     - 130,8
-OL,19,C37.K.Geiger     GER   128,7     - 128,7
-OL,20,C48.F.Hoffmann   GER   119,9     - 119,9
+OL,8,G 1.M.Lindvik    NOR   167,1 162,4 329,5
+OL,9,G 2.R.Nikaido    JPN   158,6 161,4 320,0
+OL,10,G 3.K.Tomasiak   POL   158,4 153,3 311,7
+OL,11,G 4.D.Tschofenig AUT   157,4 151,4 308,8
+OL,12,G 5.G.Deschwand. SUI   155,8 151,3 307,1
+OL,13,G 6.J.H|rl       AUT   153,3 151,5 304,8
+OL,14,G 7.R.Kobayashi  JPN   154,4 148,9 303,3
+OL,15,G 8.S.Embacher   AUT   153,4 148,1 301,5
+OL,16,G 9.M.Ortner     AUT   146,9 147,6 294,5
+OL,17,G10.C.Aigner     AUT   150,4 141,9 292,3
+OL,18,G  .
+OL,19,C14.P.Raimund    GER   147,1 140,6 287,7
+OL,20,C16.L.Roth       GER   143,5 140,9 284,4
+OL,21,C27.P.Paschke    GER   136,7 130,2 266,9
+OL,22,C34.A.Wellinger  GER   130,8     - 130,8
 OL,23,D]G770 <-         Weltcupst{nde -> 776
 OL,26,@
 FL,8FF,8FF,8FF,8FF,8FF,8FF

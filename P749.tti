@@ -6,34 +6,6 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
-OL,5, 17:05  L{nderspiegel
-OL,6,F17:35  ZDF.reportage
-OL,7,       FTatort Einkaufsmeile
-OL,8,       FDiebe im Visier
-OL,9, 18:05  SOKO Linz
-OL,10,        Grenzverschiebung
-OL,11,F19:00  heute
-OL,12, 19:20  Wetter
-OL,13,F19:25  Lena Lorenz - L}genbaby (1)
-OL,14,       FFamilienserie D/2023
-OL,15, 20:15  M}nchen Mord - Das Recht auf
-OL,16,        Gl}ck
-OL,17,        Krimireihe D/2026
-OL,18,F21:45  heute journal
-OL,19,       FWetter
-OL,20, 22:00  Der Staatsanwalt
-OL,21,        Fl}chtige Spuren
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iLmjKHfBnjKHfZqJLHfBsjLHF@tjLHFPujL
-OL,26,AHfRwJPHfJzjPHfb|JQHF@|kQHF@
-PN,74902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/12
-OL,2,D]G Programm          Untertitel
-OL,4,       CSamstag, 19. Dezember
 OL,5, 23:00  das aktuelle sportstudio
 OL,6,F00:25  ZDFheute
 OL,7, 00:30  heute-show
@@ -55,11 +27,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iLmjQHF@|IPnJ@HfRoJ@HFXrj@HF@sj@HFX
 OL,26,AvJAHFPyjAHfBzjAHfZzKBHfJ
-PN,74903
-SC,0003
+PN,74902
+SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 19. Dezember
 OL,5, 04:15  Die Kinder aus der Silberstra~e
@@ -82,11 +54,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@nDO^qroDJTo|`o|}Ha|IPmJBHfJqJCHfBsJCHfJ
 OL,26,AuJCHfRwJCHF`zJCHfjzkCHFP
-PN,74904
-SC,0004
+PN,74903
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
 OL,5, 07:20  Bibi Blocksberg
@@ -103,43 +75,43 @@ OL,15, 09:03  37`Leben
 OL,16,        Meine Eltern - und der Hass
 OL,17,F09:30  Evangelischer Gottesdienst
 OL,18,       FMit dir f}hl ich mich sicher
+OL,19, 10:15  Die Sch|ne und das Biest
+OL,20,        Eine m{rchenhafte
+OL,21,        Liebesgeschichte
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@sDIROh}Ha|IPmjCHFPpjCHfbrJDHFHuJDHfZwjD
-OL,26,AHfAyjDHFXyKHHfJ
+OL,26,AHfAyjDHFX{JHHfJ{kHHfb
+PN,74904
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/12
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 20. Dezember
+OL,5, 11:45  ZDFheute
+OL,6,F11:50  Bares f}r Rares -
+OL,7,       FLieblingsst}cke
+OL,8,       FDie Tr|del-Show mit Horst
+OL,9,       FLichter
+OL,10, 14:00  Bares f}r Rares - H{ndlerst}cke
+OL,11,F14:45  Duell der Gartenprofis - Mein
+OL,12,       Fgr}nes Paradies
+OL,13, 15:25  ZDFheute
+OL,14,F15:30  Konsum mit Beigeschmack
+OL,15,       FParf}m: Luxus, Dupes und der
+OL,16,       Fwahre Preis
+OL,17,       FFilm von Julia Schmidt und Bernd
+OL,18,       FReufels
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|IPmjHHfbnjHHFhrJJHF@sJJHfbujJHfRvjJ
+OL,26,AHFXvKKHfJ
 PN,74905
 SC,0005
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/12
-OL,2,D]G Programm          Untertitel
-OL,4,       CSonntag, 20. Dezember
-OL,5, 10:15  Die Sch|ne und das Biest
-OL,6,        Eine m{rchenhafte
-OL,7,        Liebesgeschichte
-OL,8,F11:45  ZDFheute
-OL,9, 11:50  Bares f}r Rares -
-OL,10,        Lieblingsst}cke
-OL,11,        Die Tr|del-Show mit Horst
-OL,12,        Lichter
-OL,13,F14:00  Bares f}r Rares - H{ndlerst}cke
-OL,14, 14:45  Duell der Gartenprofis - Mein
-OL,15,        gr}nes Paradies
-OL,16,F15:25  ZDFheute
-OL,17, 15:30  Konsum mit Beigeschmack
-OL,18,        Parf}m: Luxus, Dupes und der
-OL,19,        wahre Preis
-OL,20,        Film von Julia Schmidt und Bernd
-OL,21,        Reufels
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IPmJHHfJpjHHfbqjHHFhuJJHF@vJJHfbxjJ
-OL,26,AHfRyjJHFXyKKHfJ
-PN,74906
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
 OL,5, 16:15  Die Rosenheim-Cops
@@ -163,11 +135,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|IPmJKHfJojKHF@pjKHfJrJLHF@tJLHfjvjL
 OL,26,AHF@xjLHFHzjLHFXzKPHfJ
-PN,74907
-SC,0007
+PN,74906
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
 OL,5, 20:15  Dr. Nice
@@ -184,43 +156,43 @@ OL,15, 00:30  ZDFheute
 OL,16,F00:35  ZDF-History
 OL,17,       FHeldinnen der Leinwand - Die
 OL,18,       Fgro~en Filmstars
+OL,19, 01:20  Terra X History
+OL,20,        Romy und Magda Schneider:
+OL,21,        Mutter, Tochter, Rivalinnen?
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@uDKVOhydO_Oh}Ha|IPmJPHfJojPHfbqJQHfJtjQ
-OL,26,AHfb|iPwJ@HFXxJ@HfZxk@HFP
+OL,26,AHfb|iPwJ@HFXxJ@HfZ{j@HFP{KAHfB
+PN,74907
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/12
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 20. Dezember
+OL,5, 02:05  Terra X History
+OL,6,        100 Jahre Marilyn Monroe - Ihr
+OL,7,        wahres Gesicht
+OL,8,        (vom 24.5.2026)
+OL,9,F02:50  Terra X History
+OL,10,       FFernsehlegenden - Deutschlands
+OL,11,       Fgro~e Showmaster
+OL,12, 03:35  Terra X History
+OL,13,        Krimis, Heimat und Klimbim. Das
+OL,14,        Beste aus der Glotze
+OL,15,F04:20  Bares f}r Rares -
+OL,16,       FLieblingsst}cke
+OL,17,       FDie Tr|del-Show mit Horst
+OL,18,       FLichter
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@ndPaOh}Ha|iPmJAHfBqJAHFhtjAHfZwJBHFPwkB
+OL,26,AHF@
 PN,74908
 SC,0008
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 8/12
-OL,2,D]G Programm          Untertitel
-OL,4,       CSonntag, 20. Dezember
-OL,5, 01:20  Terra X History
-OL,6,        Romy und Magda Schneider:
-OL,7,        Mutter, Tochter, Rivalinnen?
-OL,8,F02:05  Terra X History
-OL,9,       F100 Jahre Marilyn Monroe - Ihr
-OL,10,       Fwahres Gesicht
-OL,11,       F(vom 24.5.2026)
-OL,12, 02:50  Terra X History
-OL,13,        Fernsehlegenden - Deutschlands
-OL,14,        gro~e Showmaster
-OL,15,F03:35  Terra X History
-OL,16,       FKrimis, Heimat und Klimbim. Das
-OL,17,       FBeste aus der Glotze
-OL,18, 04:20  Bares f}r Rares -
-OL,19,        Lieblingsst}cke
-OL,20,        Die Tr|del-Show mit Horst
-OL,21,        Lichter
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qdPaOh}Ha|iPmj@HFPpJAHfBtJAHFhwjAHfZzJB
-OL,26,AHFPzkBHF@
-PN,74909
-SC,0009
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 20. Dezember
 OL,5, 05:00  ZDF.reportage
@@ -244,11 +216,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iPmjBHF@qjBHFXrjDHF@sjDHfBtJHHFXvjH
 OL,26,AHfJxJIHF@xKJHF@zjJHF@{jJHfB{KKHF@
-PN,74910
-SC,0010
+PN,74909
+SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G10/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 21. Dezember
 OL,5, 16:00  heute - in Europa
@@ -265,37 +237,67 @@ OL,15,       FFilm von Maik Gizinski
 OL,16, 20:15  Nord Nord Mord - Sievers und die
 OL,17,        letzte F{hre
 OL,18,        Krimireihe D/2026
+OL,19,F21:45  heute journal
+OL,20,       FWetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iPmJKHF@nJKHFHpjKHF@qjKHFHrJLHF@tjL
-OL,26,AHF@ujLHFPvjLHfRxJPHfJxkPHfb
+OL,26,AHF@ujLHFPvjLHfRxJPHfJ{jPHfb{KQHfJ
+PN,74910
+SC,0010
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G10/12
+OL,2,D]G Programm          Untertitel
+OL,4,       CMontag, 21. Dezember
+OL,5, 22:15  Ghostbusters: Frozen Empire
+OL,6,        USA/2024
+OL,7,F00:10  Formen moderner Ersch|pfung
+OL,8,       FDokumentarischer Spielfilm
+OL,9,       FPsychodrama D/2025
+OL,10, 02:05  Ghostbusters: Frozen Empire
+OL,11,        USA/2024
+OL,12,F03:45  Auckland Detectives - T|dliche
+OL,13,       FBucht
+OL,14,       FAus dem Nichts
+OL,15, 05:15  hallo deutschland
+OL,16,       CDienstag, 22. Dezember
+OL,17,F05:30  ZDF-Morgenmagazin
+OL,18, 09:00  ZDFheute
+OL,19,F09:05  Volle Kanne - Service t{glich
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iPmJQHfJ|IQoJ@HFHrJAHfBtjAHfbwjBHfJ
+OL,26,AyjBHFXzjDHF@{jDHfB{KHHFX
 PN,74911
 SC,0011
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G11/12
 OL,2,D]G Programm          Untertitel
-OL,4,       CMontag, 21. Dezember
-OL,5, 21:45  heute journal
-OL,6,        Wetter
-OL,7,F22:15  Ghostbusters: Frozen Empire
-OL,8,       FUSA/2024
-OL,9, 00:10  Formen moderner Ersch|pfung
-OL,10,        Dokumentarischer Spielfilm
-OL,11,        Psychodrama D/2025
-OL,12,F02:05  Ghostbusters: Frozen Empire
-OL,13,       FUSA/2024
-OL,14, 03:45  Auckland Detectives - T|dliche
-OL,15,        Bucht
-OL,16,        Aus dem Nichts
-OL,17,F05:15  hallo deutschland
-OL,18,       CDienstag, 22. Dezember
-OL,19, 05:30  ZDF-Morgenmagazin
-OL,20,F09:00  ZDFheute
+OL,4,       CDienstag, 22. Dezember
+OL,5, 10:30  Notruf Hafenkante
+OL,6,        Gegen alle Regeln
+OL,7,F11:15  SOKO Wismar
+OL,8,       FHinter verschlossenen T}ren
+OL,9, 12:00  ARD-Mittagsmagazin
+OL,10,        mit Tagesschau
+OL,11,F15:00  ZDFheute
+OL,12, 15:05  Bares f}r Rares
+OL,13,        Die Tr|del-Show mit Horst
+OL,14,        Lichter
+OL,15,F16:00  heute - in Europa
+OL,16, 16:10  Die Rosenheim-Cops
+OL,17,        Zu Tode gefahren
+OL,18,F17:00  heute
+OL,19, 17:10  hallo deutschland
+OL,20,F18:00  SOKO K|ln
+OL,21,       FMaschenmord
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iPmjPHfboJQHfJ|IQqJ@HFHtJAHfBvjAHfb
-OL,26,AyjBHfJ{jBHFX|jDHF@|kDHfB
+OL,26,@}Ha|IQmJHHFXojHHfJqJIHF@qKJHF@sjJHF@tjJ
+OL,26,AHfBwJKHF@xJKHFHzjKHF@{jKHFH|JLHF@|kLHF@
+OL,26,B
 PN,74912
 SC,0012
 PS,8240
@@ -303,22 +305,19 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G12/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CDienstag, 22. Dezember
-OL,5, 09:05  Volle Kanne - Service t{glich
-OL,6,F10:30  Notruf Hafenkante
-OL,7,       FGegen alle Regeln
-OL,8, 11:15  SOKO Wismar
-OL,9,        Hinter verschlossenen T}ren
-OL,10,F12:00  ARD-Mittagsmagazin
-OL,11,       Fmit Tagesschau
-OL,12, 15:00  ZDFheute
-OL,13,F15:05  Bares f}r Rares
-OL,14,       FDie Tr|del-Show mit Horst
-OL,15,       FLichter
-OL,16, 16:00  heute - in Europa
-OL,17,F16:10  Die Rosenheim-Cops
-OL,18,       FZu Tode gefahren
-OL,19, 17:00  heute
+OL,5, 19:00  heute
+OL,6,F19:20  Wetter
+OL,7, 19:25  Die Rosenheim-Cops
+OL,8,        Eine griechische Trag|die
+OL,9,F20:15  Pretty Woman
+OL,10,       FUSA/1990
+OL,11, 22:05  heute journal
+OL,12,        Wetter
+OL,13,F22:35  Terra X
+OL,14,       FSebastian Str|bel - Menschen der
+OL,15,       FAnden
+OL,16,       FD}nne Luft
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IQmjDHfBnJHHFXpjHHfJrJIHF@rKJHF@tjJ
-OL,26,AHF@ujJHfBxJKHF@yJKHFH{jKHF@{kKHFH
+OL,26,@}Ha|IQmjLHF@njLHFPojLHfRqJPHfJsJQHfBuJQ
+OL,26,AHfZukQHFP

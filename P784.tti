@@ -5,9 +5,20 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 1/7
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Davos/SUI (19.12.)
-OL,5,BParallel Slalom
-OL,7,BStart um 17:45 Uhr
+OL,4,BWeltcup - Copper Mountain./USA (19.12.)
+OL,5,BHalfpipe Finale
+OL,6,BEndstand:
+OL,7,B                                 Punkte
+OL,8,G 1.M.Ono             JPN          90,00
+OL,9,G 2.M.Mastro          USA          83,50
+OL,10,G 3.R.Takeda          JPN          80,50
+OL,11,G 4.Y.Sun             CHN          76,50
+OL,12,G 5.A.Simsovits       USA          73,50
+OL,13,G 6.S.Ohashi          JPN          72,25
+OL,14,G 7.A.Lilly           USA          65,00
+OL,15,G 8.S.Choi            KOR          59,50
+OL,16,G 9.R.Weinberg        USA          50,25
+OL,17,G10.R.Kudo            JPN          31,25
 OL,23,D]G770 <-             Weltcupst{nde ->
 PN,78402
 SC,0002
@@ -102,25 +113,25 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 6/7
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B19.12. Davos/SUI        Parallel Slal.
-OL,5,G19.12. Copper Moun./USA Halfpipe Fina.
-OL,6,B09.01. Kreischberg/AUT  Big Air Finale
-OL,7,G09.01. Scuol/SUI        Parallel-Ries.
-OL,8,B15.01. Laax/SUI         Slopestyle Fi.
-OL,9,G16.01. Secret Gard./CHN Snowboard Cro.
-OL,10,B16.01. Laax/SUI         Halfpipe Fina.
-OL,11,G16.01. Bansko/BUL       Parallel GS I
-OL,12,B17.01. Bansko/BUL       Parallel GS II
-OL,13,G17.01. Secret Gard./CHN Snowboard Cro.
-OL,14,B21.01. Tignes/FRA       Big Air Finale
-OL,15,G23.01. Rogla/SLO        Parallel-Ries.
-OL,16,B26.01. Bad Gastein/AUT  Parallel Slal.
-OL,17,G30.01. Ratschings/ITA   Parallel Slal.
-OL,18,B13.02. Jahorina         Snowboard Cro.
-OL,19,G14.02. Jahorina         Snowboard Cro.
-OL,20,B18.02. Calgary/CAN      Halfpipe Fina.
-OL,21,G20.02. Erzurum/TUR      Snowboard Cro.
-OL,22,B21.02. Erzurum/TUR      Snowboard Cro.
+OL,4,B09.01. Kreischberg/AUT  Big Air Finale
+OL,5,G09.01. Scuol/SUI        Parallel-Ries.
+OL,6,B15.01. Laax/SUI         Slopestyle Fi.
+OL,7,G16.01. Secret Gard./CHN Snowboard Cro.
+OL,8,B16.01. Laax/SUI         Halfpipe Fina.
+OL,9,G16.01. Bansko/BUL       Parallel GS I
+OL,10,B17.01. Bansko/BUL       Parallel GS II
+OL,11,G17.01. Secret Gard./CHN Snowboard Cro.
+OL,12,B21.01. Tignes/FRA       Big Air Finale
+OL,13,G23.01. Rogla/SLO        Parallel-Ries.
+OL,14,B26.01. Bad Gastein/AUT  Parallel Slal.
+OL,15,G30.01. Ratschings/ITA   Parallel Slal.
+OL,16,B13.02. Jahorina         Snowboard Cro.
+OL,17,G14.02. Jahorina         Snowboard Cro.
+OL,18,B18.02. Calgary/CAN      Halfpipe Fina.
+OL,19,G20.02. Erzurum/TUR      Snowboard Cro.
+OL,20,B21.02. Erzurum/TUR      Snowboard Cro.
+OL,21,G27.02. Aspen            Halfpipe Fina.
+OL,22,B27.02. Krynica/POL      Parallel GS I
 OL,23,D]G770 <-                    weiter ->
 PN,78407
 SC,0007
@@ -128,15 +139,13 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 7/7
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G27.02. Aspen            Halfpipe Fina.
-OL,5,B27.02. Krynica/POL      Parallel GS I
-OL,6,G27.02. Aspen/USA        Halfpipe Fina.
-OL,7,B28.02. Aspen            Slopestyle Fi.
-OL,8,G28.02. Krynica/POL      Parallel GS II
-OL,9,B28.02. Aspen/USA        Slopestyle Fi.
-OL,10,G20.03. Winterberg/GER   Parallel Slal.
-OL,11,B27.03. Mt.St. Anne/CAN  Snowboard Cro.
-OL,12,G28.03. Mt.St. Anne/CAN  Snowboard Cro.
-OL,13,B03.04. Silvaplana/SUI   Halfpipe Fina.
-OL,14,G04.04. Silvaplana/SUI   Slopestyle Fi.
+OL,4,G27.02. Aspen/USA        Halfpipe Fina.
+OL,5,B28.02. Aspen            Slopestyle Fi.
+OL,6,G28.02. Krynica/POL      Parallel GS II
+OL,7,B28.02. Aspen/USA        Slopestyle Fi.
+OL,8,G20.03. Winterberg/GER   Parallel Slal.
+OL,9,B27.03. Mt.St. Anne/CAN  Snowboard Cro.
+OL,10,G28.03. Mt.St. Anne/CAN  Snowboard Cro.
+OL,11,B03.04. Silvaplana/SUI   Halfpipe Fina.
+OL,12,G04.04. Silvaplana/SUI   Slopestyle Fi.
 OL,23,D]G770 <-                M{nner -> 785

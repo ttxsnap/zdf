@@ -16,7 +16,7 @@ OL,11,GVfL Wolfsburg -GBielefeld    G1:1G(1:1)
 OL,12,GFC St.Pauli   -GHertha BSC   G1:4G(0:2)
 OL,13,GKarlsruher SC -GDyn.Dresden  G3:4G(1:2)
 OL,14,              B-> 279-281
-OL,15,GVfL Bochum    -GMagdeburg    B20:30 Uhr
+OL,15,GVfL Bochum    -GMagdeburg    G2:3G(0:0)
 OL,16,              B-> 282
 OL,17,BSonntag, 20.Dezember
 OL,18,GHeidenheim    -GBraunschweig B13:30 Uhr
@@ -25,5 +25,4 @@ OL,20,GDarmstadt 98  -GGreuth.F}rth B13:30 Uhr
 OL,21,              B-> 283-285
 OL,22,
 OL,23,D]G250 <-               Tabelle -> 275
-OL,24,
-FL,5FF,5FF,5FF,5FF,5FF,5FF
+OL,26,@

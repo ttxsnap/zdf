@@ -5,13 +5,12 @@ PS,8240
 OL,1,D]G ZDFtext  B]D  Handball-EM Frauen
 OL,2,D]G  Sport  D]G   Aktueller Spieltag
 OL,3,
-OL,4,BFreitag, 18.Dezember, 5. Platz
-OL,5,GD{nemark      -GNiederlande      G29:28
-OL,6,
-OL,7,BFreitag, 18.Dezember, Halbfinale
-OL,8,GUngarn        -CDeutschland      G25:29
+OL,4,BSonntag, 20.Dezember, 3. Platz
+OL,5,GNorwegen      -GUngarn       B15:15 Uhr
+OL,7,BSonntag, 20.Dezember, Finale
+OL,8,GFrankreich    -CDeutschland  B18:00 Uhr
 OL,9,
-OL,10,GNorwegen      -GFrankreich    BnVG32:33
+OL,10,
 OL,11,
 OL,12,
 OL,13,
@@ -25,4 +24,6 @@ OL,20,
 OL,21,
 OL,22,
 OL,23,D]G800 <-              Gruppe F -> 802
+OL,24,
 OL,26,@
+FL,7FF,7FF,7FF,7FF,7FF,7FF

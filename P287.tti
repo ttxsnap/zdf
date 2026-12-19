@@ -16,7 +16,8 @@ OL,11,GMSV Duisburg  -GAachen       G3:3G(2:1)
 OL,12,GHansa Rostock -GPreu~.M}nsterG0:1G(0:1)
 OL,13,GJ.Regensburg  -GFortuna K|ln G1:3G(1:2)
 OL,14,GW}rzburger K. -GGro~aspach   G1:3G(1:1)
-OL,15,GSV Meppen     -GIngolstadt   E0:1
+OL,15,GSV Meppen     -GIngolstadt   G0:2G(0:1)
+OL,16,
 OL,17,BSonntag, 20.Dezember
 OL,18,GVfB Stuttg.II -GSaarbr}cken  B13:30 Uhr
 OL,19,GSC Verl       -GTSV Havelse  B16:30 Uhr
@@ -24,6 +25,4 @@ OL,20,GF.D}sseldorf  -GRW Essen     B19:30 Uhr
 OL,21,
 OL,22,
 OL,23,D]G250 <-               Tabelle -> 288
-OL,24,
 OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

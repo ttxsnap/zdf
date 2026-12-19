@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,33901
-SC,0001
+PN,33900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  23:00 - 00:25 Uhr          EXVPSX2300G
-OL,5,FFdas aktuelle sportstudioCUT
-OL,7,V(FFu~ball-Bundesliga, 14. Spieltag
-OL,8,   Abendspiel:
-OL,9,   RB Leipzig - Bor. Dortmund
-OL,10,   Bayer Leverkusen - Eintr. Frankfurt
-OL,11,   FC Augsburg - SC Paderborn
-OL,12,   1. FSV Mainz 05 - 1. FC K|ln
-OL,13,   SV Elversberg - Hamburger SV
+OL,3,                       EX1D102X201226Xss
+OL,4,  00:30 - 01:00 Uhr          EXVPSX0030G
+OL,5,FFheute-show
+OL,6,FFNachrichtensatire mit Oliver WelkeCUT
+OL,7,
+OL,8, Oliver Welke berichtet }ber erste Re-
+OL,9, gierungsversuche in Sachsen-Anhalt, die
+OL,10, }berstandene Suche nach sozialdemokra-
+OL,11, tischer F}hrung und den G20-Gastgeber
+OL,12, Donald Trump.
+OL,13,
+OL,14,FWen hat's diesmal erwischt? - Larissa
+OL,15,Fverleiht die hei~ begehrten Goldenen
+OL,16,FVollpfosten 2026.
+OL,17,FAu~erdem in Welkes Team: Gernot Hass-
+OL,18,Fknecht, Martin Klempnow, Fabian K|ster
+OL,19,Fsowie Friedemann Weise und die Zucchini
+OL,20,FSistaz.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDGNOhrDJTOhsdGOOhtdISOhudHQOh
-PN,33902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  23:00 - 00:25 Uhr          EXVPSX2300G
-OL,5,FFdas aktuelle sportstudioCUT
-OL,7,V(FFu~ball: Zweite Liga, 16. Spieltag
-OL,8,   Abendspiel:
-OL,9,   VfL Bochum - 1. FC Magdeburg
-OL,10,   VfL Wolfsburg - Bielefeld
-OL,11,   FC St. Pauli - Hertha BSC
-OL,12,   Karlsruher SC - Dynamo Dresden
-OL,13,V(FZu Gast: Phillip Tietz
-OL,14,   Fu~ballspieler beim 1. FSV Mainz 05
-OL,16,FModeration: Jochen Breyer
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDGNOhrdHQOhsDHPOhtdHQOh
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

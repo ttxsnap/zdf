@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtextA  ]G  Zuschauerservice
 OL,2,D] GProgramm
-OL,3,
 OL,4,FPostanschrift Zuschauerservice
 OL,5,
 OL,6, ZDF Service GmbH
@@ -26,4 +25,5 @@ OL,21, 06131 70-12170
 OL,22,
 OL,23,D]G700 <- A]GAktenzeichen XY... -> 707
 OL,24,
+OL,26,@
 FL,8FF,8FF,8FF,8FF,8FF,8FF
