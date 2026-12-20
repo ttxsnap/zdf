@@ -12,7 +12,7 @@ OL,9,GETV Hamburg   -GDresdner SC        G0:3
 OL,11,GBorken        -GSW Erfurt          G1:3
 OL,12,GUSC M}nster   -GAachen             G2:3
 OL,14,BSonntag, 20.Dezember
-OL,15,GWiesbaden     -GVfB Suhl     B15:00 Uhr
+OL,15,GWiesbaden     -GVfB Suhl           G0:3
 OL,17,GVilsbiburg    -GFlacht       B17:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41302
@@ -26,8 +26,8 @@ OL,5,B 1.Schwerin              11  31:5    30
 OL,6,B 2.MTV Stuttgart         11  32:9    30
 OL,7,B 3.Dresdner SC           11  26:13   23
 OL,8,B 4.USC M}nster           11  24:16   22
-OL,9,B 5.Wiesbaden             10  25:13   21
-OL,10,B 6.VfB Suhl              10  20:13   18
+OL,9,B 5.Wiesbaden             11  25:16   21
+OL,10,B 6.VfB Suhl              11  23:13   21
 OL,11,B 7.Aachen                11  19:23   14
 OL,12,B 8.Vilsbiburg            10  14:23   11
 OL,13,G 9.SW Erfurt             11  14:26   10

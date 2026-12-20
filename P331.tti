@@ -1,49 +1,30 @@
 DE,ZDF HD
-PN,33101
-SC,0001
+PN,33100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Sonntag, 20. Dezember
 OL,3,                       EX1D102X201226Xss
-OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
-OL,5,FFDr. Nice
-OL,6,FFDas WeihnachtswunderCUT AD
-OL,8, Weihnachtsmuffel Dr. Moritz Nice flieht
-OL,9, seit Jahren vor Heiligabend. Bis er
-OL,10, durch seine Assistentin Charlie in ei-
-OL,11, nem funkelnden Weihnachtswinterwunder-
-OL,12, land landet.
-OL,14,FDort, wo Erinnerungen, Lichterglanz und
-OL,15,F"Drei Haseln}sse f}r Aschenbr|del" un-
-OL,16,Fausweichlich sind. Zwischen Krippen-
-OL,17,Fspiel, Pl{tzchenduft und famili{rem
-OL,18,FAusnahmezustand ger{t sein Leben or-
-OL,19,Fdentlich ins Wanken, und er muss sich
-OL,20,Fentscheiden: Flucht oder Neubeginn?
+OL,4,  22:15 - 23:45 Uhr          EXVPSX2215G
+OL,5,FFSportler des Jahres 2026
+OL,6,FFGala aus dem Kurhaus in Baden-BadenCUT
+OL,7,
+OL,8, Die Olympischen Winterspiele und die
+OL,9, Fu~ball-WM waren die Highlights des
+OL,10, Sportjahres 2026. Aus deutscher Sicht
+OL,11, r}ckten im Sommer weitere Sportarten in
+OL,12, den Fokus.
+OL,13,
+OL,14,FIm Eiskanal gl{nzen Lochner, Taubitz
+OL,15,Fund Langenhan. Alexander Zverev kr|nt
+OL,16,Fsich mit zwei Grand-Slam-Titeln und
+OL,17,FPlatz eins der Weltrangliste. Ein 19-
+OL,18,FJ{hriger schwimmt Weltrekord, die
+OL,19,FLeichtathleten begeistern mit EM-Me-
+OL,20,Fdaillen, die Hockey-M{nner mit WM-Gold.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,33102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
-OL,5,FFDr. Nice
-OL,6,FFDas WeihnachtswunderCUT AD
-OL,8, Dr. Moritz Neiss .. Patrick Kalupa
-OL,9, Charlie Winkler ... Josefine Preu~
-OL,10, Dr. F. Schmidtke .. Maximilian Grill
-OL,11, Janne Andersen .... Brigitte Zeh
-OL,12, Lea Koch .......... Maj Borchardt
-OL,13, J. Kafka/Weihn.-M.  Dieter Hallervorden
-OL,15,FRegie: Ulli Baumann
-OL,16,FBuch/Autor: Elke R|ssler, Robert Gold
-OL,17,FKamera: Julia Schlingmann
-OL,18,FSchnitt: Svenja Baumg{rtner, Martin
-OL,19,FRahner
-OL,20,FMusik: Martina Eisenreich
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

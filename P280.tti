@@ -10,21 +10,19 @@ OL,5,                                FHamburg
 OL,6,
 OL,7,BTore:G0:1 Ahlstrand (7./ET)
 OL,8,G      0:2 Torsteinsson (45.)
-OL,9,G      1:2 Jones (69.)
+OL,9,G      1:2 Jones (70.)
 OL,10,G      1:3 Gr|nning (81.)
 OL,11,G      1:4 Adewumi (88.)
 OL,12,BFC St.Pauli:GVollG-CNemeth,CMathisen
-OL,13,G(66.GJones),CAndoG-GSmith,CFujita,
-OL,14,GDzwigala,GAhlstrand,GMetcalfe
-OL,15,G(57.Kaars)G-CHrgotaG(85.Hara),GCeesay
+OL,13,G(66.GJones),CAndoG-GDzwigala,GSmith,
+OL,14,CFujita,GAhlstrand,GMetcalfeG(57.Kaars)
+OL,15,G-CHrgotaG(85.Hara),GCeesay
 OL,16,G(67.Rasmussen)
 OL,17,BHertha BSC:GGersbeckG-GEitschberger
 OL,18,G(82.GPedersen),CGechter,GKolbe,CZeefuik
-OL,19,G-GSessaG(82.Telib),GSeguin,GAdewumi
+OL,19,G-GSeguin,GSessaG(82.Telib),GAdewumi
 OL,20,G(90.GMamuzah Lum),CTorsteinssonG(87.
 OL,21,GKlemens),GBrekaloG-CGr|nning
 OL,22,BZ:G29.546   BSR:GHaslberger (GER)
 OL,23,D]G250 <-           KSC-Dresden -> 281
 OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

@@ -1,30 +1,76 @@
 DE,ZDF HD
-PN,71000
+PN,71001
 SC,0000
 PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/4
+OL,2,D]GZDFvision  Sonntag, 20. Dezember
+OL,4, 12:05  Das war dann mal wegCUT
+OL,5,        Hochrad, Tankwart & Co
+OL,6,C12:50  Das war dann mal weg UT
+OL,7,       CSeidenstr}mpfe, Siegelring & Co.
+OL,8, 13:35  Das war dann mal wegCUT
+OL,9,        Klementine, Litfa~s{ule & Co
+OL,10,C14:20  Die 2000er - Jahrzehnt der
+OL,11,       CSpaltung UT
+OL,12,       C2000-2001 - Terrorkrieg und TV-
+OL,13,       CTrash
+OL,14, 15:00  Die 2000er - Jahrzehnt der
+OL,15,        SpaltungCUT
+OL,16,        2002-2004 - Naturgewalt und
+OL,17,        Nipplegate
+OL,18,C15:45  Die 2000er - Jahrzehnt der
+OL,19,       CSpaltung UT
+OL,20,       C2005-2007 - Sommerm{rchen und
+OL,21,       CKanzlerkrawall
+OL,23,D]G             A]Gab 16:30 Uhr -> 711/4
+OL,26,@pDKVOh}H`|IPnJKHFXpjKHfJpKLHF@
+PN,71002
+SC,0000
+PS,8240
+CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo
 OL,2,D]GZDFvision
 OL,3,
 OL,4,CJetzt in ZDFinfo
 OL,5,
-OL,6, 10:35  Das war dann mal weg
-OL,7,        Videothek, Partyt{nze & Co.
-OL,8, 11:20  Das war dann mal weg
-OL,9,        Wackeldackel, Fuchsschwanz & Co.
+OL,6, 16:30  Die 2000er - Jahrzehnt der
+OL,7,        Spaltung
+OL,8, 17:15  Retro Battles - Die Trends der
+OL,9,        90er
 OL,10,
 OL,11,CProgramm
 OL,12,
 OL,13, Heute .............................C711
 OL,14,
 OL,15, Morgen ............................C713
-OL,16,
 OL,17, ]bermorgen ........................C714
-OL,18,
 OL,19, Jetzt inCZDFneoG...................C715
 OL,20,
 OL,21, 3-Tage-Vorschau ...................C716
 OL,22,
 OL,23,D]G700 <-A             ]GWeiter -> 711
 OL,24,
-OL,26,@}H`|IPnJHHfZpjHHFPpKIHfB
+OL,26,@pDKVOh}H`|IPnJKHFXpjKHfJpKLHF@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,71003
+SC,0000
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       ZDFinfo
+OL,2,D]GZDFvision
+OL,4,CJetzt in ZDFinfo
+OL,6, 17:15  Retro Battles - Die Trends der
+OL,7,        90er
+OL,8, 18:00  Retro Battles - Die Trends der
+OL,9,        90er
+OL,11,CProgramm
+OL,13, Heute .............................C711
+OL,15, Morgen ............................C713
+OL,17, ]bermorgen ........................C714
+OL,19, Jetzt inCZDFneoG...................C715
+OL,21, 3-Tage-Vorschau ...................C716
+OL,23,D]G700 <-A             ]GWeiter -> 711
+OL,26,@nDKVOhpDKVOh}H`|IPnjKHfJpJLHF@pKLHfb
+OL,26,A
 FL,8FF,8FF,8FF,8FF,8FF,8FF

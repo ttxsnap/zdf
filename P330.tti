@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,33000
-SC,0000
+PN,33001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Sonntag, 20. Dezember
 OL,3,                       EX1D102X201226Xss
-OL,4,  19:30 - 20:15 Uhr          EXVPSX1930G
-OL,5,FFTerra X
-OL,6,FFFaszination Erde - mit Hannah Emde
-OL,7,FFSambia - W{chter der WildnisCUT AD
-OL,8,
-OL,9, Von den tosenden Viktoriaf{llen }ber
-OL,10, weite Savannen bis tief in den Busch
-OL,11, erlebt Hannah Emde, mit welchem Einsatz
-OL,12, die Menschen in Sambia ihre Wildnis ge-
-OL,13, stalten.
-OL,14,
-OL,15,FWilderei hatte die Tierwelt Sambias
-OL,16,Feinst stark dezimiert. Heute ringen
-OL,17,FMenschen um ihre R}ckkehr. Hannah Emde
-OL,18,Fbegleitet ihren Kampf und erf{hrt, wie
-OL,19,Fwichtig es ist, dabei Grenzen zu }ber-
-OL,20,Fwinden - nicht nur die sichtbaren, son-
-OL,21,Fdern auch die in unseren K|pfen.
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDr. Nice
+OL,6,FFDas WeihnachtswunderCUT AD
+OL,8, Weihnachtsmuffel Dr. Moritz Nice flieht
+OL,9, seit Jahren vor Heiligabend. Bis er
+OL,10, durch seine Assistentin Charlie in ei-
+OL,11, nem funkelnden Weihnachtswinterwunder-
+OL,12, land landet.
+OL,14,FDort, wo Erinnerungen, Lichterglanz und
+OL,15,F"Drei Haseln}sse f}r Aschenbr|del" un-
+OL,16,Fausweichlich sind. Zwischen Krippen-
+OL,17,Fspiel, Pl{tzchenduft und famili{rem
+OL,18,FAusnahmezustand ger{t sein Leben or-
+OL,19,Fdentlich ins Wanken, und er muss sich
+OL,20,Fentscheiden: Flucht oder Neubeginn?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,33002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDr. Nice
+OL,6,FFDas WeihnachtswunderCUT AD
+OL,8, Dr. Moritz Neiss .. Patrick Kalupa
+OL,9, Charlie Winkler ... Josefine Preu~
+OL,10, Dr. F. Schmidtke .. Maximilian Grill
+OL,11, Janne Andersen .... Brigitte Zeh
+OL,12, Lea Koch .......... Maj Borchardt
+OL,13, J. Kafka/Weihn.-M.  Dieter Hallervorden
+OL,15,FRegie: Ulli Baumann
+OL,16,FBuch/Autor: Elke R|ssler, Robert Gold
+OL,17,FKamera: Julia Schlingmann
+OL,18,FSchnitt: Svenja Baumg{rtner, Martin
+OL,19,FRahner
+OL,20,FMusik: Martina Eisenreich
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -13,10 +13,10 @@ OL,10,GExcelsior     -GAZ Alkmaar   G1:3G(1:1)
 OL,11,GSittard       -GSp.Rotterdam G1:2G(1:0)
 OL,12,GFC Utrecht    -GHeerenveen   G0:0
 OL,14,BSonntag, 20.Dezember
-OL,15,GNEC Nijmegen  -GADO Den Haag B12:15 Uhr
-OL,16,GFeyenoord     -GT.Enschede   B14:30 Uhr
-OL,17,GSC Cambuur    -GGroningen    B14:30 Uhr
-OL,18,GGo Ahead Eagl.-GAjax         B16:45 Uhr
+OL,15,GNEC Nijmegen  -GADO Den Haag G3:0G(1:0)
+OL,16,GFeyenoord     -GT.Enschede   G1:4G(1:0)
+OL,17,GSC Cambuur    -GGroningen    G1:2G(0:0)
+OL,18,GGo Ahead Eagl.-GAjax         E0:0
 OL,19,GPSV Eindhoven -GPEC Zwolle   B20:00 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,45902
@@ -25,23 +25,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GNiederlande - Eredivisie
-OL,4,BStand: 19.Dezember
+OL,4,ELive-Tabelle
 OL,5,G 1.PSV Eindhoven 16 12  2  2  54:18  38
-OL,6,B 2.Ajax          16 10  5  1  42:17  35
+OL,6,B 2.Ajax          17 10  6  1  42:17  36
 OL,7,G 3.Heerenveen    17 10  4  3  34:19  34
-OL,8,B 4.T.Enschede    15  9  3  3  35:16  30
+OL,8,B 4.T.Enschede    16 10  3  3  39:17  33
 OL,9,B 5.AZ Alkmaar    17  9  3  5  34:22  30
-OL,10,B 6.Feyenoord     16  7  5  4  44:28  26
+OL,10,B 6.Feyenoord     17  7  5  5  45:32  26
 OL,11,B 7.Sittard       17  6  6  5  23:25  24
-OL,12,G 8.Groningen     16  5  5  6  38:38  20
-OL,13,G 9.NEC Nijmegen  16  5  5  6  25:26  20
-OL,14,G10.Go Ahead Eag. 16  5  5  6  27:37  20
+OL,12,G 8.NEC Nijmegen  17  6  5  6  28:26  23
+OL,13,G 9.Groningen     17  6  5  6  40:39  23
+OL,14,G10.Go Ahead Eag. 17  5  6  6  27:37  21
 OL,15,G11.Excelsior     16  6  2  8  23:34  20
-OL,16,G12.SC Cambuur    16  5  4  7  32:35  19
+OL,16,G12.SC Cambuur    17  5  4  8  33:37  19
 OL,17,G13.FC Utrecht    17  5  4  8  28:44  19
 OL,18,G14.PEC Zwolle    16  4  5  7  17:28  17
 OL,19,G15.Sp.Rotterdam  16  4  4  8  26:40  16
 OL,20,B16.Telstar       17  3  5  9  23:34  14
-OL,21,G17.ADO Den Haag  15  2  4  9  19:32  10
+OL,21,G17.ADO Den Haag  16  2  4 10  19:35  10
 OL,22,G18.Willem II     17  1  5 11  14:45   8
 OL,23,D]G450 <-            Schottland -> 460

@@ -13,7 +13,7 @@ OL,9,BSamstag, 19.Dezember
 OL,10,GBad K|nigshof.-GDortmund TT        G2:3
 OL,11,GM}hlhausen    -GBremen             G0:3
 OL,12,BSonntag, 20.Dezember
-OL,13,GD}sseldorf    -GOchsenhausen B14:00 Uhr
+OL,13,GD}sseldorf    -GOchsenhausen       G3:0
 OL,14,GGr}nwettersba.-GBergneustadt B17:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41402
@@ -23,10 +23,10 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D   Tischtennis    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
 OL,4,BStand: 19.Dezember
-OL,5,B 1.D}sseldorf        10   10:0    30:7
+OL,5,B 1.D}sseldorf        11   11:0    33:7
 OL,6,B 2.Bremen            11    8:3    27:17
-OL,7,B 3.Ochsenhausen      10    7:3    22:16
-OL,8,B 4.Saarbr}cken       11    7:4    25:18
+OL,7,B 3.Saarbr}cken       11    7:4    25:18
+OL,8,B 4.Ochsenhausen      11    7:4    22:19
 OL,9,G 5.Dortmund TT       11    6:5    23:22
 OL,10,G 6.Bad Homburg       11    6:5    23:23
 OL,11,G 7.M}hlhausen        11    5:6    20:25

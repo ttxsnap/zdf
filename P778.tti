@@ -3,7 +3,33 @@ PN,77801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 1/6
+OL,1,D]G ZDFtext  B]D   Skispringen    D 1/7
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Engelberg/SUI (20.12.)
+OL,5,BHS 140 Einzel
+OL,6,BEndstand nach 2 Durchg{ngen:
+OL,7,B                       1.DG  2.DG  Pkt.
+OL,8,G 1.Y.Ito        JPN   139,0 141,3 280,3
+OL,9,G 2.N.Prevc      SLO   135,1 134,0 269,1
+OL,10,G 3.N.Maruyama   JPN   132,8 134,2 267,0
+OL,11,G 4.E.Kvandal    NOR   132,6 130,0 262,6
+OL,12,G 5.J.Pagnier    FRA   127,8 132,6 260,4
+OL,13,G 6.N.Vodan      SLO   124,2 132,9 257,1
+OL,14,C 7.A.Reisch     GER   124,1 126,3 250,4
+OL,15,G 8.G.Westvold . NOR   122,4 125,8 248,2
+OL,16,G 9.A.Strate     CAN   120,9 122,8 243,7
+OL,17,G10.S.Takanashi  JPN   121,7 121,8 243,5
+OL,18,G  .
+OL,19,C29.A.Holz       GER   102,7  89,1 191,8
+OL,20,C31.A.Scharfenb. GER    96,8     -  96,8
+OL,21,C35.J.Seyfarth   GER    90,5     -  90,5
+OL,22,C40.L.G|rlich    GER    26,5     -  26,5
+OL,23,D]G770 <-                    weiter ->
+PN,77802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 2/7
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - Engelberg/SUI (19.12.)
 OL,5,BHS 140 Einzel
@@ -25,11 +51,11 @@ OL,20,C29.J.Seyfarth   GER    98,5  93,4 191,9
 OL,21,C33.A.Scharfenb. GER    88,8     -  88,8
 OL,22,C37.A.Holz       GER    82,2     -  82,2
 OL,23,D]G770 <-                     Mixed ->
-PN,77802
-SC,0002
+PN,77803
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 2/6
+OL,1,D]G ZDFtext  B]D   Skispringen    D 3/7
 OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
 OL,4,BWeltcup - Lillehammer/NOR (20.11.)
 OL,5,BHS 140 Team
@@ -46,88 +72,87 @@ OL,15,G 8.Italien                        548,1
 OL,16,G 9.China                          256,3
 OL,17,G10.Frankreich                     248,9
 OL,23,D]G770 <-             Weltcupst{nde ->
-PN,77803
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 3/6
-OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
-OL,4,BGesamt (F)
-OL,6,G 1.N.Prevc              SLO         640
-OL,7,G 2.I.Midtskogen         NOR         473
-OL,8,G 3.E.Kvandal            NOR         391
-OL,9,G 4.A.Str|m              NOR         370
-OL,10,G 5.N.Maruyama           JPN         361
-OL,11,C 6.A.Reisch             GER         341
-OL,12,G 7.L.Fettner            AUT         333
-OL,13,G 8.Y.Ito                JPN         329
-OL,14,G 9.G.Westvold Hansen    NOR         317
-OL,15,G10.N.Vodan              SLO         295
-OL,16,G  .
-OL,17,C16.S.Freitag            GER         134
-OL,18,C17.L.G|rlich            GER         126
-OL,19,C29.A.Scharfenberg       GER          42
-OL,20,C33.J.Seyfarth           GER          25
-OL,23,D]G770 <-              Nationen (F) ->
 PN,77804
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 4/6
+OL,1,D]G ZDFtext  B]D   Skispringen    D 4/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
-OL,4,BNationen (F)
-OL,6,G 1.Norwegen                        1996
-OL,7,G 2.Slowenien                       1191
-OL,8,G 3.Japan                           1121
-OL,9,C 4.Deutschland                      777
-OL,10,G 5.\sterreich                       647
-OL,11,G 6.Finnland                         331
-OL,12,G 7.Kanada                           320
-OL,13,G 8.Schweden                         246
-OL,14,G 9.China                            215
-OL,15,G10.Frankreich                       202
-OL,23,D]G770 <-                   Termine ->
+OL,4,BGesamt (F)
+OL,6,G 1.N.Prevc              SLO         720
+OL,7,G 2.I.Midtskogen         NOR         482
+OL,8,G 3.E.Kvandal            NOR         441
+OL,9,G 4.Y.Ito                JPN         429
+OL,10,G 5.N.Maruyama           JPN         421
+OL,11,G 6.A.Str|m              NOR         383
+OL,12,C 7.A.Reisch             GER         377
+OL,13,G 8.L.Fettner            AUT         355
+OL,14,G 9.G.Westvold Hansen    NOR         349
+OL,15,G10.N.Vodan              SLO         335
+OL,16,G  .
+OL,17,C17.S.Freitag            GER         134
+OL,18,C19.L.G|rlich            GER         126
+OL,19,C30.A.Scharfenberg       GER          42
+OL,20,C33.J.Seyfarth           GER          25
+OL,23,D]G770 <-              Nationen (F) ->
 PN,77805
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 5/6
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B20.12. Engelberg/SUI    HS 140 Einzel
-OL,5,G28.12. 4S-Tournee/GER   Quali Oberstd.
-OL,6,B28.12. 4S-Tournee/GER   Oberstdorf
-OL,7,G31.12. 4S-Tournee/GER   Quali Garmisc.
-OL,8,B31.12. 4S-Tournee/GER   Garmisch-Part.
-OL,9,G02.01. 4S-Tournee/AUT   Quali Innsbru.
-OL,10,B02.01. 4S-Tournee/AUT   Innsbruck
-OL,11,G05.01. 4S-Tournee/AUT   Quali Bischof.
-OL,12,B05.01. 4S-Tournee/AUT   Bischofshofen
-OL,13,G09.01. Ljubno/SLO       HS 94 Einzel
-OL,14,B10.01. Ljubno/SLO       HS 94 Einzel
-OL,15,G15.01. Zhangjiakou/CHN  HS 140 Einzel
-OL,16,B16.01. Zhangjiakou/CHN  HS 140 Einzel
-OL,17,G19.01. Zao/JPN          HS 102 Einzel
-OL,18,B20.01. Zao/JPN          HS 102 Einzel
-OL,19,G22.01. Sapporo/JPN      HS 137 Einzel
-OL,20,B23.01. Sapporo/JPN      HS 137 Team
-OL,21,G29.01. Willingen/GER    HS 147 Team
-OL,22,B30.01. Willingen/GER    HS 147 Einzel
-OL,23,D]G770 <-                    weiter ->
+OL,1,D]G ZDFtext  B]D   Skispringen    D 5/7
+OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
+OL,4,BNationen (F)
+OL,6,G 1.Norwegen                        2115
+OL,7,G 2.Japan                           1341
+OL,8,G 3.Slowenien                       1318
+OL,9,C 4.Deutschland                      815
+OL,10,G 5.\sterreich                       691
+OL,11,G 6.Finnland                         363
+OL,12,G 7.Kanada                           360
+OL,13,G 8.Schweden                         266
+OL,14,G 9.Frankreich                       247
+OL,15,G10.China                            215
+OL,23,D]G770 <-                   Termine ->
 PN,77806
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 6/6
+OL,1,D]G ZDFtext  B]D   Skispringen    D 6/7
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G31.01. Willingen/GER    HS 147 Einzel
-OL,5,B05.02. Lake Placid/USA  HS 128 Einzel
-OL,6,G07.02. Lake Placid/USA  HS 128 Team
-OL,7,B11.02. Lahti/FIN        HS 130 Einzel
-OL,8,G12.02. Lahti/FIN        HS 130 Einzel
-OL,9,B18.02. Vikersund/NOR    HS 240 Einzel
-OL,10,G20.02. Villach/AUT      HS 98 Einzel
-OL,11,B21.02. Villach/AUT      HS 98 Einzel
-OL,12,G13.03. Oslo/NOR         HS 134 Einzel
-OL,13,B14.03. Oslo/NOR         HS 134 Einzel
-OL,14,G20.03. Planica/SLO      HS 240 Einzel
+OL,4,B28.12. 4S-Tournee/GER   Quali Oberstd.
+OL,5,G28.12. 4S-Tournee/GER   Oberstdorf
+OL,6,B31.12. 4S-Tournee/GER   Quali Garmisc.
+OL,7,G31.12. 4S-Tournee/GER   Garmisch-Part.
+OL,8,B02.01. 4S-Tournee/AUT   Quali Innsbru.
+OL,9,G02.01. 4S-Tournee/AUT   Innsbruck
+OL,10,B05.01. 4S-Tournee/AUT   Quali Bischof.
+OL,11,G05.01. 4S-Tournee/AUT   Bischofshofen
+OL,12,B09.01. Ljubno/SLO       HS 94 Einzel
+OL,13,G10.01. Ljubno/SLO       HS 94 Einzel
+OL,14,B15.01. Zhangjiakou/CHN  HS 140 Einzel
+OL,15,G16.01. Zhangjiakou/CHN  HS 140 Einzel
+OL,16,B19.01. Zao/JPN          HS 102 Einzel
+OL,17,G20.01. Zao/JPN          HS 102 Einzel
+OL,18,B22.01. Sapporo/JPN      HS 137 Einzel
+OL,19,G23.01. Sapporo/JPN      HS 137 Team
+OL,20,B29.01. Willingen/GER    HS 147 Team
+OL,21,G30.01. Willingen/GER    HS 147 Einzel
+OL,22,B31.01. Willingen/GER    HS 147 Einzel
+OL,23,D]G770 <-                    weiter ->
+PN,77807
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 7/7
+OL,2,D]G  Sport  D]G    Termine - Frauen
+OL,4,G05.02. Lake Placid/USA  HS 128 Einzel
+OL,5,B07.02. Lake Placid/USA  HS 128 Team
+OL,6,G11.02. Lahti/FIN        HS 130 Einzel
+OL,7,B12.02. Lahti/FIN        HS 130 Einzel
+OL,8,G18.02. Vikersund/NOR    HS 240 Einzel
+OL,9,B20.02. Villach/AUT      HS 98 Einzel
+OL,10,G21.02. Villach/AUT      HS 98 Einzel
+OL,11,B13.03. Oslo/NOR         HS 134 Einzel
+OL,12,G14.03. Oslo/NOR         HS 134 Einzel
+OL,13,B20.03. Planica/SLO      HS 240 Einzel
 OL,23,D]G770 <-     Nord. Kombination -> 779

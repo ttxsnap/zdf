@@ -15,7 +15,7 @@ OL,11,G 2.Gouiri         Marseille          11
 OL,12,G 3.Sinayoko       Paris FC            9
 OL,14,BItalien - Serie A
 OL,15,G 1.Malen          AS Rom             14
-OL,16,G 2.Gustavo Varela AC Monza           12
+OL,16,G 2.Gustavo Varela AC Monza           13
 OL,17,G 3.Krstovic       Atal.Bergamo       10
 OL,19,BSpanien - Primera Division
 OL,20,G 1.Raphinha       FC Barcelona       24
@@ -29,8 +29,8 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/3
 OL,2,D]G  Sport  D]G        Torj{ger
 OL,4,BNiederlande - Eredivisie           Tore
-OL,5,G 1.van Bergen     Groningen          12
-OL,6,G  .Willumsson     Groningen          12
+OL,5,G 1.van Bergen     Groningen          13
+OL,6,G 2.Willumsson     Groningen          12
 OL,7,G 3.Mijnans        PSV Eindhoven      10
 OL,9,BBelgien - Pro League
 OL,10,G 1.Tresoldi       FC Br}gge          10
@@ -41,9 +41,9 @@ OL,15,G 1.Pavlidis       SL Benfica         16
 OL,16,G 2.Suarez         Sp.Lissabon         9
 OL,17,G 3.Ivan Barbero   FC Arouca           8
 OL,19,BSchottland - Premiership
-OL,20,G 1.Duran          Cel.Glasgow        12
+OL,20,G 1.Duran          Cel.Glasgow        13
 OL,21,G 2.Claudio Braga  Hearts FC          11
-OL,22,G 3.Naderi         Rangers FC         10
+OL,22,G  .Naderi         Rangers FC         11
 OL,23,D]G450 <-                    weiter ->
 PN,46903
 SC,0003
@@ -52,7 +52,7 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 3/3
 OL,2,D]G  Sport  D]G        Torj{ger
 OL,4,BSchweiz - Super League             Tore
-OL,5,G 1.Essende        Young Boys         20
+OL,5,G 1.Essende        Young Boys         21
 OL,6,G 2.Celar          FC Basel           10
 OL,7,G 3.Nivokazi       FC Sion             9
 OL,9,B\sterreich - Bundesliga

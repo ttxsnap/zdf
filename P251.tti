@@ -7,22 +7,19 @@ OL,2,D]G  Sport  D]G   Aktueller Spieltag
 OL,3,
 OL,4,BBundesliga, 14.Spieltag
 OL,5,
-OL,6,GSC Freiburg   -GVfB StuttgartB15:30 Uhr
-OL,7, B-> 267
+OL,6,GSC Freiburg   -GVfB StuttgartE1:1G(1:0)
+OL,7, E-> 267
 OL,8,GUnion Berlin  -GHoffenheim   B17:30 Uhr
-OL,9,GFC Schalke 04 -GM'gladbach   B19:30 Uhr
-OL,10,
-OL,11,B2.Bundesliga, 16.Spieltag
+OL,9, B-> 269
+OL,10,GFC Schalke 04 -GM'gladbach   B19:30 Uhr
+OL,11, B-> 271
 OL,12,
-OL,13,GHeidenheim    -GBraunschweig B13:30 Uhr
-OL,14, B-> 283
-OL,15,GHannover 96   -GK'lautern    B13:30 Uhr
-OL,16, B-> 284
-OL,17,GDarmstadt 98  -GGreuth.F}rth B13:30 Uhr
-OL,18, B-> 285
-OL,19,
-OL,20,
-OL,21,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
 OL,22,
 OL,23,D]G250 <-            Bundesliga -> 252
 OL,24,

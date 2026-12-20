@@ -6,20 +6,20 @@ CT,8,T
 OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 1/8
 OL,2,D] GService              SKL
 OL,3,K
-OL,4, 20.12.2026, 10:10     CgesternG/ heute
+OL,4, 20.12.2026, 17:10     CgesternG/ heute
 OL,6,FEuro-Joker / 10.000 Euro st}ndlich
-OL,9,F01.00 G1.537.205    F13.00 C0.634.029
-OL,10,F02.00 G4.153.375    F14.00 C2.455.260
-OL,11,F03.00 G0.724.736    F15.00 C0.436.616
-OL,12,F04.00 G3.660.554    F16.00 C4.335.632
-OL,13,F05.00 G2.747.194    F17.00 C4.494.747
+OL,9,F01.00 G1.537.205    F13.00 G3.664.373
+OL,10,F02.00 G4.153.375    F14.00 G4.463.864
+OL,11,F03.00 G0.724.736    F15.00 G2.308.093
+OL,12,F04.00 G3.660.554    F16.00 G4.447.254
+OL,13,F05.00 G2.747.194    F17.00 G1.330.549
 OL,14,F06.00 G0.136.998    F18.00 C1.967.973
 OL,15,F07.00 G2.263.397    F19.00 C2.576.221
 OL,16,F08.00 G3.547.027    F20.00 C3.620.536
 OL,17,F09.00 G3.120.018    F21.00 C0.567.646
 OL,18,F10.00 G2.818.674    F22.00 C0.077.240
-OL,19,F11.00 C4.455.333    F23.00 C2.016.820
-OL,20,F12.00 C4.805.169    F24.00 C2.291.394
+OL,19,F11.00 G1.536.795    F23.00 C2.016.820
+OL,20,F12.00 G3.637.365    F24.00 C2.291.394
 OL,21,       G                 - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -32,11 +32,11 @@ OL,2,D] GService              SKL
 OL,3,K
 OL,4,FSKL Euro Joker
 OL,5,FT{gliche Renten- und Geldgewinne
-OL,6,FDonnerstag, 18.12.2026
+OL,6,FSamstag, 19.12.2026
 OL,8,F10 Jahre monatl. Rente 1.000 Euro:
-OL,9, 3.297.523
+OL,9, 1.577.371
 OL,11,FLosnummer 50.000 Euro:
-OL,12, 1.011.091
+OL,12, 0.225.098
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -50,14 +50,16 @@ OL,3,K
 OL,4,F160.Lotterie / 1.Klasse
 OL,5,FDas Millionenspiel
 OL,6,FLosnummern je 1 Millionen Euro:
-OL,8,FDienstag, 15.12.2026
-OL,9, 1.113.659
-OL,11,FMittwoch, 16.12.2026
-OL,12, 4.576.381
-OL,14,FDonnerstag, 17.12.2026
-OL,15, 4.875.311
-OL,17,FFreitag, 18.12.2026
-OL,18, 3.950.666
+OL,7,FDienstag, 15.12.2026
+OL,8, 1.113.659
+OL,10,FMittwoch, 16.12.2026
+OL,11, 4.576.381
+OL,13,FDonnerstag, 17.12.2026
+OL,14, 4.875.311
+OL,16,FFreitag, 18.12.2026
+OL,17, 3.950.666
+OL,19,FSonntag, 20.12.2026
+OL,20, 3.868.560
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -90,13 +92,13 @@ OL,2,D] GService              SKL
 OL,3,K
 OL,4,F160.Lotterie / 1.Klasse
 OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
-OL,8,FEndziffer je 1.000 Euro:
-OL,9, -.--2.335  -.--3.952  -.--5.788
-OL,10, -.--6.251  -.--8.403  -.--8.640
-OL,12,FEndziffer je 200 Euro:
-OL,13, -.---.-08  -.---.-14
-OL,15,FEs sind keine Erg{nzungsz}ge
-OL,16,Fangefallen.
+OL,7,FEndziffer je 1.000 Euro:
+OL,8, -.--2.335  -.--3.952  -.--5.788
+OL,9, -.--6.251  -.--8.403  -.--8.640
+OL,11,FEndziffer je 200 Euro:
+OL,12, -.---.-08  -.---.-14
+OL,14,FEs sind keine Erg{nzungsz}ge
+OL,15,Fangefallen.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -108,16 +110,16 @@ OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 6/8
 OL,2,D] GService              SKL
 OL,3,K
 OL,4,FSKL Traum-Joker, SKL-Adventskalender
-OL,6,FDonnerstag, 17.12.2026
-OL,7,FLosnummer 25.000 Euro:
-OL,8, 3.845.749
-OL,10,FFreitag, 18.12.2026
-OL,11,FEndziffer je 500 Euro:
-OL,12, -.037.046  -.335.156  -.544.372
-OL,13, -.669.507  -.851.390
-OL,15,FSamstag, 19.12.2026
-OL,16,FLosmunner 10.000 Euro:
-OL,17, 2.296.988
+OL,6,FFreitag, 18.12.2026
+OL,7,FEndziffer je 500 Euro:
+OL,8, -.037.046  -.335.156  -.544.372
+OL,9, -.669.507  -.851.390
+OL,11,FSamstag, 19.12.2026
+OL,12,FLosnummer 10.000 Euro:
+OL,13, 2.296.988
+OL,15,FSonntag, 20.12.2026
+OL,16,FLosnummer 5.000FEuro:
+OL,17, 2.689.373  3.575.730  4.392.299
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->

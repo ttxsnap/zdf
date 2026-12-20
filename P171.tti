@@ -3,24 +3,24 @@ PN,17100
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     So 20.12.26 11:00 Uhr
+OL,2,D]G Wetter     So 20.12.26 17:00 Uhr
 OL,3,
 OL,4,FWetter heute Nachmittag und H|chstwerte
 OL,5,
-OL,6,                    GNorden    3` -   8`
+OL,6,                    GNorden    3` -   9`
 OL,7,Z^V    l|4 0 Vh0    GOsten     3` -   8`
-OL,8,Z^V    zV}V|~=    GS}den     2` -  10`
+OL,8,Z^V    zV}V|~=    GS}den     3` -  10`
 OL,9,Z^R "oVVVVVVVVV4   GWesten    2` -  11`
 OL,10,Z^R  ~VVVVVVVVV1
-OL,11,Z^R bRRVVVVVVVV}  _V|Gleichter Regen,
+OL,11,Z^R bRRRVVVVVVV}  _V|Gleichter Regen,
 OL,12,Z^Rh~RRRVVVVVVVV0    Gstark bew|lkt,
-OL,13,Z^RzRRVVVVVVVVV?5    Gbedeckt
+OL,13,Z^RzRRRRVVVVVVV?5    Gbedeckt
 OL,14,Z^VkRRRVVVVVV/' ! _R|Gwolkig
-OL,15,Z^R*RRVVVVVV}
+OL,15,Z^V*RRVVVVVV}
 OL,16,Z^V"RRVVVVVVVt0
-OL,17,Z^R   RRVVVVVV}
-OL,18,Z^R  `RRRVVVV?%
-OL,19,Z^V  j/RVVV/o0
+OL,17,Z^R   RVVVVVVV}
+OL,18,Z^R  `RRVVVVV?%
+OL,19,Z^R  j/RVVV/o0
 OL,20,Z^R      "!
 OL,21,
 OL,22,
