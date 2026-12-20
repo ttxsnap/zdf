@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,35801
-SC,0001
+PN,35800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:25 - 06:40 Uhr          EXVPSX0625G
-OL,5,FFZoggCUT 5.1
-OL,7, Die [rzte haben einiges zu tun. Sowohl
-OL,8, Ferdinand als auch Mara und Winfried
-OL,9, geht es schlecht. Sie haben unter-
-OL,10, schiedliche Symptome und Perle ver-
-OL,11, schreibt verschiedene Medikamente.
-OL,13,FWas sie allerdings }bersieht, ist, dass
-OL,14,Falle lila Stellen am K|rper haben. Zogg
-OL,15,Fund Schlagedrein f{llt es auf und sie
-OL,16,Fversuchen, es Perle mitzuteilen, aller-
-OL,17,Fdings h|rt sie nicht zu. Es kommt her-
-OL,18,Faus, dass die Ursache ein Putzmittel
-OL,19,Fist, das ins Wasser gelangt ist.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  14:15 - 15:00 Uhr          EXVPSX1415G
+OL,5,FFDie K}chenschlacht
+OL,6,FFWeihnachtsmen} mit Alexander Kumptner
+OL,7,
+OL,8, Alexander Kumptner bittet die Profik|-
+OL,9, che Milena Broger, Robin Pietsch, Mario
+OL,10, Kotaska und Richard Rauch zum Weih-
+OL,11, nachtsmen}.
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:25 - 06:40 Uhr          EXVPSX0625G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
-OL,8,FBuch/Autor: Matt Baker, Toby Davies
-OL,9,FSchnitt: Jamie Harris, Beverly Maguire
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,121 +3,131 @@ PN,71401
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/5
-OL,2,D]GZDFvision  Montag, 21. Dezember
-OL,4, 06:00  Die 60er - Das rebellische
-OL,5,        JahrzehntCUT
-OL,6,        1965-1967 - Wembley-Tor und
-OL,7,        Winnetou
-OL,8,C06:45  Die 60er - Das rebellische
-OL,9,       CJahrzehnt UT
-OL,10,       C1968-1969 - Flowerpower und
-OL,11,       CApollo
-OL,12, 07:30  Knast in DeutschlandCUT
-OL,13,        Strafe, Liebe, Hoffnung
-OL,14,C08:25  Knast in Deutschland UT
-OL,15,       CFrauen, Gitter, Hoffnung
-OL,16, 09:10  Knast in DeutschlandCUT
-OL,17,        Sucht und Drogen
-OL,18,C09:55  ]berleben hinter Gittern UT
-OL,19,       CBrasilien: Auswege aus der
-OL,20,       CBandengewalt?
-OL,23,D]G             A]Gab 10:40 Uhr -> 714/2
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/6
+OL,2,D]GZDFvision  Dienstag, 22. Dezember
+OL,4, 05:30  ZDFzeit
+OL,5,        Nordkoreas GeheimnisseCUT
+OL,6,        Die Waffen des Diktators
+OL,7,C06:15  Nordkoreas Kim Jong-un - Zum
+OL,8,       CDiktator geboren UT
+OL,9, 07:00  Trumps Amerika - Macht, Wandel,
+OL,10,        WiderstandCUT
+OL,11,C08:30  USA extrem: Crazy Shows -
+OL,12,       CJahrm{rkte der Superlative UT
+OL,13, 09:15  USA extrem: Tradwives - Sittsam,
+OL,14,        h}bsch, perfektCUT
+OL,15,C09:45  USA extrem: Der Ku-Klux-KlanCUT
+OL,16, 10:30  United Gangs of AmericaCUT
+OL,17,        Das brutale Rocker-Imperium der
+OL,18,        Bandidos
+OL,19,C11:15  United Gangs of America UT
+OL,20,       CDie gef{hrlichen Frauen der MS13
+OL,23,D]G             A]Gab 12:00 Uhr -> 714/2
+OL,26,@odO_OhuDO^Oh
 PN,71402
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/5
-OL,2,D]GZDFvision  Montag, 21. Dezember
-OL,4, 10:40  ]berleben hinter GitternCUT
-OL,5,        Guatemala: Luxusleben oder
-OL,6,        H|llenknast
-OL,7,C11:25  ]berleben hinter Gittern UT
-OL,8,       CIsland: Leben hinter Stahlt}ren
-OL,9, 12:10  ]berleben hinter GitternCUT
-OL,10,        Philippinen: Weggesperrt ohne
-OL,11,        Urteil
-OL,12,C12:50  Die Kriege der USA UT
-OL,13,       CVon der Kolonie zur Weltmacht
-OL,14, 13:35  Die Kriege der USACUT
-OL,15,        Im Namen der Freiheit
-OL,16,C14:25  Die Kriege der USA UT
-OL,17,       C\l, Macht, Terror
-OL,18, 15:10  Der neue Kalte KriegCUT
-OL,19,        Frankreichs Marine in
-OL,20,        Alarmbereitschaft
-OL,23,D]G             A]Gab 15:55 Uhr -> 714/3
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/6
+OL,2,D]GZDFvision  Dienstag, 22. Dezember
+OL,4, 12:00  United Gangs of AmericaCUT
+OL,5,        Der Nazi-Terror der Atomwaffen-
+OL,6,        Division
+OL,7,C12:45  Terra X
+OL,8,       CSuperhelden: Beowulf UT
+OL,9, 13:30  Terra X
+OL,10,        Superhelden: OdysseusCUT
+OL,11,C14:15  Terra X
+OL,12,       CSuperhelden: Parzival UT
+OL,13, 15:00  Die sieben Superkrieger der
+OL,14,        Geschichte
+OL,15,        Mythos und Wahrheit
+OL,16,C15:45  Die Deutschen II UT
+OL,17,       CKarl der Gro~e und die Sachsen
+OL,18, 16:30  Die Deutschen IICUT
+OL,19,        Thomas M}ntzer und der Krieg der
+OL,20,        Bauern
+OL,23,D]G             A]Gab 17:15 Uhr -> 714/3
 PN,71403
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/5
-OL,2,D]GZDFvision  Montag, 21. Dezember
-OL,4, 15:55  Angriff auf Europa - Der
-OL,5,        unsichtbare KriegCUT
-OL,6,C16:40  NATO unter Druck UT
-OL,7,       CProvokation an der Ostflanke
-OL,8, 17:20  NATO unter DruckCUT
-OL,9,        Abschreckung gegen Putin
-OL,10,C18:05  Blutzoll - Russlands Krieg nach
-OL,11,       CInnen UT
-OL,12, 18:45  Das Atomzeitalter - H|llenfeuer
-OL,13,        und HoffnungCUT
-OL,14,        Von Hiroshima bis zur Kuba-Krise
-OL,15,C19:30  Das Atomzeitalter - H|llenfeuer
-OL,16,       Cund Hoffnung UT
-OL,17,       CVom Wettr}sten bis Tschernobyl
-OL,18, 20:15  Das Atomzeitalter - H|llenfeuer
-OL,19,        und HoffnungCUT
-OL,20,        Vom Abr}sten bis zur
-OL,21,        Endlagersuche
-OL,23,D]G             A]Gab 21:00 Uhr -> 714/4
-OL,26,@tDMZOhwDMZOhzDMZOh
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/6
+OL,2,D]GZDFvision  Dienstag, 22. Dezember
+OL,4, 17:15  Die Deutschen IICUT
+OL,5,        Hildegard von Bingen und die
+OL,6,        Macht der Frauen
+OL,7,C18:00  Die Deutschen II UT
+OL,8,       CLudwig II. und die Bayern
+OL,9, 18:45  Wissenschaft extremCUT
+OL,10,        T|dliche Tests
+OL,11,C19:30  Wissenschaft extrem -
+OL,12,       CForschende, die an Grenzen gehen
+OL,13,       CUT
+OL,14,       CRevolution{re
+OL,15, 20:15  Wissenschaft extremCUT
+OL,16,        Pioniere der Physik
+OL,17,C21:00  Wissenschaft extrem -
+OL,18,       CForschende, die an Grenzen gehen
+OL,19,       CUT
+OL,20,       CH|henfl}ge
+OL,23,D]G             A]Gab 21:45 Uhr -> 714/4
+OL,26,@sDN\OhyDN\Oh
 PN,71404
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/5
-OL,2,D]GZDFvision  Montag, 21. Dezember
-OL,4, 21:00  Strahlendes Erbe - Atomm}ll
-OL,5,        sucht EndlagerCUT
-OL,6,C21:45  Super-GAU Tschernobyl -
-OL,7,       CSarkophag f}r die Ewigkeit?
-OL,8, 22:30  Die sieben geheimen Atompl{ne
-OL,9,        der DDRCUT
-OL,10,C23:15  T|dliches Erbe der DDR -
-OL,11,       CDeutsches Uran f}r Moskaus
-OL,12,       CBomben UT
-OL,13,       CErz um jeden Preis
-OL,14, 23:55  T|dliches Erbe der DDR -
-OL,15,        Deutsches Uran f}r Moskaus
-OL,16,        BombenCUT
-OL,17,        Strahlende Gefahr
-OL,18,C00:40  Geheimes Nordkorea UT
-OL,19,       CDie sieben S{ulen der Macht
-OL,23,D]G             A]Gab 01:25 Uhr -> 714/5
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/6
+OL,2,D]GZDFvision  Dienstag, 22. Dezember
+OL,4, 21:45  Wissenschaft extremCUT
+OL,5,        Pioniere der Chemie
+OL,6,C22:30  Wissenschaft extrem UT
+OL,7,       CLautlose Killer
+OL,8, 23:10  Wissenschaft extrem -
+OL,9,        Forschende, die an Grenzen gehen
+OL,10,       CUT
+OL,11,        Gipfelst}rmer und Sturmj{ger
+OL,12,C23:55  Wissenschaft extrem -
+OL,13,       CForschende, die an Grenzen gehen
+OL,14,       CUT
+OL,15,       CFurchtlose Frauen
+OL,16, 00:40  Terra X Harald LeschCUT AD
+OL,17,        ...und warum wir nach den
+OL,18,        Sternen greifen
+OL,19,C01:10  Terra X
+OL,20,       CR}ckkehr zum Mond UT AD
+OL,23,D]G             A]Gab 01:50 Uhr -> 714/5
+OL,26,@pDN\OhtDN\Oh
 PN,71405
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 5/5
-OL,2,D]GZDFvision  Montag, 21. Dezember
-OL,4, 01:25  Nordkorea - Die Macht der Kim-
-OL,5,        DynastieCUT
-OL,6,        Propaganda f}r die Diktatur
-OL,7,C02:10  Nordkorea - Die Macht der Kim-
-OL,8,       CDynastie UT
-OL,9,       CIm B}ndnis mit China und
-OL,10,       CRussland
-OL,11, 02:55  Nordkorea - Die Macht der Kim-
-OL,12,        DynastieCUT
-OL,13,        Der eiserne Griff der Diktatur
-OL,14,C03:40  Nordkorea - Die Macht der Kim-
-OL,15,       CDynastie UT
-OL,16,       CDas gef{hrliche Spiel mit der
-OL,17,       CBombe
-OL,18, 04:25  Kim Yo-jong - Nordkoreas
-OL,19,        heimliche HerrscherinCUT
-OL,20,C05:00  Nordkoreas Geheimnisse UT
-OL,21,       CBlick in ein verschlossenes Land
-OL,23,D]G             A]Gab 05:30 Uhr -> 715
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 5/6
+OL,2,D]GZDFvision  Dienstag, 22. Dezember
+OL,4, 01:50  Terra X
+OL,5,        Nikola Tesla - Magier der
+OL,6,        Elektrizit{tCUT AD
+OL,7,C02:35  Terra X
+OL,8,       CWas die Welt am Laufen h{lt:
+OL,9,       CEnergie UT
+OL,10,       CMit Professor Harald Lesch
+OL,11, 03:20  Terra X
+OL,12,        Was die Welt am Laufen h{lt:
+OL,13,        ArbeitCUT AD
+OL,14,        Mit Mirko Drotschmann
+OL,15,C04:05  Terra X
+OL,16,       CWas die Welt am Laufen h{lt:
+OL,17,       CKommunikation UT
+OL,18,       CMit Professor Harald Lesch
+OL,23,D]G             A]Gab 04:50 Uhr -> 714/6
+PN,71406
+SC,0006
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 6/6
+OL,2,D]GZDFvision  Dienstag, 22. Dezember
+OL,4, 04:50  Terra X
+OL,5,        Was die Welt am Laufen h{lt:
+OL,6,        Mobilit{tCUT
+OL,7,        Mit Professor Harald Lesch
+OL,23,D]G             A]Gab 05:35 Uhr -> 715

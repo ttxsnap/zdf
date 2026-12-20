@@ -4,23 +4,23 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D] GZDFtext  A]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,4, 05:30 Lenas Hof ...................G305
-OL,5,F05:35 Lenas Hof ...................F306
-OL,6, 05:40 Dylans SpielkisteCUT 5.1G....G307
-OL,7,F05:50 Dylans SpielkisteCUT 5.1F....F308
-OL,8, 06:05 Shoooms abenteuerliche ReiseCUT
-OL,9,      CAD 5.1G......................G309
-OL,10,F06:30 ZoggCUT 5.1F.................F311
-OL,11, 06:40 ZoggCUT 5.1G.................G312
-OL,12,F06:50 ZoggCUT 5.1F.................F313
-OL,13, 07:05 R{uber RatteCUT AD 5.1G......G314
-OL,14,F07:30 ZoggCUT 5.1F.................F316
-OL,15, 07:40 ZoggCUT 5.1G.................G317
-OL,16,F07:50 ZoggCUT 5.1F.................F318
-OL,17, 08:00 ZoggCUT 5.1G.................G319
-OL,18,F08:15 ZoggCUT 5.1F.................F320
-OL,19, 08:25 ZoggCUT 5.1G.................G321
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,4, 04:15 Die Kinder aus der Silberstra~e
+OL,5,      CUT AD 5.1G...................G305
+OL,6,F06:00 Lenas Hof ...................F306
+OL,7, 06:05 ZoggCUT 5.1G.................G307
+OL,8,F06:15 ZoggCUT 5.1F.................F308
+OL,9, 06:25 ZoggCUT 5.1G.................G309
+OL,10,F06:40 Pettersson und FindusCUT AD
+OL,11,      C4:3F.........................F311
+OL,12, 06:55 Die Schnecke und der
+OL,13,       Buckelwal ...................G312
+OL,14,       Nach dem Kinderbuch von Julia
+OL,15,       Donaldson und Axel SchefflerCUT
+OL,16,      CAD 5.1
+OL,17,F07:20 Bibi BlocksbergCUTF..........F313
+OL,18, 07:45 Bibi und TinaCUTG............G314
+OL,19,F08:10 L|wenzahnCUT ADF.............F316
 OL,23,D]G300 <-       A]Gab 08:35 Uhr -> 301/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,30102
@@ -28,21 +28,22 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D] GZDFtext  A]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,4, 08:35 ZoggCUT 5.1G.................G322
-OL,5,F08:45 Niko - Ein Rentier hebt abCUTF323
-OL,6, 10:00 PUR+ ........................G324
-OL,7,       Der perfekte PrankCUT
-OL,8,F10:25 Notruf Hafenkante ...........F325
-OL,9,      FVier Stunden LuftCUT AD
-OL,10, 11:10 SOKO Wismar .................G326
-OL,11,       LockvogelCUT AD
-OL,12,F11:55 ZDFheuteCUT
-OL,13, 12:00 einfach Mensch ..............G327
-OL,14,       Patrick Bauer: Kitesurfen f}r
-OL,15,       Geh|rloseCUT AD
-OL,16,F12:15 Die Schneek|niginCUT ADF.....F328
-OL,17, 13:40 R}bezahls SchatzCUT AD 5.1G..G329
-OL,18,F15:10 ZDFheuteCUT
-OL,23,D]G300 <-       A]Gab 15:15 Uhr -> 302G
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,4, 08:35 1, 2 oder 3CUTG..............G317
+OL,5,F09:03 37`Leben ....................F318
+OL,6,      FMeine Eltern - und der HassCUT
+OL,7, 09:30 Evangelischer Gottesdienst ..G319
+OL,8,       Mit dir f}hl ich mich sicherCUT
+OL,9,C10:15 Die Sch|ne und das Biest UT
+OL,10,      CAD ..........................C320
+OL,11, 11:45 ZDFheuteCUT
+OL,12,F11:50 Bares f}r Rares -
+OL,13,      FLieblingsst}cke .............F321
+OL,14,      FDie Tr|del-Show mit Horst Lichter
+OL,15,      CUT
+OL,16, 14:00 Bares f}r Rares - H{ndlerst}cke
+OL,17,      CUTG..........................G322
+OL,18,F14:45 Duell der Gartenprofis - Mein
+OL,19,      Fgr}nes ParadiesCUTF..........F323
+OL,23,D]G300 <-       A]Gab 15:25 Uhr -> 302G
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

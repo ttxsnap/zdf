@@ -4,22 +4,22 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  08:15 - 08:25 Uhr          EXVPSX0815G
-OL,5,FFZoggCUT 5.1
-OL,7, Frau Drache kann kein Feuer spucken.
-OL,8, Die Glutdornenpflanze muss her. Perle
-OL,9, und Zogg finden das Mittel, w{hrend
-OL,10, Schlagedrein die Praxis aufr{umt. Dabei
-OL,11, kommt das Pflanzenextrakt abhanden.
-OL,13,FPerle und Schlagedrein geben sich ge-
-OL,14,Fgenseitig die Schuld. Zogg erinnert sie
-OL,15,Fdaran, worauf es ankommt - auf die Ge-
-OL,16,Fsundheit ihrer Patientin! Perle und
-OL,17,FSchlagedrein schlie~en Frieden und fin-
-OL,18,Fden sogar das verschwundene Extrakt
-OL,19,Fwieder. Und Frau Drache ist gerettet.
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  10:15 - 11:45 Uhr          EXVPSX1015G
+OL,5,FFDie Sch|ne und das BiestCUT AD
+OL,7, Die Sch|ne ger{t in die F{nge des wil-
+OL,8, den Biestes und stellt verwundert fest,
+OL,9, dass sie hinter der Tierfratze einen
+OL,10, gro~m}tigen Menschen findet, den sie
+OL,11, durch Liebe zu erl|sen vermag.
+OL,13,FDer Weg dahin ist schwer. Denn wer
+OL,14,Ferschrickt nicht zu Tode beim Anblick
+OL,15,Feines Ungeheuers, das noch dazu einen
+OL,16,Firritierenden Heiratsantrag macht? Der
+OL,17,FSchreck aber wird sich ebenso l|sen wie
+OL,18,Fdas dunkle Geheimnis, das sich hinter
+OL,19,Fdem Antlitz des Biestes verbirgt.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,32002
@@ -27,15 +27,20 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  08:15 - 08:25 Uhr          EXVPSX0815G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Vicki Haworth
-OL,8,FBuch/Autor: Holly Lamont, Matt Baker
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  10:15 - 11:45 Uhr          EXVPSX1015G
+OL,5,FFDie Sch|ne und das BiestCUT AD
+OL,7, Biest / Prinz Arbo  M. Simonischek
+OL,8, Elsa .............. Cornelia Gr|schel
+OL,9, Hugo, der Wirt .... J}rgen Tarrach
+OL,10, Ritter Bertolt .... Christoph Letkowski
+OL,11, Wenzel ............ Karsten Kramer
+OL,12, Irmel ............. Carolin Walter
+OL,14,FRegie: Marc-Andreas Bochert
+OL,15,FBuch/Autor: Marcus Hertneck
+OL,16,FKamera: Hermann Dunzendorfer
+OL,17,FSchnitt: Antonia Fenn
+OL,18,FMusik: Stefan Maria Schneider
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr

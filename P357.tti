@@ -4,22 +4,23 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:15 - 06:25 Uhr          EXVPSX0615G
-OL,5,FFZoggCUT 5.1
-OL,7, Die drei [rzte und ihre Freunde leiden
-OL,8, unter einer Hitzewelle. Als Fifi mit
-OL,9, einem Sonnenbrand in die Praxis kommt,
-OL,10, schicken sie ihn zu Ferdinand in den
-OL,11, Sumpf, um ihr Linderung zu verschaffen.
-OL,13,FAuch Mara, die sich den Meerjungfrauen-
-OL,14,Fschwanz verrenkt hat, soll ein Bad im
-OL,15,FSumpf guttun. Dann folgen Twiggy, der
-OL,16,Fim Sumpf zur Ruhe kommen soll, und Win-
-OL,17,Ffried, der sich im Schlamm Abk}hlung
-OL,18,Fverschaffen soll. Alle finden in Ferdi-
-OL,19,Fnands Sumpf Hilfe.
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  11:15 - 12:00 Uhr          EXVPSX1115G
+OL,5,FFSOKO Wismar
+OL,6,FFKlassentreffenCUT AD
+OL,8, Hauptkommissar Reuters Klassentreffen
+OL,9, bringt mehr als eine ]berraschung mit
+OL,10, sich: Sein ehemaliger Schulkamerad, der
+OL,11, Sch|nheitschirurg Dr. Holger Wintrich,
+OL,12, wird erschlagen aufgefunden.
+OL,14,FDie T}r wurde aufgebrochen, eine wert-
+OL,15,Fvolle Uhr fehlt. War es die Einbrecher-
+OL,16,Fbande, die ihr Unwesen in Wismar
+OL,17,Ftreibt? Oder war es Wintrichs Frau, die
+OL,18,Fmit ihrer Ehe offensichtlich nicht all-
+OL,19,Fzu gl}cklich war? Bei einer Scheidung
+OL,20,Fw{re sie leer ausgegangen.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,35702
@@ -27,15 +28,18 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:15 - 06:25 Uhr          EXVPSX0615G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
-OL,8,FBuch/Autor: Matt Baker, Holly Lamont
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  11:15 - 12:00 Uhr          EXVPSX1115G
+OL,5,FFSOKO Wismar
+OL,6,FFKlassentreffenCUT AD
+OL,8, Jan Reuter ........ Udo Kroschwald
+OL,9, Nils Theede ....... Jonas Laux
+OL,10, Katrin B|rensen ... Claudia Schmutzler
+OL,11, Kai Timmermann .... Mathias Junge
+OL,12, Leena Virtanen .... Li Hagman
+OL,13, Dr. Helene Sturbeck Katharina Blaschke
+OL,15,FRegie: Hans-Christoph Blumenberg
+OL,16,FBuch/Autor: Hans-Christoph Blumenberg
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr

@@ -1,48 +1,31 @@
 DE,ZDF HD
-PN,33401
-SC,0001
+PN,33400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  18:05 - 19:00 Uhr          EXVPSX1805G
-OL,5,FFSOKO Linz
-OL,6,FFGrenzverschiebungCUT AD
-OL,8, Der Linzer Sebastian Guserl, Inhaber
-OL,9, eines Bootshandels, liegt tot auf einem
-OL,10, seiner Motorboote. Er war noch sp{t in
-OL,11, der Nacht auf der Donau unterwegs und
-OL,12, wurde sp{ter an einem Steg erschlagen.
-OL,14,FWer mit Guserl auf dem Boot war, l{sst
-OL,15,Fsich nicht so einfach ermitteln. Denn
-OL,16,Fer hatte h{ufig Spritztouren mit Kunden
-OL,17,Fund Angestellten unternommen. Als Joe
-OL,18,Fund Ben herausfinden, dass Guserl ge-
-OL,19,Ff{lschte Tabletten geschmuggelt hatte,
-OL,20,Fnimmt der Fall Fahrt auf.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  23:45 - 00:30 Uhr          EXVPSX2345G
+OL,5,FFTerra X History
+OL,6,FFMeistermacher - Gro~e deutsche
+OL,7,FFFu~balltrainerCUT
+OL,8,
+OL,9, Sie geh|ren zu den Besten ihres Fachs,
+OL,10, sind voller Leidenschaft f}r den Fu~-
+OL,11, ball und oft schillernde Pers|nlichkei-
+OL,12, ten: die gro~en Trainerlegenden des
+OL,13, deutschen Fu~balls.
+OL,14,
+OL,15,FSie formten Weltmeister, f}hrten Au~en-
+OL,16,Fseiter zu Triumphen und waren geniale
+OL,17,FMotivatoren: Helmut Sch|n, Georg Busch-
+OL,18,Fner, Udo Lattek, Otto Rehhagel und
+OL,19,FChristoph Daum stehen f}r au~ergew|hn-
+OL,20,Fliche Karrieren im deutschen Fu~ball.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,33402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  18:05 - 19:00 Uhr          EXVPSX1805G
-OL,5,FFSOKO Linz
-OL,6,FFGrenzverschiebungCUT AD
-OL,8, Johanna Haizinger . K. Stemberger
-OL,9, Ben Halberg ....... Daniel Gawlowski
-OL,10, Nele Oldendorf .... Anna Hausburg
-OL,11, Aleks Malenov ..... Damyan Andreev
-OL,12, Dr. Richard Vitek . Alexander Pschill
-OL,13, Felix ............. Markus Sch|ttl
-OL,15,FRegie: Martin Kinkel
-OL,16,FBuch/Autor: Alrun Fichtenbauer
-OL,17,FKamera: Henning Jessel
-OL,18,FSchnitt: Lis Pucar
-OL,19,FMusik: Tobias Ratka
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@nDHPOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

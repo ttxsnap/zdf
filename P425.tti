@@ -9,7 +9,7 @@ OL,3,B17.12.
 OL,4,GLA Chargers   -GS.F.49ers        G21:31
 OL,5,B19.12.
 OL,6,GPhil.Eagles   -GSeattle Seah.    G17:25
-OL,7,GBuffalo Bills -GChicago Bears    E31:21
+OL,7,GBuffalo Bills -GChicago Bears    G34:28
 OL,8,B20.12.
 OL,9,GCarolina Pant.-GCincin.Benga.
 OL,10,GGreen Bay Pac.-GMiami Dolphi.
@@ -32,10 +32,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 19.Dezember
+OL,4,BStand: 20.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
-OL,8,GBuffalo Bills    14  12  2  0   421:302
+OL,8,GBuffalo Bills    14  12  2  0   424:309
 OL,9,GN.England Pat.   13   7  6  0   291:286
 OL,10,GN.Y.Jets         13   4  9  0   266:314
 OL,11,GMiami Dolphins   13   1 12  0   202:343
@@ -52,7 +52,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 19.Dezember
+OL,4,BStand: 20.Dezember
 OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GJacksonville J.  13   9  4  0   360:223
@@ -72,7 +72,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 19.Dezember
+OL,4,BStand: 20.Dezember
 OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       13   7  5  1   293:315
@@ -81,7 +81,7 @@ OL,10,GDallas Cowboys   13   5  8  0   385:387
 OL,11,GPhil.Eagles      14   4 10  0   261:366
 OL,13,BNFC North
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GChicago Bears    14  11  3  0   378:295
+OL,15,GChicago Bears    14  11  3  0   385:298
 OL,16,GDetroit Lions    13  10  3  0   374:295
 OL,17,GMinnesota Vik.   13  10  3  0   254:201
 OL,18,GGreen Bay Pack.  13   7  6  0   309:307
@@ -92,7 +92,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 19.Dezember
+OL,4,BStand: 20.Dezember
 OL,6,BNFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GCarolina Panth.  13   7  6  0   361:354

@@ -3,7 +3,30 @@ PN,79201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 1/4
+OL,1,D]G ZDFtext  B]D      Rodeln      D 1/5
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - Yanqing/CHN (20.12.)
+OL,5,BEinsitzer
+OL,6,BEndstand nach 2 L{ufen:
+OL,7,B                                   Zeit
+OL,8,C 1.M.Langenhan       GER       1:55,184
+OL,9,G 2.N.Gleirscher      AUT         +0,001
+OL,10,G 3.D.Gleirscher      AUT         +0,013
+OL,11,C 4.F.Loch            GER         +0,037
+OL,12,G 5.D.Fischnaller     ITA         +0,455
+OL,13,G 6.W.Kindl           AUT         +0,569
+OL,14,C 7.T.Grancagnolo     GER         +0,735
+OL,15,G 8.K.Aparjods        LAT         +1,019
+OL,16,G 9.J.E.Gustafson     USA         +1,193
+OL,17,G10.G.Berzins         LAT         +1,270
+OL,18,G  .
+OL,19,C14.D.N|~ler          GER         +1,797
+OL,23,D]G790 <-                    weiter ->
+PN,79202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 2/5
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Yanqing/CHN (19.12.)
 OL,5,BDoppelsitzer
@@ -12,8 +35,8 @@ OL,7,B                                   Zeit
 OL,8,G 1.Steu/Kindl        AUT       1:58,885
 OL,9,G 2.Nagler/Malleier   ITA         +0,003
 OL,10,G 3.M}ller/Frausch.   AUT         +0,063
-OL,11,G 4.Gatt/Sch|pf       AUT         +0,176
-OL,12,G 4.Rieder/Kainzwa.   ITA         +0,176
+OL,11,G 4.Rieder/Kainzwa.   ITA         +0,176
+OL,12,G 4.Gatt/Sch|pf       AUT         +0,176
 OL,13,G 6.Mueller/Haugsj.   USA         +0,206
 OL,14,G 7.SevicsM./Krasts   LAT         +0,309
 OL,15,C 8.Wendl/Arlt        GER         +0,349
@@ -23,11 +46,11 @@ OL,18,G  .
 OL,19,C11.Gr}nbeck/K}hrt    GER         +1,226
 OL,20,C13.Orlam./Gubitz     GER         +2,142
 OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79202
-SC,0002
+PN,79203
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 2/4
+OL,1,D]G ZDFtext  B]D      Rodeln      D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BEinsitzer (M)
 OL,6,C 1.M.Langenhan          GER         170
@@ -43,11 +66,11 @@ OL,15,G10.W.Kindl              AUT          72
 OL,16,G  .
 OL,17,C14.D.N|~ler             GER          46
 OL,23,D]G790 <-           Doppelsitzer(M) ->
-PN,79203
-SC,0003
+PN,79204
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 3/4
+OL,1,D]G ZDFtext  B]D      Rodeln      D 4/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BDoppelsitzer(M)
 OL,6,G 1.Steu, T./ Kindl, W.              245
@@ -64,25 +87,24 @@ OL,16,G  .
 OL,17,C11.Orlam}nder, H./ Gubitz, P.       112
 OL,18,C12.Gr}nbeck, L./ K}hrt, M.           98
 OL,23,D]G790 <-                   Termine ->
-PN,79204
-SC,0004
+PN,79205
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 4/4
+OL,1,D]G ZDFtext  B]D      Rodeln      D 5/5
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B20.12. Yanqing/CHN      Einsitzer
-OL,5,G09.01. Sigulda/LAT      Einsitzer
-OL,6,B09.01. Sigulda/LAT      Doppelsitzer
-OL,7,G10.01. Sigulda/LAT      Einsitzer 2.D.
-OL,8,B16.01. Altenberg/GER    Einsitzer
-OL,9,G17.01. Altenberg/GER    Doppelsitzer
-OL,10,B23.01. Oberhof/GER      Doppelsitzer
-OL,11,G23.01. Oberhof/GER      Einsitzer
-OL,12,B13.02. Cortina/ITA      Doppelsitzer
-OL,13,G14.02. Cortina/ITA      Einsitzer
-OL,14,B20.02. La Plagne/FRA    Doppelsitzer
-OL,15,G21.02. La Plagne/FRA    Einsitzer
-OL,16,B06.03. K|nigssee/GER    Einsitzer
-OL,17,G06.03. K|nigssee/GER    Doppelsitzer
-OL,18,B07.03. K|nigssee/GER    Einsitzer 2.D.
+OL,4,B09.01. Sigulda/LAT      Einsitzer
+OL,5,G09.01. Sigulda/LAT      Doppelsitzer
+OL,6,B10.01. Sigulda/LAT      Einsitzer 2.D.
+OL,7,G16.01. Altenberg/GER    Einsitzer
+OL,8,B17.01. Altenberg/GER    Doppelsitzer
+OL,9,G23.01. Oberhof/GER      Doppelsitzer
+OL,10,B23.01. Oberhof/GER      Einsitzer
+OL,11,G13.02. Cortina/ITA      Doppelsitzer
+OL,12,B14.02. Cortina/ITA      Einsitzer
+OL,13,G20.02. La Plagne/FRA    Doppelsitzer
+OL,14,B21.02. La Plagne/FRA    Einsitzer
+OL,15,G06.03. K|nigssee/GER    Einsitzer
+OL,16,B06.03. K|nigssee/GER    Doppelsitzer
+OL,17,G07.03. K|nigssee/GER    Einsitzer 2.D.
 OL,23,D]G790 <-                   Bob -> 793

@@ -4,62 +4,68 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
-OL,2,D]GZDFvision  Samstag, 19. Dezember
-OL,4, 19:30  Terra X
-OL,5,        Faszination WasserCUT
-OL,6,        Geheimnisvolle Ostsee
-OL,7,C20:15  Terra X
-OL,8,       CFaszination Wasser UT
-OL,9,       CSingende Wale und das Geheimnis
-OL,10,       Cder Regentropfen
-OL,11, 21:00  Terra X
-OL,12,        Faszination WasserCUT AD
-OL,13,        Flussdeltas
-OL,14,C21:40  Terra X
-OL,15,       CFaszination Wasser UT
-OL,16,       CUnbekanntes Gr|nland
-OL,17, 22:25  Terra X
-OL,18,        Faszination WasserCUT AD
-OL,19,        Palau - Inselwelten des Pazifiks
-OL,23,D]G             A]Gab 23:10 Uhr -> 712/2
+OL,2,D]GZDFvision  Sonntag, 20. Dezember
+OL,4, 19:30  Retro Battles - Die Trends der
+OL,5,        80erCUT
+OL,6,        Zauberw}rfel, Aerobic & Co.
+OL,7,C20:15  Die 60er - Das rebellische
+OL,8,       CJahrzehnt UT
+OL,9,       C1960-1961 - Rock 'n' Roll und
+OL,10,       CKalter Krieg
+OL,11, 21:00  Die 60er - Das rebellische
+OL,12,        JahrzehntCUT
+OL,13,        1961-1964 - Mauerbau und
+OL,14,        Minirock
+OL,15,C21:45  Die 60er - Das rebellische
+OL,16,       CJahrzehnt UT
+OL,17,       C1965-1967 - Wembley-Tor und
+OL,18,       CWinnetou
+OL,23,D]G             A]Gab 22:30 Uhr -> 712/2
+OL,26,@lDKVOhqdLYoT[oT
 PN,71202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
-OL,2,D]GZDFvision  Samstag, 19. Dezember
-OL,4, 23:10  Terra X
-OL,5,        Faszination WasserCUT AD
-OL,6,        Unser Mittelmeer - Was lebt
-OL,7,        unter der Oberfl{che?
-OL,8,C23:55  Terra X
-OL,9,       CFaszination Wasser UT
-OL,10,       CZauber der Korallenriffe
-OL,11, 00:40  Terra X
-OL,12,        Faszination WasserCUT AD
-OL,13,        Seen
-OL,14,C01:25  Terra X
-OL,15,       CFaszination Wasser UT AD
-OL,16,       CWasserf{lle
-OL,17, 02:05  Terra X
-OL,18,        In unbekannten TiefenCUT AD
-OL,23,D]G             A]Gab 02:50 Uhr -> 712/3
+OL,2,D]GZDFvision  Sonntag, 20. Dezember
+OL,4, 22:30  Die 60er - Das rebellische
+OL,5,        JahrzehntCUT
+OL,6,        1968-1969 - Flowerpower und
+OL,7,        Apollo
+OL,8,C23:15  Das war dann mal weg UT
+OL,9,       CWestpaket, Intershop & Kaderakte
+OL,10, 00:00  Das war dann mal wegCUT
+OL,11,        Dauerwelle, Buttons & Co.
+OL,12,C00:45  Das war dann mal weg UT
+OL,13,       CPoesiealbum, Rechenschieber & Co
+OL,14, 01:30  Das war dann mal wegCUT
+OL,15,        Videothek, Partyt{nze & Co.
+OL,16,C02:15  Die 90er - Jahrzehnt der Chancen
+OL,17,       CUT
+OL,18,       C1990-1992 - Einheitsrausch und
+OL,19,       CEierw}rfe
+OL,23,D]G             A]Gab 03:00 Uhr -> 712/3
 PN,71203
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
-OL,2,D]GZDFvision  Samstag, 19. Dezember
-OL,4, 02:50  Terra X
-OL,5,        Geheimnisse auf dem Meeresgrund
-OL,6,       CUT
-OL,7,C03:35  Terra X
-OL,8,       CExtreme der Tiefsee UT
-OL,9,       CEisige Abgr}nde
-OL,10, 04:20  Terra X
-OL,11,        Lichter der TiefseeCUT
-OL,12,        Leuchtende Wunderwesen
-OL,13,C05:05  Terra X
-OL,14,       CFaszination Wasser UT
-OL,15,       CGeheimnisvolle Ostsee
-OL,23,D]G             A]Gab 05:50 Uhr -> 713
+OL,2,D]GZDFvision  Sonntag, 20. Dezember
+OL,4, 03:00  Die 90er - Jahrzehnt der Chancen
+OL,5,       CUT
+OL,6,        1993-1996 - Loveparade und
+OL,7,        B|rsenfieber
+OL,8,C03:45  Die 90er - Jahrzehnt der Chancen
+OL,9,       CUT
+OL,10,       C1997-1999 - Bimbeskanzler und
+OL,11,       CArschgeweih
+OL,12, 04:30  Die 60er - Das rebellische
+OL,13,        JahrzehntCUT
+OL,14,        1960-1961 - Rock 'n' Roll und
+OL,15,        Kalter Krieg
+OL,16,C05:15  Die 60er - Das rebellische
+OL,17,       CJahrzehnt UT
+OL,18,       C1961-1964 - Mauerbau und
+OL,19,       CMinirock
+OL,23,D]G             A]Gab 06:00 Uhr -> 713
+OL,26,@vdLYoT[oT

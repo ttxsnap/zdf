@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,35001
-SC,0001
+PN,35000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Morgen    G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 04:15 Die Kinder aus der Silberstra~e
-OL,5,      CUT AD 5.1G...................G354
-OL,6,F06:00 Lenas Hof ...................F355
-OL,7, 06:05 ZoggCUT 5.1G.................G356
-OL,8,F06:15 ZoggCUT 5.1F.................F357
-OL,9, 06:25 ZoggCUT 5.1G.................G358
-OL,10,F06:40 Pettersson und FindusCUT AD
-OL,11,      C4:3F.........................F359
-OL,12, 06:55 Die Schnecke und der
-OL,13,       Buckelwal ...................G360
-OL,14,       Nach dem Kinderbuch von Julia
-OL,15,       Donaldson und Axel SchefflerCUT
-OL,16,      CAD 5.1
-OL,17,F07:20 Bibi BlocksbergCUTF..........F361
-OL,18, 07:45 Bibi und TinaCUTG............G362
-OL,19,F08:10 L|wenzahnCUT ADF.............F363
-OL,23,D]G300 <-       A]Gab 08:35 Uhr -> 350/2
+OL,1,D] GZDFtext  A]G        Morgen
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,
+OL,4, 05:30 ZDF-MorgenmagazinCUTG........G354
+OL,5,F09:00 ZDFheuteCUT
+OL,6, 09:05 Volle Kanne - Service t{glich
+OL,7,      CUTG..........................G355
+OL,8,F10:30 Notruf Hafenkante ...........F356
+OL,9,      FLebensm}deCUT AD
+OL,10, 11:15 SOKO Wismar .................G357
+OL,11,       KlassentreffenCUT AD
+OL,12,F12:00 ARD-Mittagsmagazin
+OL,13,      Fmit TagesschauCUT
+OL,14, 14:00 heute - in Deutschland
+OL,15,F14:15 Die K}chenschlacht ..........F358
+OL,16,      FWeihnachtsmen} mit Alexander
+OL,17,      FKumptner
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]G300 <-       A]Gab 15:00 Uhr -> 351G
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Morgen    G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 08:35 1, 2 oder 3CUTG..............G364
-OL,5,F09:03 37`Leben ....................F365
-OL,6,      FMeine Eltern - und der HassCUT
-OL,7, 09:30 Evangelischer Gottesdienst ..G366
-OL,8,       Mit dir f}hl ich mich sicherCUT
-OL,9,F10:15 Die Sch|ne und das BiestCUT
-OL,10,      CADF..........................F367
-OL,11, 11:45 ZDFheuteCUT
-OL,12,F11:50 Bares f}r Rares -
-OL,13,      FLieblingsst}cke .............F368
-OL,14,      FDie Tr|del-Show mit Horst Lichter
-OL,15,      CUT
-OL,16, 14:00 Bares f}r Rares - H{ndlerst}cke
-OL,17,      CUTG..........................G369
-OL,18,F14:45 Duell der Gartenprofis - Mein
-OL,19,      Fgr}nes ParadiesCUTF..........F370
-OL,23,D]G300 <-       A]Gab 15:25 Uhr -> 351G
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

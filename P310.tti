@@ -3,24 +3,27 @@ PN,31000
 SC,0000
 PS,8240
 OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
-OL,6,
-OL,7,V(FGedenken am Breitscheidplatz
-OL,8,   Zehn Jahre nach Terror-Anschlag
-OL,9,V(FVerbotsverfahren gegen AfD
-OL,10,   Dobrindt gegen Arbeitsgruppe
-OL,11,V(FHandball-Frauen auf Erfolgskurs
-OL,12,   Alle fit zum EM-Finale morgen
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  19:00 - 19:10 Uhr          EXVPSX1900G
+OL,5,FFheute
+OL,6,FFWetterCUT
+OL,7,
+OL,8, Die Nachrichten des Tages. Der relevan-
+OL,9, te ]berblick aus der Nachrichtenredak-
+OL,10, tion des ZDF mit Vertiefung und Einord-
+OL,11, nung zu den wichtigsten Ereignissen in
+OL,12, Deutschland und der Welt.
 OL,13,
-OL,14,FModeration: Barbara Hahlweg
+OL,14,
 OL,15,
 OL,16,
 OL,17,
 OL,18,
 OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,85 +1,30 @@
 DE,ZDF HD
-PN,79301
-SC,0001
+PN,79300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 1/4
+OL,1,D]G ZDFtext  B]D       Bob          1/1
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Cortina d'Ampez./ITA (18.12.)
-OL,5,BEinerbob
-OL,6,BEndstand nach 2 L{ufen:
-OL,7,B                                   Zeit
-OL,8,G 1.K.Beierl          AUT       1:59,400
-OL,9,C 2.L.Buckwitz        GER         +0,070
-OL,10,G 3.K.Love-Powell     USA         +0,250
-OL,11,G 4.B.Walker          AUS         +0,370
-OL,12,C 5.L.Nolte           GER         +0,410
-OL,13,G 6.I.Blatty          SUI         +0,460
-OL,14,G 7.K.Bujnowski       USA         +0,560
-OL,15,G 8.M.Boch Riou       FRA         +0,620
-OL,16,G 9.M.Huai            CHN         +0,910
-OL,17,G10.D.Annen           SUI         +0,990
-OL,18,G  .
-OL,19,C13.C.Candrix         GER         +1,410
-OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 2/4
-OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
-OL,4,BGesamt (F)
-OL,5,C 1.L.Nolte              GER        1252
-OL,6,C 2.L.Buckwitz           GER        1224
-OL,7,G 3.K.Beierl             AUT        1177
-OL,8,G 4.B.Walker             AUS        1090
-OL,9,G 5.M.Boch Riou          FRA         992
-OL,10,G  .
-OL,11,C12.L.Klein              GER         656
-OL,12,C16.C.Candrix            GER         312
-OL,14,B2er Bob (F)
-OL,15,C 1.Laura Nolte            GER       675
-OL,16,C 2.Lisa Buckwitz          GER       604
-OL,17,G 3.Katrin Beierl          AUT       584
-OL,18,G 4.Debora Annen           SUI       528
-OL,19,G 5.Breeana Walker         AUS       496
-OL,20,G  .
-OL,21,C12.Leona Klein 2er        GER       352
-OL,22,C15.Charlotte Candrix      GER       200
+OL,3,
+OL,4,BWeltcup - Cortina d'Ampez./ITA (20.12.)
+OL,5,BZweierbob
+OL,6,E(15 von 15)
+OL,7,B                                 1.Lauf
+OL,8,C 1.L.Nolte                       56,880
+OL,9,C 2.L.Buckwitz                    +0,210
+OL,10,C 3.C.Candrix                     +0,260
+OL,11,G 4.K.Love-Powell                 +0,420
+OL,12,G 5.M.Huai                        +0,490
+OL,13,G 6.D.Annen                       +0,570
+OL,14,G 7.I.Blatty                      +0,730
+OL,15,G 8.K.Beierl                      +0,740
+OL,16,G 9.B.Walker                      +0,790
+OL,17,G10.M.Boch Riou                   +0,800
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G790 <-                    weiter ->
-PN,79303
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 3/4
-OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
-OL,4,BMonobob (F)
-OL,5,C 1.L.Buckwitz           GER         830
-OL,6,G 2.K.Beierl             AUT         818
-OL,7,G 3.B.Walker             AUS         786
-OL,8,C 4.L.Nolte              GER         761
-OL,9,G 5.I.Blatty             SUI         696
-OL,10,G  .
-OL,11,C16.L.Klein              GER         304
-OL,12,C17.C.Candrix            GER         232
-OL,23,D]G790 <-                   Termine ->
-PN,79304
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D       Bob        D 4/4
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B20.12. Cortina/ITA      Zweierbob
-OL,5,G16.01. K|nigssee/GER    Einerbob
-OL,6,B17.01. K|nigssee/GER    Zweierbob
-OL,7,G22.01. St.Moritz/SUI    Einerbob
-OL,8,B24.01. St.Moritz/SUI    Zweierbob
-OL,9,G30.01. Winterberg/GER   Einerbob
-OL,10,B31.01. Winterberg/GER   Zweierbob
-OL,11,G06.02. Sigulda/LAT      Einerbob
-OL,12,B07.02. Sigulda/LAT      Zweierbob
-OL,13,G20.02. WM/NOR           Einer Lauf1&2
-OL,14,B21.02. WM/NOR           Einer Lauf1&2
-OL,15,G26.02. WM/NOR           Zweier Lauf1&2
-OL,16,B27.02. WM/NOR           Zweier Lauf3&4
-OL,23,D]G790 <-                M{nner -> 794
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

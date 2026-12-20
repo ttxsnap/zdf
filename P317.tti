@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,31701
-SC,0001
+PN,31700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:40 - 07:50 Uhr          EXVPSX0740G
-OL,5,FFZoggCUT 5.1
-OL,7, Die fliegenden [rzte stellen besorgt
-OL,8, fest, dass Fifi, die sonst die k|st-
-OL,9, lichsten Gerichte zaubert, pl|tzlich
-OL,10, geschmacklos und ohne jede Freude
-OL,11, kocht. Warum nur, fragen sie sich.
-OL,13,FAls die drei Fifi in ihrer H|hle besu-
-OL,14,Fchen, finden sie Fifi auf dem Boden
-OL,15,Fliegend vor. Schnell erkennen sie, dass
-OL,16,FTraurigkeit der Grund f}r ihr Verhalten
-OL,17,Fist. Sie versuchen es mit Blumen und
-OL,18,FTanz, ohne Erfolg. Am Ende kann nur die
-OL,19,FN{he zu ihren Freunden helfen.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  08:35 - 09:03 Uhr          EXVPSX0835G
+OL,5,FF1, 2 oder 3CUT
+OL,6,
+OL,7, Warum hat ein Donut ein Loch? Wir fin-
+OL,8, den es heraus! Heute dreht sich bei El-
+OL,9, ton alles um r{tselhafte runde Dinge.
+OL,10,
+OL,11,FUnd was ist ein Cyr Wheel? Mila, die
+OL,12,FVizeweltmeisterin der Juniorinnen,
+OL,13,Fzeigt im Studio spektakul{re Kunst-
+OL,14,Fst}cke mit dem riesigen Reifen.
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  07:40 - 07:50 Uhr          EXVPSX0740G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Vicki Haworth
-OL,8,FBuch/Autor: Tasha Dhanraj, Matt Baker
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

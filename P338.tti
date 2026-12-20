@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,33801
-SC,0001
+PN,33800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  23:00 - 00:25 Uhr          EXVPSX2300G
-OL,5,FFdas aktuelle sportstudioCUT
-OL,7,V(FFu~ball-Bundesliga, 14. Spieltag
-OL,8,   Abendspiel:
-OL,9,   RB Leipzig - Bor. Dortmund
-OL,10,   Bayer Leverkusen - Eintr. Frankfurt
-OL,11,   FC Augsburg - SC Paderborn
-OL,12,   1. FSV Mainz 05 - 1. FC K|ln
-OL,13,   SV Elversberg - Hamburger SV
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  02:50 - 03:35 Uhr          EXVPSX0250G
+OL,5,FFTerra X History
+OL,6,FFFernsehlegenden - Deutschlands gro~e
+OL,7,FFShowmasterCUT
+OL,8,
+OL,9, Ihre Sendungen sind Stra~enfeger und
+OL,10, sorgen f}r Gespr{chsstoff. Ihretwegen
+OL,11, versammeln sich ganze Familien vor der
+OL,12, Glotze: Deutschlands gro~e Showmaster -
+OL,13, unvergessene Fernsehlegenden.
+OL,14,
+OL,15,FOb "Wetten, dass..?", "Dalli Dalli",
+OL,16,F"Ein Kessel Buntes", "Einer wird gewin-
+OL,17,Fnen" oder "Am laufenden Band": "Terra X
+OL,18,FHistory" zeigt kleine und gro~e Showmo-
+OL,19,Fmente aus der Geschichte der Fernsehun-
+OL,20,Fterhaltung in Ost und West - von den
+OL,21,FAnf{ngen in den 50ern bis heute.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDGNOhrDJTOhsdGOOhtdISOhudHQOh
-PN,33802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  23:00 - 00:25 Uhr          EXVPSX2300G
-OL,5,FFdas aktuelle sportstudioCUT
-OL,7,V(FFu~ball: Zweite Liga, 16. Spieltag
-OL,8,   Abendspiel:
-OL,9,   VfL Bochum - 1. FC Magdeburg
-OL,10,   VfL Wolfsburg - Bielefeld
-OL,11,   FC St. Pauli - Hertha BSC
-OL,12,   Karlsruher SC - Dynamo Dresden
-OL,13,V(FZu Gast: Phillip Tietz
-OL,14,   Fu~ballspieler beim 1. FSV Mainz 05
-OL,16,FModeration: Jochen Breyer
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDGNOhrdHQOhsDHPOhtdHQOh
+OL,26,@tdSgOh|DN\Oh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

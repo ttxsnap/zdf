@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,37000
-SC,0000
+PN,37001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  14:45 - 15:25 Uhr          EXVPSX1445G
-OL,5,FFDuell der Gartenprofis - Mein gr}nes
-OL,6,FFParadiesCUT
-OL,7,
-OL,8, Mit viel Eigeninitiative und professio-
-OL,9, neller Unterst}tzung kann auch mit ei-
-OL,10, nem kleinen Budget ein Traumgarten ent-
-OL,11, stehen. Das eigene gr}ne Paradies.
-OL,12,
-OL,13,FZwei Garten- und Landschaftsbauer pr{-
-OL,14,Fsentieren einer Familie Konzepte f}r
-OL,15,Fden Gartenumbau. Der Fokus liegt dabei
-OL,16,Fauf g}nstigen Alternativen zu hochwer-
-OL,17,Ftigen und teuren Baustoffen oder Pflan-
-OL,18,Fzen - zum Beispiel durch das Wiederver-
-OL,19,Fwerten vorhandener Materialien.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  03:45 - 05:15 Uhr          EXVPSX0345G
+OL,5,FFAuckland Detectives - T|dliche Bucht
+OL,6,FFAus dem NichtsCUT 5.1
+OL,8, Dreiteilige Thriller-Reihe um eine neu-
+OL,9, seel{ndische Ermittlerin, die sich
+OL,10, nicht an die Umst{nde ihres Autounfal-
+OL,11, les erinnern kann. Doch genau hier
+OL,12, liegt der Schl}ssel zur Wahrheit.
+OL,14,FKommissarin Jessica Savage erwacht nach
+OL,15,Feinem Autounfall, bei dem sie ihren
+OL,16,FMann verloren hat, aus dem Koma. Sie
+OL,17,Fist davon }berzeugt, dass jemand ver-
+OL,18,Fsucht hat, sie umzubringen, weil sie im
+OL,19,FRahmen einer Ermittlung m|glicherweise
+OL,20,Fetwas Brisantes herausgefunden hat.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zdBEOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  03:45 - 05:15 Uhr          EXVPSX0345G
+OL,5,FFAuckland Detectives - T|dliche Bucht
+OL,6,FFAus dem NichtsCUT 5.1
+OL,8, DSS Jess Savage ... Kate Elliott
+OL,9, DS Justin Harding . Ido Drent
+OL,10, Ruby Savage ....... Timmie Cameron
+OL,11, Doug Bennington ... Jeffrey Thomas
+OL,12, DI Ivan Petrie .... Mark Mitchinson
+OL,13, Alex Parsons ...... Bede Skinner
+OL,15,FRegie: Charlie Haskell
+OL,16,FBuch/Autor: Donna Malane, Paula Boock
+OL,17,FKamera: Dave Cameron
+OL,18,FSchnitt: Jochen Fitzherbert
+OL,19,FMusik: Moniker
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

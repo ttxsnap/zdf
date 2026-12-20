@@ -1,47 +1,31 @@
 DE,ZDF HD
-PN,32901
-SC,0001
+PN,32900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  13:40 - 15:10 Uhr          EXVPSX1340G
-OL,5,FFR}bezahls SchatzCUT AD 5.1
-OL,7, Der Berggeist des Riesengebirges wacht
-OL,8, }ber die Natur seiner Heimat. Doch so-
-OL,9, wohl die Liebe zu Magd Rosa als auch
-OL,10, die Gier der neuen Gutsherrin stellen
-OL,11, ihn vor ungewohnte Herausforderungen.
-OL,13,FW{hrend die Baronin nicht nur plant,
-OL,14,FRaubbau an den W{ldern zu begehen, son-
-OL,15,Fdern auch R}bezahls Sch{tze zu stehlen,
-OL,16,Ftreibt den schalkhaften und gestalt-
-OL,17,Fwandlerischen Berggeist zuallererst die
-OL,18,FFrage um, ob sich seine Liebe zu einer
-OL,19,FSterblichen erf}llen k|nnte.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  19:10 - 19:30 Uhr          EXVPSX1910G
+OL,5,FFBackstage - Dr. Nice
+OL,6,FFVon Weihnachten und WasserskiCUT
+OL,7,
+OL,8, Weihnachten? Davon will Dr. Nice ei-
+OL,9, gentlich nichts wissen. Im Weihnachtss-
+OL,10, pecial der erfolgreichen ZDF-Reihe
+OL,11, flieht der }berzeugte Weihnachtsmuffel
+OL,12, vor Lichterglanz und Tannenduft.
+OL,13,
+OL,14,FAm Set von "Dr. Nice - Das Weihnachts-
+OL,15,Fwunder" sieht das allerdings ganz an-
+OL,16,Fders aus: Mitten im M{rz verwandelt das
+OL,17,FTeam das fr}hlingshafte Set in ein win-
+OL,18,Fterliches Idyll.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  13:40 - 15:10 Uhr          EXVPSX1340G
-OL,5,FFR}bezahls SchatzCUT AD 5.1
-OL,7, R}bezahl .......... Sabin Tambrea
-OL,8, Rosa .............. Henriette Confurius
-OL,9, Harrantin ......... Catherine Flemming
-OL,10, Erik .............. David Sch}tter
-OL,11, Kl{rchen .......... Amelie Plaas-Link
-OL,12, Frieder ........... Joachim Foerster
-OL,14,FRegie: Stefan B}hling
-OL,15,FBuch/Autor: Bettina Janis, Angelika
-OL,16,FSchwarzhuber
-OL,17,FKamera: Ngo The Chau
-OL,18,FSchnitt: Clare Dowling
-OL,19,FMusik: Stefan Maria Schneider
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@vDKVOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

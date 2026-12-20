@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,32101
-SC,0001
+PN,32100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  08:25 - 08:35 Uhr          EXVPSX0825G
-OL,5,FFZoggCUT 5.1
-OL,7, Twiggy kommt zu Perle, Zogg und
-OL,8, Schlagedrein, weil er Bauchschmerzen
-OL,9, hat, die er vor seinem Gedichtvortrag
-OL,10, am Abend auskurieren will. Perle pro-
-OL,11, biert alles, aber ohne Erfolg.
-OL,13,FDie verschiedenen Medikamente zeigen
-OL,14,Fkeine Wirkung. Zogg f{llt dabei auf,
-OL,15,Fdass Twiggys Magenschmerzen vor allem
-OL,16,Fauftreten, wenn sein Gedichtvortrag er-
-OL,17,Fw{hnt wird. Daraufhin versuchen die
-OL,18,Fdrei, Twiggy dabei zu helfen, sich zu
-OL,19,Fentspannen, indem er tief durchatmet.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Sonntag, 20. Dezember
+OL,3,                       EX1D102X201226Xss
+OL,4,  11:50 - 14:00 Uhr          EXVPSX1150G
+OL,5,FFBares f}r Rares - Lieblingsst}cke
+OL,6,FFDie Tr|del-Show mit Horst LichterCUT
+OL,7,
+OL,8, Horst Lichter, seine Experten und H{nd-
+OL,9, ler pr{sentieren und kommentieren ihre
+OL,10, "Lieblingsst}cke" aus den vergangenen
+OL,11, Sendungen.
+OL,12,
+OL,13,FOb antikes Rollsiegel oder skurriler
+OL,14,FSperrm}llfund: Die drei Experten von
+OL,15,F"Bares f}r Rares" bewerten alle Objekte
+OL,16,Fmit Sachverstand und Liebe zum Detail.
+OL,17,FDie sch|nsten und skurrilsten Exponate
+OL,18,Fstellen sie jetzt noch einmal vor.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X191226Xss
-OL,4,  08:25 - 08:35 Uhr          EXVPSX0825G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
-OL,8,FBuch/Autor: Holly Lamont, Matt Baker
-OL,9,FSchnitt: Jamie Harris, Graham Silcock
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

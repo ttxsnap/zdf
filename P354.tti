@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,35401
-SC,0001
+PN,35400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  04:15 - 06:00 Uhr          EXVPSX0415G
-OL,5,FFDie Kinder aus der Silberstra~eCUT AD
-OL,6,CC5.1
-OL,8, Katinka, ihre drei Geschwister und K{p-
-OL,9, t'n, der Papagei, leben heimlich ohne
-OL,10, Eltern. Doch als ihr Schulleiter miss-
-OL,11, trauisch wird, engagieren sie Miss Nel-
-OL,12, ly. Das stellt alles auf den Kopf.
-OL,14,FDie Vier sind ein gutes Team und m|gen
-OL,15,Fihre Freiheit. Aber ihre Mutter ist
-OL,16,Fverschwunden. Ihre Sorge, getrennt zu
-OL,17,Fwerden, ruft nach einem Plan. Es
-OL,18,Fbraucht eine erwachsene Haush{lterin.
-OL,19,FDas ist Miss Nelly, ein farbenfroh ge-
-OL,20,Fkleideter Mann, der gerne R|cke tr{gt.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
+OL,5,FFZDF-MorgenmagazinCUT
+OL,6,
+OL,7,V(FWie lief das Weihnachtsgesch{ft?
+OL,8,   Einzelhandel zieht Bilanz
+OL,9,V(FPakete-Wahnsinn vor Weihnachten
+OL,10,   Live aus Zustellzentrum bei K|ln
+OL,11,V(FAktuelle Situation im Sudan
+OL,12,   14 Millionen Menschen auf der Flucht
+OL,13,V(FZu Gast: Andreas Bovenschulte, SPD
+OL,14,   B}rgermeister Bremen
+OL,15,V(FZu Gast: Stefan Genth
+OL,16,   Handelsverband Deutschland
+OL,17,V(FZu Gast: Dani Levy, Regisseur
+OL,18,   Vor Kinostart "Kochschule Schwarz"
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 19. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  04:15 - 06:00 Uhr          EXVPSX0415G
-OL,5,FFDie Kinder aus der Silberstra~eCUT AD
-OL,6,CC5.1
-OL,8, Miss Nelly ........ Jakob Fauerby
-OL,9, Katinka ........... Ida Skelb{k-Knudsen
-OL,10, Tristan ........... Alfred Kann
-OL,11, Petra ............. A. A. Abdullatif
-OL,12, Brian ............. A. W. Berthelsen
-OL,13, Kirk .............. Alfred Rivera
-OL,15,FRegie: Mehdi Avaz
-OL,16,FBuch/Autor: Nell Lydholm
-OL,17,FKamera: Michael Sauer Christensen, DFF
-OL,18,FSchnitt: Lars Wissing
-OL,19,FMusik: Thomas Volmer Schulz
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDO^ox
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

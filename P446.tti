@@ -1,28 +1,47 @@
 DE,ZDF HD
-PN,44600
-SC,0000
+PN,44601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  A]G   Einschaltquoten
+CT,8,T
+OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,3,
-OL,4,CVormittag   G18.12.2026     CMio.  MA %
-OL,5,
-OL,6,G03:00 Markus Lanz            0,164  6,8
-OL,7,F03:18 auslandsjournal        0,098  4,6
-OL,8,G03:48 Die Spur: ...          0,052  2,7
-OL,9,F04:16 Die Spur: ...          0,054  3,0
-OL,10,G04:46 Die Spur: ...          0,110  6,1
-OL,11,F05:17 Bares f}r Rares - Lieb 0,136  7,3
-OL,12,G05:30 MoMa ZDF+ARD           0,674 23,8
-OL,13,F09:03 Volle Kanne - Service  0,620 16,6
-OL,14,G10:31 Notruf Hafenkante      0,843 19,2
-OL,15,F11:15 SOKO Wismar            0,959 19,0
-OL,16,G11:58 MiMa ZDF+ARD           0,842 13,3
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
+OL,4,CVormittag   G19.12.2026     CMio.  MA %
+OL,6,G03:00 Terra X                0,245  9,3
+OL,7,F03:25 Terra X                0,213  9,6
+OL,8,G04:09 Terra X                0,180  9,2
+OL,9,F04:54 Bares f}r Rares - Lieb 0,164  8,9
+OL,10,G05:31 Lenas Hof              0,119  6,3
+OL,11,F05:37 Lenas Hof              0,114  5,9
+OL,12,G05:43 Dylans Spielkiste      0,104  5,4
+OL,13,F05:54 Dylans Spielkiste      0,102  5,0
+OL,14,G06:06 Shoooms abenteuerliche 0,077  3,6
+OL,15,F06:32 Zogg                   0,111  4,8
+OL,16,G06:42 Zogg                   0,100  4,2
+OL,17,F06:53 Zogg                   0,112  4,6
+OL,18,G07:04 R{uber Ratte           0,190  7,1
+OL,19,F07:29 Zogg                   0,170  5,8
+OL,20,G07:40 Zogg                   0,174  5,6
+OL,21,F07:52 Zogg                   0,157  5,0
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447
-OL,24,
+PN,44602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
+OL,2,D]G Programm
+OL,4,CVormittag   G19.12.2026     CMio.  MA %
+OL,6,G08:02 Zogg                   0,162  4,9
+OL,7,F08:14 Zogg                   0,183  5,3
+OL,8,G08:24 Zogg                   0,215  6,0
+OL,9,F08:34 Zogg                   0,253  6,6
+OL,10,G08:46 Niko - Ein Rentier heb 0,330  7,1
+OL,11,F09:59 PUR+                   0,244  4,7
+OL,12,G10:24 Notruf Hafenkante      0,538  9,4
+OL,13,F11:09 SOKO Wismar            0,794 12,2
+OL,14,G11:53 ZDFheute               0,769 11,6
+OL,15,F11:58 einfach Mensch         0,555  8,2
+OL,16,G12:14 Die Schneek|nigin      0,670  8,5
+OL,17,F13:40 R}bezahls Schatz       0,913  9,6
+OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
+OL,23,D]   A]GMarktanteile Nachmittag -> 447

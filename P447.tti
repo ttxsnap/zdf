@@ -5,19 +5,19 @@ PS,8240
 OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
-OL,4,CNachmittag  G18.12.2026     CMio.  MA %
+OL,4,CNachmittag  G19.12.2026     CMio.  MA %
 OL,5,
-OL,6,G13:59 heute - in Deutschland 1,125 15,1
-OL,7,F14:15 Die K}chenschlacht     1,669 20,8
-OL,8,G14:59 ZDFheute               1,707 20,7
-OL,9,F15:05 Bares f}r Rares        2,279 25,1
-OL,10,G15:58 heute - in Europa      2,452 24,7
-OL,11,F16:13 Die Rosenheim-Cops     2,591 24,2
-OL,12,G16:59 heute                  2,336 20,6
-OL,13,F17:15 sportstudio live       2,256 14,8
-OL,14,G17:45 sportstudio live       3,643 22,9
-OL,15,F18:24 heute                  3,080 19,6
-OL,16,G18:34 Wetter                 3,155 19,7
+OL,6,G15:11 ZDFheute               1,059 10,3
+OL,7,F15:14 Bares f}r Rares        1,491 13,6
+OL,8,G16:11 Die Rosenheim-Cops     2,088 16,8
+OL,9,F16:59 ZDFheute               1,703 13,3
+OL,10,G17:04 L{nderspiegel          1,683 13,1
+OL,11,F17:37 ZDF.reportage          2,267 17,1
+OL,12,G18:08 SOKO Linz              2,268 14,8
+OL,13,F18:59 heute                  2,557 14,4
+OL,14,
+OL,15,
+OL,16,
 OL,17,
 OL,18,
 OL,19,
@@ -26,3 +26,5 @@ OL,21,
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]        A]GMarktanteile Abend -> 448
 OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

@@ -1,9 +1,47 @@
 DE,ZDF HD
 PN,79101
+SC,0000
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln        1/1
+OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
+OL,3,
+OL,4,BWeltcup - Yanqing/CHN (20.12.)
+OL,5,BMixed Einsitzer
+OL,6,
+OL,7,BStart um 11:56 Uhr
+OL,8,
+OL,9,
+OL,10,
+OL,11,
+OL,23,D]G790 <-                    weiter ->
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,79102
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 1/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 1/9
+OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
+OL,4,BWeltcup - Yanqing/CHN (20.12.)
+OL,5,BMixed Einsitzer
+OL,7,BStart um 11:56 Uhr
+OL,23,D]G790 <-                    weiter ->
+PN,79103
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 2/9
+OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
+OL,4,BWeltcup - Yanqing/CHN (20.12.)
+OL,5,BMixed Doppelsitzer
+OL,7,BStart um 11:10 Uhr
+OL,23,D]G790 <-                    weiter ->
+PN,79104
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Rodeln      D 3/9
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - Yanqing/CHN (19.12.)
 OL,5,BEinsitzer
@@ -22,11 +60,11 @@ OL,17,C10.A.J{nicke         GER         +1,401
 OL,18,G  .
 OL,19,C13.A.Berreiter       GER         +1,737
 OL,23,D]G790 <-                    weiter ->
-PN,79102
-SC,0002
+PN,79105
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 2/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 4/9
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - Yanqing/CHN (19.12.)
 OL,5,BDoppelsitzer
@@ -37,11 +75,11 @@ OL,9,C 2.Storch/Patz       GER         +1,955
 OL,10,G 3.Falkenst/Huber    ITA         +2,249
 OL,11,G 4.Gulijienaiti/Zh   CHN         +2,791
 OL,23,D]G790 <-             Weltcupst{nde ->
-PN,79103
-SC,0003
+PN,79106
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 3/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 5/9
 OL,2,D]G  Sport  D]G     Weltcupst{nde
 OL,4,BEinsitzer (F)
 OL,6,G 1.A.Farquharson        USA         235
@@ -58,11 +96,11 @@ OL,16,G  .
 OL,17,C11.A.J{nicke            GER         111
 OL,18,C12.A.Berreiter          GER         106
 OL,23,D]G790 <-           Doppelsitzer(F) ->
-PN,79104
-SC,0004
+PN,79107
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 4/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 6/9
 OL,2,D]G  Sport  D]G     Weltcupst{nde
 OL,4,BDoppelsitzer(F)
 OL,6,G 1.V|tter, A./ Oberhofer, M.        245
@@ -76,11 +114,11 @@ OL,13,G 8.Gulijienaiti A./Zhao J.           60
 OL,14,C 9.Fischer, M./ Matschina, M.        50
 OL,15,G10.Riedl, L./ Lerch, A.              46
 OL,23,D]G790 <-              Team-Staffel ->
-PN,79105
-SC,0005
+PN,79108
+SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 5/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 7/9
 OL,2,D]G  Sport  D]G     Weltcupst{nde
 OL,4,BTeam-Staffel
 OL,6,G 1.\sterreich                       100
@@ -89,11 +127,11 @@ OL,8,C 3.Deutschland                       70
 OL,9,G 4.Italien                           60
 OL,10,G 5.Lettland                          55
 OL,23,D]G790 <-                   Termine ->
-PN,79106
-SC,0006
+PN,79109
+SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 6/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 8/9
 OL,2,D]G  Sport  D]G    Termine - Frauen
 OL,4,B20.12. Yanqing/CHN      Mixed Doppels.
 OL,5,G20.12. Yanqing/CHN      Mixed Einsitz.
@@ -115,11 +153,11 @@ OL,20,B20.02. La Plagne/FRA    Doppelsitzer
 OL,21,G20.02. La Plagne/FRA    Einsitzer
 OL,22,B21.02. La Plagne/FRA    Einsitzer 2.D.
 OL,23,D]G790 <-                    weiter ->
-PN,79107
-SC,0007
+PN,79110
+SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D      Rodeln      D 7/7
+OL,1,D]G ZDFtext  B]D      Rodeln      D 9/9
 OL,2,D]G  Sport  D]G    Termine - Frauen
 OL,4,G05.03. K|nigssee/GER    Mixed-Doppels.
 OL,5,B05.03. K|nigssee/GER    Mixed-Einsitz.
