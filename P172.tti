@@ -3,25 +3,25 @@ PN,17200
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Sa 19.12.26 23:00 Uhr
+OL,2,D]G Wetter     So 20.12.26 05:00 Uhr
 OL,3,
-OL,4,FWetter morgen Vormittag und H|chstwerte
+OL,4,FWetter heute Nachmittag und H|chstwerte
 OL,5,
-OL,6,                    GNorden    2` -   9`
-OL,7,Z^R    l|4 0 Rh0    GOsten     3` -   9`
-OL,8,Z^R    zR}R|~=    GS}den     3` -  12`
-OL,9,Z^V "oRRRRRRRVV4   GWesten    3` -  11`
-OL,10,Z^V  ~RRRRRRRRV1
-OL,11,Z^V bRRRRSRRRRR}  _V|Gleichter Regen,
-OL,12,Z^Vh~VVRRRRVVVVV0    Gstark bew|lkt,
-OL,13,Z^VzVVVRRRRRRVV?5    Gbedeckt
-OL,14,Z^VkVVVVRRRVV/' ! _R|Gwolkig
-OL,15,Z^V*VVVVVRRV}
-OL,16,Z^V"VVVVVVVVVt0
-OL,17,Z^V   VVVVVVVR}
-OL,18,Z^V  `VVVVVVV?%
-OL,19,Z^V  j/VVVV/o0
-OL,20,Z^V      "!
+OL,6,                    GNorden    3` -   9`
+OL,7,Z^V    l|4 0 Th0    GOsten     3` -   7`
+OL,8,Z^V    zV}V|~=    GS}den     2` -  10`
+OL,9,Z^R "oRVVVVVVVV4   GWesten    2` -  11`
+OL,10,Z^R  ~RVVVVVVVV1
+OL,11,Z^R bRRVVVVVVVV}  _T|GRegen
+OL,12,Z^Rh~RRRVVVVVVVV0 _V|Gleichter Regen,
+OL,13,Z^RzRRRVVVVVVVV?5    Gstark bew|lkt,
+OL,14,Z^RkRRRRRRVVV/' !    Gbedeckt
+OL,15,Z^R*RRRRVVRV}     _R|Gwolkig
+OL,16,Z^V"RRRVVVVVVt0
+OL,17,Z^R   RRVVVVVV}
+OL,18,Z^R  `RRRVVVV?%
+OL,19,Z^V  j/RVVV/o0
+OL,20,Z^R      "!
 OL,21,
 OL,22,
 OL,23,D]G170 <-        ]DSt{dtewetter -> 173

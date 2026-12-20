@@ -4,6 +4,7 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
+OL,3,
 OL,4,CVormittag   G18.12.2026     CMio.  MA %
 OL,5,
 OL,6,G03:00 Markus Lanz            0,164  6,8
@@ -25,5 +26,3 @@ OL,21,
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447
 OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF

@@ -6,7 +6,6 @@ OL,1,D]G ZDFtext  B]D      Bundesliga
 OL,2,D]G  Sport  D]G   Live-Spielanalyse
 OL,3,
 OL,4,B                Augsburg    Paderborn
-OL,5,
 OL,6,BTore                3            2
 OL,7,
 OL,8,BTorsch}sse
@@ -15,7 +14,8 @@ OL,10,G - vorbei          11            2
 OL,11,
 OL,12,
 OL,13,BEcken               6            0
-OL,15,BBallbesitz       44,7 %       55,3 %
+OL,14,
+OL,15,BBallbesitz       44,3 %       55,7 %
 OL,16,BFreist|~e          16            4
 OL,17,
 OL,18,BFouls gespielt      4           13

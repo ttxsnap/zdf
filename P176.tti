@@ -1,37 +1,30 @@
 DE,ZDF HD
-PN,17601
-SC,0001
+PN,17600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GAm Sonntag wechselnd bis stark bew|lkt
-OL,5,Gund bevorzugt von der Mitte bis in den
-OL,6,GNordosten zeitweise Regen. Sonst
-OL,7,Geinzelne Schauer, in den Alpen bis
-OL,8,G1200 m sowie im Allg{u sp{ter ]bergang
-OL,9,Gin Schnee m|glich. In einem Streifen
-OL,10,Gvom Rheinland bis nach
-OL,11,GSchleswig-Holstein }berwiegend trocken
-OL,12,Gmit sonnigen Momenten.
-OL,13,GH|chsttemperatur 6 bis 12 Grad, in
-OL,14,GS}dostbayern um 3 Grad. Schwacher bis
-OL,15,Gm{~iger Wind aus S}d bis S}dost, in
-OL,16,Gden Alpen anfangs noch F|hnsturm.  In
-OL,17,Gder Nacht zum Montag teils wolkig,
-OL,18,Gteils bedeckt und gebietsweise
-OL,19,Gleichter Regen, im S}dosten lokal
-OL,20,Ggefrierend.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Montag
+OL,3,
+OL,4,GAm Montag vielfach bedeckt oder
+OL,5,Gneblig-tr}b, nur regional etwas Sonne.
+OL,6,GVor allem im S}den und Westen
+OL,7,Ggebietsweise Regen, oberhalb von 1000
+OL,8,Gm Schnee. H|chsttemperaturen zwischen
+OL,9,G2 Grad in Ostbayern und 9 Grad am
+OL,10,GRhein. Schwacher bis m{~iger Wind
+OL,11,Gs}dlicher Wind.   In der Nacht zum
+OL,12,GDienstag viele Wolken und nur hier und
+OL,13,Gda Auflockerungen. Vor}bergehend
+OL,14,Gnachlassende Niederschl{ge und
+OL,15,Ggebietsweise Nebel. In den Fr}hstunden
+OL,16,Gim {u~ersten Westen und S}dwesten
+OL,17,Gaufkommender Regen, im h|heren
+OL,18,GBergland teils Schneefall. In S}d- und
+OL,19,GMitteldeutschland gebietsweise
+OL,20,Gleichter Frost bis -3 Grad, sonst
+OL,21,GAbk}hlung auf 5 bis 0 Grad.
+OL,22,
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-PN,17602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GAn den Alpen oberhalb von 1000 m
-OL,5,GSchnee. Im Norden und Osten sp{ter
-OL,6,Gmeist trocken und verbreitet neblig.
-OL,7,GTemperaturr}ckgang auf 6 Grad an der
-OL,8,GNordsee und bis -2 Grad in Ostbayern.
-OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

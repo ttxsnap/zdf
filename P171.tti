@@ -3,23 +3,23 @@ PN,17100
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Sa 19.12.26 23:00 Uhr
+OL,2,D]G Wetter     So 20.12.26 05:00 Uhr
 OL,3,
-OL,4,FWetter heute Nacht und Tiefstwerte
+OL,4,FWetter heute Vormittag und H|chstwerte
 OL,5,
 OL,6,                    GNorden    2` -   9`
-OL,7,Z^V    l|4 0 Vh0    GOsten     0` -  10`
-OL,8,Z^R    zV}V|~=    GS}den     1` -  11`
-OL,9,Z^R "oRVVVVVVVV4   GWesten    1` -  10`
-OL,10,Z^R  ~RVVVVVVVV1
-OL,11,Z^R bRRRVVVVVRR}  _V|Gleichter Regen,
-OL,12,Z^Rh~VVVVVVVVVVV0    Gstark bew|lkt,
-OL,13,Z^RzRVVVVVRRRVV?5    Gbedeckt
+OL,7,Z^V    l|4 0 Vh0    GOsten     1` -   7`
+OL,8,Z^V    zV}V|~=    GS}den     2` -  10`
+OL,9,Z^R "oVVVVVVVVV4   GWesten    3` -  11`
+OL,10,Z^R  ~VVVVVVVVV1
+OL,11,Z^R bRVVVVVVVVV}  _V|Gleichter Regen,
+OL,12,Z^Rh~RVVVVVVVVVV0    Gstark bew|lkt,
+OL,13,Z^RzRVVVVVVVVVV?5    Gbedeckt
 OL,14,Z^RkVVVVVVVVV/' ! _R|Gwolkig
 OL,15,Z^R*VVVVVVVV}
 OL,16,Z^V"VVVVVVVVVt0
-OL,17,Z^V   VVVVVVVR}
-OL,18,Z^V  `VVVVVVV?%
+OL,17,Z^V   VVVVVVVV}
+OL,18,Z^R  `VVVVVVV?%
 OL,19,Z^V  j/VVVV/o0
 OL,20,Z^V      "!
 OL,21,

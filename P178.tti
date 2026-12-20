@@ -3,25 +3,26 @@ PN,17800
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Dienstag
+OL,2,D]G Wetter      Vorhersage Mittwoch
 OL,3,
-OL,4,GAm Dienstag verbreitet bedeckt oder
-OL,5,Gtr}b, nur am Nordrand der
-OL,6,GMittelgebirge und an den Alpen etwas
-OL,7,GSonne. Bevorzugt im Westen und
-OL,8,GS}dwesten etwas Regen, in Hochlagen
-OL,9,Gteils Schnee. H|chsttemperaturen
-OL,10,Gzwischen 2 Grad im ostbayerischen
-OL,11,GBergland und 8 Grad am Rhein.
-OL,12,GSchwacher bis m{~iger Wind, meist aus
-OL,13,Gs}dlichen Richtungen.   In der Nacht
-OL,14,Gzum Mittwoch }berwiegend starke
-OL,15,GBew|lkung und stellenweise noch
-OL,16,Gleichter Regen, im Bergland Schnee.
-OL,17,GGebietsweise neblig. Tiefstwerte
-OL,18,Gzwischen 5 Grad an der Nordsee und -3
-OL,19,GGrad an den Alpen, in Alpent{lern
-OL,20,Gteils darunter.
+OL,4,GAm Mittwoch vielerorts bedeckt,
+OL,5,Ggebietsweise tr}b, stellenweise
+OL,6,Gleichter Regen oder Spr}hregen. In den
+OL,7,Gh|chsten Lagen der Mittelgebirge etwas
+OL,8,GSchnee. Am ehesten in den h|heren
+OL,9,GLagen des S}dwestens, am Alpenrand und
+OL,10,Gim mitteldeutschen Raum zeitweise
+OL,11,GSonne. Nachmittagswerte zwischen 2
+OL,12,GGrad in Niederbayern und 9 Grad am
+OL,13,GNiederrhein. Schwacher bis m{~iger
+OL,14,GS}dwestwind, an der Nordsee mit
+OL,15,Gsteifen B|en.  In der Nacht zum
+OL,16,GDonnerstag stark bew|lkt bis bedeckt,
+OL,17,Gteils Nebelbildung. Im Norden
+OL,18,Ggebietsweise etwas Regen. Tiefstwerte
+OL,19,Gzwischen 7 Grad an der Nordsee und -3
+OL,20,GGrad am Alpenrand.
+OL,21,
 OL,22,
 OL,23,D]G170 <-          ]DPollenflug -> 179
 OL,24,

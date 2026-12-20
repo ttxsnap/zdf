@@ -9,7 +9,7 @@ OL,4,B18.Spieltag
 OL,6,BSamstag, 19.Dezember
 OL,7,GFC Lausanne   -GSt.Gallen    G2:2G(1:1)
 OL,8,GGrasshoppers  -GFC Luzern    G3:2G(1:2)
-OL,10,GFC Basel      -GFC Z}rich    E1:0
+OL,10,GFC Basel      -GFC Z}rich    B20:30 Uhr
 OL,12,BSonntag, 20.Dezember
 OL,13,GFC Vaduz      -GFC Lugano    B14:00 Uhr
 OL,15,GFC Thun       -GFC Sion      B16:30 Uhr
@@ -21,17 +21,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]G Schweiz - Super League
-OL,4,ELive-Tabelle
+OL,4,BStand: 19.Dezember
 OL,5,G 1.FC Lugano     17 13  3  1  43:20  42
 OL,6,G 2.Young Boys    17 12  4  1  51:28  40
 OL,7,G 3.FC Sion       17 10  3  4  36:23  33
 OL,8,G 4.St.Gallen     18  8  3  7  32:31  27
-OL,9,G 5.FC Z}rich     18  6  7  5  32:34  25
+OL,9,G 5.FC Z}rich     17  6  7  4  32:33  25
 OL,10,G 6.FC Luzern     18  5  6  7  34:38  21
 OL,11,B 7.Servette      17  5  4  8  20:23  19
-OL,12,B 8.FC Basel      18  5  4  9  26:33  19
-OL,13,B 9.FC Thun       17  5  3  9  35:45  18
-OL,14,B10.Grasshoppers  18  4  6  8  25:39  18
+OL,12,B 8.FC Thun       17  5  3  9  35:45  18
+OL,13,B 9.Grasshoppers  18  4  6  8  25:39  18
+OL,14,B10.FC Basel      17  4  4  9  25:33  16
 OL,15,B11.FC Vaduz      17  4  3 10  30:35  15
 OL,16,B12.FC Lausanne   18  1  8  9  19:34  11
 OL,23,D]G450 <-              Torj{ger -> 469

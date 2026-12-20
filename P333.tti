@@ -3,10 +3,15 @@ PN,33300
 SC,0000
 PS,8241
 OL,1,
+OL,2,
+OL,3,
+OL,4,
+OL,5,
+OL,6,
 OL,19,DKK]G          JETZT IM ZDF
-OL,20, KKF23:00 das aktuelle sportstudio
-OL,21, KK      CUTF.......................F338
-OL,22, KK   P^,Q,,,,,S,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23, KK 00:25 ZDFheuteCUT
-OL,26,@}Ha|iL|jQJF@|IPJ@JfRK@JFX
+OL,20, KKF04:15 Die Kinder aus der
+OL,21, KK      FSilberstra~eCUT AD 5.1F...F345
+OL,22, KK   P^,Q,,,,,,,,,,,,,,,,S,,,,,,,,,,,,,
+OL,23, KK 06:00 Lenas Hof
+OL,26,@}Ha|IP|JBJfJJCJF@KCJfB
 FL,4FF,4FF,4FF,4FF,4FF,4FF
