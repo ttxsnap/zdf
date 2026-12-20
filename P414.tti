@@ -14,7 +14,7 @@ OL,10,GBad K|nigshof.-GDortmund TT        G2:3
 OL,11,GM}hlhausen    -GBremen             G0:3
 OL,12,BSonntag, 20.Dezember
 OL,13,GD}sseldorf    -GOchsenhausen       G3:0
-OL,14,GGr}nwettersba.-GBergneustadt B17:30 Uhr
+OL,14,GGr}nwettersba.-GBergneustadt       G3:2
 OL,23,D]G400 <-                   Tabelle ->
 PN,41402
 SC,0002
@@ -22,7 +22,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Tischtennis    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
-OL,4,BStand: 19.Dezember
+OL,4,BStand: 20.Dezember
 OL,5,B 1.D}sseldorf        11   11:0    33:7
 OL,6,B 2.Bremen            11    8:3    27:17
 OL,7,B 3.Saarbr}cken       11    7:4    25:18
@@ -30,9 +30,9 @@ OL,8,B 4.Ochsenhausen      11    7:4    22:19
 OL,9,G 5.Dortmund TT       11    6:5    23:22
 OL,10,G 6.Bad Homburg       11    6:5    23:23
 OL,11,G 7.M}hlhausen        11    5:6    20:25
-OL,12,G 8.Bergneustadt      10    4:6    22:24
+OL,12,G 8.Bergneustadt      11    4:7    24:27
 OL,13,G 9.Grenzau           11    4:7    21:28
 OL,14,G10.Fulda-Maberzell   11    3:8    21:26
-OL,15,B11.Gr}nwettersbach   10    2:8    12:28
+OL,15,B11.Gr}nwettersbach   11    3:8    15:30
 OL,16,B12.Bad K|nigshofen   11    2:9    18:30
 OL,23,D]G400 <-     Frauen Bundesliga -> 415

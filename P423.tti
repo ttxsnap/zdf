@@ -4,25 +4,24 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NHL - Ergebnisse
-OL,3,B19.12.
-OL,4,GN.J.Devils    -GBoston Bruins      G5:2
-OL,5,GFlorida Panth.-GCalgary Flam.      G4:1
-OL,6,GEdmonton Oile.-GUtah            BnVG3:2
-OL,7,GMinnesota Wi. -GMontreal Can.   BnVG3:4
-OL,8,GWinnipeg Jets -GDallas Stars       G4:2
-OL,9,GColumbus B.J. -GL.A.Kings       BnPG6:5
-OL,10,GToronto Leafs -GTampa B.Ligh.      G1:5
-OL,11,GWashington Ca.-GSt.Louis Blu.      G2:5
-OL,12,GVancouver Can.-GSan Jose Sha.      G1:2
-OL,13,B20.12.
-OL,14,GChicago Black.-GOttawa Senat.      G2:5
-OL,15,GBoston Bruins -GPhiladelphia.
-OL,16,GDetroit Red W.-GTampa B.Ligh.
-OL,17,GWinnipeg Jets -GDallas Stars
-OL,18,GBuffalo Sabres-GL.A.Kings
-OL,19,GEdmonton Oile.-GAnaheim Ducks
-OL,20,GN.J.Devils    -GNashville Pr.
-OL,21,GN.Y.Islanders -GN.Y.Rangers
+OL,3,
+OL,4,B20.12.
+OL,5,GChicago Black.-GOttawa Senat.      G2:5
+OL,6,GBoston Bruins -GPhiladelphia.      G1:4
+OL,7,GDetroit Red W.-GTampa B.Ligh.      E0:0
+OL,8,GWinnipeg Jets -GDallas Stars       E0:0
+OL,9,GBuffalo Sabres-GL.A.Kings
+OL,10,GEdmonton Oile.-GAnaheim Ducks
+OL,11,GN.J.Devils    -GNashville Pr.
+OL,12,GN.Y.Islanders -GN.Y.Rangers
+OL,13,GColorado Avs  -GSeattle Krak.
+OL,15,B21.12.
+OL,16,GToronto Leafs -GWashington C.
+OL,17,GFlorida Panth.-GSt.Louis Blu.
+OL,18,GPhiladelphia .-GColumbus B.J.
+OL,19,GVancouver Can.-GUtah
+OL,20,GVegas G.Knigh.-GCarolina Hur.
+OL,21,
 OL,22,
 OL,23,D]G420 <-              Tabellen -> 424
 OL,24,

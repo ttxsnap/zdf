@@ -5,23 +5,26 @@ PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]GBundesliga, 14.Spieltag
 OL,3,
-OL,4,BUnion - Hoffenheim      GSo., 17:30 Uhr
+OL,4,BUnion - Hoffenheim           G1:5G(0:3)
 OL,5,                                 FBerlin
-OL,6,
-OL,7,
-OL,8,BAufstellungen:
-OL,9,
-OL,10,
-OL,11,BUnion Berlin:GR|nnowG-GMa.Friedrich,
-OL,12,GQuerfeld,GVan Den BoschG-GTrimmel,
-OL,13,GAebischer,GRothe,GJeong,GKemleinG-GIlic
-OL,14,G,GLatte Lath
-OL,15,
-OL,16,BHoffenheim:GBaumannG-GCoufal,GHranac,
-OL,17,GMachida,GRotsG-GAvdullahu,GWimmer,
-OL,18,GConte,GDaghimG-GHlozek,GAsllani
-OL,19,
-OL,20,
-OL,21,
-OL,22,BZ:G__.___   BSR:GExner (GER)
+OL,6,BTore:
+OL,7,G0:1 Daghim (7.)     1:5 L{ssig (90.)
+OL,8,G0:2 Hlozek (14.)
+OL,9,G0:3 Daghim (43.)
+OL,10,G0:4 Coufal (64.)
+OL,11,G1:4 Querfeld (79.)
+OL,12,BUnion Berlin:GR|nnowG-CVan Den Bosch,
+OL,13,GQuerfeld,GMa.FriedrichG(46.Burcu)G-
+OL,14,CTrimmelG(72.Haberer),GAebischer,GRothe,
+OL,15,GJeongG(79.Skarke),GKemleinC(46.Sch{fer)
+OL,16,G-GIlic,GLatte LathG(46.Burke)
+OL,17,BHoffenheim:GBaumannG-CMachida,GHranac,
+OL,18,GCoufalG(87.Prass)G-GAvdullahu,GRots,
+OL,19,CConteG(72.Abraha),GWimmerG(78.L{ssig),
+OL,20,GDaghimG-GAsllaniG(72.Kramaric),GHlozek
+OL,21,G(71.Lemperle)
+OL,22,BZ:G21.547   BSR:GExner (GER)
 OL,23,D]G250 <-           Statistiken -> 270
+OL,24,
+OL,26,@
+FL,5FF,5FF,5FF,5FF,5FF,5FF

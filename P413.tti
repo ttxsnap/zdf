@@ -13,7 +13,7 @@ OL,11,GBorken        -GSW Erfurt          G1:3
 OL,12,GUSC M}nster   -GAachen             G2:3
 OL,14,BSonntag, 20.Dezember
 OL,15,GWiesbaden     -GVfB Suhl           G0:3
-OL,17,GVilsbiburg    -GFlacht       B17:00 Uhr
+OL,17,GVilsbiburg    -GFlacht             G3:1
 OL,23,D]G400 <-                   Tabelle ->
 PN,41302
 SC,0002
@@ -21,7 +21,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
-OL,4,BStand: 19.Dezember
+OL,4,BStand: 20.Dezember
 OL,5,B 1.Schwerin              11  31:5    30
 OL,6,B 2.MTV Stuttgart         11  32:9    30
 OL,7,B 3.Dresdner SC           11  26:13   23
@@ -29,9 +29,9 @@ OL,8,B 4.USC M}nster           11  24:16   22
 OL,9,B 5.Wiesbaden             11  25:16   21
 OL,10,B 6.VfB Suhl              11  23:13   21
 OL,11,B 7.Aachen                11  19:23   14
-OL,12,B 8.Vilsbiburg            10  14:23   11
+OL,12,B 8.Vilsbiburg            11  17:24   14
 OL,13,G 9.SW Erfurt             11  14:26   10
-OL,14,G10.Flacht                10   8:26    6
+OL,14,G10.Flacht                11   9:29    6
 OL,15,B11.Borken                11   7:30    4
 OL,16,B12.ETV Hamburg           11   7:30    3
 OL,23,D]G400 <-           Tischtennis -> 414

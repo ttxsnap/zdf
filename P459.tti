@@ -16,8 +16,8 @@ OL,14,BSonntag, 20.Dezember
 OL,15,GNEC Nijmegen  -GADO Den Haag G3:0G(1:0)
 OL,16,GFeyenoord     -GT.Enschede   G1:4G(1:0)
 OL,17,GSC Cambuur    -GGroningen    G1:2G(0:0)
-OL,18,GGo Ahead Eagl.-GAjax         E0:0
-OL,19,GPSV Eindhoven -GPEC Zwolle   B20:00 Uhr
+OL,18,GGo Ahead Eagl.-GAjax         G0:0
+OL,19,GPSV Eindhoven -GPEC Zwolle   G1:0G(0:0)
 OL,23,D]G450 <-                   Tabelle ->
 PN,45902
 SC,0002
@@ -25,8 +25,8 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GNiederlande - Eredivisie
-OL,4,ELive-Tabelle
-OL,5,G 1.PSV Eindhoven 16 12  2  2  54:18  38
+OL,4,BStand: 20.Dezember
+OL,5,G 1.PSV Eindhoven 17 13  2  2  55:18  41
 OL,6,B 2.Ajax          17 10  6  1  42:17  36
 OL,7,G 3.Heerenveen    17 10  4  3  34:19  34
 OL,8,B 4.T.Enschede    16 10  3  3  39:17  33
@@ -39,7 +39,7 @@ OL,14,G10.Go Ahead Eag. 17  5  6  6  27:37  21
 OL,15,G11.Excelsior     16  6  2  8  23:34  20
 OL,16,G12.SC Cambuur    17  5  4  8  33:37  19
 OL,17,G13.FC Utrecht    17  5  4  8  28:44  19
-OL,18,G14.PEC Zwolle    16  4  5  7  17:28  17
+OL,18,G14.PEC Zwolle    17  4  5  8  17:29  17
 OL,19,G15.Sp.Rotterdam  16  4  4  8  26:40  16
 OL,20,B16.Telstar       17  3  5  9  23:34  14
 OL,21,G17.ADO Den Haag  16  2  4 10  19:35  10

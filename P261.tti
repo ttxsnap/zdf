@@ -4,6 +4,7 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]GBundesliga, 14.Spieltag
+OL,3,
 OL,4,BMainz 05 - 1.FC K|ln         G2:2G(2:1)
 OL,5,                                  FMainz
 OL,6,
@@ -16,12 +17,12 @@ OL,12,GPoschG-GWidmerG(26.Nakuzola),GMartel,
 OL,13,GAmiri,GMwene,GJa.LeeG(71.Nebel),GBecker
 OL,14,G(71.K|nigsd|rffer)G-GTietzG(90.
 OL,15,GHollerbach)
-OL,16,B1.FC K|ln:GZielerG-GKrau~
-OL,17,C(59.Thielmann/G 84.Ma.El Mala),
-OL,18,GSimpson-Pusey,GLochoshviliG-CSebulonsen
-OL,19,G,GOkon-Engstler,GSosaG(84.Mensah),
-OL,20,GJohannesson,GMooreG(78.B}lter)G-GAche
-OL,21,G(59.Maina),GSa.El Mala
+OL,16,B1.FC K|ln:GZielerG-CSebulonsen,
+OL,17,GSimpson-Pusey,GLochoshvili,GSosaG(84.
+OL,18,GMensah)G-GKrau~C(59.Thielmann/G(84.
+OL,19,GMa.El Mala),GOkon-Engstler,GJohannesson
+OL,20,G,GMooreG(78.B}lter)G-GAcheG(59.Maina),
+OL,21,GSa.El Mala
 OL,22,BZ:G33.305   BSR:GBurda (GER)
 OL,23,D]G250 <-           Statistiken -> 262
 OL,24,

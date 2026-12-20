@@ -4,6 +4,7 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]G Bundesliga - Torj{ger
+OL,3,
 OL,4,BTorj{ger (Stand 20.Dezember)       Tore
 OL,5,
 OL,6,G 1.Schick         B.Leverkusen       14
@@ -21,8 +22,6 @@ OL,17,G 8.El Mala        1.FC K|ln           7
 OL,18,G  .Nmecha         Bor.Dortmund        7
 OL,19,G  .Olise          FC Bayern           7
 OL,20,G  .Suzuki         SC Freiburg         7
-OL,21,
-OL,22,
 OL,23,D]G250 <-          2.Bundesliga -> 274
 OL,24,
 OL,26,@

@@ -4,25 +4,26 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]GBundesliga, 14.Spieltag
-OL,4,BSchalke 04 - M'gladbach GSo., 19:30 Uhr
+OL,3,
+OL,4,BSchalke 04 - M'gladbach      G2:1G(1:0)
 OL,5,                          FGelsenkirchen
 OL,6,
-OL,7,
-OL,8,BAufstellungen:
-OL,9,
+OL,7,BTore:G1:0 He.Hwang (30.)
+OL,8,G      1:1 Kleindienst (50.)
+OL,9,G      2:1 Ayhan (90.)
 OL,10,
-OL,11,BNoch keine Aufstellungen verf}gbar
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,BZ:G__.___   BSR:GBrand (GER)
+OL,11,BFC Schalke 04:GKariusG-CAyhan,GKatic,
+OL,12,GKurucayG-CGantenbeinG(76.Vozar),
+OL,13,GEl-Faouzi,GTanakaG(70.Bachmann),
+OL,14,GLjubicicG(70.Ti.Becker),GKaraman,
+OL,15,GHe.HwangG(82.Aouchiche)G-GSyllaG(70.
+OL,16,GAdamu)
+OL,17,BM'gladbach:GBatzG-GDiks,GItakuraG(46.
+OL,18,GLeszczynski),GChiarodiaG-GScally,CUno,
+OL,19,CNeuhausG(46.Bolin),GCastropG(90.Herold)
+OL,20,G,GHonoratG(46.Hack),GMohyaG-
+OL,21,GKleindienstG(81.Lidberg)
+OL,22,BZ:G62.278   BSR:GBrand (GER)
 OL,23,D]G250 <-           Statistiken -> 272
 OL,24,
 OL,26,@

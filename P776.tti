@@ -6,21 +6,21 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 1/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BGesamt (M)
-OL,6,G 1.S.Embacher           AUT         586
-OL,7,G 2.M.Lindvik            NOR         423
-OL,8,G 3.M.Ortner             AUT         398
-OL,9,G 4.R.Nikaido            JPN         368
-OL,10,G 5.R.Zimmermann         AUT         367
-OL,11,G 6.R.Kobayashi          JPN         330
-OL,12,G 7.J.H|rl               AUT         324
-OL,13,G 8.A.Lanisek            SLO         310
-OL,14,G 9.I.Langmo             NOR         304
-OL,15,G10.K.Sundal             NOR         275
+OL,6,G 1.S.Embacher           AUT         666
+OL,7,G 2.M.Lindvik            NOR         523
+OL,8,G 3.M.Ortner             AUT         430
+OL,9,G 4.R.Nikaido            JPN         428
+OL,10,G 5.R.Zimmermann         AUT         391
+OL,11,G 6.R.Kobayashi          JPN         375
+OL,12,G 7.J.H|rl               AUT         374
+OL,13,G 8.A.Lanisek            SLO         325
+OL,14,G 9.I.Langmo             NOR         320
+OL,15,G10.K.Sundal             NOR         288
 OL,16,G  .
-OL,17,C20.P.Raimund            GER         110
-OL,18,C22.P.Paschke            GER          95
-OL,19,C31.A.Wellinger          GER          45
-OL,20,C38.L.Roth               GER          24
+OL,17,C21.P.Raimund            GER         130
+OL,18,C22.P.Paschke            GER          97
+OL,19,C27.A.Wellinger          GER          54
+OL,20,C38.L.Roth               GER          35
 OL,23,D]G770 <- ]bersicht     Spenden -> 890
 PN,77602
 SC,0002
@@ -29,16 +29,16 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 2/4
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BNationen (M)
-OL,6,G 1.\sterreich                      2750
-OL,7,G 2.Norwegen                        1751
-OL,8,G 3.Japan                           1441
-OL,9,G 4.Schweiz                          753
-OL,10,G 5.Slowenien                        690
-OL,11,C 6.Deutschland                      527
+OL,6,G 1.\sterreich                      3002
+OL,7,G 2.Norwegen                        1886
+OL,8,G 3.Japan                           1570
+OL,9,G 4.Schweiz                          818
+OL,10,G 5.Slowenien                        741
+OL,11,C 6.Deutschland                      569
 OL,12,G 7.USA                              396
-OL,13,G 8.Polen                            337
-OL,14,G 9.Finnland                         160
-OL,15,G10.Estland                          141
+OL,13,G 8.Polen                            359
+OL,14,G 9.Finnland                         163
+OL,15,G10.Estland                          151
 OL,23,D]G770 <- ]bersicht     Spenden -> 890
 PN,77603
 SC,0003
@@ -46,25 +46,25 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 3/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B20.12. Engelberg/SUI    HS 140 Einzel
-OL,5,G28.12. 4S-Tournee/GER   Quali Oberstd.
-OL,6,B29.12. 4S-Tournee/GER   Oberstdorf
-OL,7,G31.12. 4S-Tournee/GER   Quali Garmisc.
-OL,8,B01.01. 4S-Tournee/GER   Garmisch-Part.
-OL,9,G02.01. 4S-Tournee/AUT   Quali Innsbru.
-OL,10,B03.01. 4S-Tournee/AUT   Innsbruck
-OL,11,G05.01. 4S-Tournee/AUT   Quali Bischof.
-OL,12,B06.01. 4S-Tournee/AUT   Bischofshofen
-OL,13,G16.01. Zakopane/POL     HS 140 Team
-OL,14,B17.01. Zakopane/POL     HS 140 Einzel
-OL,15,G23.01. Sapporo/JPN      HS 137 Einzel
-OL,16,B24.01. Sapporo/JPN      HS 137 Einzel
-OL,17,G30.01. Willingen/GER    HS 147 Einzel
-OL,18,B31.01. Willingen/GER    HS 147 Einzel
-OL,19,G06.02. Lake Placid/USA  HS 128 Einzel
-OL,20,B13.02. Lahti/FIN        HS 130 Team
-OL,21,G14.02. Lahti/FIN        HS 130 Einzel
-OL,22,B20.02. Vikersund/NOR    HS 240 Einzel
+OL,4,B28.12. 4S-Tournee/GER   Quali Oberstd.
+OL,5,G29.12. 4S-Tournee/GER   Oberstdorf
+OL,6,B31.12. 4S-Tournee/GER   Quali Garmisc.
+OL,7,G01.01. 4S-Tournee/GER   Garmisch-Part.
+OL,8,B02.01. 4S-Tournee/AUT   Quali Innsbru.
+OL,9,G03.01. 4S-Tournee/AUT   Innsbruck
+OL,10,B05.01. 4S-Tournee/AUT   Quali Bischof.
+OL,11,G06.01. 4S-Tournee/AUT   Bischofshofen
+OL,12,B16.01. Zakopane/POL     HS 140 Team
+OL,13,G17.01. Zakopane/POL     HS 140 Einzel
+OL,14,B23.01. Sapporo/JPN      HS 137 Einzel
+OL,15,G24.01. Sapporo/JPN      HS 137 Einzel
+OL,16,B30.01. Willingen/GER    HS 147 Einzel
+OL,17,G31.01. Willingen/GER    HS 147 Einzel
+OL,18,B06.02. Lake Placid/USA  HS 128 Einzel
+OL,19,G13.02. Lahti/FIN        HS 130 Team
+OL,20,B14.02. Lahti/FIN        HS 130 Einzel
+OL,21,G20.02. Vikersund/NOR    HS 240 Einzel
+OL,22,B21.02. Vikersund/NOR    HS 240 Einzel
 OL,23,D]G770 <- ]bersicht     Spenden -> 890
 PN,77604
 SC,0004
@@ -72,10 +72,9 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 4/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,G21.02. Vikersund/NOR    HS 240 Einzel
-OL,5,B13.03. Oslo/NOR         HS 134 Einzel
-OL,6,G14.03. Oslo/NOR         HS 134 Einzel
-OL,7,B19.03. Planica/SLO      HS 240 Einzel
-OL,8,G20.03. Planica/SLO      HS 240 Team
-OL,9,B21.03. Planica/SLO      HS 240 Einzel
+OL,4,G13.03. Oslo/NOR         HS 134 Einzel
+OL,5,B14.03. Oslo/NOR         HS 134 Einzel
+OL,6,G19.03. Planica/SLO      HS 240 Einzel
+OL,7,B20.03. Planica/SLO      HS 240 Team
+OL,8,G21.03. Planica/SLO      HS 240 Einzel
 OL,23,D]G770 <- ]bersicht     Spenden -> 890

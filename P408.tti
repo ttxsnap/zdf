@@ -5,22 +5,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
 OL,2,D]G  Sport  D]G          BBL
-OL,4,B3.Spieltag
-OL,6,BMittwoch, 16.Dezember
-OL,7,GBraunschweig  -GALBA Berlin    G 88:103
-OL,9,B12.Spieltag
-OL,11,BFreitag, 18.Dezember
-OL,12,GHamburg       -GLudwigsburg    G 72:87
-OL,13,BSamstag, 19.Dezember
-OL,14,GChemnitz      -GOldenburg      G 92:73
-OL,15,GBamberg       -GHagen          G 98:84
-OL,16,GW}rzburg      -GMitteld.BC     G 95:98
-OL,17,BSonntag, 20.Dezember
-OL,18,GTrier         -GRostock        G 73:94
-OL,19,GBonn          -GFrankfurt      E 87:86
-OL,20,GJena          -GM}nchen        G 65:97
-OL,21,GALBA Berlin   -GVechta         E 55:41
-OL,22,GBraunschweig  -GUlm          B18:00 Uhr
+OL,4,B12.Spieltag
+OL,6,BFreitag, 18.Dezember
+OL,7,GHamburg       -GLudwigsburg    G 72:87
+OL,9,BSamstag, 19.Dezember
+OL,10,GChemnitz      -GOldenburg      G 92:73
+OL,11,GBamberg       -GHagen          G 98:84
+OL,12,GW}rzburg      -GMitteld.BC     G 95:98
+OL,14,BSonntag, 20.Dezember
+OL,15,GTrier         -GRostock        G 73:94
+OL,16,GBonn          -GFrankfurt   BnVG 90:86
+OL,17,GJena          -GM}nchen        G 65:97
+OL,18,GALBA Berlin   -GVechta         G102:88
+OL,19,GBraunschweig  -GUlm            G 64:80
 OL,23,D]G400 <-                   Tabelle ->
 PN,40802
 SC,0002
@@ -28,23 +25,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 2/2
 OL,2,D]G  Sport  D]G     BBL - Tabelle
-OL,4,ELive-Tabelle
+OL,4,BStand: 20.Dezember
 OL,5,G 1.M}nchen        12 11  1 1124:838  22
 OL,6,G 2.Rostock        12  9  3 1072:961  18
 OL,7,G 3.Trier          11  8  3 1042:952  16
-OL,8,G 4.Bonn           12  8  4 1037:967  16
-OL,9,G 5.Ludwigsburg    12  8  4 1046:1007 16
-OL,10,G 6.ALBA Berlin    13  8  5 1101:1069 16
-OL,11,B 7.Frankfurt      11  7  4  971:931  14
-OL,12,B 8.Bamberg        12  7  5 1051:1014 14
-OL,13,B 9.Mitteld.BC     12  7  5 1010:1002 14
-OL,14,B10.Chemnitz       12  5  7 1080:1040 10
-OL,15,G11.Vechta         12  5  7 1013:1060 10
-OL,16,G12.Ulm            11  4  7  913:963   8
+OL,8,G 4.Ludwigsburg    12  8  4 1046:1007 16
+OL,9,G 5.Bonn           12  8  4 1040:967  16
+OL,10,G 6.ALBA Berlin    13  8  5 1148:1116 16
+OL,11,B 7.Frankfurt      11  7  4  971:934  14
+OL,12,B 8.Mitteld.BC     12  7  5 1010:1002 14
+OL,13,B 9.Bamberg        12  7  5 1051:1014 14
+OL,14,B10.Vechta         12  5  7 1060:1107 10
+OL,15,G11.Ulm            12  5  7  993:1027 10
+OL,16,G12.Chemnitz       12  5  7 1080:1040 10
 OL,17,G13.Oldenburg      12  4  8  896:1030  8
 OL,18,G14.Hamburg        12  4  8 1021:1108  8
 OL,19,G15.W}rzburg       12  4  8 1005:1039  8
 OL,20,G16.Hagen          12  3  9 1005:1097  6
-OL,21,B17.Braunschweig   12  3  9 1017:1168  6
+OL,21,B17.Braunschweig   13  3 10 1081:1248  6
 OL,22,B18.Jena           12  2 10  907:1065  4
 OL,23,D]G400 <-            EuroLeague -> 409

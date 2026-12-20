@@ -4,17 +4,15 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NBA - Ergebnisse
-OL,3,
 OL,4,B19.12.
 OL,5,GCharl.Hornets -GPortl.Blaze.BnVG108:119
 OL,6,GAtlanta Hawks -GOrlando Magic  G 99:91
 OL,7,GDallas Mavs   -GChicago Bulls  G128:107
 OL,8,GDenver Nuggets-GL.A.Lakers     G106:114
-OL,9,
 OL,10,B20.12.
-OL,11,GBrooklyn Nets -GWashington W.
-OL,12,GToronto Rapt. -GHouston Rock.
-OL,13,GMemphis Griz. -GPhoenix Suns
+OL,11,GBrooklyn Nets -GWashington W.  E 91:86
+OL,12,GToronto Rapt. -GHouston Rock.  E 66:74
+OL,13,GMemphis Griz. -GPhoenix Suns   E 49:48
 OL,14,GCleveland C.  -GUtah Jazz
 OL,15,GMiami Heat    -GSacramento K.
 OL,16,GAtlanta Hawks -GOklahoma Th.
@@ -22,9 +20,6 @@ OL,17,GN.Orleans P.  -GS.Antonio Sp.
 OL,18,GBoston Celt.  -GDetroit Pist.
 OL,19,GMilwauk.Bucks -GG.S.Warriors
 OL,20,GL.A.Clippers  -GIndiana Pac.
-OL,21,
-OL,22,
 OL,23,D]G420 <-              Tabellen -> 422
-OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

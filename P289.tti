@@ -1,30 +1,34 @@
 DE,ZDF HD
-PN,28900
-SC,0000
+PN,28901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D       Fu~ball
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G         3.Liga
-OL,3,
 OL,4,BSonntag, 20.Dezember
-OL,5,
 OL,6,BStuttg.II - Saarbr}ck.       G0:2G(0:2)
 OL,7,BTore:G0:1 Lee (10.)
 OL,8,G      0:2 Lee (45.)
 OL,9,BZ:G2.725    BSR:G
-OL,10,
-OL,11,BSC Verl - Havelse            E2:2
-OL,12,BTore:G0:1 Schumacher (8.)
-OL,13,G      1:1 Heike (12.)
-OL,14,G      1:2 Paldino (14.)
-OL,15,G      2:2 Kaube (23.)
-OL,16,BZ:G--.---   BSR:G
-OL,17,
-OL,18,BD}sseldorf - RW Essen   GSo., 19:30 Uhr
-OL,19,BTore:
-OL,20,BZ:G--.---   BSR:G
-OL,21,
-OL,22,
+OL,11,BSC Verl - Havelse            G4:3G(2:2)
+OL,12,BTore:
+OL,13,G0:1 Schumacher (8.)G4:2 Lehmann (62.)
+OL,14,G1:1 Heike (12.)   G4:3 Velasco (90.)
+OL,15,G1:2 Paldino (14.)
+OL,16,G2:2 Kaube (23.)
+OL,17,G3:2 Kaube (54.)
+OL,18,BZ:G1.916    BSR:G
+OL,23,D]G250 <-                    weiter ->
+PN,28902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]G         3.Liga
+OL,4,BSonntag, 20.Dezember
+OL,6,BD}sseldorf - RW Essen        G2:1G(1:1)
+OL,7,BTore:G0:1 Sietan (7.)
+OL,8,G      1:1 Schleusener (21.)
+OL,9,G      2:1 Schleusener (57.)
+OL,10,BZ:G49.044   BSR:G
 OL,23,D]G250 <-  ]bersicht Fu~ball IV -> 290
-OL,24,
-OL,26,@
-FL,5FF,5FF,5FF,5FF,5FF,5FF

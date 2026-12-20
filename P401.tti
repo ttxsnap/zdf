@@ -1,27 +1,35 @@
 DE,ZDF HD
-PN,40100
-SC,0000
+PN,40101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D      Eishockey
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
 OL,2,D]G  Sport  D]G          DEL
-OL,3,
 OL,4,B28.Spieltag
-OL,5,
 OL,6,BSonntag, 20.Dezember
 OL,7,GK|ln      -GMannh.BnVG2:1G(0:0 0:1 1:0)
 OL,8,GBerlin    -GIngolsta.G3:4G(0:0 1:3 2:1)
 OL,9,GAugsburg  -GBreme.BnVG3:2G(1:0 1:0 0:2)
-OL,10,
-OL,11,GN}rnberg  -GStraubingE1:1G(1:1 : :)
-OL,12,GM}nchen   -GKrefeld  E1:0G(1:0 : :)
-OL,13,GSchwenni. -GIserlohn E0:1G(0:1 : :)
-OL,14,
-OL,15,GFrankfurt -GWolfsburgG-:-G(-:- -:- -:-)
-OL,16,
-OL,17,
-OL,18,
-OL,22,
+OL,10,GN}rnberg  -GStraubingG4:2G(1:1 1:0 2:1)
+OL,11,GM}nchen   -GKrefeld  G2:0G(1:0 1:0 0:0)
+OL,12,GSchwenni. -GIserlohn G4:2G(0:1 2:0 2:1)
+OL,13,GFrankfurt -GWolfs.BnPG5:4G(3:1 1:2 0:1)
+OL,15,B29.Spieltag
+OL,17,BMittwoch, 23.Dezember
+OL,18,GK|ln      -GAugsburg G-:-G(-:- -:- -:-)
+OL,19,GN}rnberg  -GFrankfurtG-:-G(-:- -:- -:-)
+OL,20,GKrefeld   -GWolfsburgG-:-G(-:- -:- -:-)
+OL,21,GMannheim  -GStraubingG-:-G(-:- -:- -:-)
+OL,22,GBremerhav.-GIngolsta.G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                    weiter ->
+PN,40102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
+OL,2,D]G  Sport  D]G          DEL
+OL,4,B29.Spieltag
+OL,6,BMittwoch, 23.Dezember
+OL,7,GIserlohn  -GBerlin   G-:-G(-:- -:- -:-)
+OL,8,GM}nchen   -GSchwenni.G-:-G(-:- -:- -:-)
 OL,23,D]G400 <-               Tabelle -> 402
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF

@@ -4,17 +4,26 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  A]G       zdf_neo
 OL,2,D]GZDFvision
+OL,3,
 OL,4,CJetzt in ZDFneo
-OL,6, 17:15  Schneewittchen und der Zauber
-OL,7,        der Zwerge
-OL,8, 18:45  Arthur Weihnachtsmann
-OL,9,        USA/2011
+OL,5,
+OL,6, 21:55  Fantomas gegen Interpol
+OL,7,        FRA/1965
+OL,8, 23:25  Fantomas bedroht die Welt
+OL,9,        FRA/1967
+OL,10,
 OL,11,CProgramm
+OL,12,
 OL,13, Heute .............................C716
+OL,14,
 OL,15, Morgen ............................C718
+OL,16,
 OL,17, ]bermorgen ........................C719
+OL,18,
 OL,19, Jetzt inCZDFinfoG..................C710
 OL,21, 3-Tage-Vorschau ...................C711
+OL,22,
 OL,23,D]G700 <-A             ]GWeiter -> 716
-OL,26,@}H`|IPnjKHfJpJLHfbpKPHfJ
+OL,24,
+OL,26,@}H`|IPnjPHfjpjQHfRpk@HfB
 FL,8FF,8FF,8FF,8FF,8FF,8FF

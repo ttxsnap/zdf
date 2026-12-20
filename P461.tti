@@ -15,9 +15,9 @@ OL,12,GLommel        -GLa Louviere  G3:3G(1:1)
 OL,13,GCharleroi SC  -GKRC Genk     G2:3G(1:1)
 OL,15,BSonntag, 20.Dezember
 OL,16,GStand.L}ttich -GAnderlecht   G0:2G(0:1)
-OL,17,GSt.Truiden    -GKortrijk     E3:0G(2:0)
-OL,18,GSt.Gilloise   -GFC Br}gge    B18:30 Uhr
-OL,19,GKVC Westerlo  -GKAA Gent     B19:15 Uhr
+OL,17,GSt.Truiden    -GKortrijk     G5:1G(2:0)
+OL,18,GSt.Gilloise   -GFC Br}gge    G2:2G(2:1)
+OL,19,GKVC Westerlo  -GKAA Gent     G3:2G(2:0)
 OL,23,D]G450 <-                   Tabelle ->
 PN,46102
 SC,0002
@@ -25,23 +25,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]G  Belgien - Pro League
-OL,4,ELive-Tabelle
-OL,5,G 1.St.Gilloise   14 12  2  0  38:8   38
-OL,6,B 2.FC Br}gge     14 11  1  2  35:14  34
+OL,4,BStand: 20.Dezember
+OL,5,G 1.St.Gilloise   15 12  3  0  40:10  39
+OL,6,B 2.FC Br}gge     15 11  2  2  37:16  35
 OL,7,G 3.Anderlecht    15 10  2  3  21:12  32
-OL,8,B 4.KAA Gent      14  9  2  3  23:12  29
+OL,8,B 4.KAA Gent      15  9  2  4  25:15  29
 OL,9,G 5.Charleroi SC  15  9  2  4  30:21  29
 OL,10,G 6.KRC Genk      15  6  4  5  27:22  22
 OL,11,G 7.Stand.L}ttich 15  6  3  6  25:24  21
 OL,12,G 8.Zulte Waregem 15  5  4  6  23:27  19
 OL,13,G 9.Lommel        15  4  6  5  20:20  18
 OL,14,G10.SK Beveren    15  5  3  7  18:24  18
-OL,15,G11.St.Truiden    15  4  5  6  32:29  17
-OL,16,G12.Oud-Heverlee  15  4  4  7  16:21  16
-OL,17,G13.Antwerpen     15  4  4  7  23:29  16
-OL,18,G14.Cercle        15  4  4  7  21:29  16
-OL,19,G15.KVC Westerlo  14  4  2  8  27:35  14
+OL,15,G11.St.Truiden    15  4  5  6  34:30  17
+OL,16,G12.KVC Westerlo  15  5  2  8  30:37  17
+OL,17,G13.Oud-Heverlee  15  4  4  7  16:21  16
+OL,18,G14.Antwerpen     15  4  4  7  23:29  16
+OL,19,G15.Cercle        15  4  4  7  21:29  16
 OL,20,G16.Mechelen      15  3  4  8  16:33  13
 OL,21,B17.La Louviere   15  3  3  9  20:32  12
-OL,22,B18.Kortrijk      15  1  3 11   7:30   6
+OL,22,B18.Kortrijk      15  1  3 11   8:32   6
 OL,23,D]G450 <-          Griechenland -> 462

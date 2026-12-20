@@ -11,8 +11,8 @@ OL,7,F                      Sp   S   N    PCT
 OL,8,GBoston Celt.          28  20   8   .714
 OL,9,GPhilad.76ers          28  19   9   .679
 OL,10,GN.Y.Knicks            28  15  13   .536
-OL,11,GToronto Rapt.         27  11  16   .407
-OL,12,GBrooklyn Nets         27   9  18   .333
+OL,11,GToronto Rapt.         28  11  17   .393
+OL,12,GBrooklyn Nets         28  10  18   .357
 OL,14,BEastern Conference - Central Division
 OL,15,F                      Sp   S   N    PCT
 OL,16,GDetroit Pist.         27  16  11   .593
@@ -33,7 +33,7 @@ OL,7,F                      Sp   S   N    PCT
 OL,8,GMiami Heat            27  18   9   .667
 OL,9,GAtlanta Hawks         27  17  10   .630
 OL,10,GOrlando Magic         27  14  13   .519
-OL,11,GWashington W.         28  10  18   .357
+OL,11,GWashington W.         29  10  19   .345
 OL,12,GCharl.Hornets         27   9  18   .333
 OL,14,BWestern Conference - Northwest Division
 OL,15,F                      Sp   S   N    PCT
@@ -54,14 +54,14 @@ OL,6,BWestern Conference - Pacific Division
 OL,7,F                      Sp   S   N    PCT
 OL,8,GL.A.Lakers            28  22   6   .786
 OL,9,GG.S.Warriors          27  14  13   .519
-OL,10,GPhoenix Suns          27  13  14   .481
+OL,10,GPhoenix Suns          28  13  15   .464
 OL,11,GL.A.Clippers          26   5  21   .192
 OL,12,GSacramento K.         26   4  22   .154
 OL,14,BWestern Conference - Southwest Division
 OL,15,F                      Sp   S   N    PCT
 OL,16,GS.Antonio Sp.         29  23   6   .793
-OL,17,GHouston Rock.         28  21   7   .750
-OL,18,GMemphis Griz.         29  19  10   .655
+OL,17,GHouston Rock.         29  22   7   .759
+OL,18,GMemphis Griz.         30  20  10   .667
 OL,19,GDallas Mavs           27  16  11   .593
 OL,20,GN.Orleans P.          29   8  21   .276
 OL,23,D]G420 <-                   NHL -> 423

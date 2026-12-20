@@ -18,9 +18,9 @@ OL,13,F20:15 Dr. Nice ....................F330
 OL,14,      FDas WeihnachtswunderCUT AD
 OL,15, 21:45 heute journal ...............G315
 OL,16,       WetterCUT
-OL,17,F22:15 Sportler des Jahres 2026 ....F331
-OL,18,      FGala aus dem Kurhaus in Baden-
-OL,19,      FBadenCUT
+OL,17,C22:15 Sportler des Jahres 2026 ....C331
+OL,18,      CGala aus dem Kurhaus in Baden-
+OL,19,      CBaden UT
 OL,23,D]G300 <-       A]Gab 23:45 Uhr -> 303/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,30302
@@ -35,7 +35,7 @@ OL,6,       Fu~balltrainerCUTG...........G332
 OL,7,F00:30 ZDFheuteCUT
 OL,8, 00:35 ZDF-History .................G334
 OL,9,       Heldinnen der Leinwand - Die
-OL,10,       gro~en FilmstarsCUT
+OL,10,       gro~en Filmstars
 OL,11,F01:20 Terra X History
 OL,12,      FRomy und Magda Schneider: Mutter,
 OL,13,      FTochter, Rivalinnen?CUTF.....F335

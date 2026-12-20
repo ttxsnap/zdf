@@ -4,65 +4,65 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 1/4
-OL,2,D]G Service      Ziehungen 08.12.2026
+OL,2,D]G Service      Ziehungen 15.12.2026
 OL,4,CGeldziehungG(5 Sterne-Lose)
-OL,6,C1.RangG2.000.000/500.000 EuroC7 327 758
-OL,7,C2.RangG1.000.000/250.000 EuroC4 914 555
-OL,8,                              C7 709 044
-OL,10,C3.RangG  500.000/125.000 EuroC3 613 604
-OL,11,C                              4 604 404
-OL,12,C                              1 286 489
-OL,13,                              C8 430 785
-OL,14,C4.RangG  200.000/ 50.000 EuroC  169 737
-OL,16,C5.RangG   20.000/  5.000 EuroC   37 311
-OL,17,C6.RangG    2.000/    500 EuroC    5 923
-OL,19,C7.RangG      200/     50 EuroC      472
-OL,20,C8.RangG       20/      5 EuroC       80
+OL,6,C1.RangG2.000.000/500.000 EuroC3 694 369
+OL,7,C2.RangG1.000.000/250.000 EuroC7 730 596
+OL,8,                              C5 390 710
+OL,10,C3.RangG  500.000/125.000 EuroC0 440 776
+OL,11,C                              9 780 879
+OL,12,C                              9 371 294
+OL,13,                              C2 930 087
+OL,14,C4.RangG  200.000/ 50.000 EuroC  038 904
+OL,16,C5.RangG   20.000/  5.000 EuroC   34 847
+OL,17,C6.RangG    2.000/    500 EuroC    3 632
+OL,19,C7.RangG      200/     50 EuroC      735
+OL,20,C8.RangG       20/      5 EuroC       32
 OL,23,D]G555 <-     Ohne Gew{hr        C]D->
 PN,56002
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 2/4
-OL,2,D]G Service      Ziehungen 08.12.2026
+OL,2,D]G Service      Ziehungen 15.12.2026
 OL,4,CSupergewinnG(5 Sterne-Lose und Xtra-
-OL,5, Superlose) 2 Millionen EuroC  4 434 369
+OL,5, Superlose) 2 Millionen EuroC  0 139 916
 OL,7,CTraumhausziehungG(5 Sterne-Lose und
 OL,8, Xtra-Superlose)
-OL,9,C1.RangG 1.000.000 Euro/C      4 813 094
+OL,9,C1.RangG 1.000.000 Euro/C      8 432 425
 OL,10,           500.000 Euro
-OL,11,C2.RangG    50.000 EuroC         839 704
-OL,12,C3.RangG     5.000 EuroC          30 630
-OL,13,C4.RangG       500 EuroC           7 465
-OL,14,C5.RangG      7,50 EuroC              75
-OL,15,C5.RangG      7,50 EuroC              91
+OL,11,C2.RangG    50.000 EuroC         804 962
+OL,12,C3.RangG     5.000 EuroC          25 706
+OL,13,C4.RangG       500 EuroC           7 450
+OL,14,C5.RangG      7,50 EuroC              77
+OL,15,C5.RangG      7,50 EuroC              56
 OL,17,CHaushaltsgeldziehungG(5 Sterne-Lose und
 OL,18, Xtra-Superlose)
-OL,19,C1.RangG     6.000 EuroC       5 634 601
-OL,20,C2.RangG        50 EuroC             104
+OL,19,C1.RangG     6.000 EuroC       1 564 776
+OL,20,C2.RangG        50 EuroC             710
 OL,23,D]G555 <-     Ohne Gew{hr        C]D->
 PN,56003
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D    Aktion Mensch D 3/4
-OL,2,D]G Service      Ziehungen 08.12.2026
+OL,2,D]G Service      Ziehungen 15.12.2026
 OL,4,CRentenziehungG(5 Sterne-Lose)
-OL,5,C1.RangG     5.000 EuroC     8 405 071
-OL,6,C                            0 672 877
-OL,7,C2.RangG       100 EuroC           593
+OL,5,C1.RangG     5.000 EuroC     4 495 088
+OL,6,C                            2 042 517
+OL,7,C2.RangG       100 EuroC           421
 OL,9,CGl}cks-Los
 OL,10,CRangG Sofort-,   Kombi-,    Dauergewinn
-OL,11,C1.    0 107 439  9 517 299  8 864 921
-OL,12,C2.      107 439    517 299    864 921
-OL,13,C3.       07 439     17 299     64 921
-OL,14,C4.        7 439      7 299      4 921
-OL,15,C5.          439        299        921
-OL,16,C6.           39         99         21
+OL,11,C1.    5 523 775  6 996 470  4 829 158
+OL,12,C2.      523 775    996 470    829 158
+OL,13,C3.       23 775     96 470     29 158
+OL,14,C4.        3 775      6 470      9 158
+OL,15,C5.          775        470        158
+OL,16,C6.           75         70         58
 OL,18,CGl}cks-LosGZusatzspiel
-OL,19,C1. RangG          12.500 EuroC 12 608
-OL,21, N{chste Ziehung: C15.12.2026
-OL,22, Ver|ffentlichung:C20.12.2026, 18:55 Uhr
+OL,19,C1. RangG          12.500 EuroC 83 537
+OL,21, N{chste Ziehung: C22.12.2026
+OL,22, Ver|ffentlichung:C27.12.2026, 18:55 Uhr
 OL,23,D]G555 <-     Ohne Gew{hr        C]D->
 PN,56004
 SC,0004

@@ -16,10 +16,10 @@ OL,12,G 3.Sinayoko       Paris FC            9
 OL,14,BItalien - Serie A
 OL,15,G 1.Malen          AS Rom             14
 OL,16,G 2.Gustavo Varela AC Monza           13
-OL,17,G 3.Krstovic       Atal.Bergamo       10
+OL,17,G 3.Krstovic       Atal.Bergamo       11
 OL,19,BSpanien - Primera Division
 OL,20,G 1.Raphinha       FC Barcelona       24
-OL,21,G 2.Mbappe         Real Madrid        15
+OL,21,G 2.Mbappe         Real Madrid        17
 OL,22,G 3.Zabiri         Racing             13
 OL,23,D]G450 <-                    weiter ->
 PN,46902
@@ -33,9 +33,9 @@ OL,5,G 1.van Bergen     Groningen          13
 OL,6,G 2.Willumsson     Groningen          12
 OL,7,G 3.Mijnans        PSV Eindhoven      10
 OL,9,BBelgien - Pro League
-OL,10,G 1.Tresoldi       FC Br}gge          10
-OL,11,G 2.Bassette       KVC Westerlo        9
-OL,12,G  .Durosinmi      KRC Genk            9
+OL,10,G 1.Tresoldi       FC Br}gge          11
+OL,11,G 2.Bassette       KVC Westerlo       10
+OL,12,G 3.Durosinmi      KRC Genk            9
 OL,14,BPortugal - Primeira Liga
 OL,15,G 1.Pavlidis       SL Benfica         16
 OL,16,G 2.Suarez         Sp.Lissabon         9
@@ -52,7 +52,7 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 3/3
 OL,2,D]G  Sport  D]G        Torj{ger
 OL,4,BSchweiz - Super League             Tore
-OL,5,G 1.Essende        Young Boys         21
+OL,5,G 1.Essende        Young Boys         22
 OL,6,G 2.Celar          FC Basel           10
 OL,7,G 3.Nivokazi       FC Sion             9
 OL,9,B\sterreich - Bundesliga
@@ -62,9 +62,9 @@ OL,12,G 3.Dahl           Rapid Wien         10
 OL,14,BGriechenland - Super League
 OL,15,G 1.Zivkovic       PAOK                9
 OL,16,G 2.Jota Silva     Olymp.Pir{us        8
-OL,17,G 3.Jovic          AEK Athen           7
+OL,17,G 3.Dessers        Panathinaikos       7
 OL,19,BT}rkei - S}perLig
 OL,20,G 1.Orban          Amed SFK           16
-OL,21,G 2.Vlahovic       Besiktas           14
+OL,21,G 2.Vlahovic       Besiktas           15
 OL,22,G 3.Salah          Trabzonspor        11
 OL,23,D]G450 <-  ]bersicht Fu~ball VI -> 470

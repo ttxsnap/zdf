@@ -6,15 +6,25 @@ OL,1,D]G ZDFtext  B]D      Bundesliga
 OL,2,D]G  Sport  D]G   Live-Spielanalyse
 OL,3,
 OL,4,B                Freiburg    Stuttgart
-OL,6,BTore                1            1
+OL,5,
+OL,6,BTore                2            1
+OL,7,
 OL,8,BTorsch}sse
-OL,9,G - aufs Tor         4            4
-OL,10,G - vorbei          10            7
-OL,13,BEcken               3            7
-OL,15,BBallbesitz        46 %         54 %
-OL,16,BFreist|~e           3            8
-OL,18,BFouls gespielt      6            3
+OL,9,G - aufs Tor         7            5
+OL,10,G - vorbei          11            8
+OL,11,
+OL,12,
+OL,13,BEcken               5            9
+OL,14,
+OL,15,BBallbesitz        48 %         52 %
+OL,16,BFreist|~e           4            8
+OL,17,
+OL,18,BFouls gespielt      6            5
 OL,19,BAbseits             2            0
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G250 <-      Union-Hoffenheim -> 269
+OL,24,
 OL,26,@
 FL,5FF,5FF,5FF,5FF,5FF,5FF
