@@ -3,7 +3,7 @@ PN,74701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 21. Dezember
 OL,5, 20:15  Nord Nord Mord - Sievers und die
@@ -31,7 +31,7 @@ PN,74702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CDonnerstag, 24. Dezember
 OL,5, 16:30  Das Traumschiff
@@ -59,7 +59,7 @@ PN,74703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CFreitag, 25. Dezember
 OL,5, 15:40  Das Traumschiff
@@ -76,89 +76,104 @@ OL,15,        Preu~ler
 OL,16,        Abenteuerfilm CH/D/2024
 OL,17,F13:45  Eine fast perfekte Bescherung
 OL,18,       FWeihnachtsfilm D/2025
-OL,19, 20:15  Das Traumschiff
-OL,20,        Nil
-OL,21,        Liebesfilm D/2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iRmjJHF`|ISpJ@HFhpKAHfZtjDHF@tKHHF`
-OL,26,AyjIHfbykJHfI{JPHfJ{kPHfb
+OL,26,AyjIHfbykJHfI
 PN,74704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 26. Dezember
-OL,5, 21:45  Kreuzfahrt ins Gl}ck
-OL,6,        Hochzeitsreise nach Sardinien
-OL,7,        Liebesfilm D/2017
-OL,8,F23:20  James Bond 007 - Die Welt ist
-OL,9,       Fnicht genug
-OL,10,       FUSA/GB/1999
-OL,11, 01:20  James Bond 007 - Der Mann mit
-OL,12,        dem goldenen Colt
-OL,13,        GB/USA/1974
-OL,14,       CSonntag, 27. Dezember
-OL,15,F07:15  Heidi
-OL,16,       FFamilienfilm D/CH/FRA/2015
-OL,17, 20:15  Vulkanherzen
-OL,18,        Familienfilm D/2026
-OL,19,F22:00  Inspector Barnaby
-OL,20,       FVon Hunden und Menschen
-OL,21,       FKrimireihe GB/2023
+OL,5, 20:15  Das Traumschiff
+OL,6,        Nil
+OL,7,        Liebesfilm D/2026
+OL,8,F21:45  Kreuzfahrt ins Gl}ck
+OL,9,       FHochzeitsreise nach Sardinien
+OL,10,       FLiebesfilm D/2017
+OL,11, 23:20  James Bond 007 - Die Welt ist
+OL,12,        nicht genug
+OL,13,        USA/GB/1999
+OL,14,F01:20  James Bond 007 - Der Mann mit
+OL,15,       Fdem goldenen Colt
+OL,16,       FGB/USA/1974
+OL,17,       CSonntag, 27. Dezember
+OL,18, 07:15  Heidi
+OL,19,        Familienfilm D/CH/FRA/2015
+OL,20,F20:15  Vulkanherzen
+OL,21,       FFamilienfilm D/2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ISmjPHfbpjQHFP|iSsj@HFPskAHfJwjCHfJ
-OL,26,AwkDHfAyJPHfJ{JQHF@{kQHFX
+OL,26,@}Ha|ISmJPHfJpjPHfbsjQHFP|iSvj@HFPvkAHfJ
+OL,26,AzjCHfJzkDHfA|JPHfJ|kPHfb
 PN,74705
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/7
 OL,2,D]G Programm           Spielfilm
-OL,4,       CMontag, 28. Dezember
-OL,5, 22:55  Stockholm Bloodbath
-OL,6,        SWE/DK/2024
-OL,7,F01:15  Gropiusstadt Supernova
-OL,8,       FDrama D/2026
-OL,9, 02:25  Stockholm Bloodbath
-OL,10,        SWE/DK/2024
-OL,11,       CDienstag, 29. Dezember
-OL,12,F23:00  James Bond 007 - Stirb an einem
-OL,13,       Fanderen Tag
-OL,14,       FUSA/2002
-OL,15,       CMittwoch, 30. Dezember
-OL,16, 20:15  Der Kommissar und der See -
-OL,17,        Sp{tlese
-OL,18,        Krimi D/2026
+OL,4,       CSonntag, 27. Dezember
+OL,5, 22:00  Inspector Barnaby
+OL,6,        Von Hunden und Menschen
+OL,7,        Krimireihe GB/2023
+OL,8,       CMontag, 28. Dezember
+OL,9,F22:55  Stockholm Bloodbath
+OL,10,       FSWE/DK/2024
+OL,11, 01:15  Gropiusstadt Supernova
+OL,12,        Drama D/2026
+OL,13,F02:25  Stockholm Bloodbath
+OL,14,       FSWE/DK/2024
+OL,15,       CDienstag, 29. Dezember
+OL,16, 23:00  James Bond 007 - Stirb an einem
+OL,17,        anderen Tag
+OL,18,        USA/2002
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmJQHfj|iToj@HfJqJAHfRqKBHfbtjQHF@
-OL,26,Atk@HfB|IXxJPHfJxkPHfb
+OL,26,@}Ha|iSmJQHF@|ITqJQHfj|iTsj@HfJuJAHfRuKB
+OL,26,AHfbxjQHF@xk@HfB
 PN,74706
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/7
 OL,2,D]G Programm           Spielfilm
-OL,4,       CDonnerstag, 31. Dezember
-OL,5, 11:20  Rosamunde Pilcher: Vollkommen
-OL,6,        unerwartet
-OL,7,        Nach der Kurzgeschichte "The
-OL,8,        light"
-OL,9,        Liebesfilm D/2015
-OL,10,F12:50  Das Traumschiff
-OL,11,       FBali
-OL,12,       FD/2012
-OL,13, 14:25  Das Traumschiff
-OL,14,        Mauritius
-OL,15,        Liebesfilm D/2014
-OL,16,       CFreitag, 1. Januar
-OL,17,F20:15  Das Traumschiff
-OL,18,       FVietnam: Phu Quoc
-OL,19,       FLiebesfilm D/2026
+OL,4,       CMittwoch, 30. Dezember
+OL,5, 20:15  Der Kommissar und der See -
+OL,6,        Sp{tlese
+OL,7,        Krimi D/2026
+OL,8,       CDonnerstag, 31. Dezember
+OL,9,F11:20  Rosamunde Pilcher: Vollkommen
+OL,10,       Funerwartet
+OL,11,       FNach der Kurzgeschichte "The
+OL,12,       Flight"
+OL,13,       FLiebesfilm D/2015
+OL,14, 12:50  Das Traumschiff
+OL,15,        Bali
+OL,16,        D/2012
+OL,17,F14:25  Das Traumschiff
+OL,18,       FMauritius
+OL,19,       FLiebesfilm D/2014
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmjHHFPrJIHFhuJJHfRuKKHF@qi@yJPHfJ
-OL,26,AykPHfb
+OL,26,@}Ha|IXmJPHfJ|iXqjHHFPvJIHFhyJJHfRyKKHF@
+OL,26,A
+PN,74707
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/7
+OL,2,D]G Programm           Spielfilm
+OL,4,       CFreitag, 1. Januar
+OL,5, 20:15  Das Traumschiff
+OL,6,        Vietnam: Phu Quoc
+OL,7,        Liebesfilm D/2026
+OL,8,F21:45  Kreuzfahrt ins Gl}ck
+OL,9,       FHochzeitsreise nach Norwegen
+OL,10,       FLiebesfilm D/2018
+OL,11, 23:20  Holland
+OL,12,        USA/2025
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Haqi@mJPHfJpjPHfbsjQHFPsk@HF@

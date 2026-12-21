@@ -8,13 +8,14 @@ OL,3,
 OL,4,B20.12.
 OL,5,GChicago Black.-GOttawa Senat.      G2:5
 OL,6,GBoston Bruins -GPhiladelphia.      G1:4
-OL,7,GDetroit Red W.-GTampa B.Ligh.      E0:0
-OL,8,GWinnipeg Jets -GDallas Stars       E0:0
-OL,9,GBuffalo Sabres-GL.A.Kings
-OL,10,GEdmonton Oile.-GAnaheim Ducks
-OL,11,GN.J.Devils    -GNashville Pr.
-OL,12,GN.Y.Islanders -GN.Y.Rangers
-OL,13,GColorado Avs  -GSeattle Krak.
+OL,7,GDetroit Red W.-GTampa B.Ligh.      G4:1
+OL,8,GWinnipeg Jets -GDallas Stars       G3:5
+OL,9,GBuffalo Sabres-GL.A.Kings          G5:2
+OL,10,GEdmonton Oile.-GAnaheim Ducks      G3:2
+OL,11,GN.J.Devils    -GNashville Pr.      G2:3
+OL,12,GN.Y.Islanders -GN.Y.Rangers     BnVG4:3
+OL,13,GColorado Avs  -GSeattle Krak.   BnVG5:4
+OL,14,
 OL,15,B21.12.
 OL,16,GToronto Leafs -GWashington C.
 OL,17,GFlorida Panth.-GSt.Louis Blu.

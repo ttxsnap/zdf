@@ -4,7 +4,6 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]D      Pollenflug
 OL,2,D]G Wetter       So 20.12.26 11 Uhr
-OL,3,
 OL,4,FNorden
 OL,5, Zur Zeit kein Pollenflug
 OL,6,
@@ -26,4 +25,5 @@ OL,21,
 OL,22,
 OL,23,D]G170 <-            ]DUV-Index -> 180
 OL,24,
+OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF

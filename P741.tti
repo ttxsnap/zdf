@@ -4,70 +4,70 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 1/3
-OL,2,D]G Bouquet   Sonntag, 20.12.2026
+OL,2,D]G Bouquet   Montag, 21.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F21:05 - Konzert
-OL,7,G23:00 - Nachrichten
-OL,8,F23:10 - Sp{tausgabe
-OL,9,G23:25 - Presseschau
-OL,10,F23:30 - Aus den L{ndern
-OL,11,G23:57 - National- und Europahymne
-OL,12,F00:00 - Nachrichten
-OL,13,G00:05 - Deutschlandfunk Radionacht
-OL,14,F00:05 - Fazit
-OL,15,G01:00 - Nachrichten
-OL,16,F01:05 - Klassik-Pop-et cetera
-OL,17,G02:00 - Nachrichten
-OL,18,F02:05 - Zur Person
-OL,19,G03:00 - Nachrichten
-OL,20,F03:05 - Information
-OL,21,G03:35 - Sport
+OL,6,F00:05 - Deutschlandfunk Radionacht
+OL,7,G00:05 - Fazit
+OL,8,F01:00 - Nachrichten
+OL,9,G01:05 - Klassik-Pop-et cetera
+OL,10,F02:00 - Nachrichten
+OL,11,G02:05 - Zur Person
+OL,12,F03:00 - Nachrichten
+OL,13,G03:05 - Information
+OL,14,F03:35 - Sport
+OL,15,G03:40 - Information
+OL,16,F03:52 - Kalenderblatt
+OL,17,G03:57 - Sternzeit
+OL,18,F04:00 - Nachrichten
+OL,19,G04:05 - Fr}hausgabe
+OL,20,F04:55 - Kommentar
+OL,21,G05:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74102
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
-OL,2,D]G Bouquet   Sonntag, 20.12.2026
+OL,2,D]G Bouquet   Montag, 21.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F03:57 - Sternzeit
-OL,7,G04:00 - Nachrichten
-OL,8,F04:05 - Fr}hausgabe
-OL,9,G04:55 - Kommentar
-OL,10,F05:00 - Nachrichten
-OL,11,G05:05 - Fr}hausgabe
-OL,12,F05:30 - Nachrichten
-OL,13,G05:35 - Fr}hausgabe
-OL,14,F05:45 - Sport
-OL,15,G05:49 - Fr}hausgabe
-OL,16,F05:55 - Presseschau
-OL,17,G06:00 - Nachrichten
-OL,18,F06:10 - Informationen am Morgen
-OL,19,G06:30 - Nachrichten
-OL,20,F07:00 - Nachrichten
-OL,21,G07:05 - Presseschau
+OL,6,F05:35 - Fr}hausgabe
+OL,7,G05:45 - Sport
+OL,8,F05:49 - Fr}hausgabe
+OL,9,G05:55 - Presseschau
+OL,10,F06:00 - Nachrichten
+OL,11,G06:10 - Informationen am Morgen
+OL,12,F06:30 - Nachrichten
+OL,13,G07:00 - Nachrichten
+OL,14,F07:05 - Presseschau
+OL,15,G07:30 - Nachrichten
+OL,16,F07:35 - Wirtschaft
+OL,17,G07:54 - Sport
+OL,18,F08:00 - Nachrichten
+OL,19,G08:30 - Nachrichten
+OL,20,F08:35 - Wirtschaft
+OL,21,G08:50 - Presseschau
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74103
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
-OL,2,D]G Bouquet   Sonntag, 20.12.2026
+OL,2,D]G Bouquet   Montag, 21.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F07:54 - Sport
-OL,7,G08:00 - Nachrichten
-OL,8,F08:30 - Nachrichten
-OL,9,G08:35 - Wirtschaft
-OL,10,F08:50 - Presseschau
-OL,11,G09:00 - Nachrichten
-OL,12,F09:10 - Europa
-OL,13,G09:30 - Nachrichten
-OL,14,F09:49 - Kalenderblatt
-OL,15,G09:55 - Morgenandacht
-OL,16,F10:00 - Nachrichten
-OL,17,G10:10 - Im Dialog
-OL,18,F11:00 - Nachrichten
-OL,19,G12:00 - Nachrichten
-OL,20,F12:10 - Informationen am Mittag
-OL,21,G12:30 - Nachrichten
+OL,6,F09:30 - Nachrichten
+OL,7,G09:49 - Kalenderblatt
+OL,8,F09:55 - Morgenandacht
+OL,9,G10:00 - Nachrichten
+OL,10,F10:10 - Im Dialog
+OL,11,G11:00 - Nachrichten
+OL,12,F12:00 - Nachrichten
+OL,13,G12:10 - Informationen am Mittag
+OL,14,F12:30 - Nachrichten
+OL,15,G12:50 - Internationale Presseschau
+OL,16,F13:00 - Nachrichten
+OL,17,G13:30 - Hintergrund Religion
+OL,18,F14:00 - Nachrichten
+OL,19,G14:10 - Wissen aktuell
+OL,20,F14:57 - Sternzeit
+OL,21,G15:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
