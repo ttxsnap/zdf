@@ -5,23 +5,23 @@ PS,8240
 OL,1,D] GZDFtext B]D     Sport aktuell
 OL,2,D] G Sport          ]bersicht I
 OL,3,D
-OL,4,BFu~ball ...........................B250
-OL,5,GBundesliga: Aktueller Spieltag.....B252
-OL,6,G(Live-)Schemata des Spieltags .B255-271
-OL,7,G2.Bundesliga: Aktueller SpieltagBab 274
-OL,8,G3.Liga: Aktueller Spieltag ....B287-289
-OL,9,
-OL,10,BFu~ball - Frauen ..............B230/470
-OL,11,GBundesliga: 13.Spieltag ...........B245
-OL,12,GChamp.League: Ligaphase beendetB246-247
-OL,13,GWM 2027: Gruppe E mit Deutschland .B491
+OL,4,BSki Alpin .........................B770
+OL,5,GAktuelle Rennen Frauen/M{nner .B780/782
+OL,6,
+OL,7,BMehr Wintersport:
+OL,8,GBiathlon, Skispringen, Alpin u.m. .B770
+OL,9,GRodeln, Bob, Eisschnelllauf u.m. ..B790
+OL,10,
+OL,11,BFu~ball ...........................B250
+OL,12,GBundesliga .....................Bab 251
+OL,13,G2.Bundesliga ...................Bab 274
 OL,14,
-OL,15,BHandball - EM der Frauen ..........B800
-OL,16,GFinalrunde ........................B810
-OL,17,
-OL,18,BSki Alpin .........................B770
-OL,19,GFrauen-Rennen in St.Moritz ........B780
-OL,20,GM{nner-Rennen in Gr|den ...........B782
+OL,15,BFu~ball - Internationale Ligen ....B450
+OL,16,GPrimera Division ..............B451-452
+OL,17,GPremier League ................B453-454
+OL,18,
+OL,19,BRadsport ..........................B420
+OL,20,GKalender 2027 .....................B429
 OL,21,D]GEuropapokal ... 204 Ligensport .. 400
 OL,22,D]GBuli/2.Liga ... 251 Nations Leag. 470
 OL,23,D]G3.Liga ........ 287 Wintersport I 770

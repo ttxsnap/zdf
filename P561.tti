@@ -6,15 +6,16 @@ CT,8,T
 OL,1,D]G ZDFtext  C]D     Gewinnzahlen
 OL,2,D]G Service              NKL
 OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FMontag, 21.12.2026
+OL,7,FRente }ber monatl. 1.000 Euro:
+OL,8, 1.755.903
+OL,10,FRente }ber monatl. 100 Euro:
+OL,11, 0.119.237  0.429.151  0.533.173
+OL,12, 0.721.548  0.742.304  0.894.673
+OL,13, 1.185.523  1.622.592  1.736.808
+OL,14, 1.778.116  1.800.916  2.229.541
+OL,15, 2.316.838  2.348.921  2.387.729
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -48,15 +49,18 @@ CT,8,T
 OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 1/4
 OL,2,D]G Service              NKL
 OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
+OL,4,F156.Lotterie / 1.Klasse
+OL,6,FJackpot-Ziehung vom 27.11.2026
+OL,8, Der Jackpot der 2. Klasse betrug 12
+OL,9, Millionen Euro. In der Vorziehung wurde
+OL,10, die Ziffer 8 gezogen.
+OL,12, Gem{~ Teil 1 @ 8 Abs. 3 der Amtlichen
+OL,13, Lotteriebestimmungen ist der Jackpot
+OL,14, deshalb auf die 3. Klasse }bertragen
+OL,15, worden. Der Jackpot der 3. Klasse
+OL,16, betr{gt dadurch 14 Millionen Euro.
+OL,18, Die Ziehung findet am 25. Dezember 2026
+OL,19, statt.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -64,22 +68,18 @@ PN,56104
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
-OL,5,FHauptziehung, Freitag, 18.12.2026
-OL,6,FLosnummer 1 Million Euro:
-OL,7, 3.433.554
-OL,9,FLosnummer je 100.000 Euro:
-OL,10, 0.505.069  2.176.885  4.840.922
-OL,12,FEndziffer je 10.000 Euro:
-OL,13, -.029.890
-OL,15,FEndziffer je 1.000 Euro:
-OL,16, -.-11.146  -.-37.786  -.-49.025
-OL,17, -.-55.681  -.-81.792  -.-95.100
-OL,19,FEndziffer je 160 Euro:
-OL,20, -.---.852
+OL,5,FT{gliche Ziehung
+OL,7,FLosnummern je 1 Million Euro:
+OL,9,FMittwoch, 16.12.2026
+OL,10, 0.581.904
+OL,12,FSamstag, 19.12.2026
+OL,13, 1.977.528
+OL,15,FMontag, 21.12.2026
+OL,16, 4.686.331
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -87,18 +87,19 @@ PN,56105
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/5
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
 OL,2,D]G Service              NKL
 OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FMontag, 21.12.2026
+OL,7,FRente }ber monatl. 1.000 Euro:
+OL,8, 1.755.903
+OL,10,FRente }ber monatl. 100 Euro:
+OL,11, 0.119.237  0.429.151  0.533.173
+OL,12, 0.721.548  0.742.304  0.894.673
+OL,13, 1.185.523  1.622.592  1.736.808
+OL,14, 1.778.116  1.800.916  2.229.541
+OL,15, 2.316.838  2.348.921  2.387.729
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -106,7 +107,7 @@ PN,56106
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/6
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/5
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
@@ -147,12 +148,16 @@ CT,8,T
 OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/3
 OL,2,D]G Service              NKL
 OL,3,K
-OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Montag, 21.12.2026
-OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,8, 3.704.885
-OL,10,FBetrag in H|he von 20 Euro:
-OL,11, -.---.621
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FMontag, 21.12.2026
+OL,7,FRente }ber monatl. 1.000 Euro:
+OL,8, 1.755.903
+OL,10,FRente }ber monatl. 100 Euro:
+OL,11, 0.119.237  0.429.151  0.533.173
+OL,12, 0.721.548  0.742.304  0.894.673
+OL,13, 1.185.523  1.622.592  1.736.808
+OL,14, 1.778.116  1.800.916  2.229.541
+OL,15, 2.316.838  2.348.921  2.387.729
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->

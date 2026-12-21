@@ -1,48 +1,31 @@
 DE,ZDF HD
-PN,32201
-SC,0001
+PN,32200
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  03:45 - 05:15 Uhr          EXVPSX0345G
-OL,5,FFAuckland Detectives - T|dliche Bucht
-OL,6,FFAus dem NichtsCUT 5.1
-OL,8, Dreiteilige Thriller-Reihe um eine neu-
-OL,9, seel{ndische Ermittlerin, die sich
-OL,10, nicht an die Umst{nde ihres Autounfal-
-OL,11, les erinnern kann. Doch genau hier
-OL,12, liegt der Schl}ssel zur Wahrheit.
-OL,14,FKommissarin Jessica Savage erwacht nach
-OL,15,Feinem Autounfall, bei dem sie ihren
-OL,16,FMann verloren hat, aus dem Koma. Sie
-OL,17,Fist davon }berzeugt, dass jemand ver-
-OL,18,Fsucht hat, sie umzubringen, weil sie im
-OL,19,FRahmen einer Ermittlung m|glicherweise
-OL,20,Fetwas Brisantes herausgefunden hat.
+OL,3,                       EX1D102X211226Xss
+OL,4,  23:55 - 00:10 Uhr          EXVPSX2355G
+OL,5,FFheute journal update
+OL,6,
+OL,7, Die aktualisierte Sp{tausgabe des "heu-
+OL,8, te journal" rundet den Nachrichtentag
+OL,9, im ZDF ab - mit den neuesten Nachrich-
+OL,10, ten, Hintergrundberichten, Schaltge-
+OL,11, spr{chen und Interviews.
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  03:45 - 05:15 Uhr          EXVPSX0345G
-OL,5,FFAuckland Detectives - T|dliche Bucht
-OL,6,FFAus dem NichtsCUT 5.1
-OL,8, DSS Jess Savage ... Kate Elliott
-OL,9, DS Justin Harding . Ido Drent
-OL,10, Ruby Savage ....... Timmie Cameron
-OL,11, Doug Bennington ... Jeffrey Thomas
-OL,12, DI Ivan Petrie .... Mark Mitchinson
-OL,13, Alex Parsons ...... Bede Skinner
-OL,15,FRegie: Charlie Haskell
-OL,16,FBuch/Autor: Donna Malane, Paula Boock
-OL,17,FKamera: Dave Cameron
-OL,18,FSchnitt: Jochen Fitzherbert
-OL,19,FMusik: Moniker
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdEKOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

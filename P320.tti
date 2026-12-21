@@ -1,31 +1,51 @@
 DE,ZDF HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Montag, 21. Dezember
 OL,3,                       EX1D102X211226Xss
-OL,4,  23:55 - 00:10 Uhr          EXVPSX2355G
-OL,5,FFheute journal update
-OL,6,
-OL,7, Die aktualisierte Sp{tausgabe des "heu-
-OL,8, te journal" rundet den Nachrichtentag
-OL,9, im ZDF ab - mit den neuesten Nachrich-
-OL,10, ten, Hintergrundberichten, Schaltge-
-OL,11, spr{chen und Interviews.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFNord Nord Mord - Sievers und die
+OL,6,FFletzte F{hre
+OL,7,FFKrimireihe D/2026CUT AD
+OL,9, Kommissar Carl Sievers ist mit seinem
+OL,10, Hund Joker auf dem Hundeplatz, als sein
+OL,11, Telefon klingelt: Auf dem Zwischendeck
+OL,12, einer aus D{nemark kommenden F{hre wur-
+OL,13, de eine junge Frau tot aufgefunden.
+OL,15,FDie Tote ist Jonna Ersson, Journalis-
+OL,16,Ftin, die beim Mineralwasserhersteller
+OL,17,FNordisk Vand auf Sylt recherchierte.
+OL,18,FSie interessierte sich f}r die Absen-
+OL,19,Fkung des Grundwassers durch den Her-
+OL,20,Fsteller. Hat der Gesch{ftsf}hrer Stig
+OL,21,F\stergard etwas mit ihrem Tod zu tun?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qdEKOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@}d@Aot
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFNord Nord Mord - Sievers und die
+OL,6,FFletzte F{hre
+OL,7,FFKrimireihe D/2026CUT AD
+OL,9, Carl Sievers ...... P. H. Brix
+OL,10, Ina Behrendsen .... Julia Brendler
+OL,11, Hinnerk Feldmann .. Oliver Wnuk
+OL,12, Tabea Krawinkel ... V. Trauttmansdorff
+OL,13, Polizist Schneider  Stephan A. T|lle
+OL,14, Dr. Karp .......... Anne Weber
+OL,16,FRegie: Sven Nagel
+OL,17,FBuch/Autor: Sven Nagel
+OL,18,FKamera: Heinz Wehsling
+OL,19,FSchnitt: Johannes Sch{fer
+OL,20,FMusik: Johannes Brandt
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

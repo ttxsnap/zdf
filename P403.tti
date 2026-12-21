@@ -3,41 +3,30 @@ PN,40301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 1/3
+OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
 OL,2,D]G  Sport  D]G          DEL2
 OL,4,B27.Spieltag
 OL,6,BSonntag, 20.Dezember
-OL,7,GKassel    -GCrimmit. G5:1G(1:1 3:0 1:0)
-OL,8,GDresden   -GBietighe.G3:2G(1:0 1:1 1:1)
-OL,9,GRosenheim -GD}sseldo.G3:1G(1:0 1:0 1:1)
-OL,10,GRavensburg-GBad Nauh.G1:4G(0:0 1:2 0:2)
-OL,11,GWei~wasser-GMemmingenG5:3G(2:0 3:1 0:2)
-OL,12,GFreiburg  -GLandshut G1:4G(0:1 0:1 1:2)
-OL,13,GWeiden    -GRegensbu.G4:1G(1:0 1:1 2:0)
-OL,15,B28.Spieltag
-OL,17,BMittwoch, 23.Dezember
-OL,18,GDresden   -GRavensbu.G-:-G(-:- -:- -:-)
-OL,19,GRosenheim -GBietighe.G-:-G(-:- -:- -:-)
-OL,20,GWei~wasser-GBad Nauh.G-:-G(-:- -:- -:-)
-OL,21,GD}sseldorf-GMemmingenG-:-G(-:- -:- -:-)
-OL,22,GFreiburg  -GKassel   G-:-G(-:- -:- -:-)
-OL,23,D]G400 <-                    weiter ->
+OL,7,GRosenheim -GD}sseldo.G3:1G(1:0 1:0 1:1)
+OL,8,GRavensburg-GBad Nauh.G1:4G(0:0 1:2 0:2)
+OL,9,GWei~wasser-GMemmingenG5:3G(2:0 3:1 0:2)
+OL,10,GFreiburg  -GLandshut G1:4G(0:1 0:1 1:2)
+OL,11,GWeiden    -GRegensbu.G4:1G(1:0 1:1 2:0)
+OL,13,B28.Spieltag
+OL,15,BMittwoch, 23.Dezember
+OL,16,GDresden   -GRavensbu.G-:-G(-:- -:- -:-)
+OL,17,GRosenheim -GBietighe.G-:-G(-:- -:- -:-)
+OL,18,GWei~wasser-GBad Nauh.G-:-G(-:- -:- -:-)
+OL,19,GD}sseldorf-GMemmingenG-:-G(-:- -:- -:-)
+OL,20,GFreiburg  -GKassel   G-:-G(-:- -:- -:-)
+OL,21,GRegensburg-GLandshut G-:-G(-:- -:- -:-)
+OL,22,GWeiden    -GCrimmit. G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                   Tabelle ->
 PN,40302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 2/3
-OL,2,D]G  Sport  D]G          DEL2
-OL,4,B28.Spieltag
-OL,6,BMittwoch, 23.Dezember
-OL,7,GRegensburg-GLandshut G-:-G(-:- -:- -:-)
-OL,8,GWeiden    -GCrimmit. G-:-G(-:- -:- -:-)
-OL,23,D]G400 <-                   Tabelle ->
-PN,40303
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 3/3
+OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
 OL,2,D]G  Sport  D]G     DEL2 - Tabelle
 OL,4,BStand: 20.Dezember
 OL,5,B 1.D}sseldorf 27 15  4  3  5  98:68  56

@@ -1,10 +1,20 @@
 DE,ZDF HD
-PN,78200
-SC,0000
+PN,78201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D      Ski Alpin
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,3,
+OL,4,BWeltcup - Alta Badia/ITA (21.12.)
+OL,5,BSlalom
+OL,7,BStart um 17:45 Uhr
+OL,23,D]G770 <-                    weiter ->
+PN,78202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Alta Badia/ITA (20.12.)
 OL,5,BRiesenslalom
 OL,6,BEndstand nach 2 Durchg{ngen:
@@ -25,6 +35,3 @@ OL,20,C18.F.Gratz           GER          +1,39
 OL,21,C21.J.Stockinger      GER          +1,56
 OL,22,C27.A.Schmid          GER          +1,92
 OL,23,D]G770 <-         Weltcupst{nde -> 783
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

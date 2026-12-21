@@ -7,20 +7,22 @@ OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BGesamt (M)
 OL,5,G 1.L.Pinheiro Braathen  BRA         680
-OL,6,G 1.L.Pinheiro Braathen  BRA         680
-OL,7,G 2.M.Odermatt           SUI         524
-OL,8,G 2.M.Odermatt           SUI         524
-OL,9,G 3.L.Meillard           SUI         380
+OL,6,G 2.M.Odermatt           SUI         524
+OL,7,G 3.L.Meillard           SUI         380
+OL,8,G 4.R.Haaser             AUT         317
+OL,9,G 5.M.Schwarz            AUT         273
 OL,10,G  .
-OL,12,BAbfahrt (M)
-OL,13,G 1.M.Odermatt           SUI         180
-OL,14,G 2.D.Paris              ITA         113
-OL,15,G 3.M.Schwarz            AUT          82
-OL,16,G 3.V.Kriechmayr         AUT          82
-OL,17,G 5.S.Rogentin           SUI          68
-OL,18,G  .
-OL,19,C22.L.Vogt               GER          19
-OL,20,C26.S.Jocher             GER          15
+OL,11,C10.A.Grammel            GER         152
+OL,12,C19.F.Gratz              GER         113
+OL,14,BAbfahrt (M)
+OL,15,G 1.M.Odermatt           SUI         180
+OL,16,G 2.D.Paris              ITA         113
+OL,17,G 3.M.Schwarz            AUT          82
+OL,18,G 3.V.Kriechmayr         AUT          82
+OL,19,G 5.S.Rogentin           SUI          68
+OL,20,G  .
+OL,21,C22.L.Vogt               GER          19
+OL,22,C26.S.Jocher             GER          15
 OL,23,D]G770 <-                    weiter ->
 PN,78302
 SC,0002
@@ -54,19 +56,21 @@ OL,1,D]G ZDFtext  B]D    Ski Alpin     D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BSlalom (M)
 OL,5,G 1.L.Pinheiro Braathen  BRA         200
-OL,6,G 1.L.Pinheiro Braathen  BRA         200
-OL,7,G 2.F.Ax Swartz          SWE         122
-OL,8,G 2.F.Ax Swartz          SWE         122
-OL,9,G 3.T.Haugan             NOR         113
+OL,6,G 2.F.Ax Swartz          SWE         122
+OL,7,G 3.T.Haugan             NOR         113
+OL,8,G 4.C.Noel               FRA         104
+OL,9,G 5.A.Marchant           BEL          95
 OL,10,G  .
-OL,12,BNationen (M)
-OL,13,G 1.Schweiz                         1505
-OL,14,G 2.\sterreich                      1445
-OL,15,G 3.Frankreich                       980
-OL,16,G 4.Norwegen                         757
-OL,17,G 5.Brasilien                        680
-OL,18,G  .
-OL,19,C 7.Deutschland                      486
+OL,11,C22.L.Stra~er            GER          44
+OL,12,C35.N.Palamaras          GER          12
+OL,14,BNationen (M)
+OL,15,G 1.Schweiz                         1505
+OL,16,G 2.\sterreich                      1445
+OL,17,G 3.Frankreich                       980
+OL,18,G 4.Norwegen                         757
+OL,19,G 5.Brasilien                        680
+OL,20,G  .
+OL,21,C 7.Deutschland                      486
 OL,23,D]G770 <-                   Termine ->
 PN,78304
 SC,0004

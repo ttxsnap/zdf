@@ -1,31 +1,38 @@
 DE,ZDF HD
-PN,35400
-SC,0000
+PN,35401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Dienstag, 22. Dezember
 OL,3,                       EX1D102X221226Xss
 OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
 OL,5,FFZDF-MorgenmagazinCUT
-OL,6,
-OL,7, Das "ZDF-Morgenmagazin" - der Blick in
-OL,8, den Tag mit aktuellen, hintergr}ndigen
-OL,9, Berichten und Gespr{chen aus Politik,
-OL,10, Wirtschaft, Sport und Kultur. Live aus
-OL,11, dem ZDF-Hauptstadtstudio.
-OL,12,
-OL,13,FHalbst}ndlich informiert die "ZDFheute"
-OL,14,Faus Mainz. Hinzu kommen Service-Beitr{-
-OL,15,Fge mit Verbrauchertipps. Im "Moma-Cafe"
-OL,16,Ftreten Musiker live vor Publikum auf.
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,V(FWie Silvesterkrawalle vermeiden?
+OL,8,   Pr{ventionsprojekte der Feuerwehr
+OL,9,V(FLesestoff unter dem Weihnachtsbaum
+OL,10,   Unsere Buchtipps vor Weihnachten
+OL,11,V(FZu Gast: Gordon Schnieder, CDU
+OL,12,   Ministerpr{sident Rheinland-Pfalz
+OL,13,V(FZu Gast: Vinzenz Kasch
+OL,14,   Feuerwehr Berlin
+OL,15,V(FWeihnachtliche Musik im MoMa-Cafe:
+OL,16,   Der Rundfunk Kinderchor
+OL,17,V(FModeration von 7.00 bis 9.00 Uhr:
+OL,18,   Eva-Maria Lemke und Andreas Wunn
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@wDSfrr
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@wdQcrr
+PN,35402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
+OL,5,FFZDF-MorgenmagazinCUT
+OL,7,V(FModeration von 5.30 bis 7.00 Uhr:
+OL,8,   Maral Bazargani
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
