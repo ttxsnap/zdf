@@ -5,22 +5,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
 OL,2,D]G  Sport  D]G          DEL2
-OL,4,B27.Spieltag
-OL,6,BSonntag, 20.Dezember
-OL,7,GRosenheim -GD}sseldo.G3:1G(1:0 1:0 1:1)
-OL,8,GRavensburg-GBad Nauh.G1:4G(0:0 1:2 0:2)
-OL,9,GWei~wasser-GMemmingenG5:3G(2:0 3:1 0:2)
-OL,10,GFreiburg  -GLandshut G1:4G(0:1 0:1 1:2)
-OL,11,GWeiden    -GRegensbu.G4:1G(1:0 1:1 2:0)
-OL,13,B28.Spieltag
-OL,15,BMittwoch, 23.Dezember
-OL,16,GDresden   -GRavensbu.G-:-G(-:- -:- -:-)
-OL,17,GRosenheim -GBietighe.G-:-G(-:- -:- -:-)
-OL,18,GWei~wasser-GBad Nauh.G-:-G(-:- -:- -:-)
-OL,19,GD}sseldorf-GMemmingenG-:-G(-:- -:- -:-)
-OL,20,GFreiburg  -GKassel   G-:-G(-:- -:- -:-)
-OL,21,GRegensburg-GLandshut G-:-G(-:- -:- -:-)
-OL,22,GWeiden    -GCrimmit. G-:-G(-:- -:- -:-)
+OL,4,B28.Spieltag
+OL,6,BMittwoch, 23.Dezember
+OL,7,GDresden   -GRavensbu.G-:-G(-:- -:- -:-)
+OL,8,GRosenheim -GBietighe.G-:-G(-:- -:- -:-)
+OL,9,GWei~wasser-GBad Nauh.G-:-G(-:- -:- -:-)
+OL,10,GD}sseldorf-GMemmingenG-:-G(-:- -:- -:-)
+OL,11,GFreiburg  -GKassel   G-:-G(-:- -:- -:-)
+OL,13,GRegensburg-GLandshut G-:-G(-:- -:- -:-)
+OL,14,GWeiden    -GCrimmit. G-:-G(-:- -:- -:-)
 OL,23,D]G400 <-                   Tabelle ->
 PN,40302
 SC,0002

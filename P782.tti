@@ -7,7 +7,20 @@ OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Alta Badia/ITA (21.12.)
 OL,5,BSlalom
-OL,7,BStart um 17:45 Uhr
+OL,6,BEndstand nach 2 Durchg{ngen:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.L.Meillard        SUI        1:42,65
+OL,9,G 2.C.Noel            FRA          +0,48
+OL,10,G 3.E.Hallberg        FIN          +0,56
+OL,11,G 4.H.Kristoffersen   NOR          +0,64
+OL,12,G 5.P.Rassat          FRA          +0,79
+OL,13,G 6.A.McGrath         NOR          +1,11
+OL,14,G 7.L.Pinheiro Braa   BRA          +1,39
+OL,15,G 8.G.Wissting        SWE          +1,53
+OL,16,G 8.R.Zenh{usern      SUI          +1,53
+OL,17,G10.T.Nef             SUI          +1,60
+OL,18,G  .
+OL,19,C27.L.Stra~er         GER          +3,21
 OL,23,D]G770 <-                    weiter ->
 PN,78202
 SC,0002

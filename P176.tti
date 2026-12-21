@@ -1,10 +1,10 @@
 DE,ZDF HD
-PN,17600
-SC,0000
+PN,17601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Dienstag
-OL,3,
 OL,4,GAm Dienstag verbreitet bedeckt oder
 OL,5,Gtr}b, nur am Nordrand der
 OL,6,GMittelgebirge und an den Alpen auch
@@ -17,14 +17,21 @@ OL,12,Gostbayerischen Bergland und 9 Grad am
 OL,13,GNiederrhein. Vielfach schwachwindig.
 OL,14,GIn der Nacht zum Mittwoch }berwiegend
 OL,15,Gstarke Bew|lkung, nach Westen und
-OL,16,GS}dwesten zeitweise ein wenig Regen
-OL,17,Goder Spr}hregen. In den zun{chst
-OL,18,Gklaren Gebieten Bildung teils dichter
-OL,19,GNebelfelder. Tiefstwerte zwischen 6
-OL,20,GGrad am Niederrhein und -3 Grad an den
-OL,21,GAlpen, in Alpent{lern teils darunter.
-OL,22,GStreckenweise Gl{tte.
+OL,16,GS}den zeitweise ein wenig Regen oder
+OL,17,GSpr}hregen. Im S}dosten |rtlich
+OL,18,Ggefrierender Regen nicht
+OL,19,Gausgeschlossen.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Dienstag
+OL,4,GIn den zun{chst klaren Gebieten
+OL,5,GBildung teils dichte Nebelfelder.
+OL,6,GTiefstwerte zwischen 6 Grad am
+OL,7,GNiederrhein und -3 Grad an den Alpen,
+OL,8,Gin Alpent{lern teils darunter.
+OL,9,GStreckenweise Gl{tte.
+OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

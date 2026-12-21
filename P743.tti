@@ -6,30 +6,6 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 1/3
 OL,2,D]G Bouquet   Montag, 21.12.2026
 OL,4,CDeutschlandfunk Nova
-OL,6,F14:00 - Deutschlandfunk Nova
-OL,7,G14:00 - Nachrichten
-OL,8,F14:30 - Nachrichten
-OL,9,G15:00 - Nachrichten
-OL,10,F15:30 - Nachrichten
-OL,11,G16:00 - Nachrichten
-OL,12,F16:30 - Nachrichten
-OL,13,G17:00 - Nachrichten
-OL,14,F17:30 - Nachrichten
-OL,15,G18:00 - Deutschlandfunk Nova
-OL,16,F18:00 - Nachrichten
-OL,17,G18:30 - Nachrichten
-OL,18,F19:00 - Nachrichten
-OL,19,G19:30 - Unboxing News
-OL,20,F20:00 - Deutschlandfunk Nova
-OL,21,G20:00 - Nachrichten
-OL,23,D]G740 <-                 A]GWeiter ->
-PN,74302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
-OL,2,D]G Bouquet   Montag, 21.12.2026
-OL,4,CDeutschlandfunk Nova
 OL,6,F22:00 - Facts & Feelings
 OL,7,G22:00 - Nachrichten
 OL,8,F23:00 - Deutschlandfunk Nova
@@ -47,11 +23,11 @@ OL,19,G09:30 - Nachrichten
 OL,20,F10:00 - Deutschlandfunk Nova
 OL,21,G10:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
-PN,74303
-SC,0003
+PN,74302
+SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
+OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
 OL,2,D]G Bouquet   Montag, 21.12.2026
 OL,4,CDeutschlandfunk Nova
 OL,6,F11:30 - Nachrichten
@@ -70,4 +46,28 @@ OL,18,F17:00 - Nachrichten
 OL,19,G17:30 - Nachrichten
 OL,20,F18:00 - Deutschlandfunk Nova
 OL,21,G18:00 - Nachrichten
+OL,23,D]G740 <-                 A]GWeiter ->
+PN,74303
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
+OL,2,D]G Bouquet   Montag, 21.12.2026
+OL,4,CDeutschlandfunk Nova
+OL,6,F19:30 - Unboxing News
+OL,7,G20:00 - Deutschlandfunk Nova
+OL,8,F20:00 - Nachrichten
+OL,9,G21:00 - ]ber Schlafen
+OL,10,F21:00 - Nachrichten
+OL,11,G22:00 - Deutschlandfunk Nova
+OL,12,F22:00 - Nachrichten
+OL,13,G23:00 - Nachrichten
+OL,14,Gx
+OL,15,Gx
+OL,16,Gx
+OL,17,Gx
+OL,18,Gx
+OL,19,Gx
+OL,20,Gx
+OL,21,Gx
 OL,23,D]G740 <-                 A]GWeiter ->
