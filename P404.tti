@@ -5,18 +5,18 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Handball     D 1/2
 OL,2,D]G  Sport  D]G          HBL
-OL,4,B17.Spieltag
-OL,6,BSamstag, 19.Dezember
-OL,7,GTHW Kiel      -GMelsungen        G32:29
-OL,8,GG|ppingen     -GBalingen         G32:27
-OL,9,GRN L|wen      -GBerlin           G32:42
-OL,10,GHamburg       -GGummersbach      G27:33
-OL,12,BSonntag, 20.Dezember
-OL,13,GBietigheim    -GFlensburg-H      G29:46
-OL,14,GHannover-B.   -GMagdeburg        G34:36
-OL,15,GTVB Stuttgart -GErlangen         G28:24
-OL,16,GTBV Lemgo     -GEisenach         G32:39
-OL,17,GWetzlar       -GBergischer HC    G35:33
+OL,4,B18.Spieltag
+OL,6,BDienstag, 22.Dezember
+OL,7,GHamburg       -GHannover-B.  B19:00 Uhr
+OL,8,GErlangen      -GMagdeburg    B19:00 Uhr
+OL,9,GEisenach      -GWetzlar      B19:00 Uhr
+OL,11,GTHW Kiel      -GG|ppingen    B20:00 Uhr
+OL,12,GGummersbach   -GBerlin       B20:00 Uhr
+OL,14,BMittwoch, 23.Dezember
+OL,15,GFlensburg-H   -GBergischer HCB19:00 Uhr
+OL,16,GTBV Lemgo     -GBietigheim   B19:00 Uhr
+OL,18,GMelsungen     -GRN L|wen     B20:00 Uhr
+OL,19,GTVB Stuttgart -GBalingen     B20:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,40402
 SC,0002

@@ -1,50 +1,31 @@
 DE,ZDF HD
-PN,31201
-SC,0001
+PN,31200
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:55 - 07:20 Uhr          EXVPSX0655G
-OL,5,FFDie Schnecke und der Buckelwal
-OL,6,FFNach dem Kinderbuch von Julia
-OL,7,FFDonaldson und Axel SchefflerCUT AD 5.1
-OL,9, In "Die Schnecke und der Buckelwal" des
-OL,10, Erfolgsduos Julia Donaldson und Axel
-OL,11, Scheffler geht es um eine kleine Schne-
-OL,12, cke, die auf der Schwanzflosse eines
-OL,13, Buckelwals die ganze Welt bereist.
-OL,15,FDer gro~e Wal zeigt der Schnecke die
-OL,16,Fwunderbare Unterwasserwelt voller exo-
-OL,17,Ftischer Tiere und Pflanzen, bis die
-OL,18,FReise ein j{hes Ende nimmt. Durch den
-OL,19,FL{rm von Motorbooten beeintr{chtigt,
-OL,20,Fverliert der m{chtige Wal die Orientie-
-OL,21,Frung und strandet.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  15:05 - 16:00 Uhr          EXVPSX1505G
+OL,5,FFBares f}r Rares
+OL,6,FFDie Tr|del-Show mit Horst LichterCUT
+OL,7,
+OL,8, Wertvoll oder wertlos? Ob alter Krims-
+OL,9, krams oder edle Rarit{t: In Horst Lich-
+OL,10, ters Tr|del-Show kann jeder seltene
+OL,11, Fundst}cke aus Keller oder Garage
+OL,12, sch{tzen lassen.
+OL,13,
+OL,14,FDie Geschichte der Kuriosit{ten, viele
+OL,15,FSch{tze und noch mehr Rarit{ten, ham-
+OL,16,Fmerhartes Verhandeln mit Lachen, Tr{nen
+OL,17,Fund manchen ]berraschungen - das alles
+OL,18,Fbietet Horst Lichter in "Bares f}r Ra-
+OL,19,Fres".
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:55 - 07:20 Uhr          EXVPSX0655G
-OL,5,FFDie Schnecke und der Buckelwal
-OL,6,FFNach dem Kinderbuch von Julia
-OL,7,FFDonaldson und Axel SchefflerCUT AD 5.1
-OL,9, Erz{hlerin ........ Eva Mattes
-OL,10, Trickfigur: ....... mit der Stimme von:
-OL,11, Schnecke .......... Hannah Herzsprung
-OL,12, Wal ............... Oliver Korittke
-OL,13, Lehrerin .......... Celine Fontanges
-OL,14, Schnecken ......... Kerstin Draeger
-OL,16,FRegie: Max Lang, Daniel Snaddon
-OL,17,FBuch/Autor: Max Lang, Suzanne Lang
-OL,18,FSchnitt: Robin Sales
-OL,19,FMusik: Rene Aubry
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@uDKVrr{dEKrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

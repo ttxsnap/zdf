@@ -1,39 +1,31 @@
 DE,ZDF HD
-PN,30601
-SC,0001
+PN,30600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:00 - 06:05 Uhr          EXVPSX0600G
-OL,5,FFLenas Hof
-OL,7, Wenn B{uerin Lena im Fr}hling ihr Lied-
-OL,8, chen summt, werden alle Tiere auf dem
-OL,9, Hof angelockt. Auch der Maulwurf sucht
-OL,10, ihre N{he. Doch er ist blind und traut
-OL,11, sich nicht aus seiner H|hle heraus.
-OL,13,FTraurig sitzt er dort. Wie gern w}rde
-OL,14,Fer mit Lena und den anderen Tieren den
-OL,15,FFr}hling begr}~en. Zum Gl}ck erkennt
-OL,16,Fdie kleine Feldmaus die Not des Maul-
-OL,17,Fwurfs. Sie nimmt sich seiner an und ge-
-OL,18,Fleitet ihn nach oben ans Tageslicht zu
-OL,19,Fden anderen.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
+OL,5,FFVolle Kanne - Service t{glichCUT
+OL,6,
+OL,7,V(FGast: Carsten Thurau
+OL,8,   ZDF-Reporter
+OL,9,V(FGast: Marc-Andre Teruel
+OL,10,   Kontrabassist
+OL,11,V(FTopinambursuppe
+OL,12,   Rezeptvorschlag von Mario Kotaska
+OL,13,V(FGeschenke f}r Tierfreunde
+OL,14,   Tipps von Christian Ehrlich
+OL,15,V(FWeihnachten im Kriegsgebiet
+OL,16,   Aktuelle Situation in der Ukraine
+OL,17,
+OL,18,FModeration: Florian Weiss
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:00 - 06:05 Uhr          EXVPSX0600G
-OL,5,FFLenas Hof
-OL,7,FRegie: Elena Walf
-OL,8,FBuch/Autor: Elena Walf, Simon Thummet,
-OL,9,FVarvara Kuznetsova
-OL,10,FMusik: Nicolai Krepart
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qDIRrr
+FL,4FF,4FF,4FF,4FF,4FF,4FF

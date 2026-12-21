@@ -1,50 +1,31 @@
 DE,ZDF HD
-PN,36901
-SC,0001
+PN,36900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  00:10 - 02:05 Uhr          EXVPSX0010G
-OL,5,FFFormen moderner Ersch|pfung
-OL,6,FFDokumentarischer Spielfilm
-OL,7,FFPsychodrama D/2025CUT
-OL,9, Nina und Henri, zwei ersch|pfte und
-OL,10, einsame Menschen, treffen sich im letz-
-OL,11, ten Sanatorium seiner Art im verwun-
-OL,12, schenen Harz. In ihrem Kampf gegen den
-OL,13, Burnout kommen sie sich n{her.
-OL,15,FDer dokumentarische Spielfilm erz{hlt
-OL,16,Fdie Geschichte dieser zwei ausgebrann-
-OL,17,Ften Menschen, die zwischen Liegekur und
-OL,18,FTherapiegespr{chen wieder zu sich
-OL,19,Fselbst finden wollen. Sie begegnen sich
-OL,20,Fim Ringen um ihre Existenz, um neue
-OL,21,FHoffnung und einen neuen Anfang.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  00:20 - 00:35 Uhr          EXVPSX0020G
+OL,5,FFheute journal update
+OL,6,
+OL,7, Die aktualisierte Sp{tausgabe des "heu-
+OL,8, te journal" rundet den Nachrichtentag
+OL,9, im ZDF ab - mit den neuesten Nachrich-
+OL,10, ten, Hintergrundberichten, Schaltge-
+OL,11, spr{chen und Interviews.
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  00:10 - 02:05 Uhr          EXVPSX0010G
-OL,5,FFFormen moderner Ersch|pfung
-OL,6,FFDokumentarischer Spielfilm
-OL,7,FFPsychodrama D/2025CUT
-OL,9, Nina Dahlhoff ..... Birgit Unterweger
-OL,10, Henri Kahn ........ Rafael Stachowiak
-OL,11, Robert Wilms ...... Wolf List
-OL,12, Historikerin ...... Sarah Bernhardt
-OL,13, und andere
-OL,15,FRegie: Sascha Hilpert
-OL,16,FBuch/Autor: Sascha Hilpert, Martin Ro-
-OL,17,Fsefeldt
-OL,18,FKamera: Dirk L}tter
-OL,19,FSchnitt: Janina Herhoffer
-OL,20,FMusik: Antimo Sorgente
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdEKOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

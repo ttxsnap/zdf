@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,32100
-SC,0000
+PN,32101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  14:00 - 14:45 Uhr          EXVPSX1400G
-OL,5,FFBares f}r Rares - H{ndlerst}ckeCUT
-OL,6,
-OL,7, Bei "Bares f}r Rares" wurde schon so
-OL,8, manches Geheimnis gel}ftet, und unz{h-
-OL,9, lige Antiquit{ten wechselten im H{nd-
-OL,10, lerraum den Besitzer.
-OL,11,
-OL,12,FDoch immer wieder kommt die Frage auf,
-OL,13,Fwas eigentlich nach dem Verkauf mit den
-OL,14,FObjekten passiert. Was haben die H{nd-
-OL,15,Fler damit gemacht? Darauf gibt es nun
-OL,16,Fdie Antwort. Bei "Bares f}r Rares -
-OL,17,FH{ndlerst}cke" wird der Fokus auf den
-OL,18,Fweiteren Werdegang der Objekte gelegt.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  00:10 - 02:05 Uhr          EXVPSX0010G
+OL,5,FFFormen moderner Ersch|pfung
+OL,6,FFDokumentarischer Spielfilm
+OL,7,FFPsychodrama D/2025CUT
+OL,9, Nina und Henri, zwei ersch|pfte und
+OL,10, einsame Menschen, treffen sich im letz-
+OL,11, ten Sanatorium seiner Art im verwun-
+OL,12, schenen Harz. In ihrem Kampf gegen den
+OL,13, Burnout kommen sie sich n{her.
+OL,15,FDer dokumentarische Spielfilm erz{hlt
+OL,16,Fdie Geschichte dieser zwei ausgebrann-
+OL,17,Ften Menschen, die zwischen Liegekur und
+OL,18,FTherapiegespr{chen wieder zu sich
+OL,19,Fselbst finden wollen. Sie begegnen sich
+OL,20,Fim Ringen um ihre Existenz, um neue
+OL,21,FHoffnung und einen neuen Anfang.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  00:10 - 02:05 Uhr          EXVPSX0010G
+OL,5,FFFormen moderner Ersch|pfung
+OL,6,FFDokumentarischer Spielfilm
+OL,7,FFPsychodrama D/2025CUT
+OL,9, Nina Dahlhoff ..... Birgit Unterweger
+OL,10, Henri Kahn ........ Rafael Stachowiak
+OL,11, Robert Wilms ...... Wolf List
+OL,12, Historikerin ...... Sarah Bernhardt
+OL,13, und andere
+OL,15,FRegie: Sascha Hilpert
+OL,16,FBuch/Autor: Sascha Hilpert, Martin Ro-
+OL,17,Fsefeldt
+OL,18,FKamera: Dirk L}tter
+OL,19,FSchnitt: Janina Herhoffer
+OL,20,FMusik: Antimo Sorgente
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

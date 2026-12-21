@@ -1,48 +1,31 @@
 DE,ZDF HD
-PN,37001
-SC,0001
+PN,37000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  03:45 - 05:15 Uhr          EXVPSX0345G
-OL,5,FFAuckland Detectives - T|dliche Bucht
-OL,6,FFAus dem NichtsCUT 5.1
-OL,8, Dreiteilige Thriller-Reihe um eine neu-
-OL,9, seel{ndische Ermittlerin, die sich
-OL,10, nicht an die Umst{nde ihres Autounfal-
-OL,11, les erinnern kann. Doch genau hier
-OL,12, liegt der Schl}ssel zur Wahrheit.
-OL,14,FKommissarin Jessica Savage erwacht nach
-OL,15,Feinem Autounfall, bei dem sie ihren
-OL,16,FMann verloren hat, aus dem Koma. Sie
-OL,17,Fist davon }berzeugt, dass jemand ver-
-OL,18,Fsucht hat, sie umzubringen, weil sie im
-OL,19,FRahmen einer Ermittlung m|glicherweise
-OL,20,Fetwas Brisantes herausgefunden hat.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  00:35 - 01:20 Uhr          EXVPSX0035G
+OL,5,FFMord im Hippie-Paradies
+OL,6,FFDas VerschwindenCUT
+OL,7,
+OL,8, 1978 reist das abenteuerlustige P{rchen
+OL,9, Chris Farmer und Peta Frampton durch
+OL,10, Mittelamerika. Die beiden genie~en das
+OL,11, Leben, bis sie nach einer Feier pl|tz-
+OL,12, lich und ohne Erkl{rung verschwinden.
+OL,13,
+OL,14,FNach Wochen ohne Nachricht machen sich
+OL,15,Fdie Familien zu Hause in Manchester
+OL,16,Fallm{hlich Sorgen und kontaktieren die
+OL,17,FBeh|rden - ohne Ergebnis. Zuletzt waren
+OL,18,Fdie beiden mit einem US-Amerikaner und
+OL,19,Fdessen zwei S|hnen auf einem Segelboot
+OL,20,Funterwegs. Was ist auf See passiert?
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,37002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  03:45 - 05:15 Uhr          EXVPSX0345G
-OL,5,FFAuckland Detectives - T|dliche Bucht
-OL,6,FFAus dem NichtsCUT 5.1
-OL,8, DSS Jess Savage ... Kate Elliott
-OL,9, DS Justin Harding . Ido Drent
-OL,10, Ruby Savage ....... Timmie Cameron
-OL,11, Doug Bennington ... Jeffrey Thomas
-OL,12, DI Ivan Petrie .... Mark Mitchinson
-OL,13, Alex Parsons ...... Bede Skinner
-OL,15,FRegie: Charlie Haskell
-OL,16,FBuch/Autor: Donna Malane, Paula Boock
-OL,17,FKamera: Dave Cameron
-OL,18,FSchnitt: Jochen Fitzherbert
-OL,19,FMusik: Moniker
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@yDEJOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

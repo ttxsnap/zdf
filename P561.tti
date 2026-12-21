@@ -8,15 +8,13 @@ OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
-OL,7,FLosnummern je 1 Million Euro:
-OL,9,FSamstag, 12.12.2026
-OL,10, 1.145.201
-OL,12,FMontag, 14.12.2026
-OL,13, 4.471.729
-OL,15,FMittwoch, 16.12.2026
-OL,16, 0.581.904
-OL,18,FSamstag, 19.12.2026
-OL,19, 1.977.528
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDienstag, 15.12.2026
+OL,10, -.-49.513  -.-59.760
+OL,12,FDonnerstag, 17.12.2026
+OL,13, -.-14.169  -.-15.141
+OL,15,FSonntag, 20.12.2026
+OL,16, -.-31.826  -.-56.756
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -44,23 +42,21 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
 PN,56103
-SC,0002
+SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/6
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 1/4
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
-OL,7,FLosnummern je 1 Million Euro:
-OL,9,FSamstag, 12.12.2026
-OL,10, 1.145.201
-OL,12,FMontag, 14.12.2026
-OL,13, 4.471.729
-OL,15,FMittwoch, 16.12.2026
-OL,16, 0.581.904
-OL,18,FSamstag, 19.12.2026
-OL,19, 1.977.528
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDienstag, 15.12.2026
+OL,10, -.-49.513  -.-59.760
+OL,12,FDonnerstag, 17.12.2026
+OL,13, -.-14.169  -.-15.141
+OL,15,FSonntag, 20.12.2026
+OL,16, -.-31.826  -.-56.756
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -69,44 +65,6 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56105
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/6
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDienstag, 15.12.2026
-OL,10, -.-49.513  -.-59.760
-OL,12,FDonnerstag, 17.12.2026
-OL,13, -.-14.169  -.-15.141
-OL,15,FSonntag, 20.12.2026
-OL,16, -.-31.826  -.-56.756
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56106
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/3
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
@@ -125,7 +83,100 @@ OL,20, -.---.852
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
+PN,56105
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/5
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDienstag, 15.12.2026
+OL,10, -.-49.513  -.-59.760
+OL,12,FDonnerstag, 17.12.2026
+OL,13, -.-14.169  -.-15.141
+OL,15,FSonntag, 20.12.2026
+OL,16, -.-31.826  -.-56.756
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56106
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/6
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FLosnummern je 1 Million Euro:
+OL,9,FMittwoch, 16.12.2026
+OL,10, 0.581.904
+OL,12,FSamstag, 19.12.2026
+OL,13, 1.977.528
+OL,15,FMontag, 21.12.2026
+OL,16, 4.686.331
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
 PN,56107
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/6
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDienstag, 15.12.2026
+OL,10, -.-49.513  -.-59.760
+OL,12,FDonnerstag, 17.12.2026
+OL,13, -.-14.169  -.-15.141
+OL,15,FSonntag, 20.12.2026
+OL,16, -.-31.826  -.-56.756
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56108
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/3
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Montag, 21.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 3.704.885
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.621
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56109
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 4/4
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FMontag, 21.12.2026
+OL,7,FRente }ber monatl. 1.000 Euro:
+OL,8, 1.755.903
+OL,10,FRente }ber monatl. 100 Euro:
+OL,11, 0.119.237  0.429.151  0.533.173
+OL,12, 0.721.548  0.742.304  0.894.673
+OL,13, 1.185.523  1.622.592  1.736.808
+OL,14, 1.778.116  1.800.916  2.229.541
+OL,15, 2.316.838  2.348.921  2.387.729
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56110
 SC,0004
 PS,8240
 CT,8,T
@@ -148,47 +199,7 @@ OL,20, -.---.852
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56108
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 4/4
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Sonntag, 20.12.2026
-OL,7,FRente monatl. 2.500 Euro f}r 10 Jahre:
-OL,8, 0.248.174  2.091.590
-OL,10,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,11, 3.655.095
-OL,13,FBetrag in H|he von 50.000 Euro:
-OL,14, 0.437.973
-OL,16,FBetrag in H|he von 20 Euro:
-OL,17, -.---.222
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56109
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 5/5
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FSonntag, 20.12.2026
-OL,7,FRente }ber monatl. 2.000 Euro:
-OL,8, 2.939.948
-OL,10,FRente }ber monatl. 100 Euro:
-OL,11, 0.025.223  0.229.048  0.590.749
-OL,12, 0.640.480  0.792.671  0.964.737
-OL,13, 1.711.052  1.770.592  1.990.727
-OL,14, 2.151.742  2.184.241  2.184.517
-OL,15, 2.409.889  2.661.369  2.708.883
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56110
+PN,56111
 SC,0005
 PS,8240
 CT,8,T
@@ -196,19 +207,15 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 5/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Sonntag, 20.12.2026
-OL,7,FRente monatl. 2.500 Euro f}r 10 Jahre:
-OL,8, 0.248.174  2.091.590
-OL,10,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,11, 3.655.095
-OL,13,FBetrag in H|he von 50.000 Euro:
-OL,14, 0.437.973
-OL,16,FBetrag in H|he von 20 Euro:
-OL,17, -.---.222
+OL,5,FExtra-Joker, Montag, 21.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 3.704.885
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.621
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56111
+PN,56112
 SC,0006
 PS,8240
 CT,8,T
@@ -216,15 +223,15 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 6/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FSonntag, 20.12.2026
-OL,7,FRente }ber monatl. 2.000 Euro:
-OL,8, 2.939.948
+OL,5,FMontag, 21.12.2026
+OL,7,FRente }ber monatl. 1.000 Euro:
+OL,8, 1.755.903
 OL,10,FRente }ber monatl. 100 Euro:
-OL,11, 0.025.223  0.229.048  0.590.749
-OL,12, 0.640.480  0.792.671  0.964.737
-OL,13, 1.711.052  1.770.592  1.990.727
-OL,14, 2.151.742  2.184.241  2.184.517
-OL,15, 2.409.889  2.661.369  2.708.883
+OL,11, 0.119.237  0.429.151  0.533.173
+OL,12, 0.721.548  0.742.304  0.894.673
+OL,13, 1.185.523  1.622.592  1.736.808
+OL,14, 1.778.116  1.800.916  2.229.541
+OL,15, 2.316.838  2.348.921  2.387.729
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->

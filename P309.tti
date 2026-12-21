@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,30901
-SC,0001
+PN,30900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:25 - 06:40 Uhr          EXVPSX0625G
-OL,5,FFZoggCUT 5.1
-OL,7, Die [rzte haben einiges zu tun. Sowohl
-OL,8, Ferdinand als auch Mara und Winfried
-OL,9, geht es schlecht. Sie haben unter-
-OL,10, schiedliche Symptome und Perle ver-
-OL,11, schreibt verschiedene Medikamente.
-OL,13,FWas sie allerdings }bersieht, ist, dass
-OL,14,Falle lila Stellen am K|rper haben. Zogg
-OL,15,Fund Schlagedrein f{llt es auf und sie
-OL,16,Fversuchen, es Perle mitzuteilen, aller-
-OL,17,Fdings h|rt sie nicht zu. Es kommt her-
-OL,18,Faus, dass die Ursache ein Putzmittel
-OL,19,Fist, das ins Wasser gelangt ist.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
+OL,5,FFARD-Mittagsmagazin
+OL,6,FFmit TagesschauCUT
+OL,7,
+OL,8,V(FWintersonnenwende
+OL,9,   Tipps gegen die Dunkelheit
+OL,10,V(FProdukte von Aldi und Lidl im Test
+OL,11,   Von wegen Feinkost
+OL,12,V(FBilanz der Weihnachtsm{rkte
+OL,13,   Blick auf das Gesch{ft 2026
+OL,14,V(FInsolvenzen und volle Auftragsb}cher
+OL,15,   Was steckt dahinter?
+OL,16,V(FSchutzstatus von Syrern
+OL,17,   Bundesregierung pr}ft
+OL,18,V(FZu Gast: Isabel Varell
+OL,19,   Schauspielerin, S{ngerin, Moderatorin
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  06:25 - 06:40 Uhr          EXVPSX0625G
-OL,5,FFZoggCUT 5.1
-OL,7,FRegie: Sarah Scrimgeour, Rory Lowe
-OL,8,FBuch/Autor: Matt Baker, Toby Davies
-OL,9,FSchnitt: Jamie Harris, Beverly Maguire
-OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
-OL,11,FBrokensha
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdLYrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

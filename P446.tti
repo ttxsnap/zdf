@@ -5,23 +5,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,4,CVormittag   G19.12.2026     CMio.  MA %
-OL,6,G03:00 Terra X                0,245  9,3
-OL,7,F03:25 Terra X                0,213  9,6
-OL,8,G04:09 Terra X                0,180  9,2
-OL,9,F04:54 Bares f}r Rares - Lieb 0,164  8,9
-OL,10,G05:31 Lenas Hof              0,119  6,3
-OL,11,F05:37 Lenas Hof              0,114  5,9
-OL,12,G05:43 Dylans Spielkiste      0,104  5,4
-OL,13,F05:54 Dylans Spielkiste      0,102  5,0
-OL,14,G06:06 Shoooms abenteuerliche 0,077  3,6
-OL,15,F06:32 Zogg                   0,111  4,8
-OL,16,G06:42 Zogg                   0,100  4,2
-OL,17,F06:53 Zogg                   0,112  4,6
-OL,18,G07:04 R{uber Ratte           0,190  7,1
-OL,19,F07:29 Zogg                   0,170  5,8
-OL,20,G07:40 Zogg                   0,174  5,6
-OL,21,F07:52 Zogg                   0,157  5,0
+OL,4,CVormittag   G20.12.2026     CMio.  MA %
+OL,6,G03:00 In 80 Tagen um die Wel 0,130  4,6
+OL,7,F03:18 L{nderspiegel          0,128  5,2
+OL,8,G03:51 Bares f}r Rares - Lieb 0,113  5,2
+OL,9,F04:20 Die Kinder aus der Sil 0,114  5,7
+OL,10,G06:01 Lenas Hof              0,073  3,7
+OL,11,F06:07 Zogg                   0,069  3,4
+OL,12,G06:18 Zogg                   0,085  4,2
+OL,13,F06:28 Zogg                   0,081  3,8
+OL,14,G06:40 Pettersson und Findus  0,090  4,0
+OL,15,F06:53 Die Schnecke und der B 0,097  4,2
+OL,16,G07:20 Bibi Blocksberg        0,253  9,2
+OL,17,F07:45 Bibi und Tina          0,388 11,7
+OL,18,G08:11 L|wenzahn              0,281  6,6
+OL,19,F08:37 1, 2 oder 3            0,217  4,6
+OL,20,G09:03 37 Grad Leben: Meine E 0,313  5,8
+OL,21,F09:30 Evangelischer ...      0,628  9,4
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447
 PN,44602
@@ -30,18 +30,9 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CVormittag   G19.12.2026     CMio.  MA %
-OL,6,G08:02 Zogg                   0,162  4,9
-OL,7,F08:14 Zogg                   0,183  5,3
-OL,8,G08:24 Zogg                   0,215  6,0
-OL,9,F08:34 Zogg                   0,253  6,6
-OL,10,G08:46 Niko - Ein Rentier heb 0,330  7,1
-OL,11,F09:59 PUR+                   0,244  4,7
-OL,12,G10:24 Notruf Hafenkante      0,538  9,4
-OL,13,F11:09 SOKO Wismar            0,794 12,2
-OL,14,G11:53 ZDFheute               0,769 11,6
-OL,15,F11:58 einfach Mensch         0,555  8,2
-OL,16,G12:14 Die Schneek|nigin      0,670  8,5
-OL,17,F13:40 R}bezahls Schatz       0,913  9,6
+OL,4,CVormittag   G20.12.2026     CMio.  MA %
+OL,6,G10:15 Die sch|ne und ...     0,691  8,6
+OL,7,F11:45 ZDFheute               0,745  8,2
+OL,8,G11:48 Bares f}r Rares - Lieb 1,206 12,0
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447

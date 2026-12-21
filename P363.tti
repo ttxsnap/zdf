@@ -3,8 +3,8 @@ PN,36300
 SC,0000
 PS,8240
 OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X211226Xss
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
 OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
 OL,5,FFheuteCUT
 OL,6,
@@ -20,6 +20,7 @@ OL,15,
 OL,16,
 OL,17,
 OL,18,
+OL,19,
 OL,20,
 OL,21,
 OL,22,

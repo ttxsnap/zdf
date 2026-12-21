@@ -1,30 +1,47 @@
 DE,ZDF HD
-PN,31300
-SC,0000
+PN,31301
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  07:20 - 07:45 Uhr          EXVPSX0720G
-OL,5,FFBibi BlocksbergCUT
-OL,6,
-OL,7, Bibi ist voller Vorfreude auf Weihnach-
-OL,8, ten. Sehns}chtig wartet sie auf die
-OL,9, Post ihrer Tante. Als Bibi und ihre
-OL,10, Freunde beim Schlittenfahren das Post-
-OL,11, auto mit Panne entdecken, helfen sie.
-OL,12,
-OL,13,FWie sollen sonst die ganzen P{ckchen
-OL,14,Fund Briefe zu ihren Empf{ngern gelan-
-OL,15,Fgen? Kurzerhand hext Bibi die Schlitten
-OL,16,Faneinander und liefert gemeinsam mit
-OL,17,Fdem verdutzten Postboten per Luftpost
-OL,18,Falles an die gew}nschten Adressen. Bibi
-OL,19,Fhofft, dass auch ihr Paket dabei ist.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine Leiche zum BierCUT AD
+OL,8, Kaminkehrer Max Preising findet morgens
+OL,9, Brauerei-Gesch{ftsf}hrer Peter Grallin-
+OL,10, ger - ermordet im Pool. Schnell ermit-
+OL,11, teln die Kommissare Hansen und Stadler
+OL,12, Verd{chtige.
+OL,14,FAnne Prachtl hatte als langj{hrige Mit-
+OL,15,Farbeiterin der "Grallinger Brauerei"
+OL,16,Fauf den Posten der Gesch{ftsf}hrerin
+OL,17,Fgehofft. Doch dann wurde ihr Peter, der
+OL,18,FSohn des Besitzers, vor die Nase ge-
+OL,19,Fsetzt. Hat sie Grallinger auf dem Ge-
+OL,20,Fwissen?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@rdBEOh
+PN,31302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine Leiche zum BierCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Anton Stadler ..... Dieter Fischer
+OL,10, Marie Hofer ....... Karin Thaler
+OL,11, Miriam Stockl ..... Marisa Burger
+OL,12, Michael Mohr ...... Max M}ller
+OL,13, Patrizia Ortmann .. Diana Staehly
+OL,15,FRegie: Walter Bannert
+OL,16,FBuch/Autor: Jessica Schellack, Kerstin
+OL,17,FOesterlin
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

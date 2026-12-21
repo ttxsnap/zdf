@@ -53,18 +53,18 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D      Rodeln      D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BEinsitzer (M)
-OL,6,C 1.M.Langenhan          GER         170
-OL,7,C 2.F.Loch               GER         155
-OL,8,G 3.N.Gleirscher         AUT         142
-OL,9,G 4.K.Aparjods           LAT         106
-OL,10,C 5.T.Grancagnolo        GER         105
-OL,11,G 6.D.Gleirscher         AUT          96
-OL,12,G 7.G.Berzins            LAT          89
-OL,13,G 8.J.Gustafson          USA          87
-OL,14,G 9.D.Fischnaller        ITA          85
-OL,15,G10.W.Kindl              AUT          72
+OL,6,C 1.M.Langenhan          GER         270
+OL,7,G 2.N.Gleirscher         AUT         227
+OL,8,C 3.F.Loch               GER         215
+OL,9,G 4.D.Gleirscher         AUT         166
+OL,10,C 5.T.Grancagnolo        GER         151
+OL,11,G 6.K.Aparjods           LAT         148
+OL,12,G 7.D.Fischnaller        ITA         140
+OL,13,G 8.J.Gustafson          USA         126
+OL,14,G 9.G.Berzins            LAT         125
+OL,15,G10.W.Kindl              AUT         122
 OL,16,G  .
-OL,17,C14.D.N|~ler             GER          46
+OL,17,C14.D.N|~ler             GER          74
 OL,23,D]G790 <-           Doppelsitzer(M) ->
 PN,79204
 SC,0004

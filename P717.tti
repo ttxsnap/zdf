@@ -1,29 +1,58 @@
 DE,ZDF HD
-PN,71700
-SC,0000
+PN,71701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  A]G       zdf_neo
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,3,
-OL,4, 20:15  Fantomas
-OL,5,        FRA/1964
-OL,6,C21:55  Fantomas gegen Interpol
-OL,7,       CFRA/1965
-OL,8, 23:25  Fantomas bedroht die Welt
-OL,9,        FRA/1967
-OL,10,C01:05  Last Action Hero
-OL,11,       CActionkom|die USA/1993 UT 5.1
-OL,12, 03:05  Men in Black 3
-OL,13,        USA/2012CUT AD 5.1
-OL,14,C04:40  The Shallows - Gefahr aus der
-OL,15,       CTiefe
-OL,16,       CUSA/2016 2K
-OL,17,
-OL,18,
-OL,20,
-OL,21,
-OL,22,
-OL,23,D]G             A]Gab 05:55 Uhr -> 718
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 14:35  Die Schwarzwaldklinik
+OL,5,        Die ErbschaftCUT 4:3
+OL,6,C15:20  Die Schwarzwaldklinik
+OL,7,       CDer Optimist UT 4:3
+OL,8, 16:00  Die Schwarzwaldklinik
+OL,9,        Die FreundinCUT 4:3
+OL,10,C16:45  Die Schwarzwaldklinik
+OL,11,       CGl}ck im Spiel UT 4:3
+OL,12, 17:25  Die Schwarzwaldklinik
+OL,13,        TrennungenCUT 4:3
+OL,14,C18:05  Die Schwarzwaldklinik
+OL,15,       CAlles Theater UT 4:3
+OL,16, 18:50  Die Schwarzwaldklinik
+OL,17,        Wo ist Katarina?CUT 4:3
+OL,18,C19:30  Die Schwarzwaldklinik
+OL,19,       CDer alte Herr UT 4:3
+OL,23,D]G             A]Gab 20:15 Uhr -> 717/2
+PN,71702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 20:15  Inspector Barnaby
+OL,5,        Das Wolfmonster von Little
+OL,6,        Worthy
+OL,7,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,8,C21:45  Inspector Barnaby
+OL,9,       CDie Zierstich-Gesellschaft
+OL,10,       CKrimireihe GB/2021 UT AD 5.1 2K
+OL,11, 23:15  Inspector Barnaby
+OL,12,        Alles f}r die Familie
+OL,13,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,14,C00:40  Inspector Barnaby
+OL,15,       CDie Vogelscheuchen-Morde
+OL,16,       CKrimireihe GB/2021 UT AD 5.1 2K
+OL,17, 02:10  Inspector Barnaby
+OL,18,        Die Zierstich-Gesellschaft
+OL,19,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,20,C03:40  Die ]berlebensk}nstler
+OL,21,       CUSA/1983 2K
+OL,23,D]G             A]Gab 05:20 Uhr -> 717/3
+PN,71703
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 05:20  heute-show history - Oh Mann, ..
+OL,5,        . 60 Jahre Frauen im ZDFCUT
+OL,23,D]G             A]Gab 05:45 Uhr -> 718

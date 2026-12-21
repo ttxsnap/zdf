@@ -27,23 +27,23 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 2/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BPark & Pipe (M)
-OL,5,G 1.H.Watanabe           JPN         145
-OL,6,G 2.H.Ogiwara            JPN         140
-OL,7,G 3.E.Bouchard           CAN         100
-OL,8,G 3.R.Yamada             JPN         100
-OL,9,G 5.Y.Miyamura           JPN          92
+OL,5,G 1.H.Ogiwara            JPN         185
+OL,6,G 2.R.Yamada             JPN         180
+OL,7,G 3.\.Kirkhus            NOR         170
+OL,8,G 4.H.Watanabe           JPN         156
+OL,9,G 5.I.Matteoli           ITA         133
 OL,10,G  .
-OL,11,C 6.D.Millinger          GER          90
-OL,12,C19.N.Huber              GER          36
+OL,11,C10.D.Millinger          GER          90
+OL,12,C34.N.Huber              GER          36
 OL,14,BParallel Ges.
-OL,15,G 1.B.Karl               AUT         231
-OL,16,G 2.A.March              ITA         183
-OL,17,G 3.A.Auner              AUT         181
-OL,18,G 4.S.Lee                KOR         179
-OL,19,G 5.T.Rabanser           ITA         167
+OL,15,G 1.A.Auner              AUT         281
+OL,16,G 2.B.Karl               AUT         245
+OL,17,G 3.A.March              ITA         245
+OL,18,G 4.D.Caviezel           SUI         239
+OL,19,G 5.S.Lee                KOR         225
 OL,20,G  .
-OL,21,C14.S.Baumeister         GER         105
-OL,22,C16.E.Huber              GER          91
+OL,21,C17.S.Baumeister         GER         118
+OL,22,C22.E.Huber              GER          91
 OL,23,D]G770 <-                    weiter ->
 PN,78503
 SC,0003
@@ -61,14 +61,14 @@ OL,10,G  .
 OL,11,C13.N.Huber              GER          36
 OL,12,C16.M.Schweizer          GER          32
 OL,14,BParallel GS (M)
-OL,15,G 1.B.Karl               AUT         231
-OL,16,G 2.A.March              ITA         183
-OL,17,G 3.A.Auner              AUT         181
-OL,18,G 4.S.Lee                KOR         179
-OL,19,G 5.T.Rabanser           ITA         167
+OL,15,G 1.B.Karl               AUT         239
+OL,16,G 2.D.Caviezel           SUI         229
+OL,17,G 3.A.Auner              AUT         221
+OL,18,G 4.A.March              ITA         209
+OL,19,G 5.S.Lee                KOR         199
 OL,20,G  .
-OL,21,C14.S.Baumeister         GER         105
-OL,22,C16.E.Huber              GER          91
+OL,21,C13.S.Baumeister         GER         117
+OL,22,C20.E.Huber              GER          91
 OL,23,D]G770 <-                    weiter ->
 PN,78504
 SC,0004
@@ -76,23 +76,24 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 4/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
-OL,4,BSBX (M)
-OL,5,G 1.A.Chollet            FRA         136
-OL,6,G 2.E.Grondin            CAN         112
-OL,7,G 3.A.H{mmerle           AUT         109
-OL,8,C 4.M.N|rl               GER         100
-OL,9,G 5.A.Lambert            AUS          89
+OL,4,BSlalom (M)
+OL,5,G 1.A.Gaudet             CAN         100
+OL,6,G 2.I.Khurtin                         80
+OL,7,G 3.A.Auner              AUT          60
+OL,8,G 4.W.Overstake          USA          50
+OL,9,G 5.T.Zamfirov           BUL          45
 OL,10,G  .
-OL,11,C 7.L.Ulbricht           GER          85
-OL,12,C32.K.Hoshino            GER          10
-OL,14,BSlopestyle (M)
-OL,15,G 1.\.Kirkhus            NOR         100
-OL,16,G 2.I.Matteoli           ITA          80
-OL,17,G 3.J.Hasler             SUI          60
-OL,18,G 4.J.Henkes             USA          50
-OL,19,G 5.H.Ogiwara            JPN          45
+OL,11,C25.O.Prantl             GER           8
+OL,12,C32.S.Baumeister         GER           1
+OL,14,BSBX (M)
+OL,15,G 1.A.Chollet            FRA         136
+OL,16,G 2.E.Grondin            CAN         112
+OL,17,G 3.A.H{mmerle           AUT         109
+OL,18,C 4.M.N|rl               GER         100
+OL,19,G 5.A.Lambert            AUS          89
 OL,20,G  .
-OL,21,C19.N.Vicktor            GER          12
+OL,21,C 7.L.Ulbricht           GER          85
+OL,22,C32.K.Hoshino            GER          10
 OL,23,D]G770 <-                    weiter ->
 PN,78505
 SC,0005
@@ -100,14 +101,22 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 5/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
-OL,4,BHalfpipe (M)
-OL,5,G 1.R.Yamada             JPN         100
-OL,6,G 2.R.Hirano             JPN          80
-OL,7,G 3.D.Habl}tzel          SUI          60
-OL,8,G 4.K.Murakami           JPN          50
-OL,9,G 5.S.Shigeno            JPN          45
+OL,4,BSlopestyle (M)
+OL,5,G 1.\.Kirkhus            NOR         100
+OL,6,G 2.I.Matteoli           ITA          80
+OL,7,G 3.J.Hasler             SUI          60
+OL,8,G 4.J.Henkes             USA          50
+OL,9,G 5.H.Ogiwara            JPN          45
 OL,10,G  .
-OL,11,C16.C.Lechner            GER          15
+OL,11,C19.N.Vicktor            GER          12
+OL,14,BHalfpipe (M)
+OL,15,G 1.R.Yamada             JPN         180
+OL,16,G 2.R.Hirano             JPN         130
+OL,17,G 3.A.Barbieri           USA         100
+OL,18,G 4.K.Murakami           JPN          90
+OL,19,G 5.Y.Totsuka            JPN          82
+OL,20,G  .
+OL,21,C24.C.Lechner            GER          15
 OL,23,D]G770 <-                   Termine ->
 PN,78506
 SC,0006

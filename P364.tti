@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,36400
-SC,0000
+PN,36401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X211226Xss
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
 OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFWar der Euro eine gute Idee?
-OL,6,FFFilm von Maik GizinskiCUT
-OL,7,
-OL,8, Der Euro war schon immer mehr als eine
-OL,9, W{hrung: Das gemeinsame Geld ist auch
-OL,10, ein Versprechen f}r Wohlstand, St{rke
-OL,11, und ein europ{isches Wirgef}hl. Was ist
-OL,12, daraus geworden?
-OL,13,
-OL,14,FVor 25 Jahren begann mit kleinen Star-
-OL,15,Fterkits die neue Bargeld{ra. So stabil
-OL,16,Fwie die Deutsche Mark sollte der Euro
-OL,17,Fsein. Nach Auf und Ab und schweren Kri-
-OL,18,Fsen fragen Marcus Niehaves und Katjana
-OL,19,FGerz heute: War der Euro eine gute
-OL,20,FIdee?
-OL,21,
-OL,22,
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine griechische Trag|dieCUT AD
+OL,8, Beim Rosenheimer Theaterfestival wird
+OL,9, Regisseur und Schauspieler Alexis
+OL,10, Dr|mmler w{hrend der Proben seines neu-
+OL,11, en St}cks ermordet aufgefunden. Die
+OL,12, Kommissare Hansen und Kaya ermitteln.
+OL,14,FZum Kreis der Verd{chtigen geh|rt die
+OL,15,FSchauspielerin Lea Graubing, die von
+OL,16,FDr|mmler bel{stigt wurde. Aber auch
+OL,17,FDr|mmlers Ehemann David Mugler, dessen
+OL,18,FMotiv neben Eifersucht auch das Erbe
+OL,19,Fsein k|nnte, ger{t in den Fokus der Er-
+OL,20,Fmittler.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine griechische Trag|dieCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Kilian Kaya ....... Baran Hevi
+OL,10, Michael Mohr ...... Max M}ller
+OL,11, Christin Lange .... Sarah Thonig
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Gert Achtziger .... Alexander Duda
+OL,15,FRegie: Manuel Grabmann
+OL,16,FBuch/Autor: Rhea Schmid
+OL,17,FKamera: Sabine Berchter
+OL,18,FSchnitt: Aljo Fazlagic
+OL,19,FMusik: Anselm Kreuzer, Carsten Rocker
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@pdO_rqqDN\sr^st

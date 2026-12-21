@@ -4,36 +4,35 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X211226Xss
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
 OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
 OL,5,FFDie Rosenheim-Cops
-OL,6,FFEine Leiche zum BierCUT AD
-OL,8, Kaminkehrer Max Preising findet morgens
-OL,9, Brauerei-Gesch{ftsf}hrer Peter Grallin-
-OL,10, ger - ermordet im Pool. Schnell ermit-
-OL,11, teln die Kommissare Hansen und Stadler
-OL,12, Verd{chtige.
-OL,14,FAnne Prachtl hatte als langj{hrige Mit-
-OL,15,Farbeiterin der "Grallinger Brauerei"
-OL,16,Fauf den Posten der Gesch{ftsf}hrerin
-OL,17,Fgehofft. Doch dann wurde ihr Peter, der
-OL,18,FSohn des Besitzers, vor die Nase ge-
-OL,19,Fsetzt. Hat sie Grallinger auf dem Ge-
-OL,20,Fwissen?
+OL,6,FFZu Tode gefahrenCUT AD
+OL,8, Oldtimer sind die gro~e Leidenschaft
+OL,9, von Kfz-Meister Tobias Altmann, doch
+OL,10, dann wird er von einem Wagen in seiner
+OL,11, eigenen Werkstatt }berfahren. Die Kripo
+OL,12, Rosenheim ermittelt.
+OL,14,FSchnell steht f}r die Kommissare Sven
+OL,15,FHansen und Anton Stadler fest, dass es
+OL,16,Fsich um Mord handelt. Die Ehefrau des
+OL,17,FOpfers, Nadine Altmann, zeigt sich ent-
+OL,18,Fsetzt }ber die Tat. Als sie kein Alibi
+OL,19,Fvorweisen kann, ger{t sie zusehends un-
+OL,20,Fter Druck.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdBEOh
 PN,36002
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X211226Xss
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
 OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
 OL,5,FFDie Rosenheim-Cops
-OL,6,FFEine Leiche zum BierCUT AD
+OL,6,FFZu Tode gefahrenCUT AD
 OL,8, Sven Hansen ....... Igor Jeftic
 OL,9, Anton Stadler ..... Dieter Fischer
 OL,10, Marie Hofer ....... Karin Thaler

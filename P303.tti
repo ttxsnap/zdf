@@ -1,51 +1,31 @@
 DE,ZDF HD
-PN,30301
-SC,0001
+PN,30300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Heute     G 1/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 19:00 heute .......................G310
-OL,5,       WetterCUT
-OL,6,F19:10 Backstage - Dr. Nice ........F328
-OL,7,      FVon Weihnachten und WasserskiCUT
-OL,8, 19:30 Terra X
-OL,9,       Faszination Erde - mit Hannah
-OL,10,       Emde ........................G329
-OL,11,       Sambia - W{chter der WildnisCUT
-OL,12,      CAD
-OL,13,F20:15 Dr. Nice ....................F330
-OL,14,      FDas WeihnachtswunderCUT AD
-OL,15, 21:45 heute journal ...............G315
-OL,16,       WetterCUT
-OL,17,F22:15 Sportler des Jahres 2026 ....F331
-OL,18,      FGala aus dem Kurhaus in Baden-
-OL,19,      FBadenCUT
-OL,23,D]G300 <-       A]Gab 00:05 Uhr -> 303/2
+OL,1,D] GZDFtext  A]G        Heute
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,
+OL,4, 19:00 heuteCUTG....................G310
+OL,5,F19:20 WetterCUT
+OL,6, 19:25 War der Euro eine gute Idee? G317
+OL,7,       Film von Maik GizinskiCUT
+OL,8,F20:15 Nord Nord Mord - Sievers und die
+OL,9,      Fletzte F{hre ................F318
+OL,10,      FKrimireihe D/2026CUT AD
+OL,11, 21:45 heute journal ...............G315
+OL,12,       WetterCUT
+OL,13,F22:15 Ghostbusters: Frozen Empire  F319
+OL,14,      FUSA/2024CUT AD 5.1 2K
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]G300 <-       A]Gab 23:55 Uhr -> 304G
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Heute     G 2/2
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,4, 00:05 Terra X History
-OL,5,       Meistermacher - Gro~e deutsche
-OL,6,       Fu~balltrainerCUTG...........G332
-OL,7,F00:50 ZDFheuteCUT
-OL,8, 01:00 ZDF-History .................G334
-OL,9,       Heldinnen der Leinwand - Die
-OL,10,       gro~en Filmstars
-OL,11,F01:45 Terra X History
-OL,12,      FRomy und Magda Schneider: Mutter,
-OL,13,      FTochter, Rivalinnen?CUTF.....F335
-OL,14, 02:25 Terra X History
-OL,15,       100 Jahre Marilyn Monroe - Ihr
-OL,16,       wahres Gesicht ..............G336
-OL,17,       (vom 24.5.2026)CUT
-OL,18,F03:15 Terra X History
-OL,19,      FFernsehlegenden - Deutschlands
-OL,20,      Fgro~e ShowmasterCUTF.........F337
-OL,23,D]G300 <-       A]Gab 04:00 Uhr -> 304G
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@mdJUOhqDO^OhwDP`Oh
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,30 +1,36 @@
 DE,ZDF HD
-PN,17800
-SC,0000
+PN,17801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,3,
 OL,4,GAm Donnerstag (Heiligabend) verbreitet
-OL,5,Gstark bew|lkt bis bedeckt, zeitweise
-OL,6,GRegen, regional auch l{nger anhaltend.
-OL,7,GNach S}dwesten hin ein paar
-OL,8,GWolkenauflockerungen. H|chstwerte
-OL,9,Gzwischen 7 und 12 Grad, im |stlichen
-OL,10,GBergland um 5 Grad. M{~iger, teils
-OL,11,Gfrischer Westwind, teils mit steifen
-OL,12,GB|en. Im Bergland und an der Nordsee
-OL,13,Gst}rmisch.  In der Nacht zum Freitag
-OL,14,Gweiterhin meist bedeckt und regionale
-OL,15,GRegenf{lle, an den Alpen und im
-OL,16,GErzgebirge auch l{nger anhaltend.
-OL,17,GAllenfalls dort in den Hochlagen
-OL,18,GSchneefall. Temperaturr}ckgang auf 8
-OL,19,Gbis 2 Grad. Nachlassender Wind.
-OL,20,
-OL,21,
-OL,22,
+OL,5,Gstark bew|lkt bis bedeckt. Teils
+OL,6,Gkr{ftige Niederschl{ge, in h|heren
+OL,7,GLagen auch Schnee. Am Nachmittag
+OL,8,GVerlagerung des Schwerpunktes in die
+OL,9,GS}dosth{lfte, dann in den Alpen
+OL,10,Gkr{ftige Schneef{lle. Im Nordwesten
+OL,11,Getwas Sonne. H|chstwerte in tiefen
+OL,12,GLagen zwischen 7 und 12 Grad. M{~iger,
+OL,13,Gteils frischer Westwind mit Windb|en,
+OL,14,Gvereinzelt auch st}rmische B|en. Auf
+OL,15,GBerggipfeln Sturmb|en und schwere
+OL,16,GSturmb|en.  In der Nacht zum Freitag
+OL,17,Gweiterhin meist bedeckt.
 OL,23,D]G170 <-          ]DPollenflug -> 179
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,4,GIm Osten und S}dosten weiterer Regen,
+OL,5,Gim h|heren Bergland auch Schnee, in
+OL,6,Gh|heren Alpenlagen weiterer
+OL,7,GNeuschneezuwachs. Temperaturr}ckgang
+OL,8,Gauf 8 bis 5 Grad im Nordwesten und 6
+OL,9,Gbis 2 Grad im Rest des Landes.
+OL,10,GNachlassender Wind.
+OL,23,D]G170 <-          ]DPollenflug -> 179

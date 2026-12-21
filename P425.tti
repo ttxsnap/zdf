@@ -22,7 +22,7 @@ OL,16,GWashington    -GAtlanta Falc.    G21:22
 OL,17,GArizona Card. -GN.Y.Jets         G14:35
 OL,18,GLA Rams       -GDallas Cowbo.    G30:23
 OL,19,GLas Vegas Rai.-GDenver Bronc.    G30:31
-OL,20,GMinnesota Vik.-GDetroit Lions    E24:27
+OL,20,GMinnesota Vik.-GDetroit Lions    G24:27
 OL,21,B21.12.
 OL,22,GKansas C.Chie.-GN.England Pa.
 OL,23,D]G420 <-                  Tabellen ->
@@ -32,7 +32,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 20.Dezember
+OL,4,BStand: 21.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GBuffalo Bills    14  12  2  0   424:309
@@ -52,7 +52,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 20.Dezember
+OL,4,BStand: 21.Dezember
 OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GJacksonville J.  14  10  4  0   376:233
@@ -72,7 +72,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 20.Dezember
+OL,4,BStand: 21.Dezember
 OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       14   8  5  1   314:328
@@ -92,7 +92,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 20.Dezember
+OL,4,BStand: 21.Dezember
 OL,6,BNFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GCarolina Panth.  14   8  6  0   406:374

@@ -3,94 +3,11 @@ PN,74901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/9
-OL,2,D]G Programm          Untertitel
-OL,4,       CSonntag, 20. Dezember
-OL,5, 04:55  ZDF.reportage
-OL,6,        Tatort Einkaufsmeile
-OL,7,        Diebe im Visier
-OL,8,       CMontag, 21. Dezember
-OL,9,F05:30  ZDF-Morgenmagazin
-OL,10, 09:00  ZDFheute
-OL,11,F09:05  Volle Kanne - Service t{glich
-OL,12, 10:30  Notruf Hafenkante
-OL,13,        Lebensm}de
-OL,14,F11:15  SOKO Wismar
-OL,15,       FKlassentreffen
-OL,16, 12:00  ARD-Mittagsmagazin
-OL,17,        mit Tagesschau
-OL,18,F15:00  ZDFheute
-OL,19, 15:05  Bares f}r Rares
-OL,20,        Die Tr|del-Show mit Horst
-OL,21,        Lichter
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iPmjBHF@qjBHFXrjDHF@sjDHfBtJHHFXvjH
-OL,26,AHfJxJIHF@xKJHF@zjJHF@{jJHfB{KKHF@
-PN,74902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/9
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 21. Dezember
-OL,5, 16:00  heute - in Europa
-OL,6,F16:10  Die Rosenheim-Cops
-OL,7,       FEine Leiche zum Bier
-OL,8, 17:00  heute
-OL,9,F17:10  hallo deutschland
-OL,10, 18:00  SOKO Potsdam
-OL,11,        Die L}cke im Leben
-OL,12,F19:00  heute
-OL,13, 19:20  Wetter
-OL,14,F19:25  War der Euro eine gute Idee?
-OL,15,       FFilm von Maik Gizinski
-OL,16, 20:15  Nord Nord Mord - Sievers und die
-OL,17,        letzte F{hre
-OL,18,        Krimireihe D/2026
-OL,19,F21:45  heute journal
-OL,20,       FWetter
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iPmJKHF@nJKHFHpjKHF@qjKHFHrJLHF@tjL
-OL,26,AHF@ujLHFPvjLHfRxJPHfJ{jPHfb{KQHfJ
-PN,74903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/9
-OL,2,D]G Programm          Untertitel
-OL,4,       CMontag, 21. Dezember
-OL,5, 22:15  Ghostbusters: Frozen Empire
-OL,6,        USA/2024
-OL,7,F00:10  Formen moderner Ersch|pfung
-OL,8,       FDokumentarischer Spielfilm
-OL,9,       FPsychodrama D/2025
-OL,10, 02:05  Ghostbusters: Frozen Empire
-OL,11,        USA/2024
-OL,12,F03:45  Auckland Detectives - T|dliche
-OL,13,       FBucht
-OL,14,       FAus dem Nichts
-OL,15, 05:15  hallo deutschland
-OL,16,       CDienstag, 22. Dezember
-OL,17,F05:30  ZDF-Morgenmagazin
-OL,18, 09:00  ZDFheute
-OL,19,F09:05  Volle Kanne - Service t{glich
-OL,20, 10:30  Notruf Hafenkante
-OL,21,        Gegen alle Regeln
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iPmJQHfJ|IQoJ@HFHrJAHfBtjAHfbwjBHfJ
-OL,26,AyjBHFXzjDHF@{jDHfB|JHHFX|kHHfJ
-PN,74904
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/9
-OL,2,D]G Programm          Untertitel
-OL,4,       CDienstag, 22. Dezember
 OL,5, 11:15  SOKO Wismar
-OL,6,        Hinter verschlossenen T}ren
+OL,6,        Klassentreffen
 OL,7,F12:00  ARD-Mittagsmagazin
 OL,8,       Fmit Tagesschau
 OL,9, 15:00  ZDFheute
@@ -99,151 +16,254 @@ OL,11,       FDie Tr|del-Show mit Horst
 OL,12,       FLichter
 OL,13, 16:00  heute - in Europa
 OL,14,F16:10  Die Rosenheim-Cops
-OL,15,       FZu Tode gefahren
+OL,15,       FEine Leiche zum Bier
 OL,16, 17:00  heute
 OL,17,F17:10  hallo deutschland
-OL,18, 18:00  SOKO K|ln
-OL,19,        Maschenmord
+OL,18, 18:05  SOKO Potsdam
+OL,19,        Die L}cke im Leben
 OL,20,F19:00  heute
-OL,21, 19:20  Wetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IQmjHHfJoJIHF@oKJHF@qjJHF@rjJHfBuJK
-OL,26,AHF@vJKHFHxjKHF@yjKHFHzJLHF@|jLHF@}jLHFP
-OL,26,B}kLHfR
+OL,26,@}Ha|iPmjHHfJoJIHF@oKJHF@qjJHF@rjJHfBuJK
+OL,26,AHF@vJKHFHxjKHF@yjKHFHzJLHF@|jLHF@|kLHFP
+OL,26,B
+PN,74902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CMontag, 21. Dezember
+OL,5, 19:20  Wetter
+OL,6,F19:25  War der Euro eine gute Idee?
+OL,7,       FFilm von Maik Gizinski
+OL,8, 20:15  Nord Nord Mord - Sievers und die
+OL,9,        letzte F{hre
+OL,10,        Krimireihe D/2026
+OL,11,F21:45  heute journal
+OL,12,       FWetter
+OL,13, 22:15  Ghostbusters: Frozen Empire
+OL,14,        USA/2024
+OL,15,F00:10  Formen moderner Ersch|pfung
+OL,16,       FDokumentarischer Spielfilm
+OL,17,       FPsychodrama D/2025
+OL,18, 02:05  Ghostbusters: Frozen Empire
+OL,19,        USA/2024
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iPmjLHFPnjLHfRpJPHfJsjPHfbuJQHfJ|IQ
+OL,26,AwJ@HFHzJAHfBzkAHfb
+PN,74903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CMontag, 21. Dezember
+OL,5, 03:45  Auckland Detectives - T|dliche
+OL,6,        Bucht
+OL,7,        Aus dem Nichts
+OL,8,F05:15  hallo deutschland
+OL,9,       CDienstag, 22. Dezember
+OL,10, 05:30  ZDF-Morgenmagazin
+OL,11,F09:00  ZDFheute
+OL,12, 09:05  Volle Kanne - Service t{glich
+OL,13,F10:30  Notruf Hafenkante
+OL,14,       FGegen alle Regeln
+OL,15, 11:15  SOKO Wismar
+OL,16,        Hinter verschlossenen T}ren
+OL,17,F12:00  ARD-Mittagsmagazin
+OL,18,       Fmit Tagesschau
+OL,19, 15:00  ZDFheute
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|IQmjAHfbpjBHfJrjBHFXsjDHF@tjDHfBuJH
+OL,26,AHFXwjHHfJyJIHF@yKJHF@{jJHF@{kJHfB
+PN,74904
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CDienstag, 22. Dezember
+OL,5, 15:05  Bares f}r Rares
+OL,6,        Die Tr|del-Show mit Horst
+OL,7,        Lichter
+OL,8,F16:00  heute - in Europa
+OL,9, 16:10  Die Rosenheim-Cops
+OL,10,        Zu Tode gefahren
+OL,11,F17:00  heute
+OL,12, 17:10  hallo deutschland
+OL,13,F18:00  SOKO K|ln
+OL,14,       FMaschenmord
+OL,15, 19:00  heute
+OL,16,F19:20  Wetter
+OL,17, 19:25  Die Rosenheim-Cops
+OL,18,        Eine griechische Trag|die
+OL,19,F20:15  Pretty Woman
+OL,20,       FUSA/1990
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|IQmjJHfBpJKHF@qJKHFHsjKHF@tjKHFHuJL
+OL,26,AHF@wjLHF@xjLHFPyjLHfR{JPHfJ{KQHfB
 PN,74905
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/9
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CDienstag, 22. Dezember
-OL,5, 19:25  Die Rosenheim-Cops
-OL,6,        Eine griechische Trag|die
-OL,7,F20:15  Pretty Woman
-OL,8,       FUSA/1990
-OL,9, 22:05  heute journal
-OL,10,        Wetter
-OL,11,F22:35  Terra X
-OL,12,       FSebastian Str|bel - Menschen der
-OL,13,       FAnden
-OL,14,       FD}nne Luft
-OL,15, 23:20  Welke & Pastewka - Wiedersehen
-OL,16,        macht Freude!
-OL,17,F00:35  Mord im Hippie-Paradies
-OL,18,       FDas Verschwinden
-OL,19, 01:20  Mord im Hippie-Paradies
-OL,20,        Die Suche
+OL,5, 22:05  heute journal
+OL,6,        Wetter
+OL,7,F22:35  Terra X
+OL,8,       FSebastian Str|bel - Menschen der
+OL,9,       FAnden
+OL,10,       FD}nne Luft
+OL,11, 23:20  Welke & Pastewka - Wiedersehen
+OL,12,        macht Freude!
+OL,13,F00:35  Mord im Hippie-Paradies
+OL,14,       FDas Verschwinden
+OL,15, 01:20  Mord im Hippie-Paradies
+OL,16,        Die Suche
+OL,17,F02:05  Mord im Hippie-Paradies
+OL,18,       FDer Prozess
+OL,19, 02:50  Schuld & S}hne mit Paulina Krasa
+OL,20,        Falle im Paradies
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IQmjLHfRoJPHfJqJQHfBsJQHfZwjQHFP|iQ
-OL,26,AyJ@HfZ{j@HFP{KAHfB
+OL,26,@}Ha|IQmJQHfBoJQHfZsjQHFP|iQuJ@HfZwj@HFP
+OL,26,AyJAHfB{JAHFh{kAHfZ
 PN,74906
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/9
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CDienstag, 22. Dezember
-OL,5, 02:05  Mord im Hippie-Paradies
-OL,6,        Der Prozess
-OL,7,F02:50  Schuld & S}hne mit Paulina Krasa
-OL,8,       FFalle im Paradies
-OL,9, 03:35  Mord im Hippie-Paradies
-OL,10,        Das Verschwinden
-OL,11,F04:20  Mord im Hippie-Paradies
-OL,12,       FDie Suche
-OL,13, 05:05  hallo deutschland
-OL,14,       CMittwoch, 23. Dezember
-OL,15,F05:30  ZDF-Morgenmagazin
-OL,16, 09:00  ZDFheute
-OL,17,F09:05  Volle Kanne - Service t{glich
-OL,18, 10:30  Notruf Hafenkante
-OL,19,        Kopfjagd in Hamburg
-OL,20,F11:15  SOKO Wismar
-OL,21,       FTod auf See
+OL,5, 03:35  Mord im Hippie-Paradies
+OL,6,        Das Verschwinden
+OL,7,F04:20  Mord im Hippie-Paradies
+OL,8,       FDie Suche
+OL,9, 05:05  hallo deutschland
+OL,10,       CMittwoch, 23. Dezember
+OL,11,F05:30  ZDF-Morgenmagazin
+OL,12, 09:00  ZDFheute
+OL,13,F09:05  Volle Kanne - Service t{glich
+OL,14, 10:30  Notruf Hafenkante
+OL,15,        Kopfjagd in Hamburg
+OL,16,F11:15  SOKO Wismar
+OL,17,       FTod auf See
+OL,18, 12:00  ARD-Mittagsmagazin
+OL,19,        mit Tagesschau
+OL,20,F15:00  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iQmJAHfBoJAHFhqjAHfZsJBHFPujBHfBwjB
-OL,26,AHFXxjDHF@yjDHfBzJHHFX|jHHfJ|KIHF@
+OL,26,@}Ha|iQmjAHfZoJBHFPqjBHfBsjBHFXtjDHF@ujD
+OL,26,AHfBvJHHFXxjHHfJzJIHF@zKJHF@|jJHF@|kJHfB
+OL,26,B
 PN,74907
 SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/9
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 12:00  ARD-Mittagsmagazin
-OL,6,        mit Tagesschau
-OL,7,F15:00  ZDFheute
-OL,8, 15:05  Bares f}r Rares
-OL,9,        Die Tr|del-Show mit Horst
-OL,10,        Lichter
-OL,11,F16:00  heute - in Europa
-OL,12, 16:10  Die Rosenheim-Cops
-OL,13,        Tod auf der Walz
-OL,14,F17:00  heute
-OL,15, 17:10  hallo deutschland
-OL,16,F18:00  SOKO Wismar
-OL,17,       FUnsterblich
-OL,18, 19:00  heute
-OL,19,F19:20  Wetter
+OL,5, 15:05  Bares f}r Rares
+OL,6,        Die Tr|del-Show mit Horst
+OL,7,        Lichter
+OL,8,F16:00  heute - in Europa
+OL,9, 16:10  Die Rosenheim-Cops
+OL,10,        Tod auf der Walz
+OL,11,F17:00  heute
+OL,12, 17:10  hallo deutschland
+OL,13,F18:00  SOKO Wismar
+OL,14,       FUnsterblich
+OL,15, 19:00  heute
+OL,16,F19:20  Wetter
+OL,17, 19:25  besseresser: Die Wahrheit }ber
+OL,18,        Iglo
+OL,19,        Food Stories mit Sebastian Lege
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iQmJIHF@mKJHF@ojJHF@pjJHfBsJKHF@tJK
-OL,26,AHFHvjKHF@wjKHFHxJLHF@zjLHF@{jLHFP{kLHfR
-OL,26,B
+OL,26,@}Ha|iQmjJHfBpJKHF@qJKHFHsjKHF@tjKHFHuJL
+OL,26,AHF@wjLHF@xjLHFPyjLHfRyKPHfJ
 PN,74908
 SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 8/9
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 19:25  besseresser: Die Wahrheit }ber
-OL,6,        Iglo
-OL,7,        Food Stories mit Sebastian Lege
-OL,8,F20:15  Friesland - M|rderische
-OL,9,       FBescherung
-OL,10,       FKrimireihe D/2026
-OL,11, 21:45  heute journal
-OL,12,        Wetter
-OL,13,F22:15  Terra X
-OL,14,       FSebastian Str|bel - Menschen der
-OL,15,       FAnden
-OL,16,       FAm Ende der Welt
-OL,17, 23:00  Welke & Pastewka - Wiedersehen
-OL,18,        macht Freude!
-OL,19,F01:00  ZDF.reportage
-OL,20,       FAdventskreuzfahrt
-OL,21,       FAhoi auf dem Rhein
+OL,5, 20:15  Friesland - M|rderische
+OL,6,        Bescherung
+OL,7,        Krimireihe D/2026
+OL,8,F21:45  heute journal
+OL,9,       FWetter
+OL,10, 22:15  Terra X
+OL,11,        Sebastian Str|bel - Menschen der
+OL,12,        Anden
+OL,13,        Am Ende der Welt
+OL,14,F23:00  Welke & Pastewka - Wiedersehen
+OL,15,       Fmacht Freude!
+OL,16, 01:00  ZDF.reportage
+OL,17,        Adventskreuzfahrt
+OL,18,        Ahoi auf dem Rhein
+OL,19,F01:30  ZDF.reportage
+OL,20,       FZum Nordkap mit Hurtigruten
+OL,21,       FSelfie am Polarkreis
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iQmjLHfRpJPHfJsjPHfbuJQHfJyjQHF@yK@
-OL,26,AHF@|IR{j@HF@{k@HFX
+OL,26,@}Ha|iQmJPHfJpjPHfbrJQHfJvjQHF@vK@HF@|IR
+OL,26,Axj@HF@{j@HFX{KAHF@
 PN,74909
 SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/9
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 01:30  ZDF.reportage
+OL,5, 02:00  ZDF.reportage
 OL,6,        Zum Nordkap mit Hurtigruten
-OL,7,        Selfie am Polarkreis
-OL,8,F02:00  ZDF.reportage
-OL,9,       FZum Nordkap mit Hurtigruten
-OL,10,       FPolarlicht, Fjorde, Influencer
-OL,11, 02:30  Gebirgswelten
-OL,12,        H|henrausch und Leidenschaft in
-OL,13,        den Alpen
-OL,14,F03:15  Gebirgswelten
-OL,15,       FGeheimnisvolle Anden
-OL,16, 04:00  Gebirgswelten
-OL,17,        Rocky Mountains - Wo der Westen
-OL,18,        noch wild ist
-OL,19,F04:45  hallo deutschland
+OL,7,        Polarlicht, Fjorde, Influencer
+OL,8,F02:30  Gebirgswelten
+OL,9,       FH|henrausch und Leidenschaft in
+OL,10,       Fden Alpen
+OL,11, 03:15  Gebirgswelten
+OL,12,        Geheimnisvolle Anden
+OL,13,F04:00  Gebirgswelten
+OL,14,       FRocky Mountains - Wo der Westen
+OL,15,       Fnoch wild ist
+OL,16, 04:45  hallo deutschland
+OL,17,F05:15  Die Kinder von Bullerb}
+OL,18,       FEin richtig sch|nes
+OL,19,       FWeihnachtsfest
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IRmj@HFXpJAHF@sJAHFXvjAHfJxJBHF@{JB
-OL,26,AHfb{kBHfJ
+OL,26,@}Ha|IRmJAHF@pJAHFXsjAHfJuJBHF@xJBHfbyjB
+OL,26,AHfJykBHF`
+PN,74910
+SC,0010
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G10/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CDonnerstag, 24. Dezember
+OL,5, 05:40  Morgen, Findus, wird's was geben
+OL,6,        Zeichentrickspielfilm nach dem
+OL,7,        Kinderbuch von Sven Nordqvist
+OL,8,F06:55  Der Gr}ffelo
+OL,9,       FKleine Maus auf gro~er Mission
+OL,10, 07:20  Die Vogelscheuchenhochzeit
+OL,11,        Nach dem Kinderbuch von Julia
+OL,12,        Donaldson und Axel Scheffler
+OL,13,F07:45  Niko 2 - Kleines Rentier, gro~er
+OL,14,       FHeld
+OL,15,       F3D-Animationsspecial
+OL,16, 08:55  Niko 3 - Reise zu den
+OL,17,        Polarlichtern
+OL,18,        3D-Animationsspecial
+OL,19,F10:10  Pippi Langstrumpf
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|IRmjBHF`pJCHfjrjCHFPujCHfbxJDHfj{JH
+OL,26,AHFH{kHHfb

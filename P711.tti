@@ -3,93 +3,73 @@ PN,71101
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/4
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 05:05  Terra X
-OL,5,        Faszination WasserCUT
-OL,6,        Geheimnisvolle Ostsee
-OL,7,C05:50  Terra X
-OL,8,       CFaszination Wasser UT AD
-OL,9,       CFlussdeltas
-OL,10, 06:30  Toll! Der satirische
-OL,11,        Jahresr}ckblickCUT
-OL,12,        von Werner Doye und Andreas
-OL,13,        Wiemers
-OL,14,C07:05  ZDF.reportage
-OL,15,       CRamsch und Rares UT
-OL,16,       CSchatzsuche auf dem Flohmarkt
-OL,17, 07:35  Die 70er - Jahrzehnt der
-OL,18,        Gegens{tzeCUT
-OL,19,        1970-1971 - Hippie-Style und
-OL,20,        Hitparade
-OL,23,D]G             A]Gab 08:20 Uhr -> 711/2
-OL,26,@tDKVrr
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 06:00  Die 60er - Das rebellische
+OL,5,        JahrzehntCUT
+OL,6,        1965-1967 - Wembley-Tor und
+OL,7,        Winnetou
+OL,8,C06:45  Die 60er - Das rebellische
+OL,9,       CJahrzehnt UT
+OL,10,       C1968-1969 - Flowerpower und
+OL,11,       CApollo
+OL,12, 07:30  Knast in DeutschlandCUT
+OL,13,        Strafe, Liebe, Hoffnung
+OL,14,C08:25  Knast in Deutschland UT
+OL,15,       CFrauen, Gitter, Hoffnung
+OL,16, 09:10  Knast in DeutschlandCUT
+OL,17,        Sucht und Drogen
+OL,18,C09:55  ]berleben hinter Gittern UT
+OL,19,       CBrasilien: Auswege aus der
+OL,20,       CBandengewalt?
+OL,23,D]G             A]Gab 10:40 Uhr -> 711/2
 PN,71102
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/4
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 08:20  Die 70er - Jahrzehnt der
-OL,5,        Gegens{tzeCUT
-OL,6,        1972-1973 - Fahrverbot und
-OL,7,        Frauenpower
-OL,8,C09:05  Die 70er - Jahrzehnt der
-OL,9,       CGegens{tze UT
-OL,10,       C1974-1976 - Weltmeister und
-OL,11,       CDiscofieber
-OL,12, 09:50  Die 70er - Jahrzehnt der
-OL,13,        Gegens{tzeCUT
-OL,14,        1977-1979 - Deutscher Herbst und
-OL,15,        kalter Winter
-OL,16,C10:35  Das war dann mal weg UT
-OL,17,       CVideothek, Partyt{nze & Co.
-OL,18, 11:20  Das war dann mal wegCUT
-OL,19,        Wackeldackel, Fuchsschwanz & Co.
-OL,23,D]G             A]Gab 12:05 Uhr -> 711/3
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 10:40  ]berleben hinter GitternCUT
+OL,5,        Guatemala: Luxusleben oder
+OL,6,        H|llenknast
+OL,7,C11:25  ]berleben hinter Gittern UT
+OL,8,       CIsland: Leben hinter Stahlt}ren
+OL,9, 12:10  ]berleben hinter GitternCUT
+OL,10,        Philippinen: Weggesperrt ohne
+OL,11,        Urteil
+OL,12,C12:50  Die Kriege der USA UT
+OL,13,       CVon der Kolonie zur Weltmacht
+OL,14, 13:35  Die Kriege der USACUT
+OL,15,        Im Namen der Freiheit
+OL,16,C14:25  Die Kriege der USA UT
+OL,17,       C\l, Macht, Terror
+OL,18, 15:10  Der neue Kalte KriegCUT
+OL,19,        Frankreichs Marine in
+OL,20,        Alarmbereitschaft
+OL,23,D]G             A]Gab 15:55 Uhr -> 711/3
 PN,71103
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/4
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 12:05  Das war dann mal wegCUT
-OL,5,        Hochrad, Tankwart & Co
-OL,6,C12:50  Das war dann mal weg UT
-OL,7,       CSeidenstr}mpfe, Siegelring & Co.
-OL,8, 13:35  Das war dann mal wegCUT
-OL,9,        Klementine, Litfa~s{ule & Co
-OL,10,C14:20  Die 2000er - Jahrzehnt der
-OL,11,       CSpaltung UT
-OL,12,       C2000-2001 - Terrorkrieg und TV-
-OL,13,       CTrash
-OL,14, 15:00  Die 2000er - Jahrzehnt der
-OL,15,        SpaltungCUT
-OL,16,        2002-2004 - Naturgewalt und
-OL,17,        Nipplegate
-OL,18,C15:45  Die 2000er - Jahrzehnt der
-OL,19,       CSpaltung UT
-OL,20,       C2005-2007 - Sommerm{rchen und
-OL,21,       CKanzlerkrawall
-OL,23,D]G             A]Gab 16:30 Uhr -> 711/4
-PN,71104
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/4
-OL,2,D]GZDFvision  Sonntag, 20. Dezember
-OL,4, 16:30  Die 2000er - Jahrzehnt der
-OL,5,        SpaltungCUT
-OL,6,        2008-2009 - Obama-Rausch und
-OL,7,        Banken-Crash
-OL,8,C17:15  Retro Battles - Die Trends der
-OL,9,       C90er UT
-OL,10,       CTamagotchi, Grunge & Co.
-OL,11, 18:00  Retro Battles - Die Trends der
-OL,12,        90erCUT
-OL,13,        Kelly Family, Pokemon & Co
-OL,14,C18:45  Retro Battles - Die Trends der
-OL,15,       C80er UT
-OL,16,       CPopper, Tennis & Co.
-OL,23,D]G             A]Gab 19:30 Uhr -> 712
-OL,26,@pDKVOhsDKVOhudLYrrvDKVOh
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
+OL,2,D]GZDFvision  Montag, 21. Dezember
+OL,4, 15:55  Angriff auf Europa - Der
+OL,5,        unsichtbare KriegCUT
+OL,6,C16:40  NATO unter Druck UT
+OL,7,       CProvokation an der Ostflanke
+OL,8, 17:20  NATO unter DruckCUT
+OL,9,        Abschreckung gegen Putin
+OL,10,C18:05  Blutzoll - Russlands Krieg nach
+OL,11,       CInnen UT
+OL,12, 18:45  Das Atomzeitalter - H|llenfeuer
+OL,13,        und HoffnungCUT
+OL,14,        Von Hiroshima bis zur Kuba-Krise
+OL,15,C19:30  Das Atomzeitalter - H|llenfeuer
+OL,16,       Cund Hoffnung UT
+OL,17,       CVom Wettr}sten bis Tschernobyl
+OL,18, 20:15  Das Atomzeitalter - H|llenfeuer
+OL,19,        und HoffnungCUT
+OL,20,        Vom Abr}sten bis zur
+OL,21,        Endlagersuche
+OL,23,D]G             A]Gab 21:00 Uhr -> 712
+OL,26,@tDMZOhwDMZOhzDMZOh

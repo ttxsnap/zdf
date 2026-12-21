@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,31900
-SC,0000
+PN,31901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Sonntag, 20. Dezember
-OL,3,                       EX1D102X201226Xss
-OL,4,  09:30 - 10:15 Uhr          EXVPSX0930G
-OL,5,FFEvangelischer Gottesdienst
-OL,6,FFMit dir f}hl ich mich sicherCUT
-OL,7,
-OL,8, Der evangelische Gottesdienst aus der
-OL,9, Christuskirche in Boppard wird mit der
-OL,10, Polizeiseelsorge gefeiert. Im Mittel-
-OL,11, punkt steht die Frage nach Sicherheit.
-OL,12, Was kann man tun bei Hilflosigkeit?
-OL,13,
-OL,14,FPolizistinnen und Polizisten sollen Si-
-OL,15,Fcherheit geben und kennen zugleich das
-OL,16,FGef}hl, selbst nicht sicher zu sein. Im
-OL,17,FGottesdienst erz{hlen eine Streifenbe-
-OL,18,Famtin und ein Streifenbeamter aus ihrem
-OL,19,FAlltag: von Eins{tzen, die sie bis heu-
-OL,20,Fte bewegen und nicht loslassen.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  22:15 - 23:55 Uhr          EXVPSX2215G
+OL,5,FFGhostbusters: Frozen Empire
+OL,6,FFUSA/2024CUT AD 5.1 2K
+OL,8, Familie Spengler ist wieder in New
+OL,9, York, lebt in der alten Feuerwache. Es
+OL,10, ist Sommer. Doch Todesk{lte bedroht die
+OL,11, Stadt und ihre Menschen. Ein D{mon der
+OL,12, Vergangenheit will Rache.
+OL,14,FEr kann alles in Eis verwandeln. Mit-
+OL,15,Fhilfe des alten Teams r}stet der Geis-
+OL,16,Fterj{ger-Nachwuchs zum Angriff. Dabei
+OL,17,Fhat Phoebe eine merkw}rdige Begegnung.
+OL,18,FFantasy- und Familiengeschichte, die an
+OL,19,Fdie Wurzeln des ber}hmten Franchise
+OL,20,Fzur}ckkehrt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 21. Dezember
+OL,3,                       EX1D102X211226Xss
+OL,4,  22:15 - 23:55 Uhr          EXVPSX2215G
+OL,5,FFGhostbusters: Frozen Empire
+OL,6,FFUSA/2024CUT AD 5.1 2K
+OL,8, Gary Grooberson ... Paul Rudd
+OL,9, Callie Spengler ... Carrie Coon
+OL,10, Trevor Spengler ... Finn Wolfhard
+OL,11, Phoebe Spengler ... McKenna Grace
+OL,12, Nadeem ............ Kumail Nanjiani
+OL,13, Dr. Hubert Wartzki  Patton Oswalt
+OL,15,FRegie: Gil Kenan
+OL,16,FBuch/Autor: Jason Reitman, Gil Kenan
+OL,17,FKamera: Eric Steelberg
+OL,18,FSchnitt: Nathan Orloff, Shane Reid
+OL,19,FMusik: Dario Marianelli
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

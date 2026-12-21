@@ -1,30 +1,39 @@
 DE,ZDF HD
-PN,17700
-SC,0000
+PN,17701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,3,
 OL,4,GAm Mittwoch vielerorts bedeckt,
-OL,5,Ggebietsweise tr}b, zeit- und
-OL,6,Ggebietsweise leichter Regen oder
-OL,7,GSpr}hregen. In den h|chsten Lagen der
-OL,8,GMittelgebirge etwas Schnee. Am ehesten
-OL,9,Gin den h|heren Lagen des S}dwestens,
-OL,10,Gam Alpenrand und im mitteldeutschen
-OL,11,GRaum zeitweise Sonne. Nachmittagswerte
-OL,12,Gzwischen 2 Grad in Niederbayern und 9
-OL,13,GGrad am Niederrhein. Schwacher bis
-OL,14,Gm{~iger S}dwestwind, an der Nordsee
-OL,15,Gmit steifen B|en.  In der Nacht zum
-OL,16,GDonnerstag stark bew|lkt bis bedeckt
-OL,17,Gund zunehmend Regen. Tiefstwerte
-OL,18,Gzwischen 7 Grad an der Nordsee und 0
-OL,19,GGrad am Alpenrand. Auffrischender, auf
-OL,20,GWest drehender Wind mit gebietsweise
-OL,21,Gsteifen B|en, an der Nordsee
-OL,22,Gst}rmischen B|en.
+OL,5,Ggebietsweise tr}b, }ber die Mitte
+OL,6,Gostw{rts vorankommend leichter Regen
+OL,7,Goder Spr}hregen. Auch in den h|heren
+OL,8,GLagen des S}dwestens, am Alpenrand und
+OL,9,Gim mitteldeutschen Raum nur wenig
+OL,10,GSonne. Nachmittagswerte zwischen 2
+OL,11,GGrad in Ostbayern und 9 Grad in NRW.
+OL,12,GZunehmender S}dwestwind, auf den
+OL,13,GBergen und an der Nordsee Windb|en,
+OL,14,Gexponiert st}rmische B|en.  In der
+OL,15,GNacht zum Donnerstag von Nordwesten
+OL,16,Gs}dostw{rts }ber gro~e Landesteile
+OL,17,Gausweitend teils kr{ftiger Regen, nur
+OL,18,Gin den Hochlagen auch Schnee.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Mittwoch
+OL,4,GTiefstwerte im Nordwesten 8 bis 5
+OL,5,GGrad, sonst 6 bis 0 Grad, in h|heren
+OL,6,GLagen im Osten und S}den leichter
+OL,7,GFrost. Auffrischender, auf West
+OL,8,Gdrehender Wind. Abgesehen vom Osten
+OL,9,Gund Norden starke bis st}rmische B|en.
+OL,10,GIn h|heren Lagen und }ber der Nordsee
+OL,11,GSturmb|en, auf Berggipfeln schwere
+OL,12,GSturmb|en und orkanartige B|en.
+OL,23,D]G170 <-        ]DN{chster Tag -> 178
