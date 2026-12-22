@@ -5,81 +5,78 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/7
 OL,2,D]G Programm           Spielfilm
-OL,4,       CMontag, 21. Dezember
-OL,5, 22:15  Ghostbusters: Frozen Empire
-OL,6,        USA/2024
-OL,7,F00:10  Formen moderner Ersch|pfung
-OL,8,       FDokumentarischer Spielfilm
-OL,9,       FPsychodrama D/2025
-OL,10, 02:05  Ghostbusters: Frozen Empire
-OL,11,        USA/2024
-OL,12,       CDienstag, 22. Dezember
-OL,13,F20:15  Pretty Woman
-OL,14,       FUSA/1990
-OL,15,       CMittwoch, 23. Dezember
-OL,16, 20:15  Friesland - M|rderische
-OL,17,        Bescherung
-OL,18,        Krimireihe D/2026
+OL,4,       CDienstag, 22. Dezember
+OL,5, 20:15  Pretty Woman
+OL,6,        USA/1990
+OL,7,       CMittwoch, 23. Dezember
+OL,8,F20:15  Friesland - M|rderische
+OL,9,       FBescherung
+OL,10,       FKrimireihe D/2026
+OL,11,       CDonnerstag, 24. Dezember
+OL,12, 16:30  Das Traumschiff
+OL,13,        Uruguay
+OL,14,        Liebesfilm D/2017
+OL,15,F23:20  Nord Nord Mord - Sievers und die
+OL,16,       FStille Nacht
+OL,17,       FKrimireihe D/2021
+OL,18, 00:50  James Bond 007 - GoldenEye
+OL,19,        GB/1995
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iPmJQHfJ|IQoJ@HFHrJAHfBrkAHfbuJPHfJ
-OL,26,A|iQxJPHfJxkPHfb
+OL,26,@}Ha|IQmJPHfJ|iQpJPHfJ|IRtJKHFXtKLHF@wjQ
+OL,26,AHFP|iRzJ@HFhzKAHfj
 PN,74702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 2/7
 OL,2,D]G Programm           Spielfilm
-OL,4,       CDonnerstag, 24. Dezember
-OL,5, 16:30  Das Traumschiff
-OL,6,        Uruguay
-OL,7,        Liebesfilm D/2017
-OL,8,F23:20  Nord Nord Mord - Sievers und die
-OL,9,       FStille Nacht
-OL,10,       FKrimireihe D/2021
-OL,11, 00:50  James Bond 007 - GoldenEye
-OL,12,        GB/1995
-OL,13,       CFreitag, 25. Dezember
-OL,14,F12:35  Ich hab den Weihnachtsmann
-OL,15,       Fgek}sst
-OL,16,       FWeihnachtsfilm D/2024
-OL,17, 14:05  Rosamunde Pilcher: Stadt, Land,
-OL,18,        Kuss
-OL,19,        Nach der Kurzgeschichte "A
-OL,20,        perfect day"
-OL,21,        Liebesfilm D/2021
+OL,4,       CFreitag, 25. Dezember
+OL,5, 12:35  Ich hab den Weihnachtsmann
+OL,6,        gek}sst
+OL,7,        Weihnachtsfilm D/2024
+OL,8,F14:05  Rosamunde Pilcher: Stadt, Land,
+OL,9,       FKuss
+OL,10,       FNach der Kurzgeschichte "A
+OL,11,       Fperfect day"
+OL,12,       FLiebesfilm D/2021
+OL,13, 15:40  Das Traumschiff
+OL,14,        Palau
+OL,15,        Liebesfilm D/2016
+OL,16,F00:50  James Bond 007 - Der Morgen
+OL,17,       Fstirbt nie
+OL,18,       FGB/USA/1997
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IRmJKHFXmKLHF@pjQHFP|iRsJ@HFhsKAHfj
-OL,26,AvJIHfZyJJHfBykJHfZ
+OL,26,@}Ha|iRmJIHfZpJJHfBujJHF`|ISxJ@HFhxKAHfZ
+OL,26,A
 PN,74703
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/7
 OL,2,D]G Programm           Spielfilm
-OL,4,       CFreitag, 25. Dezember
-OL,5, 15:40  Das Traumschiff
-OL,6,        Palau
-OL,7,        Liebesfilm D/2016
-OL,8,F00:50  James Bond 007 - Der Morgen
-OL,9,       Fstirbt nie
-OL,10,       FGB/USA/1997
-OL,11,       CSamstag, 26. Dezember
-OL,12, 09:00  Der R{uber Hotzenplotz
-OL,13,        Basierend auf dem
-OL,14,        Kinderbuchklassiker von Otfried
-OL,15,        Preu~ler
-OL,16,        Abenteuerfilm CH/D/2024
-OL,17,F13:45  Eine fast perfekte Bescherung
-OL,18,       FWeihnachtsfilm D/2025
-OL,19, 20:15  Das Traumschiff
-OL,20,        Nil
-OL,21,        Liebesfilm D/2026
+OL,4,       CSamstag, 26. Dezember
+OL,5, 09:00  Der R{uber Hotzenplotz
+OL,6,        Basierend auf dem
+OL,7,        Kinderbuchklassiker von Otfried
+OL,8,        Preu~ler
+OL,9,        Abenteuerfilm CH/D/2024
+OL,10,F13:45  Eine fast perfekte Bescherung
+OL,11,       FWeihnachtsfilm D/2025
+OL,12, 20:15  Das Traumschiff
+OL,13,        Nil
+OL,14,        Liebesfilm D/2026
+OL,15,F21:45  Kreuzfahrt ins Gl}ck
+OL,16,       FHochzeitsreise nach Sardinien
+OL,17,       FLiebesfilm D/2017
+OL,18, 23:20  James Bond 007 - Die Welt ist
+OL,19,        nicht genug
+OL,20,        USA/GB/1999
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iRmjJHF`|ISpJ@HFhpKAHfZtjDHF@tKHHF`
-OL,26,AyjIHfbykJHfI{JPHfJ{kPHfb
+OL,26,@}Ha|ISmjDHF@mKHHF`rjIHfbrkJHfItJPHfJwjP
+OL,26,AHfbzjQHFPzk@HFP
 PN,74704
 SC,0004
 PS,8240
@@ -87,27 +84,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 26. Dezember
-OL,5, 21:45  Kreuzfahrt ins Gl}ck
-OL,6,        Hochzeitsreise nach Sardinien
-OL,7,        Liebesfilm D/2017
-OL,8,F23:20  James Bond 007 - Die Welt ist
-OL,9,       Fnicht genug
-OL,10,       FUSA/GB/1999
-OL,11, 01:20  James Bond 007 - Der Mann mit
-OL,12,        dem goldenen Colt
-OL,13,        GB/USA/1974
-OL,14,       CSonntag, 27. Dezember
-OL,15,F07:15  Heidi
-OL,16,       FFamilienfilm D/CH/FRA/2015
-OL,17, 20:15  Vulkanherzen
-OL,18,        Familienfilm D/2026
-OL,19,F22:00  Inspector Barnaby
-OL,20,       FVon Hunden und Menschen
-OL,21,       FKrimireihe GB/2023
+OL,5, 01:20  James Bond 007 - Der Mann mit
+OL,6,        dem goldenen Colt
+OL,7,        GB/USA/1974
+OL,8,       CSonntag, 27. Dezember
+OL,9,F07:15  Heidi
+OL,10,       FFamilienfilm D/CH/FRA/2015
+OL,11, 20:15  Vulkanherzen
+OL,12,        Familienfilm D/2026
+OL,13,F22:00  Inspector Barnaby
+OL,14,       FVon Hunden und Menschen
+OL,15,       FKrimireihe GB/2023
+OL,16,       CMontag, 28. Dezember
+OL,17, 22:55  Stockholm Bloodbath
+OL,18,        SWE/DK/2024
+OL,19,F01:15  Gropiusstadt Supernova
+OL,20,       FDrama D/2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ISmjPHfbpjQHFP|iSsj@HFPskAHfJwjCHfJ
-OL,26,AwkDHfAyJPHfJ{JQHF@{kQHFX
+OL,26,@}Ha|iSmj@HFPmkAHfJqjCHfJqkDHfAsJPHfJuJQ
+OL,26,AHF@|ITyJQHfj|iT{j@HfJ{KAHfR
 PN,74705
 SC,0005
 PS,8240
@@ -115,24 +111,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 28. Dezember
-OL,5, 22:55  Stockholm Bloodbath
+OL,5, 02:25  Stockholm Bloodbath
 OL,6,        SWE/DK/2024
-OL,7,F01:15  Gropiusstadt Supernova
-OL,8,       FDrama D/2026
-OL,9, 02:25  Stockholm Bloodbath
-OL,10,        SWE/DK/2024
-OL,11,       CDienstag, 29. Dezember
-OL,12,F23:00  James Bond 007 - Stirb an einem
-OL,13,       Fanderen Tag
-OL,14,       FUSA/2002
-OL,15,       CMittwoch, 30. Dezember
-OL,16, 20:15  Der Kommissar und der See -
-OL,17,        Sp{tlese
-OL,18,        Krimi D/2026
+OL,7,       CDienstag, 29. Dezember
+OL,8,F23:00  James Bond 007 - Stirb an einem
+OL,9,       Fanderen Tag
+OL,10,       FUSA/2002
+OL,11,       CMittwoch, 30. Dezember
+OL,12, 20:15  Der Kommissar und der See -
+OL,13,        Sp{tlese
+OL,14,        Krimi D/2026
+OL,15,       CDonnerstag, 31. Dezember
+OL,16,F11:20  Rosamunde Pilcher: Vollkommen
+OL,17,       Funerwartet
+OL,18,       FNach der Kurzgeschichte "The
+OL,19,       Flight"
+OL,20,       FLiebesfilm D/2015
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmJQHfj|iToj@HfJqJAHfRqKBHfbtjQHF@
-OL,26,Atk@HfB|IXxJPHfJxkPHfb
+OL,26,@}Ha|iTmJAHfRmKBHfbpjQHF@pk@HfB|IXtJPHfJ
+OL,26,A|iXxjHHFPxKIHFh
 PN,74706
 SC,0006
 PS,8240
@@ -140,46 +138,39 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 6/7
 OL,2,D]G Programm           Spielfilm
 OL,4,       CDonnerstag, 31. Dezember
-OL,5, 11:20  Rosamunde Pilcher: Vollkommen
-OL,6,        unerwartet
-OL,7,        Nach der Kurzgeschichte "The
-OL,8,        light"
-OL,9,        Liebesfilm D/2015
-OL,10,F12:50  Das Traumschiff
-OL,11,       FBali
-OL,12,       FD/2012
-OL,13, 14:25  Das Traumschiff
-OL,14,        Mauritius
-OL,15,        Liebesfilm D/2014
-OL,16,       CFreitag, 1. Januar
-OL,17,F20:15  Das Traumschiff
-OL,18,       FVietnam: Phu Quoc
-OL,19,       FLiebesfilm D/2026
+OL,5, 12:50  Das Traumschiff
+OL,6,        Bali
+OL,7,        D/2012
+OL,8,F14:25  Das Traumschiff
+OL,9,       FMauritius
+OL,10,       FLiebesfilm D/2014
+OL,11,       CFreitag, 1. Januar
+OL,12, 20:15  Das Traumschiff
+OL,13,        Vietnam: Phu Quoc
+OL,14,        Liebesfilm D/2026
+OL,15,F21:45  Kreuzfahrt ins Gl}ck
+OL,16,       FHochzeitsreise nach Norwegen
+OL,17,       FLiebesfilm D/2018
+OL,18, 23:20  Holland
+OL,19,        USA/2025
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmjHHFPrJIHFhuJJHfRuKKHF@qi@yJPHfJ
-OL,26,AykPHfb
+OL,26,@}Ha|iXmJIHFhpJJHfRpKKHF@qi@tJPHfJwjPHfb
+OL,26,AzjQHFPzk@HF@
 PN,74707
 SC,0007
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 7/7
 OL,2,D]G Programm           Spielfilm
-OL,4,       CFreitag, 1. Januar
-OL,5, 21:45  Kreuzfahrt ins Gl}ck
-OL,6,        Hochzeitsreise nach Norwegen
-OL,7,        Liebesfilm D/2018
-OL,8,F23:20  Holland
-OL,9,       FUSA/2025
-OL,10,       CSamstag, 2. Januar
-OL,11, 19:25  Lena Lorenz - L}genbaby (2)
-OL,12,        Familienserie D/2023
-OL,13,F20:15  Ein starkes Team - Der K|nig vom
-OL,14,       FPrenzlauer Berg
-OL,15,       FKrimireihe D/2026
-OL,16, 21:45  Erzgebirgskrimi - Wintermord
-OL,17,        Krimi D/2025
+OL,4,       CSamstag, 2. Januar
+OL,5, 19:25  Lena Lorenz - L}genbaby (2)
+OL,6,        Familienserie D/2023
+OL,7,F20:15  Ein starkes Team - Der K|nig vom
+OL,8,       FPrenzlauer Berg
+OL,9,       FKrimireihe D/2026
+OL,10, 21:45  Erzgebirgskrimi - Wintermord
+OL,11,        Krimi D/2025
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mjPHfbpjQHFPpk@HF@qIAsjLHfRuJPHfJ
-OL,26,AxjPHfbxkQHfJ
+OL,26,@}HaqIAmjLHfRoJPHfJrjPHfbrkQHfJ

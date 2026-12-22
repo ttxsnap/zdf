@@ -1,39 +1,30 @@
 DE,ZDF HD
-PN,17701
-SC,0001
+PN,17700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GAm Mittwoch vielerorts bedeckt,
-OL,5,Ggebietsweise tr}b, }ber die Mitte
-OL,6,Gostw{rts vorankommend leichter Regen
-OL,7,Goder Spr}hregen. Auch in den h|heren
-OL,8,GLagen des S}dwestens, am Alpenrand und
-OL,9,Gim mitteldeutschen Raum nur wenig
-OL,10,GSonne. Nachmittagswerte zwischen 2
-OL,11,GGrad in Ostbayern und 9 Grad im
-OL,12,GNordwesten. Zunehmender S}dwestwind,
-OL,13,Gauf den Bergen und an der Nordsee
-OL,14,GWindb|en, exponiert st}rmische B|en.
-OL,15,GIn der Nacht zum Donnerstag von
-OL,16,GNordwesten }ber gro~e Landesteile
-OL,17,Gausweitend teils kr{ftiger Regen, nur
-OL,18,Gim h|heren Bergland auch Schnee.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,3,
+OL,4,GAm Donnerstag (Heiligabend) verbreitet
+OL,5,Gstark bew|lkt bis bedeckt,
+OL,6,Ggebietsweise Regen oder Schauer. In
+OL,7,GHochlagen teils Schnee. H|chstwerte
+OL,8,Gzwischen 7 und 12 Grad, im |stlichen
+OL,9,GBergland um 5 Grad. M{~iger, teils
+OL,10,Gfrischer Westwind, teils mit steifen
+OL,11,GB|en. Im Bergland und an der Nordsee
+OL,12,Gst}rmisch.  In der Nacht zum Freitag
+OL,13,Gweiterhin meist bedeckt und regionale
+OL,14,GRegenf{lle, an den Alpen auch l{nger
+OL,15,Ganhaltend, dort weiter ansteigende
+OL,16,GSchneefallgrenze. Temperaturr}ckgang
+OL,17,Gauf 8 bis 2 Grad. Nachlassender Wind.
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-PN,17702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GTiefstwerte im Nordwesten 8 bis 5
-OL,5,GGrad, sonst 6 bis 0 Grad, in h|heren
-OL,6,GLagen im Osten und S}den leichter
-OL,7,GFrost. Auffrischender, auf West
-OL,8,Gdrehender Wind. Abgesehen vom Osten
-OL,9,Gund Norden starke bis st}rmische B|en.
-OL,10,GIn h|heren Lagen und }ber der Nordsee
-OL,11,GSturmb|en, auf Berggipfeln schwere
-OL,12,GSturmb|en und orkanartige B|en.
-OL,23,D]G170 <-        ]DN{chster Tag -> 178
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

@@ -4,27 +4,22 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NBA - Ergebnisse
-OL,3,B20.12.
-OL,4,GBrooklyn Nets -GWashington W.  G105:102
-OL,5,GToronto Rapt. -GHouston Rock.  G108:106
-OL,6,GMemphis Griz. -GPhoenix Suns   G 96:105
-OL,7,GCleveland C.  -GUtah Jazz      G119:115
-OL,8,GMiami Heat    -GSacramento K.  G119:107
-OL,9,GAtlanta Hawks -GOklahoma Th.   G110:120
-OL,10,GN.Orleans P.  -GS.Antonio Sp.  G 96:109
-OL,11,GBoston Celt.  -GDetroit Pist.  G118:115
-OL,12,GMilwauk.Bucks -GG.S.Warriors   G101:116
-OL,13,GL.A.Clippers  -GIndiana Pac.   G124:132
-OL,14,B21.12.
-OL,15,GCharl.Hornets -GPhilad.76ers
-OL,16,GCleveland C.  -GN.Y.Knicks
-OL,17,GOrlando Magic -GSacramento K.
-OL,18,GBrooklyn Nets -GPortl.Blazers
-OL,19,GMiami Heat    -GChicago Bulls
-OL,20,GMinn.Timberw. -GPhoenix Suns
-OL,21,GN.Orleans P.  -GMemphis Griz.
-OL,22,
+OL,3,
+OL,4,B21.12.
+OL,5,GCharl.Hornets -GPhilad.76ers   G107:96
+OL,6,GCleveland C.  -GN.Y.Knicks     G107:100
+OL,7,GOrlando Magic -GSacramento K.  G136:103
+OL,8,GBrooklyn Nets -GPortl.Blazers  G112:95
+OL,9,GMiami Heat    -GChicago Bulls  G128:122
+OL,10,GMinn.Timberw. -GPhoenix Suns   G113:119
+OL,11,GN.Orleans P.  -GMemphis Griz.  G 90:102
+OL,12,GS.Antonio Sp. -GMilwauk.Bucks  G118:103
+OL,13,GL.A.Lakers    -GIndiana Pac.   E 55:55
+OL,14,GL.A.Clippers  -GDenver Nugge.  E 28:37
+OL,16,B22.12.
+OL,17,GWashington W. -GToronto Rapt.
+OL,18,GOklahoma Th.  -GDetroit Pist.
+OL,19,GG.S.Warriors  -GDallas Mavs
 OL,23,D]G420 <-              Tabellen -> 422
-OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF
