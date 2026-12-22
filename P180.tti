@@ -3,7 +3,7 @@ PN,18000
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]D       UV-Index
-OL,2,D]G Wetter       Di 22.12.26 08 Uhr
+OL,2,D]G Wetter       Di 22.12.26 12 Uhr
 OL,3,
 OL,4,FTagesh|chstwertGzur Mittagszeit bei
 OL,5, Sonnenschein. Unter Wolken oder bei
@@ -23,7 +23,6 @@ OL,18,
 OL,19, 3-5FHautschutz n|tig
 OL,20, 6-7FSonnenschutz n|tig/Schatten suchen
 OL,21, 8  FBesonderer Schutz vor Sonne n|tig!
-OL,22,
 OL,23,D]G170 <-        ]DEuropawetter -> 181
 OL,24,
 OL,26,@

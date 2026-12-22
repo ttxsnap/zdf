@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31900
-SC,0000
+PN,31901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Dienstag, 22. Dezember
 OL,3,                       EX1D102X221226Xss
-OL,4,  22:35 - 23:20 Uhr          EXVPSX2235G
-OL,5,FFTerra X
-OL,6,FFSebastian Str|bel - Menschen der Anden
-OL,7,FFD}nne LuftCUT AD
-OL,8,
-OL,9, Sebastian Str|bel klettert mit Bergf}h-
-OL,10, rerin Lita Magueno in den boliviani-
-OL,11, schen Anden auf seinen ersten Sechstau-
-OL,12, sender. D}nne Luft, Gletscherspalten
-OL,13, und Eis bringen ihn an seine Grenzen.
-OL,14,
-OL,15,FAuf }ber 3600 Metern begegnet Sebastian
-OL,16,FLama-Hirten, Umweltrettern und Lithium-
-OL,17,FArbeitern. Warum sorgen die riesigen
-OL,18,FLithium-Vorkommen f}r Hoffnung auf
-OL,19,FWohlstand, aber auch f}r Konflikte? Ge-
-OL,20,Flingt der riskante Aufstieg auf den
-OL,21,F6088 Meter hohen Huayna Potosi?
-OL,22,
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine griechische Trag|dieCUT AD
+OL,8, Beim Rosenheimer Theaterfestival wird
+OL,9, Regisseur und Schauspieler Alexis
+OL,10, Dr|mmler w{hrend der Proben seines neu-
+OL,11, en St}cks ermordet aufgefunden. Die
+OL,12, Kommissare Hansen und Kaya ermitteln.
+OL,14,FZum Kreis der Verd{chtigen geh|rt die
+OL,15,FSchauspielerin Lea Graubing, die von
+OL,16,FDr|mmler bel{stigt wurde. Aber auch
+OL,17,FDr|mmlers Ehemann David Mugler, dessen
+OL,18,FMotiv neben Eifersucht auch das Erbe
+OL,19,Fsein k|nnte, ger{t in den Fokus der Er-
+OL,20,Fmittler.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdHQTw}DO^rt
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine griechische Trag|dieCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Kilian Kaya ....... Baran Hevi
+OL,10, Michael Mohr ...... Max M}ller
+OL,11, Christin Lange .... Sarah Thonig
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Gert Achtziger .... Alexander Duda
+OL,15,FRegie: Manuel Grabmann
+OL,16,FBuch/Autor: Rhea Schmid
+OL,17,FKamera: Sabine Berchter
+OL,18,FSchnitt: Aljo Fazlagic
+OL,19,FMusik: Anselm Kreuzer, Carsten Rocker
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@pdO_rqqDN\sr^st

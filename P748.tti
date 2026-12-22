@@ -6,25 +6,26 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/13
 OL,2,D]G Programm
 OL,4,       CDienstag, 22. Dezember
-OL,5, 10:30  Notruf Hafenkante
-OL,6,        Gegen alle Regeln
-OL,7,F11:15  SOKO Wismar
-OL,8,       FHinter verschlossenen T}ren
-OL,9, 16:10  Die Rosenheim-Cops
-OL,10,        Zu Tode gefahren
-OL,11,F18:05  SOKO K|ln
-OL,12,       FMaschenmord
-OL,13, 19:25  Die Rosenheim-Cops
-OL,14,        Eine griechische Trag|die
-OL,15,F20:15  Pretty Woman
-OL,16,       FUSA/1990
-OL,17, 22:35  Terra X
-OL,18,        Sebastian Str|bel - Menschen der
-OL,19,        Anden
-OL,20,        D}nne Luft
+OL,5, 18:05  SOKO K|ln
+OL,6,        Maschenmord
+OL,7,F19:25  Die Rosenheim-Cops
+OL,8,       FEine griechische Trag|die
+OL,9, 20:15  Pretty Woman
+OL,10,        USA/1990
+OL,11,F22:35  Terra X
+OL,12,       FSebastian Str|bel - Menschen der
+OL,13,       FAnden
+OL,14,       FD}nne Luft
+OL,15,       CMittwoch, 23. Dezember
+OL,16, 10:30  Notruf Hafenkante
+OL,17,        Kopfjagd in Hamburg
+OL,18,F11:15  SOKO Wismar
+OL,19,       FTod auf See
+OL,20, 16:10  Die Rosenheim-Cops
+OL,21,        Tod auf der Walz
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IQmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
-OL,26,AHF@ujLHfRwJPHfJyJQHfZykQHFP
+OL,26,@}Ha|IQmJLHF@ojLHfRqJPHfJsJQHfZ|iQxJHHFX
+OL,26,AzjHHfJzKIHF@|JKHFH|kKHF@
 PN,74802
 SC,0002
 PS,8240
@@ -32,24 +33,24 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/13
 OL,2,D]G Programm
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 10:30  Notruf Hafenkante
-OL,6,        Kopfjagd in Hamburg
-OL,7,F11:15  SOKO Wismar
-OL,8,       FTod auf See
-OL,9, 16:10  Die Rosenheim-Cops
-OL,10,        Tod auf der Walz
-OL,11,F18:00  SOKO Wismar
-OL,12,       FUnsterblich
-OL,13, 20:15  Friesland - M|rderische
-OL,14,        Bescherung
-OL,15,        Krimireihe D/2026
-OL,16,F22:15  Terra X
-OL,17,       FSebastian Str|bel - Menschen der
-OL,18,       FAnden
-OL,19,       FAm Ende der Welt
+OL,5, 18:00  SOKO Wismar
+OL,6,        Unsterblich
+OL,7,F20:15  Friesland - M|rderische
+OL,8,       FBescherung
+OL,9,       FKrimireihe D/2026
+OL,10, 22:15  Terra X
+OL,11,        Sebastian Str|bel - Menschen der
+OL,12,        Anden
+OL,13,        Am Ende der Welt
+OL,14,       CDonnerstag, 24. Dezember
+OL,15,F06:55  Der Gr}ffelo
+OL,16,       FKleine Maus auf gro~er Mission
+OL,17, 07:20  Die Vogelscheuchenhochzeit
+OL,18,        Nach dem Kinderbuch von Julia
+OL,19,        Donaldson und Axel Scheffler
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iQmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
-OL,26,AHF@sKLHFjuJPHfJxJQHfJxkQHF@
+OL,26,@}Ha|iQmJLHF@mKLHFjoJPHfJrJQHfJ|IRwJCHfj
+OL,26,AyjCHFPykCHfb
 PN,74803
 SC,0003
 PS,8240
@@ -57,22 +58,25 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/13
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 06:55  Der Gr}ffelo
-OL,6,        Kleine Maus auf gro~er Mission
-OL,7,F07:20  Die Vogelscheuchenhochzeit
-OL,8,       FNach dem Kinderbuch von Julia
-OL,9,       FDonaldson und Axel Scheffler
-OL,10, 08:55  Niko 3 - Reise zu den
-OL,11,        Polarlichtern
-OL,12,        3D-Animationsspecial
-OL,13,F10:10  Pippi Langstrumpf
-OL,14, 11:50  Michel in der Suppensch}ssel
-OL,15,F13:20  Michel bringt die Welt in
-OL,16,       FOrdnung
-OL,17, 15:00  Der magische Apfel
+OL,5, 07:45  Niko 2 - Kleines Rentier, gro~er
+OL,6,        Held
+OL,7,        3D-Animationsspecial
+OL,8,F08:55  Niko 3 - Reise zu den
+OL,9,       FPolarlichtern
+OL,10,       F3D-Animationsspecial
+OL,11, 10:10  Pippi Langstrumpf
+OL,12,F11:50  Michel in der Suppensch}ssel
+OL,13, 13:20  Michel bringt die Welt in
+OL,14,        Ordnung
+OL,15,F15:00  Der magische Apfel
+OL,16, 19:15  Terra X
+OL,17,        Nordamerikas versteckte
+OL,18,        Paradiese
+OL,19,        Film von Anja Kindler und Iris
+OL,20,        Gesang
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IRmJCHfjojCHFPokCHfbrJDHfjuJHHFHvjH
-OL,26,AHFhwjIHFPyjJHF@yKKHFX
+OL,26,@}Ha|IRmjCHfbpJDHfjsJHHFHtjHHFhujIHFPwjJ
+OL,26,AHF@wKKHFXxjLHfJxKPHfJ
 PN,74804
 SC,0004
 PS,8240
@@ -80,26 +84,24 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/13
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 19:15  Terra X
-OL,6,        Nordamerikas versteckte
-OL,7,        Paradiese
-OL,8,        Film von Anja Kindler und Iris
-OL,9,        Gesang
-OL,10,F23:20  Nord Nord Mord - Sievers und die
-OL,11,       FStille Nacht
-OL,12,       FKrimireihe D/2021
-OL,13, 00:50  James Bond 007 - GoldenEye
-OL,14,        GB/1995
-OL,15,F02:55  Terra X
-OL,16,       FSebastian Str|bel - Menschen der
-OL,17,       FAnden
-OL,18,       FD}nne Luft
-OL,19,       CFreitag, 25. Dezember
-OL,20, 05:40  Pippi au~er Rand und Band
-OL,21,F07:05  Michel muss mehr M{nnchen machen
+OL,5, 23:20  Nord Nord Mord - Sievers und die
+OL,6,        Stille Nacht
+OL,7,        Krimireihe D/2021
+OL,8,F00:50  James Bond 007 - GoldenEye
+OL,9,       FGB/1995
+OL,10, 02:55  Terra X
+OL,11,        Sebastian Str|bel - Menschen der
+OL,12,        Anden
+OL,13,        D}nne Luft
+OL,14,       CFreitag, 25. Dezember
+OL,15,F05:40  Pippi au~er Rand und Band
+OL,16, 07:05  Michel muss mehr M{nnchen machen
+OL,17,F08:35  Aschenputtel
+OL,18,       FFrei nach dem M{rchen der Br}der
+OL,19,       FGrimm
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IRmjLHfJmKPHfJrjQHFP|iRuJ@HFhwJAHfj
-OL,26,AwkAHF`|jBHF`}jCHfB}KDHfZ
+OL,26,@}Ha|IRmjQHFP|iRpJ@HFhrJAHfjrkAHF`wjBHF`
+OL,26,AxjCHfByJDHfZyKHHF@
 PN,74805
 SC,0005
 PS,8240
@@ -288,8 +290,13 @@ OL,2,D]G Programm
 OL,4,       CMittwoch, 30. Dezember
 OL,5, 10:30  Notruf Hafenkante
 OL,6,        AB negativ
+OL,7,F11:15  SOKO Wismar
+OL,8,       FFrau im Schatten
+OL,9, 16:10  Die Rosenheim-Cops
+OL,10,        Schn{ppchenjagd mit Leiche
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IXmJHHFXmkHHfJ
+OL,26,@}Ha|IXmJHHFXojHHfJoKIHF@qJKHFHqkKHF@
+OL,26,A
 PN,74813
 SC,0013
 PS,8240

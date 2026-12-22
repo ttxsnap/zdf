@@ -6,19 +6,9 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GPortugal - Primeira Liga
 OL,4,B15.Spieltag
-OL,6,BSamstag, 19.Dezember
-OL,7,GFC Alverca    -GGil Vicente  G0:1G(0:0)
-OL,8,GFC Arouca     -GCasa Pia AC  G1:1G(1:1)
-OL,10,BSonntag, 20.Dezember
-OL,11,GCD Nacional   -GMoreirense   G1:1G(0:1)
-OL,12,GAmadora       -GM.Funchal    G1:1G(0:1)
-OL,13,GSanta Clara   -GVit.GuimaraesG1:1G(0:0)
-OL,15,BMontag, 21.Dezember
-OL,16,GRio Ave FC    -GSL Benfica   G2:5G(1:2)
-OL,17,GFC Famalicao  -GFC Porto     G3:4G(1:3)
-OL,19,BDienstag, 22.Dezember
-OL,20,GSp.Braga      -GAcademico Vi.B19:45 Uhr
-OL,21,GSp.Lissabon   -GEstoril      B21:45 Uhr
+OL,6,BDienstag, 22.Dezember
+OL,7,GSp.Braga      -GAcademico Vi.B19:45 Uhr
+OL,9,GSp.Lissabon   -GEstoril      B21:45 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,45802
 SC,0002

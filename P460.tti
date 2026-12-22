@@ -5,15 +5,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GSchottland - Premiership
-OL,4,B19.Spieltag
-OL,6,BSamstag, 19.Dezember
-OL,7,GDundee Utd    -GKilmarnock   G1:0G(0:0)
-OL,8,GSt.Mirren     -GFalkirk      G2:2G(2:0)
-OL,9,GHibernian FC  -GSt.Johnstone G2:2G(2:0)
-OL,10,GMotherwell    -GDundee FC    G2:0G(1:0)
-OL,12,BSonntag, 20.Dezember
-OL,13,GAberdeen      -GCel.Glasgow  G0:3G(0:2)
-OL,15,GRangers FC    -GHearts FC    G4:1G(2:0)
+OL,4,B20.Spieltag
+OL,6,BSamstag, 26.Dezember
+OL,7,GCel.Glasgow   -GMotherwell   B16:00 Uhr
+OL,8,GDundee FC     -GSt.Mirren    B16:00 Uhr
+OL,9,GFalkirk       -GDundee Utd   B16:00 Uhr
+OL,10,GSt.Johnstone  -GAberdeen     B16:00 Uhr
+OL,12,GKilmarnock    -GRangers FC   B18:45 Uhr
+OL,14,BSonntag, 27.Dezember
+OL,15,GHearts FC     -GHibernian FC B13:00 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,46002
 SC,0002

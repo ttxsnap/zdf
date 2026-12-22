@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,36300
-SC,0000
+PN,36301
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Mittwoch, 23. Dezember
 OL,3,                       EX1D102X231226Xss
-OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
-OL,6,
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, te ]berblick aus der Nachrichtenredak-
-OL,9, tion des ZDF mit Vertiefung und Einord-
-OL,10, nung zu den wichtigsten Ereignissen in
-OL,11, Deutschland und der Welt.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  18:00 - 18:54 Uhr          EXVPSX1800G
+OL,5,FFSOKO Wismar
+OL,6,FFUnsterblichCUT AD
+OL,8, Helene Sturbeck trifft zuf{llig einen
+OL,9, ehemaligen Kollegen, Prof. Thomas Rich-
+OL,10, ter, der sie zur Besichtigung seiner
+OL,11, Klinik einl{dt. Am Tag darauf findet
+OL,12, sie ihn tot in seinem B}ro - vergiftet.
+OL,14,FDer Longevity-Star war jahrelang in den
+OL,15,FUSA, hat zur Langlebigkeit geforscht
+OL,16,Fund sich vor Kurzem mit "Vita Infinita"
+OL,17,Feine exklusive Spezialklinik in Wismar
+OL,18,Faufgebaut. Richters Handy lag neben ihm
+OL,19,Fauf dem Boden. Wollte er noch Hilfe ru-
+OL,20,Ffen - oder den T{ter entlarven?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@|dBEOh
+PN,36302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  18:00 - 18:54 Uhr          EXVPSX1800G
+OL,5,FFSOKO Wismar
+OL,6,FFUnsterblichCUT AD
+OL,8, Jan-Hinrich Reuter  Udo Kroschwald
+OL,9, Karoline Joost .... Nike Fuhrmann
+OL,10, Lars P|hlmann ..... Dominic Boeer
+OL,11, Paula Moorkamp .... Stella Hinrichs
+OL,12, Dr. Helene Sturbeck Katharina Blaschke
+OL,13, Theodor Petkov .... Yassen Atanassov
+OL,15,FRegie: Ann-Kristin Knubben
+OL,16,FBuch/Autor: Claas Junge
+OL,17,FKamera: Rudi Schr|der
+OL,18,FSchnitt: Tanja Petry
+OL,19,FMusik: Michael D}be, Kerim K|nig
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@uDCFrw
