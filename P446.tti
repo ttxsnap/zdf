@@ -1,38 +1,30 @@
 DE,ZDF HD
-PN,44601
-SC,0001
+PN,44600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
+OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
-OL,4,CVormittag   G20.12.2026     CMio.  MA %
-OL,6,G03:00 In 80 Tagen um die Wel 0,130  4,6
-OL,7,F03:18 L{nderspiegel          0,128  5,2
-OL,8,G03:51 Bares f}r Rares - Lieb 0,113  5,2
-OL,9,F04:20 Die Kinder aus der Sil 0,114  5,7
-OL,10,G06:01 Lenas Hof              0,073  3,7
-OL,11,F06:07 Zogg                   0,069  3,4
-OL,12,G06:18 Zogg                   0,085  4,2
-OL,13,F06:28 Zogg                   0,081  3,8
-OL,14,G06:40 Pettersson und Findus  0,090  4,0
-OL,15,F06:53 Die Schnecke und der B 0,097  4,2
-OL,16,G07:20 Bibi Blocksberg        0,253  9,2
-OL,17,F07:45 Bibi und Tina          0,388 11,7
-OL,18,G08:11 L|wenzahn              0,281  6,6
-OL,19,F08:37 1, 2 oder 3            0,217  4,6
-OL,20,G09:03 37 Grad Leben: Meine E 0,313  5,8
-OL,21,F09:30 Evangelischer ...      0,628  9,4
+OL,3,
+OL,4,CVormittag   G21.12.2026     CMio.  MA %
+OL,5,
+OL,6,G03:00 Terra X History        0,148  6,6
+OL,7,F03:15 Terra X History        0,182  8,9
+OL,8,G04:00 Terra X History        0,186  9,8
+OL,9,F04:44 Bares f}r Rares - Lieb 0,145  8,2
+OL,10,G04:58 ZDF.reportage          0,210 11,6
+OL,11,F05:29 MoMa ZDF+ARD           0,631 22,2
+OL,12,G09:03 Volle Kanne - Service  0,570 14,3
+OL,13,F10:30 Notruf Hafenkante      0,676 16,6
+OL,14,G11:15 SOKO Wismar            0,983 21,1
+OL,15,F11:58 MiMa ZDF+ARD           1,143 19,1
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447
-PN,44602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
-OL,2,D]G Programm
-OL,4,CVormittag   G20.12.2026     CMio.  MA %
-OL,6,G10:15 Die sch|ne und ...     0,691  8,6
-OL,7,F11:45 ZDFheute               0,745  8,2
-OL,8,G11:48 Bares f}r Rares - Lieb 1,206 12,0
-OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
-OL,23,D]   A]GMarktanteile Nachmittag -> 447
+OL,24,
+OL,26,@
+FL,3FF,3FF,3FF,3FF,3FF,3FF

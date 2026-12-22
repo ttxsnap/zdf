@@ -90,11 +90,11 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 5/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Montag, 21.12.2026
+OL,5,FExtra-Joker, Dienstag, 22.12.2026
 OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,8, 3.704.885
+OL,8, 2.973.814
 OL,10,FBetrag in H|he von 20 Euro:
-OL,11, -.---.621
+OL,11, -.---.669
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -106,15 +106,19 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 6/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FMontag, 21.12.2026
-OL,7,FRente }ber monatl. 1.000 Euro:
-OL,8, 1.755.903
-OL,10,FRente }ber monatl. 100 Euro:
-OL,11, 0.119.237  0.429.151  0.533.173
-OL,12, 0.721.548  0.742.304  0.894.673
-OL,13, 1.185.523  1.622.592  1.736.808
-OL,14, 1.778.116  1.800.916  2.229.541
-OL,15, 2.316.838  2.348.921  2.387.729
+OL,5,FDienstag, 22.12.2026
+OL,7,FRente }ber monatl. 10.000 Euro:
+OL,8, 0.927.705
+OL,10,FRente }ber monatl. 500 Euro:
+OL,11, 0.056.578 0.152.163 0.154.585
+OL,12, 0.170.937 0.282.897 0.519.633
+OL,13, 0.814.505 0.886.358 0.912.572
+OL,14, 1.077.898 1.094.929 1.404.308
+OL,15, 1.471.557 1.702.300 1.740.835
+OL,16, 1.745.678 1.905.110 2.127.530
+OL,17, 2.179.683 2.244.188 2.418.832
+OL,18, 2.545.534 2.563.786 2.692.746
+OL,19, 2.887.482
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->

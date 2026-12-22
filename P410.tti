@@ -5,14 +5,14 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
 OL,2,D]G  Sport  D]G  Bundesliga - Frauen
-OL,4,B10.Spieltag
-OL,6,BSamstag, 19.Dezember
-OL,7,GHerne         -GOsnabr}ck      G 74:94
-OL,9,GMarburg       -GALBA           G 73:69
-OL,11,GFreiburg      -GN|rdlingen     G 72:79
-OL,13,BSonntag, 20.Dezember
-OL,14,GHalle         -GKeltern        G 70:74
-OL,16,GSaarlouis     -GTK Hannover    G 76:65
+OL,4,B11.Spieltag
+OL,6,BMontag, 28.Dezember
+OL,7,GTK Hannover   -GHalle        B17:00 Uhr
+OL,9,GOsnabr}ck     -GMarburg      B18:30 Uhr
+OL,11,BDienstag, 29.Dezember
+OL,12,GN|rdlingen    -GSaarlouis    B18:30 Uhr
+OL,13,GKeltern       -GHerne        B18:30 Uhr
+OL,14,GALBA          -GFreiburg     B18:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41002
 SC,0002

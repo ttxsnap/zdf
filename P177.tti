@@ -1,30 +1,37 @@
 DE,ZDF HD
-PN,17700
-SC,0000
+PN,17701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,3,
 OL,4,GAm Donnerstag (Heiligabend) verbreitet
 OL,5,Gstark bew|lkt bis bedeckt,
 OL,6,Ggebietsweise Regen oder Schauer. In
-OL,7,GHochlagen teils Schnee. H|chstwerte
-OL,8,Gzwischen 7 und 12 Grad, im |stlichen
-OL,9,GBergland um 5 Grad. M{~iger, teils
-OL,10,Gfrischer Westwind, teils mit steifen
-OL,11,GB|en. Im Bergland und an der Nordsee
-OL,12,Gst}rmisch.  In der Nacht zum Freitag
-OL,13,Gweiterhin meist bedeckt und regionale
-OL,14,GRegenf{lle, an den Alpen auch l{nger
-OL,15,Ganhaltend, dort weiter ansteigende
-OL,16,GSchneefallgrenze. Temperaturr}ckgang
-OL,17,Gauf 8 bis 2 Grad. Nachlassender Wind.
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,GHochlagen Schnee, vor allem am
+OL,8,G|stlichen Alpenrand auch mit teils
+OL,9,Ggr|~eren Neuschneemengen,
+OL,10,Gvoraussichtlich aber weiter
+OL,11,Gansteigende Schneefallgrenze.
+OL,12,GH|chstwerte zwischen 7 und 12 Grad, im
+OL,13,G|stlichen Bergland um 5 Grad. M{~iger,
+OL,14,Gteils frischer Westwind, teils mit
+OL,15,Gsteifen B|en. Im Bergland und an der
+OL,16,GNordsee st}rmisch, auf Alpengipfeln
+OL,17,Gund dem Brocken teils schwere
+OL,18,GSturmb|en.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,4,GIn der Nacht zum Freitag weiterhin
+OL,5,Gmeist bedeckt und regionale
+OL,6,GRegenf{lle, an den Alpen auch l{nger
+OL,7,Ganhaltend, dort weiter ansteigende
+OL,8,GSchneefallgrenze in Richtung 1500 m.
+OL,9,GTemperaturr}ckgang auf 9 bis 3 Grad.
+OL,10,GNachlassender Wind.
+OL,23,D]G170 <-        ]DN{chster Tag -> 178

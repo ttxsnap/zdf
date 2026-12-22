@@ -4,24 +4,23 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/4
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,4, 05:30 ZDF-MorgenmagazinCUT
-OL,5,F09:00 ZDFheuteCUT
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,4, 05:30 ARD-MorgenmagazinCUT
+OL,5,F09:00 TagesschauCUT
 OL,6, 09:05 Volle Kanne - Service t{glichCUT
 OL,7,F10:30 Notruf Hafenkante
-OL,8,      FKopfjagd in HamburgCUT AD
+OL,8,      FAB negativCUT AD
 OL,9, 11:15 SOKO Wismar
-OL,10,       Tod auf SeeCUT AD
-OL,11,F12:00 ARD-Mittagsmagazin
-OL,12,      Fmit TagesschauCUT
+OL,10,       Frau im SchattenCUT AD
+OL,11,F12:00 ZDF-Mittagsmagazin
+OL,12,      Fmit ZDFheuteCUT
 OL,13, 14:00 heute - in Deutschland
-OL,14,F14:15 Die K}chenschlacht
-OL,15,      FWeihnachtliche vier G{nge mit
-OL,16,      FNelson M}ller
-OL,17, 15:00 ZDFheuteCUT
-OL,18,F15:05 Bares f}r Rares
-OL,19,      FDie Tr|del-Show mit Horst Lichter
-OL,20,      CUT
+OL,14,F14:15 Die K}chenschlacht -
+OL,15,      FLieblingsgerichte
+OL,16, 15:00 ZDFheuteCUT
+OL,17,F15:05 Bares f}r Rares
+OL,18,      FDie Tr|del-Show mit Horst Lichter
+OL,19,      CUT
 OL,23,D]G300 <-       A]Gab 16:00 Uhr -> 733/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73302
@@ -29,71 +28,66 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/4
-OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,4, 16:00 heute - in EuropaCUT
 OL,5,F16:10 Die Rosenheim-Cops
-OL,6,      FTod auf der WalzCUT AD
+OL,6,      FSchn{ppchenjagd mit LeicheCUT AD
 OL,7, 17:00 heuteCUT
-OL,8,F17:10 hallo deutschlandCUT
-OL,9, 18:00 SOKO Wismar
-OL,10,       UnsterblichCUT AD
-OL,11,F18:54 Lotto am Mittwoch - Die
-OL,12,      FGewinnzahlen
-OL,13, 19:00 heuteCUT
-OL,14,F19:20 WetterCUT
-OL,15, 19:25 besseresser: Die Wahrheit }ber
-OL,16,       Iglo
-OL,17,       Food Stories mit Sebastian Lege
-OL,18,      CUT
-OL,19,F20:15 Friesland - M|rderische
-OL,20,      FBescherung
-OL,21,      FKrimireihe D/2026CUT AD
-OL,23,D]G300 <-       A]Gab 21:45 Uhr -> 733/3
+OL,8,F17:10 Adieu - Menschen, die wir nicht
+OL,9,      Fvergessen
+OL,10,      FFilm von Stefan SchollCUT
+OL,11, 18:00 SOKO Wismar
+OL,12,       Die Spur des StaubesCUT AD
+OL,13,F18:54 Lotto am Mittwoch - Die
+OL,14,      FGewinnzahlen
+OL,15, 19:00 heuteCUT
+OL,16,F19:20 WetterCUT
+OL,17, 19:25 besseresser: Die Tricks im DB-
+OL,18,       Bordrestaurant
+OL,19,       Sebastian Lege deckt aufCUT
+OL,23,D]G300 <-       A]Gab 20:15 Uhr -> 733/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73303
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/4
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,4, 21:45 heute journal
-OL,5,       WetterCUT
-OL,6,F22:15 Terra X
-OL,7,      FSebastian Str|bel - Menschen der
-OL,8,      FAnden
-OL,9,      FAm Ende der WeltCUT AD
-OL,10, 23:00 Welke & Pastewka - Wiedersehen
-OL,11,       macht Freude!CUT
-OL,12,F00:00 heute journal update
-OL,13, 00:15 Das Beste vom Feste
-OL,14,       H|hepunkte deutscher
-OL,15,       FernsehweihnachtC4:3
-OL,16,F01:00 ZDF.reportage
-OL,17,      FAdventskreuzfahrt
-OL,18,      FAhoi auf dem RheinCUT
-OL,19, 01:30 ZDF.reportage
-OL,20,       Zum Nordkap mit Hurtigruten
-OL,21,       Selfie am PolarkreisCUT
-OL,23,D]G300 <-       A]Gab 02:00 Uhr -> 733/4
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,4, 20:15 Der Kommissar und der See -
+OL,5,       Sp{tlese
+OL,6,       Krimi D/2026CUT AD
+OL,7,F21:45 heute journal
+OL,8,      FWetterCUT
+OL,9, 22:15 Festkonzert aus der Semperoper
+OL,10,       mit Igor Levit und Emily D'Angelo
+OL,11,      CUT
+OL,12,F23:45 heute journal update
+OL,13, 00:00 heute-show spezial - Das war 2026
+OL,14,      CUT
+OL,15,F00:45 Toll! Der satirische
+OL,16,      FJahresr}ckblick
+OL,17,      Fvon Werner Doye und Andreas
+OL,18,      FWiemersCUT
+OL,23,D]G300 <-       A]Gab 01:15 Uhr -> 733/4
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@rdPao\ydJUrr
 PN,73304
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 4/4
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,4, 02:00 ZDF.reportage
-OL,5,       Zum Nordkap mit Hurtigruten
-OL,6,       Polarlicht, Fjorde, InfluencerCUT
-OL,7,F02:30 Gebirgswelten
-OL,8,      FH|henrausch und Leidenschaft in
-OL,9,      Fden AlpenCUT
-OL,10, 03:15 Gebirgswelten
-OL,11,       Geheimnisvolle AndenCUT
-OL,12,F04:00 Gebirgswelten
-OL,13,      FRocky Mountains - Wo der Westen
-OL,14,      Fnoch wild istCUT
-OL,15, 04:45 hallo deutschlandCUT
-OL,16,F05:15 Die Kinder von Bullerb}CUT
-OL,23,D]G300 <-       A]Gab 05:40 Uhr -> 754
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,4, 01:15 Album 2026 - Bilder eines Jahres
+OL,5,       Mit Anmerkungen von Gert Anhalt
+OL,6,      CUT
+OL,7,F02:15 Adieu - Menschen, die wir nicht
+OL,8,      Fvergessen
+OL,9,      FFilm von Stefan SchollCUT
+OL,10, 03:05 Welke & Pastewka - Wiedersehen
+OL,11,       macht Freude!CUT
+OL,12,F04:05 Bares f}r Rares - Lieblingsst}cke
+OL,13,      FDie Tr|del-Show mit Horst Lichter
+OL,14,      CUT
+OL,15, 04:50 Benjamin BatCUT
+OL,23,D]G300 <-       A]Gab 06:00 Uhr -> 754
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

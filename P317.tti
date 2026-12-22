@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31700
-SC,0000
+PN,31701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X211226Xss
-OL,4,  17:10 - 18:05 Uhr          EXVPSX1710G
-OL,5,FFhallo deutschlandCUT
-OL,6,
-OL,7,V(FFalschfahrer-Unfall auf A 61
-OL,8,   Zwei Tote und eine Schwerverletzte
-OL,9,V(FLuise B{hr }ber ihre neue Rolle
-OL,10,   Bald ermittelt sie bei SOKO Hamburg
-OL,11,V(FJuliane Koepcke: Als Einzige }berlebt
-OL,12,   Die Frau, die aus 3000 Metern st}rzte
-OL,13,V(FModeration:
-OL,14,   Sandra Maria Gronewald
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine griechische Trag|dieCUT AD
+OL,8, Beim Rosenheimer Theaterfestival wird
+OL,9, Regisseur und Schauspieler Alexis
+OL,10, Dr|mmler w{hrend der Proben seines neu-
+OL,11, en St}cks ermordet aufgefunden. Die
+OL,12, Kommissare Hansen und Kaya ermitteln.
+OL,14,FZum Kreis der Verd{chtigen geh|rt die
+OL,15,FSchauspielerin Lea Graubing, die von
+OL,16,FDr|mmler bel{stigt wurde. Aber auch
+OL,17,FDr|mmlers Ehemann David Mugler, dessen
+OL,18,FMotiv neben Eifersucht auch das Erbe
+OL,19,Fsein k|nnte, ger{t in den Fokus der Er-
+OL,20,Fmittler.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEine griechische Trag|dieCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Kilian Kaya ....... Baran Hevi
+OL,10, Michael Mohr ...... Max M}ller
+OL,11, Christin Lange .... Sarah Thonig
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Gert Achtziger .... Alexander Duda
+OL,15,FRegie: Manuel Grabmann
+OL,16,FBuch/Autor: Rhea Schmid
+OL,17,FKamera: Sabine Berchter
+OL,18,FSchnitt: Aljo Fazlagic
+OL,19,FMusik: Anselm Kreuzer, Carsten Rocker
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@pdO_rqqDN\sr^st

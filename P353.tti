@@ -1,31 +1,39 @@
 DE,ZDF HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8240
-OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,
-OL,4, 01:20 Mord im Hippie-Paradies .....G372
-OL,5,       Die SucheCUT
-OL,6,F02:05 Mord im Hippie-Paradies .....F373
-OL,7,      FDer ProzessCUT
-OL,8, 02:50 Schuld & S}hne mit Paulina
-OL,9,       Krasa .......................G374
-OL,10,       Falle im ParadiesCUT
-OL,11,F03:35 Mord im Hippie-Paradies .....F371
-OL,12,      FDas VerschwindenCUT
-OL,13, 04:20 Mord im Hippie-Paradies .....G372
-OL,14,       Die SucheCUT
-OL,15,F05:05 hallo deutschlandCUTF........F362
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 1/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,4, 00:15 Das Beste vom Feste .........G370
+OL,5,       H|hepunkte deutscher
+OL,6,       FernsehweihnachtC4:3
+OL,7,F01:00 ZDF.reportage
+OL,8,      FAdventskreuzfahrt ...........F371
+OL,9,      FAhoi auf dem RheinCUT
+OL,10, 01:30 ZDF.reportage
+OL,11,       Zum Nordkap mit Hurtigruten  G372
+OL,12,       Selfie am PolarkreisCUT
+OL,13,F02:00 ZDF.reportage
+OL,14,      FZum Nordkap mit Hurtigruten  F373
+OL,15,      FPolarlicht, Fjorde, InfluencerCUT
+OL,16, 02:30 Gebirgswelten ...............G374
+OL,17,       H|henrausch und Leidenschaft in
+OL,18,       den AlpenCUT
+OL,19,F03:15 Gebirgswelten ...............F375
+OL,20,      FGeheimnisvolle AndenCUT
 OL,23,D]G300 <-       A]G             -> 354G
-OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,4, 04:00 Gebirgswelten ...............G376
+OL,5,       Rocky Mountains - Wo der Westen
+OL,6,       noch wild istCUT
+OL,7,F04:45 hallo deutschlandCUTF........F361
+OL,8, 05:15 Die Kinder von Bullerb}CUTG..G377
+OL,23,D]G300 <-       A]G             -> 354G
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

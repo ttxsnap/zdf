@@ -1,30 +1,64 @@
 DE,ZDF HD
-PN,55100
-SC,0000
+PN,55101
+SC,0001
 PS,8240
-OL,1,D] GZDFtext BC]D     Gottesdienst
+CT,8,T
+OL,1,D] GZDFtext BC]D     Gottesdienst D 1/3
 OL,2,D] GService
-OL,3,
 OL,4, Sonntag, 24. Dezember, 22.30-23.15 Uhr
-OL,5,
 OL,6,CGott ist in den Rosen
-OL,7,
 OL,8, Evangelischer Gottesdienst aus der
 OL,9, Nathan-S|derblom-Kirche in Reinbek mit
 OL,10, der Ratsvorsitzenden der EKD,
 OL,11, Bisch|fin Kirsten Fehrs und Pastorin
 OL,12, Bente K}ster
-OL,13,
 OL,14, CKontaktGPastorin Bente K}ster
 OL,15, Ev.-Luth.Kirchengemeinde Reinbek-West
 OL,16, Berliner Str. 4  21465 Reinbek
 OL,17, CTelefonG01577-1538693
 OL,18, CE-MailGbente.kuester*posteo.de
-OL,19, CZuschauertelefon am 24.12. bis 1Uhr
-OL,20, Gunter der Nummer 0700 14141010 (max.
-OL,21, 9 Cent/Minute aus dem deutschen
-OL,22, Festnetz, Mobilfunkkosten abweichend)
+OL,19, CZuschauertelefon am 24.12. bis 1 Uhr
+OL,20, 0700 14141010 (max. 9 Cent/Minute aus
+OL,21, dem deutschen Festnetz,
+OL,22, Mobilfunkkosten abweichend)
 OL,23,D]G500 <-C                        ]D->
-OL,24,
 OL,26,@zDKVP`
-FL,2FF,2FF,2FF,2FF,2FF,2FF
+PN,55102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext BC]D     Gottesdienst D 2/3
+OL,2,D] GService
+OL,5, Donnerstag, 25. Dezember, 10 -12.30 Uhr
+OL,7,CCWeihnachten in RomG
+OL,9, Gottesdienst und Segen Urbi et Orbi
+OL,10, mit Papst Leo XIV.
+OL,12, CKontaktGKatholische H|rfunk- und
+OL,13, Fernseharbeit
+OL,14, Heinrich-Br}ning-Stra~e 9
+OL,15, 53113 Bonn
+OL,17, CE-MailGinfo*kirche.tv
+OL,23,D]G500 <-C                        ]D->
+OL,26,@ydFMP`
+PN,55103
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext BC]D     Gottesdienst D 3/3
+OL,2,D] GService
+OL,4, Sonntag, 27. Dezember, 9.30 - 10.15 Uhr
+OL,6,CCFreut euch! Jetzt erst recht!G
+OL,8, Katholicher Gottesdienst aus der Herz-
+OL,9, Jesu-Kirche in Dillenburg mit Pfarrer
+OL,10, Simon Schade
+OL,12, CKontaktGKatholische Pfarrei Zum Guten
+OL,13, Hirten an der Dill
+OL,14, Wilhelmsplatz 16, 35683 Dillenburg
+OL,15, CTelefonG02771/26376-0
+OL,16, CE-MailGinfo*katholischanderdill.de
+OL,18, CZuschauertelefon am 27.12. bis 18 Uhr
+OL,19, 0700/1414 1010 (max. 9 Cent/Minute aus
+OL,20, dem deutschen Festnetz,
+OL,21, Mobilfunkkosten abweichend)
+OL,23,D]G500 <-C                        ]D->
+OL,26,@xdFMP`

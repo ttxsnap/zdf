@@ -4,91 +4,80 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/4
-OL,2,D]GZDFvision  Mittwoch, 23. Dezember
-OL,4, 05:20  Herr Bergmanns Rotk{ppchen
-OL,5,C05:50  Oliver Maass
-OL,6,       CDas Spiel mit der Zaubergeige
-OL,7,       C(1) 4:3
-OL,8, 06:40  Oliver Maass
-OL,9,        Das Spiel mit der Zaubergeige
-OL,10,        (2)C4:3
-OL,11,C07:30  Oliver Maass
-OL,12,       CDas Spiel mit der Zaubergeige
-OL,13,       C(3) 4:3
-OL,14, 08:25  Oliver Maass
-OL,15,        Das Spiel mit der Zaubergeige
-OL,16,        (4)C4:3
-OL,17,C09:15  Oliver Maass
-OL,18,       CDas Spiel mit der Zaubergeige
-OL,19,       C(5) 4:3
-OL,23,D]G             A]Gab 10:05 Uhr -> 719/2
+OL,2,D]GZDFvision  Donnerstag, 24. Dezember
+OL,4, 05:30  Nesth{kchen
+OL,5,        Teil 1C4:3
+OL,6,C06:20  Nesth{kchen
+OL,7,       CTeil 2 4:3
+OL,8, 07:15  Nesth{kchen
+OL,9,        Teil 3C4:3
+OL,10,C08:05  Nesth{kchen
+OL,11,       CTeil 4 4:3
+OL,12, 08:55  Nesth{kchen
+OL,13,        Teil 5C4:3
+OL,14,C09:45  Nesth{kchen
+OL,15,       CTeil 6 4:3
+OL,16, 10:35  Die Schwarzwaldklinik
+OL,17,        Eine starke FrauCUT 4:3
+OL,18,C11:20  Die Schwarzwaldklinik
+OL,19,       CSorge um Benjamin UT 4:3
+OL,20, 12:00  Die Schwarzwaldklinik
+OL,21,        Die n{chste GenerationCUT 4:3
+OL,23,D]G             A]Gab 13:45 Uhr -> 719/2
 PN,71902
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/4
-OL,2,D]GZDFvision  Mittwoch, 23. Dezember
-OL,4, 10:05  Oliver Maass
-OL,5,        Das Spiel mit der Zaubergeige
-OL,6,        (6)C4:3
-OL,7,C11:00  Die Schneek|nigin
-OL,8,       CFrei nach dem M{rchen von Hans
-OL,9,       CChristian Andersen UT AD
-OL,10, 12:25  Die Goldene Gans
-OL,11,        Eine M{rchenkom|die nach den
-OL,12,        Br}dern GrimmCUT AD 5.1
-OL,13,C13:55  Die drei goldenen Dukaten UT AD
-OL,14,       C5.1
-OL,15, 15:15  Die Schwarzwaldklinik
-OL,16,        HafturlaubCUT 4:3
-OL,17,C16:00  Die Schwarzwaldklinik
-OL,18,       CAuf Leben und Tod UT 4:3
-OL,19, 16:40  Die Schwarzwaldklinik
-OL,20,        Der QuacksalberCUT 4:3
-OL,23,D]G             A]Gab 17:25 Uhr -> 719/3
+OL,2,D]GZDFvision  Donnerstag, 24. Dezember
+OL,4, 13:45  Die Schwarzwaldklinik
+OL,5,        Neue ZeitenCUT 4:3
+OL,6,C15:20  Das gr|~te Fest des Jahres
+OL,7,       CWeihnachten bei unseren
+OL,8,       CFernsehfamilien 4:3
+OL,9, 16:45  Der treue Johannes
+OL,10,        Frei nach einem M{rchen der
+OL,11,        Br}der GrimmC4:3
+OL,12,C18:15  Stille Nacht - Ein Kaminfeuer
+OL,13, 20:15  Ich heirate eine Familie . . .
+OL,14,        1 + 1 = 5 (1)CUT 4:3
+OL,15,C21:00  Ich heirate eine Familie . . .
+OL,16,       C1 + 1 = 5 (2) UT 4:3
+OL,17, 21:45  Ich heirate eine Familie . . .
+OL,18,        Der Alltag beginntCUT 4:3
+OL,19,C22:25  Ich heirate eine Familie . . .
+OL,20,       CKinderkrankheiten UT 4:3
+OL,23,D]G             A]Gab 23:10 Uhr -> 719/3
 PN,71903
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/4
-OL,2,D]GZDFvision  Mittwoch, 23. Dezember
-OL,4, 17:25  Die Schwarzwaldklinik
-OL,5,        Arzt zum NulltarifCUT 4:3
-OL,6,C18:05  Die Schwarzwaldklinik
-OL,7,       CEin kleiner Teufel UT 4:3
-OL,8, 18:50  Die Schwarzwaldklinik
-OL,9,        Der kranke ProfessorCUT 4:3
-OL,10,C19:30  Die Schwarzwaldklinik
-OL,11,       CUdos Konflikt UT 4:3
-OL,12, 20:15  Wilsberg - Oh du t|dliche ...
-OL,13,        Krimireihe D/2009CUT AD
-OL,14,C21:45  Wilsberg - Alle Jahre wieder
-OL,15,       CKrimireihe D/2017 UT AD
-OL,16, 23:30  Wie }berleben wir Weihnachten?
-OL,17,        USA/2004C2K
-OL,18,C00:50  Wild Christmas
-OL,19,       CUSA/2000
-OL,23,D]G             A]Gab 02:25 Uhr -> 719/4
+OL,2,D]GZDFvision  Donnerstag, 24. Dezember
+OL,4, 23:10  Ich heirate eine Familie . . .
+OL,5,        Die Kinder sind unterwegsCUT 4:3
+OL,6,C23:55  Ich heirate eine Familie . . .
+OL,7,       CFamilienzuwachs: Wie sagen wir's
+OL,8,       Cden Kindern? UT 4:3
+OL,9, 00:40  Ich heirate eine Familie . . .
+OL,10,        Familienzuwachs: Werner
+OL,11,        informiert sich . . .CUT 4:3
+OL,12,C01:25  Ich heirate eine Familie . . .
+OL,13,       CDer blaue Brief UT 4:3
+OL,14, 02:15  Das gr|~te Fest des Jahres
+OL,15,        Weihnachten bei unseren
+OL,16,        FernsehfamilienC4:3
+OL,17,C03:35  Die Schwarzwaldklinik
+OL,18,       CUdos Konflikt UT 4:3
+OL,19, 04:20  Dr. B|hmermanns Struwwelpeter
+OL,23,D]G             A]Gab 04:50 Uhr -> 719/4
 PN,71904
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 4/4
-OL,2,D]GZDFvision  Mittwoch, 23. Dezember
-OL,4, 02:25  Das Grundgesetz der Tiere
-OL,5,        Nach einer Idee von Jan
-OL,6,        B|hmermann und Miguel Robitzky
-OL,7,       CUT
-OL,8,C03:00  F}nf Freunde ...
-OL,9,       Cbeim Wanderzirkus 4:3
-OL,10, 03:25  F}nf Freunde ...
-OL,11,        machen eine EntdeckungC4:3
-OL,12,C03:50  F}nf Freunde ...
-OL,13,       Cauf gro~er Fahrt 4:3
-OL,14, 04:15  F}nf Freunde ...
-OL,15,        und der Zauberer WuC4:3
-OL,16,C04:40  F}nf Freunde ...
-OL,17,       Cals Retter in der Not (1) 4:3
-OL,18, 05:05  F}nf Freunde ...
-OL,19,        als Retter in der Not (2)C4:3
-OL,23,D]G             A]Gab 05:30 Uhr -> 720
+OL,2,D]GZDFvision  Donnerstag, 24. Dezember
+OL,4, 04:50  Anna
+OL,5,        Ist sie f}r Beifall noch zu
+OL,6,        jung? (1)CUT AD 4:3
+OL,23,D]G             A]Gab 05:40 Uhr -> 720

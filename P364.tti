@@ -1,57 +1,40 @@
 DE,ZDF HD
 PN,36401
-SC,0000
+SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,                       EX1D102X221226Xss
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
 OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFEine griechische Trag|dieCUT AD
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, Beim Rosenheimer Theaterfestival wird
-OL,9, Regisseur und Schauspieler Alexis
-OL,10, Dr|mmler w{hrend der Proben seines neu-
-OL,11, en St}cks ermordet aufgefunden. Die
-OL,12, Kommissare Hansen und Kaya ermitteln.
-OL,14,FZum Kreis der Verd{chtigen geh|rt die
-OL,15,FSchauspielerin Lea Graubing, die von
-OL,16,FDr|mmler bel{stigt wurde. Aber auch
-OL,17,FDr|mmlers Ehemann David Mugler, dessen
-OL,18,FMotiv neben Eifersucht auch das Erbe
-OL,19,Fsein k|nnte, ger{t in den Fokus der Er-
-OL,20,Fmittler.
+OL,5,FFbesseresser: Die Wahrheit }ber Iglo
+OL,6,FFFood Stories mit Sebastian LegeCUT
+OL,8, "Captain Iglo" gilt als Werbeikone.
+OL,9, Dank ihm ist Iglo zur beliebtesten Mar-
+OL,10, ke im Tiefk}hlfach geworden. Sebastian
+OL,11, Lege zeigt, mit welchen Tricks Iglo un-
+OL,12, ser Vertrauen gewonnen hat.
+OL,14,FKaum eine Marke steht so sehr f}r Tief-
+OL,15,Fk}hlgerichte wie Iglo. So gut wie jeder
+OL,16,Fkennt die Fischst{bchen, den Spinat mit
+OL,17,Fdem Blubb und das Schlemmerfilet. Se-
+OL,18,Fbastian Lege, Florian Reza und Lilly
+OL,19,FTemme l}ften das Geheimnis von Iglos
+OL,20,FErfolg.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
 PN,36402
-SC,0000
+SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
-OL,6,
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, te ]berblick aus der Nachrichtenredak-
-OL,9, tion des ZDF mit Vertiefung und Einord-
-OL,10, nung zu den wichtigsten Ereignissen in
-OL,11, Deutschland und der Welt.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFbesseresser: Die Wahrheit }ber Iglo
+OL,6,FFFood Stories mit Sebastian LegeCUT
+OL,8,FKamera: Markus M}ller, Andre Beckers-
+OL,9,Fj}rgen
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
+OL,26,@pDN\rr

@@ -1,31 +1,38 @@
 DE,ZDF HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Montag, 21. Dezember
-OL,3,                       EX1D102X211226Xss
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
 OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
 OL,5,FFZDF-MorgenmagazinCUT
-OL,6,
-OL,7,V(FWie lief das Weihnachtsgesch{ft?
-OL,8,   Einzelhandel zieht Bilanz
-OL,9,V(FPakete-Wahnsinn vor Weihnachten
-OL,10,   Live aus Zustellzentrum bei K|ln
-OL,11,V(FAktuelle Situation im Sudan
-OL,12,   14 Millionen Menschen auf der Flucht
-OL,13,V(FZu Gast: Andreas Bovenschulte, SPD
-OL,14,   B}rgermeister Bremen
-OL,15,V(FZu Gast: Stefan Genth
-OL,16,   Handelsverband Deutschland
-OL,17,V(FZu Gast: Dani Levy, Regisseur
-OL,18,   Vor Kinostart "Kochschule Schwarz"
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,7,V(FWie Silvesterkrawalle vermeiden?
+OL,8,   Pr{ventionsprojekte der Feuerwehr
+OL,9,V(FLesestoff unter dem Weihnachtsbaum
+OL,10,   Unsere Buchtipps vor Weihnachten
+OL,11,V(FZu Gast: Gordon Schnieder, CDU
+OL,12,   Ministerpr{sident Rheinland-Pfalz
+OL,13,V(FZu Gast: Vinzenz Kasch
+OL,14,   Feuerwehr Berlin
+OL,15,V(FWeihnachtliche Musik im MoMa-Cafe:
+OL,16,   Der Rundfunk Kinderchor
+OL,17,V(FModeration von 7.00 bis 9.00 Uhr:
+OL,18,   Eva-Maria Lemke und Andreas Wunn
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@wdQcrr
+PN,30502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
+OL,5,FFZDF-MorgenmagazinCUT
+OL,7,V(FModeration von 5.30 bis 7.00 Uhr:
+OL,8,   Maral Bazargani
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

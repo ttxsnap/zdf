@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,36301
-SC,0001
+PN,36300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  18:00 - 19:00 Uhr          EXVPSX1800G
-OL,5,FFSOKO K|ln
-OL,6,FFMaschenmordCUT AD
-OL,8, Harald Berg, Sozialarbeiter in der JVA
-OL,9, und Mitglied eines Strickclubs, wird
-OL,10, mit einem Schraubenzieher in der Hand
-OL,11, unter einer Strickmaschine gefunden. Er
-OL,12, wurde durch einen Stromschlag get|tet.
-OL,14,FDie Clubvorsitzende Elli Maschner gibt
-OL,15,Fsich zun{chst selbst die Schuld. Sie
-OL,16,Ff}rchtet, dass sie aus Schusseligkeit
-OL,17,Fdie Sicherung wieder eingedreht hat,
-OL,18,Fohne daran zu denken, dass Harald noch
-OL,19,Funter der Maschine lag. Doch auch Club-
-OL,20,Fmitglied Leonie M}ller wird befragt.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
+OL,5,FFheuteCUT
+OL,6,
+OL,7, Die Nachrichten des Tages. Der relevan-
+OL,8, te ]berblick aus der Nachrichtenredak-
+OL,9, tion des ZDF mit Vertiefung und Einord-
+OL,10, nung zu den wichtigsten Ereignissen in
+OL,11, Deutschland und der Welt.
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  18:00 - 19:00 Uhr          EXVPSX1800G
-OL,5,FFSOKO K|ln
-OL,6,FFMaschenmordCUT AD
-OL,8, Lilly Funke ....... Tatjana K{stel
-OL,9, Matti Wagner ...... Pierre Besson
-OL,10, Jonas Fischer ..... Lukas Piloty
-OL,11, Vanessa Haas ...... Kerstin Landsmann
-OL,12, Amira Mahdi ....... Aylin Ravanyar
-OL,13, Dr. Pilar Westphal  Yulia Yanez Schmidt
-OL,15,FRegie: Chiara Karampataki
-OL,16,FBuch/Autor: Claudia R|mer
-OL,17,FKamera: Sascha Ersfeld
-OL,18,FSchnitt: Christian Kr{mer
-OL,19,FMusik: Hansj|rg Kohli
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@uDN\rp]Tw
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

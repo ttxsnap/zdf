@@ -3,25 +3,25 @@ PN,17200
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Di 22.12.26 05:00 Uhr
+OL,2,D]G Wetter     Di 22.12.26 11:00 Uhr
 OL,3,
-OL,4,FWetter heute Nachmittag und H|chstwerte
+OL,4,FWetter heute Nacht und Tiefstwerte
 OL,5,
-OL,6,                    GNorden    2` -   7`
-OL,7,Z^V    l|4 0 Vh0    GOsten     1` -   6`
-OL,8,Z^V    zV}V|~=    GS}den     1` -   7`
-OL,9,Z^V "oVVVVVVVVV4   GWesten    2` -   8`
-OL,10,Z^V  ~RRRVVVVVV1
-OL,11,Z^V bRRRRRVVVVV}  _V|Gleichter Regen,
-OL,12,Z^Vh~RRRRRRRRVVV0    Gbedeckt, stark
-OL,13,Z^VzRRRVVRRRRVV?5    Gbew|lkt
-OL,14,Z^VkVVVVRRRRR/' ! _R|Gwolkig
+OL,6,                    GNorden    0` -   8`
+OL,7,Z^V    l|4 0 Vh0    GOsten     0` -   4`
+OL,8,Z^V    zV}V|~=    GS}den     0` -   6`
+OL,9,Z^V "oVVVVVVVVV4   GWesten    1` -   7`
+OL,10,Z^V  ~VVVVVVVVV1
+OL,11,Z^V bVVRVVVVVVV}  _V|Gleichter Regen,
+OL,12,Z^Vh~VVRVRRVVVVV0    GNieselregen,
+OL,13,Z^VzVVVVVRRRVVV?5    Gbedeckt
+OL,14,Z^VkVVVVVRRRR/' ! _R|Gwolkig
 OL,15,Z^V*VVVVVVRR}
 OL,16,Z^V"VVVVVVVRRt0
-OL,17,Z^V   RVVVVVRR}
-OL,18,Z^V  `RRRVVVV?%
-OL,19,Z^V  j/RVVV/o0
-OL,20,Z^R      "!
+OL,17,Z^V   VVVVVVRR}
+OL,18,Z^V  `VVVVVVV?%
+OL,19,Z^V  j/VVVV/o0
+OL,20,Z^V      "!
 OL,21,
 OL,22,
 OL,23,D]G170 <-        ]DSt{dtewetter -> 173

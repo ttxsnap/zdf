@@ -6,22 +6,22 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 1/3
 OL,2,D]G Bouquet   Dienstag, 22.12.2026
 OL,4,CDeutschlandfunk Kultur
-OL,6,F01:05 - Tonart
-OL,7,G02:00 - Nachrichten
-OL,8,F03:00 - Nachrichten
-OL,9,G04:00 - Nachrichten
-OL,10,F05:00 - Nachrichten
-OL,11,G05:05 - Studio 9
-OL,12,F05:50 - Aus den Feuilletons
-OL,13,G06:00 - Nachrichten
-OL,14,F06:20 - Wort zum Tage
-OL,15,G06:30 - Nachrichten
-OL,16,F07:00 - Nachrichten
-OL,17,G07:20 - Politisches Feuilleton
-OL,18,F07:30 - Nachrichten
-OL,19,G07:40 - Interview
-OL,20,F08:00 - Nachrichten
-OL,21,G08:30 - Nachrichten
+OL,6,F10:05 - Lesart
+OL,7,G11:00 - Nachrichten
+OL,8,F11:05 - Tonart
+OL,9,G11:30 - Musiktipps
+OL,10,F11:40 - Chor der Woche
+OL,11,G12:00 - Nachrichten
+OL,12,F12:05 - Studio 9 - Der Tag mit ...
+OL,13,G13:00 - Nachrichten
+OL,14,F13:05 - L{nderreport
+OL,15,G14:00 - Nachrichten
+OL,16,F14:05 - Kompressor
+OL,17,G14:30 - Kulturnachrichten
+OL,18,F15:00 - Nachrichten
+OL,19,G15:05 - Tonart
+OL,20,F15:30 - Musiktipps
+OL,21,G15:40 - Live Session
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74202
 SC,0002
@@ -30,22 +30,22 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
 OL,2,D]G Bouquet   Dienstag, 22.12.2026
 OL,4,CDeutschlandfunk Kultur
-OL,6,F10:00 - Nachrichten
-OL,7,G10:05 - Lesart
-OL,8,F11:00 - Nachrichten
-OL,9,G11:05 - Tonart
-OL,10,F11:30 - Musiktipps
-OL,11,G11:40 - Chor der Woche
-OL,12,F12:00 - Nachrichten
-OL,13,G12:05 - Studio 9 - Der Tag mit ...
-OL,14,F13:00 - Nachrichten
-OL,15,G13:05 - L{nderreport
-OL,16,F14:00 - Nachrichten
-OL,17,G14:05 - Kompressor
-OL,18,F14:30 - Kulturnachrichten
-OL,19,G15:00 - Nachrichten
-OL,20,F15:05 - Tonart
-OL,21,G15:30 - Musiktipps
+OL,6,F17:00 - Nachrichten
+OL,7,G17:05 - Studio 9
+OL,8,F17:30 - Kulturnachrichten
+OL,9,G18:00 - Nachrichten
+OL,10,F18:30 - Weltzeit
+OL,11,G19:00 - Nachrichten
+OL,12,F19:05 - Zeitfragen
+OL,13,G19:30 - Zeitfragen. Feature
+OL,14,F20:00 - Konzert
+OL,15,G22:00 - Nachrichten
+OL,16,F22:05 - Feature
+OL,17,G23:00 - Nachrichten
+OL,18,F23:05 - Fazit
+OL,19,G23:30 - Kulturnachrichten
+OL,20,F23:50 - Kulturpresseschau
+OL,21,G00:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74203
 SC,0003
@@ -54,20 +54,20 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
 OL,2,D]G Bouquet   Dienstag, 22.12.2026
 OL,4,CDeutschlandfunk Kultur
-OL,6,F16:30 - Kulturnachrichten
-OL,7,G17:00 - Nachrichten
-OL,8,F17:05 - Studio 9
-OL,9,G17:30 - Kulturnachrichten
-OL,10,F18:00 - Nachrichten
-OL,11,G18:30 - Weltzeit
-OL,12,F19:00 - Nachrichten
-OL,13,G19:05 - Zeitfragen
-OL,14,F19:30 - Zeitfragen. Feature
-OL,15,G20:00 - Konzert
-OL,16,F22:00 - Nachrichten
-OL,17,G22:05 - Feature
-OL,18,F23:00 - Nachrichten
-OL,19,G23:05 - Fazit
-OL,20,F23:30 - Kulturnachrichten
-OL,21,G23:50 - Kulturpresseschau
+OL,6,F01:00 - Nachrichten
+OL,7,G01:05 - Tonart
+OL,8,F02:00 - Nachrichten
+OL,9,G03:00 - Nachrichten
+OL,10,F04:00 - Nachrichten
+OL,11,G05:00 - Nachrichten
+OL,12,F05:05 - Studio 9
+OL,13,G05:50 - Aus den Feuilletons
+OL,14,F06:00 - Nachrichten
+OL,15,G06:20 - Wort zum Tage
+OL,16,F06:30 - Nachrichten
+OL,17,G07:00 - Nachrichten
+OL,18,F07:20 - Politisches Feuilleton
+OL,19,G07:30 - Nachrichten
+OL,20,F07:40 - Interview
+OL,21,G08:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
