@@ -5,9 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 1/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
-OL,4,B11.Spieltag
-OL,6,BSonntag, 20.Dezember
-OL,7,GVilsbiburg    -GFlacht             G3:1
+OL,4,B12.Spieltag
+OL,6,BSamstag, 26.Dezember
+OL,7,GWiesbaden     -GUSC M}nster  B17:15 Uhr
+OL,9,BSonntag, 27.Dezember
+OL,10,GBorken        -GVfB Suhl     B15:30 Uhr
+OL,11,GVilsbiburg    -GSW Erfurt    B16:00 Uhr
+OL,13,BDienstag, 29.Dezember
+OL,14,GSchwerin      -GAachen       B18:00 Uhr
+OL,15,GMTV Stuttgart -GDresdner SC  B19:00 Uhr
+OL,17,BSonntag, 3.Januar
+OL,18,GETV Hamburg   -GFlacht       B15:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41302
 SC,0002

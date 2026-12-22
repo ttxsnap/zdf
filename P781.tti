@@ -6,14 +6,14 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BGesamt (F)
-OL,5,G 1.L.Colturi            ALB         366
-OL,6,C 2.E.Aicher             GER         290
-OL,7,G 3.C.H}tter             AUT         280
-OL,8,G 4.S.Goggia             ITA         279
-OL,9,G 5.C.Rast               SUI         254
+OL,5,G 1.L.Colturi            ALB         466
+OL,6,C 2.E.Aicher             GER         340
+OL,7,G 3.C.Rast               SUI         334
+OL,8,G 4.C.H}tter             AUT         280
+OL,9,G 5.S.Goggia             ITA         279
 OL,10,G  .
-OL,11,C27.K.Weidle-Winkelmann  GER          83
-OL,12,C36.L.D}rr               GER          53
+OL,11,C27.L.D}rr               GER          85
+OL,12,C29.K.Weidle-Winkelmann  GER          83
 OL,14,BAbfahrt (F)
 OL,15,G 1.C.H}tter             AUT         200
 OL,16,G 2.E.Ledecka            CZE         140
@@ -55,21 +55,21 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 3/5
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BSlalom (F)
-OL,5,G 1.L.Colturi            ALB         260
-OL,6,G 2.C.Rast               SUI         169
-OL,7,C 3.E.Aicher             GER         168
-OL,8,G 4.S.Hector             SWE         145
-OL,9,G 5.A.Swenn-Larsson      SWE         137
+OL,5,G 1.L.Colturi            ALB         360
+OL,6,G 2.C.Rast               SUI         249
+OL,7,C 3.E.Aicher             GER         218
+OL,8,G 4.A.Swenn-Larsson      SWE         182
+OL,9,G 5.K.Truppe             AUT         170
 OL,10,G  .
-OL,11,C18.L.D}rr               GER          40
+OL,11,C15.L.D}rr               GER          72
 OL,14,BNationen (F)
-OL,15,G 1.USA                             1190
-OL,16,G 2.Italien                         1071
-OL,17,G 3.\sterreich                       890
-OL,18,G 4.Schweiz                          685
-OL,19,G 5.Schweden                         537
+OL,15,G 1.USA                             1219
+OL,16,G 2.Italien                         1158
+OL,17,G 3.\sterreich                       964
+OL,18,G 4.Schweiz                          809
+OL,19,G 5.Schweden                         582
 OL,20,G  .
-OL,21,C 6.Deutschland                      466
+OL,21,C 6.Deutschland                      548
 OL,23,D]G770 <-                   Termine ->
 PN,78104
 SC,0004
@@ -77,25 +77,25 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 4/5
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B22.12. Courchevel/FRA   Slalom
-OL,5,G28.12. Dachstein W./AUT Riesenslalom
-OL,6,B29.12. Dachstein W./AUT Slalom
-OL,7,G04.01. Flachau/AUT      Riesenslalom
-OL,8,B05.01. Flachau/AUT      Slalom
-OL,9,G09.01. Val di Fassa/ITA Abfahrt
-OL,10,B10.01. Val di Fassa/ITA Super-G
-OL,11,G15.01. Cortina d'A./ITA Abfahrt
-OL,12,B16.01. Cortina d'A./ITA Abfahrt
-OL,13,G17.01. Cortina d'A./ITA Super-G
-OL,14,B19.01. Kronplatz/ITA    Riesenslalom
-OL,15,G20.01. Kronplatz/ITA    Riesenslalom .
-OL,16,B23.01. Jasna/SVK        Riesenslalom
-OL,17,G24.01. Jasna/SVK        Slalom
-OL,18,B29.01. Kranjska Go./SLO Riesenslalom
-OL,19,G30.01. Kranjska Go./SLO Slalom
-OL,20,B04.02. WM/SUI           Super-G
-OL,21,G06.02. WM/SUI           Abfahrt
-OL,22,B09.02. WM/SUI           Team-Kombinat.
+OL,4,B28.12. Dachstein W./AUT Riesenslalom
+OL,5,G29.12. Dachstein W./AUT Slalom
+OL,6,B04.01. Flachau/AUT      Riesenslalom
+OL,7,G05.01. Flachau/AUT      Slalom
+OL,8,B09.01. Val di Fassa/ITA Abfahrt
+OL,9,G10.01. Val di Fassa/ITA Super-G
+OL,10,B15.01. Cortina d'A./ITA Abfahrt
+OL,11,G16.01. Cortina d'A./ITA Abfahrt
+OL,12,B17.01. Cortina d'A./ITA Super-G
+OL,13,G19.01. Kronplatz/ITA    Riesenslalom
+OL,14,B20.01. Kronplatz/ITA    Riesenslalom .
+OL,15,G23.01. Jasna/SVK        Riesenslalom
+OL,16,B24.01. Jasna/SVK        Slalom
+OL,17,G29.01. Kranjska Go./SLO Riesenslalom
+OL,18,B30.01. Kranjska Go./SLO Slalom
+OL,19,G04.02. WM/SUI           Super-G
+OL,20,B06.02. WM/SUI           Abfahrt
+OL,21,G09.02. WM/SUI           Team-Kombinat.
+OL,22,B11.02. WM/SUI           Riesenslalom
 OL,23,D]G770 <-                    weiter ->
 PN,78105
 SC,0005
@@ -103,18 +103,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Ski Alpin     D 5/5
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G11.02. WM/SUI           Riesenslalom
-OL,5,B13.02. WM/SUI           Slalom
-OL,6,G20.02. Lenzerheide/SUI  Super-G
-OL,7,B21.02. Lenzerheide/SUI  Super-G
-OL,8,G27.02. Garmisch/GER     Abfahrt
-OL,9,B28.02. Garmisch/GER     Abfahrt
-OL,10,G06.03. Soldeu/AND       Riesenslalom
-OL,11,B07.03. Soldeu/AND       Slalom
-OL,12,G12.03. Kvitfjell/NOR    Abfahrt
-OL,13,B13.03. Kvitfjell/NOR    Super-G
-OL,14,G20.03. Sun Valley/USA   Abfahrt
-OL,15,B21.03. Sun Valley/USA   Super-G
-OL,16,G23.03. Sun Valley/USA   Riesenslalom
-OL,17,B25.03. Sun Valley/USA   Slalom
+OL,4,G13.02. WM/SUI           Slalom
+OL,5,B20.02. Lenzerheide/SUI  Super-G
+OL,6,G21.02. Lenzerheide/SUI  Super-G
+OL,7,B27.02. Garmisch/GER     Abfahrt
+OL,8,G28.02. Garmisch/GER     Abfahrt
+OL,9,B06.03. Soldeu/AND       Riesenslalom
+OL,10,G07.03. Soldeu/AND       Slalom
+OL,11,B12.03. Kvitfjell/NOR    Abfahrt
+OL,12,G13.03. Kvitfjell/NOR    Super-G
+OL,13,B20.03. Sun Valley/USA   Abfahrt
+OL,14,G21.03. Sun Valley/USA   Super-G
+OL,15,B23.03. Sun Valley/USA   Riesenslalom
+OL,16,G25.03. Sun Valley/USA   Slalom
 OL,23,D]G770 <-                M{nner -> 782

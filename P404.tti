@@ -7,11 +7,11 @@ OL,1,D]G ZDFtext  B]D     Handball     D 1/2
 OL,2,D]G  Sport  D]G          HBL
 OL,4,B18.Spieltag
 OL,6,BDienstag, 22.Dezember
-OL,7,GHamburg       -GHannover-B.  B19:00 Uhr
-OL,8,GErlangen      -GMagdeburg    B19:00 Uhr
-OL,9,GEisenach      -GWetzlar      B19:00 Uhr
-OL,11,GTHW Kiel      -GG|ppingen    B20:00 Uhr
-OL,12,GGummersbach   -GBerlin       B20:00 Uhr
+OL,7,GHamburg       -GHannover-B.      G25:25
+OL,8,GErlangen      -GMagdeburg        G29:35
+OL,9,GEisenach      -GWetzlar          G37:33
+OL,11,GTHW Kiel      -GG|ppingen        G43:23
+OL,12,GGummersbach   -GBerlin           G40:37
 OL,14,BMittwoch, 23.Dezember
 OL,15,GFlensburg-H   -GBergischer HCB19:00 Uhr
 OL,16,GTBV Lemgo     -GBietigheim   B19:00 Uhr
@@ -24,23 +24,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Handball     D 2/2
 OL,2,D]G  Sport  D]G     HBL - Tabelle
-OL,4,BStand: 20.Dezember
-OL,5,G 1.Magdeburg        17  571:481   32:2
-OL,6,G 2.THW Kiel         17  528:459   29:5
+OL,4,BStand: 22.Dezember
+OL,5,G 1.Magdeburg        18  606:510   34:2
+OL,6,G 2.THW Kiel         18  571:482   31:5
 OL,7,B 3.Flensburg-H      17  599:532   29:5
-OL,8,B 4.Berlin           16  554:490   26:6
-OL,9,G 5.Gummersbach      17  539:491   26:8
+OL,8,B 4.Gummersbach      18  579:528   28:8
+OL,9,G 5.Berlin           17  591:530   26:8
 OL,10,G 6.Melsungen        17  521:490   20:14
 OL,11,G 7.TBV Lemgo        17  528:533   19:15
 OL,12,G 8.TVB Stuttgart    17  510:513   16:18
-OL,13,G 9.Erlangen         17  507:532   15:19
-OL,14,G10.Eisenach         17  492:520   14:20
+OL,13,G 9.Eisenach         18  529:553   16:20
+OL,14,G10.Erlangen         18  536:567   15:21
 OL,15,G11.RN L|wen         17  503:531   14:20
-OL,16,G12.Hannover-B.      17  502:521   13:21
-OL,17,G13.G|ppingen        17  481:523   12:22
-OL,18,G14.Wetzlar          17  508:543   10:24
+OL,16,G12.Hannover-B.      18  527:546   14:22
+OL,17,G13.G|ppingen        18  504:566   12:24
+OL,18,G14.Wetzlar          18  541:580   10:26
 OL,19,G15.Balingen         16  443:464    9:23
 OL,20,G16.Bergischer HC    17  474:527    8:26
-OL,21,B17.Hamburg          17  493:531    7:27
+OL,21,B17.Hamburg          18  518:556    8:28
 OL,22,B18.Bietigheim       17  482:554    5:29
 OL,23,D]G400 <-      Champions League -> 405

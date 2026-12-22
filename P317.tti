@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31700
-SC,0000
+PN,31701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Dienstag, 22. Dezember
 OL,3,                       EX1D102X221226Xss
-OL,4,  17:10 - 18:05 Uhr          EXVPSX1710G
-OL,5,FFhallo deutschlandCUT
-OL,6,
-OL,7,V(FBaum st}rzt bei F{llarbeiten auf Auto
-OL,8,   Zwei Menschen wurden schwer verletzt
-OL,9,V(FZDF-"Bergretter"-Star in den Anden
-OL,10,   Str|bel st|~t an seine Grenzen
-OL,11,V(FMit Gl}hwein am Steuer?
-OL,12,   Polizei kontrolliert vor Weihnachten
-OL,13,V(FModeration:
-OL,14,   Sandra Maria Gronewald
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  18:05 - 19:00 Uhr          EEVPSE1800G
+OL,5,FFSOKO K|ln
+OL,6,FFMaschenmordCUT AD
+OL,8, Harald Berg, Sozialarbeiter in der JVA
+OL,9, und Mitglied eines Strickclubs, wird
+OL,10, mit einem Schraubenzieher in der Hand
+OL,11, unter einer Strickmaschine gefunden. Er
+OL,12, wurde durch einen Stromschlag get|tet.
+OL,14,FDie Clubvorsitzende Elli Maschner gibt
+OL,15,Fsich zun{chst selbst die Schuld. Sie
+OL,16,Ff}rchtet, dass sie aus Schusseligkeit
+OL,17,Fdie Sicherung wieder eingedreht hat,
+OL,18,Fohne daran zu denken, dass Harald noch
+OL,19,Funter der Maschine lag. Doch auch Club-
+OL,20,Fmitglied Leonie M}ller wird befragt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,3,                       EX1D102X221226Xss
+OL,4,  18:05 - 19:00 Uhr          EEVPSE1800G
+OL,5,FFSOKO K|ln
+OL,6,FFMaschenmordCUT AD
+OL,8, Lilly Funke ....... Tatjana K{stel
+OL,9, Matti Wagner ...... Pierre Besson
+OL,10, Jonas Fischer ..... Lukas Piloty
+OL,11, Vanessa Haas ...... Kerstin Landsmann
+OL,12, Amira Mahdi ....... Aylin Ravanyar
+OL,13, Dr. Pilar Westphal  Yulia Yanez Schmidt
+OL,15,FRegie: Chiara Karampataki
+OL,16,FBuch/Autor: Claudia R|mer
+OL,17,FKamera: Sascha Ersfeld
+OL,18,FSchnitt: Christian Kr{mer
+OL,19,FMusik: Hansj|rg Kohli
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@uDN\rp]Tw

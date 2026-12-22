@@ -5,21 +5,21 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     St{dtewetter  D 1/2
 OL,2,D]G Wetter
-OL,4,FBeobachtungen      CDi 22.12.26 16 Uhr
-OL,5,FA - D                   GNeu um 17 Uhr
-OL,7,GAachen         bedeckt         F  6,9`C
-OL,8,GAngerm}nde     bedeckt         F  3,7`C
-OL,9,GAugsburg       Nebel           F  2,2`C
-OL,10,GBerlin         bedeckt         F  2,6`C
-OL,12,GBoltenhagen    bedeckt         F  4,4`C
-OL,13,GBraunschweig   wolkenlos       F  5,9`C
-OL,14,GBremen         bedeckt         F  5,1`C
-OL,15,GBremerhaven    leicht bew|lkt  F  6,0`C
-OL,16,GBrocken        stark bew|lkt   F -0,7`C
-OL,18,GChemnitz       leicht bew|lkt  F  3,7`C
-OL,19,GCottbus        st}rmisch       F  2,1`C
-OL,20,GDresden        wolkenlos       F  4,7`C
-OL,21,GD}sseldorf     wolkig          F  8,1`C
+OL,4,FBeobachtungen      CDi 22.12.26 22 Uhr
+OL,5,FA - D                   GNeu um 23 Uhr
+OL,7,GAachen         Regen           F  6,2`C
+OL,8,GAngerm}nde     st}rmisch       F  3,6`C
+OL,9,GAugsburg       Nebel           F  2,1`C
+OL,10,GBerlin         st}rmisch       F  0,8`C
+OL,12,GBoltenhagen    Dunst           F  4,8`C
+OL,13,GBraunschweig   st}rmisch       F  2,6`C
+OL,14,GBremen         bedeckt         F  4,6`C
+OL,15,GBremerhaven    bedeckt         F  5,3`C
+OL,16,GBrocken        wolkenlos       F -1,3`C
+OL,18,GChemnitz       wolkenlos       F -1,8`C
+OL,19,GCottbus        Dunst           F  2,0`C
+OL,20,GDresden        st}rmisch       F -0,7`C
+OL,21,GD}sseldorf     bedeckt         F  7,9`C
 OL,23,D]G170 <-            ]DSt{dte E - K ->
 PN,17302
 SC,0002
@@ -27,19 +27,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     St{dtewetter  D 2/2
 OL,2,D]G Wetter
-OL,4,FBeobachtungen      CDi 22.12.26 16 Uhr
-OL,5,FE - K                   GNeu um 17 Uhr
-OL,7,GEmden          leicht bew|lkt  F  5,4`C
-OL,8,GErfurt         wolkenlos       F  4,4`C
-OL,9,GEssen          wolkig          F  6,9`C
-OL,10,GFrankfurt      bedeckt         F  6,8`C
-OL,12,GF}rstenzell    Dunst           F  3,6`C
-OL,13,GGera           wolkenlos       F  4,5`C
-OL,14,GGie~en         stark bew|lkt   F  6,0`C
-OL,15,GG|rlitz        st}rmisch       F  1,0`C
-OL,16,GGreifswald     Dunst           F  5,0`C
-OL,18,GHamburg        bedeckt         F  4,9`C
-OL,19,GHannover       leicht bew|lkt  F  7,3`C
-OL,20,GHof            bedeckt         F  3,1`C
-OL,21,GKap Arkona     Dunst           F  4,6`C
+OL,4,FBeobachtungen      CDi 22.12.26 22 Uhr
+OL,5,FE - K                   GNeu um 23 Uhr
+OL,7,GEmden          Dunst           F  5,3`C
+OL,8,GErfurt         Nebel           F  0,8`C
+OL,9,GEssen          bedeckt         F  6,4`C
+OL,10,GFrankfurt      stark bew|lkt   F  4,5`C
+OL,12,GF}rstenzell    Nieselregen     F  2,9`C
+OL,13,GGera           wolkenlos       F -0,3`C
+OL,14,GGie~en         leicht bew|lkt  F  4,1`C
+OL,15,GG|rlitz        st}rmisch       F  1,3`C
+OL,16,GGreifswald     Dunst           F  4,2`C
+OL,18,GHamburg        Dunst           F  4,4`C
+OL,19,GHannover       Dunst           F  0,6`C
+OL,20,GHof            leicht bew|lkt  F  2,0`C
+OL,21,GKap Arkona     Regen           F  4,3`C
 OL,23,D]G170 <-        ]DSt{dte K - N -> 174

@@ -6,21 +6,21 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 1/3
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B12.Spieltag
-OL,6,BFreitag, 18.Dezember
-OL,7,GHamburg       -GLudwigsburg    G 72:87
-OL,8,BSamstag, 19.Dezember
-OL,9,GChemnitz      -GOldenburg      G 92:73
-OL,10,GBamberg       -GHagen          G 98:84
-OL,11,GW}rzburg      -GMitteld.BC     G 95:98
-OL,12,BSonntag, 20.Dezember
-OL,13,GTrier         -GRostock        G 73:94
-OL,14,GBonn          -GFrankfurt   BnVG 90:86
-OL,15,GJena          -GM}nchen        G 65:97
-OL,16,GALBA Berlin   -GVechta         G102:88
-OL,17,GBraunschweig  -GUlm            G 64:80
-OL,19,B13.Spieltag
-OL,21,BSamstag, 26.Dezember
-OL,22,GRostock       -GBraunschweig B15:00 Uhr
+OL,6,BSamstag, 19.Dezember
+OL,7,GChemnitz      -GOldenburg      G 92:73
+OL,8,GBamberg       -GHagen          G 98:84
+OL,9,GW}rzburg      -GMitteld.BC     G 95:98
+OL,10,BSonntag, 20.Dezember
+OL,11,GTrier         -GRostock        G 73:94
+OL,12,GBonn          -GFrankfurt   BnVG 90:86
+OL,13,GJena          -GM}nchen        G 65:97
+OL,14,GALBA Berlin   -GVechta         G102:88
+OL,15,GBraunschweig  -GUlm            G 64:80
+OL,17,B13.Spieltag
+OL,19,BSamstag, 26.Dezember
+OL,20,GRostock       -GBraunschweig B15:00 Uhr
+OL,21,GHagen         -GM}nchen      B15:00 Uhr
+OL,22,GUlm           -GTrier        B16:30 Uhr
 OL,23,D]G400 <-                    weiter ->
 PN,40802
 SC,0002
@@ -30,8 +30,9 @@ OL,1,D]G ZDFtext  B]D    Basketball    D 2/3
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B13.Spieltag
 OL,6,BSamstag, 26.Dezember
-OL,7,GHagen         -GM}nchen      B15:00 Uhr
-OL,8,GUlm           -GTrier        B16:30 Uhr
+OL,7,GLudwigsburg   -GFrankfurt    B18:30 Uhr
+OL,8,GMitteld.BC    -GChemnitz     B20:00 Uhr
+OL,9,GVechta        -GBonn         B20:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,40803
 SC,0003
