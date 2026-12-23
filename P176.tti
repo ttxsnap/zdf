@@ -1,45 +1,30 @@
 DE,ZDF HD
-PN,17601
-SC,0001
+PN,17600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GAm Mittwoch vielerorts bedeckt,
-OL,5,Ggebietsweise tr}b, }ber die Mitte
-OL,6,Gostw{rts vorankommend leichter Regen
-OL,7,Goder Spr}hregen, im Bergland oberhalb
-OL,8,Getwa 800 m dabei etwas Schnee. Auch in
-OL,9,Gden h|heren Lagen des S}dwestens, am
-OL,10,GAlpenrand und im mitteldeutschen Raum
-OL,11,Gnur wenig Sonne. Nachmittagswerte
-OL,12,Gzwischen 3 Grad in Ostbayern und 9
-OL,13,GGrad im Nordwesten. Zunehmender
-OL,14,GS}dwestwind, auf den Bergen und an der
-OL,15,GNordsee Windb|en, exponiert st}rmische
-OL,16,GB|en.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,3,
+OL,4,GAm Donnerstag (Heiligabend) im Norden
+OL,5,Gund Nordosten sowie im S}dwesten teils
+OL,6,Gaufgelockerte Bew|lkung und trockene
+OL,7,GAbschnitte. Sonst meist bedeckt mit
+OL,8,Gschauerartig verst{rkten Regenf{llen.
+OL,9,GIm Bergland und an den Alpen teils
+OL,10,Gergiebiger Regen, oberhalb von 1000
+OL,11,Gbis 1500 m Schneefall. H|chstwerte
+OL,12,Gzwischen 7 und 12 Grad, im |stlichen
+OL,13,GBergland um 5 Grad. M{~iger bis
+OL,14,Gfrischer, in B|en steifer, teils
+OL,15,Gst}rmischer Westwind. Auf den Gipfeln
+OL,16,Gschwere Sturmb|en.  In der Nacht zum
+OL,17,GFreitag meist bedeckt und verbreitet
+OL,18,GRegen, im Bergland und an den Alpen
+OL,19,Gteils ergiebig, oberhalb rund 1200 m
+OL,20,Gviel Schnee. Temperaturr}ckgang auf 9
+OL,21,Gbis 3 Grad. Nachlassender Wind.
+OL,22,
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-PN,17602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GIn der Nacht zum Donnerstag von
-OL,5,GNordwesten }ber gro~e Landesteile
-OL,6,Gausweitend teils kr{ftiger Regen, im
-OL,7,Gh|heren Bergland auch Schnee. Im
-OL,8,GBereich der |stlichen Mittelgebirge
-OL,9,Gvor}bergehend bis in mittlere Lagen
-OL,10,Gzumindest Schneematsch m|glich.
-OL,11,GTiefstwerte im Nordwesten 8 bis 5
-OL,12,GGrad, sonst 6 bis 0 Grad, in h|heren
-OL,13,GLagen im Osten und S}den leichter
-OL,14,GFrost. Auffrischender, auf West
-OL,15,Gdrehender Wind. Abgesehen vom Osten
-OL,16,Gund Norden gebietsweise starke bis
-OL,17,Gst}rmische B|en. In h|heren Lagen und
-OL,18,G}ber der Nordsee Sturmb|en, auf
-OL,19,GBerggipfeln schwere Sturmb|en und
-OL,20,Gorkanartige B|en.
-OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

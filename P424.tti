@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 1/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 23.Dezember
 OL,6,BEastern Conference - Metropolitan Divi.
 OL,7,F                        Sp  S  N nV   P
 OL,8,GCarolina Hurric         36 27  6  3  57
-OL,9,GN.J.Devils              37 27 10  0  54
-OL,10,GN.Y.Islanders           36 17 12  7  41
-OL,11,GN.Y.Rangers             37 18 16  3  39
+OL,9,GN.J.Devils              38 27 11  0  54
+OL,10,GN.Y.Islanders           37 18 12  7  43
+OL,11,GN.Y.Rangers             38 19 16  3  41
 OL,12,GWashington Caps         34 19 15  0  38
-OL,13,GPhiladelphia Fl         39 15 17  7  37
-OL,14,GColumbus B.J.           35 17 17  1  35
-OL,15,GPittsburgh Pens         36 15 18  3  33
+OL,13,GColumbus B.J.           36 18 17  1  37
+OL,14,GPhiladelphia Fl         39 15 17  7  37
+OL,15,GPittsburgh Pens         37 15 19  3  33
 OL,23,D]G420 <-                    weiter ->
 PN,42402
 SC,0002
@@ -23,17 +23,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 23.Dezember
 OL,6,BEastern Conference - Atlantic Division
 OL,7,F                        Sp  S  N nV   P
 OL,8,GOttawa Senators         38 23 10  5  51
 OL,9,GFlorida Panth.          37 21 11  5  47
-OL,10,GTampa B.Light.          36 20 12  4  44
-OL,11,GMontreal Canad.         37 18 12  7  43
-OL,12,GBuffalo Sabres          36 18 13  5  41
-OL,13,GBoston Bruins           36 19 16  1  39
-OL,14,GDetroit Red W.          36 13 18  5  31
-OL,15,GToronto Leafs           38 12 20  6  30
+OL,10,GTampa B.Light.          37 20 12  5  45
+OL,11,GMontreal Canad.         38 18 12  8  44
+OL,12,GBuffalo Sabres          37 19 13  5  43
+OL,13,GBoston Bruins           37 19 17  1  39
+OL,14,GDetroit Red W.          37 14 18  5  33
+OL,15,GToronto Leafs           39 12 21  6  30
 OL,23,D]G420 <-                    weiter ->
 PN,42403
 SC,0003
@@ -41,16 +41,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 23.Dezember
 OL,6,BWestern Conference - Central Division
 OL,7,F                        Sp  S  N nV   P
-OL,8,GMinnesota Wi.           38 24  7  7  55
+OL,8,GMinnesota Wi.           39 24  8  7  55
 OL,9,GColorado Avs            36 22  9  5  49
-OL,10,GNashville Preda         36 19 10  7  45
-OL,11,GUtah                    39 20 14  5  45
-OL,12,GDallas Stars            35 21 12  2  44
-OL,13,GSt.Louis Blues          38 20 14  4  44
-OL,14,GWinnipeg Jets           38 18 15  5  41
+OL,10,GDallas Stars            36 22 12  2  46
+OL,11,GNashville Preda         37 19 10  8  46
+OL,12,GSt.Louis Blues          39 21 14  4  46
+OL,13,GUtah                    39 20 14  5  45
+OL,14,GWinnipeg Jets           39 19 15  5  43
 OL,15,GChicago Black.          36 13 21  2  28
 OL,23,D]G420 <-                    weiter ->
 PN,42404
@@ -59,15 +59,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 23.Dezember
 OL,6,BWestern Conference - Pacific Division
 OL,7,F                        Sp  S  N nV   P
 OL,8,GEdmonton Oilers         39 27  8  4  58
-OL,9,GVegas G.Knights         37 20  8  9  49
-OL,10,GSan Jose Sharks         39 18 18  3  39
-OL,11,GSeattle Kraken          35 15 13  7  37
-OL,12,GAnaheim Ducks           38 17 18  3  37
-OL,13,GCalgary Flames          37 14 19  4  32
-OL,14,GL.A.Kings               34 14 17  3  31
+OL,9,GVegas G.Knights         38 20  9  9  49
+OL,10,GAnaheim Ducks           39 18 18  3  39
+OL,11,GSan Jose Sharks         40 18 18  3  39
+OL,12,GSeattle Kraken          36 15 13  7  37
+OL,13,GL.A.Kings               35 15 17  3  33
+OL,14,GCalgary Flames          38 14 20  4  32
 OL,15,GVancouver Can.          39  8 29  2  18
 OL,23,D]G420 <-                   NFL -> 425

@@ -1,36 +1,30 @@
 DE,ZDF HD
-PN,17701
-SC,0001
+PN,17700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GAm Donnerstag (Heiligabend) verbreitet
-OL,5,Gstark bew|lkt bis bedeckt,
-OL,6,Ggebietsweise Regen. In Hochlagen
-OL,7,GSchnee, vor allem am |stlichen
-OL,8,GAlpenrand auch mit teils gr|~eren
-OL,9,GNeuschneemengen, voraussichtlich aber
-OL,10,Gweiter ansteigende Schneefallgrenze.
-OL,11,GH|chstwerte zwischen 7 und 12 Grad, im
-OL,12,G|stlichen Bergland um 5 Grad. M{~iger,
-OL,13,Gteils frischer Westwind, teils mit
-OL,14,Gsteifen B|en. Im Bergland und an der
-OL,15,GNordsee st}rmisch, auf Alpengipfeln
-OL,16,Gund dem Brocken teils schwere
-OL,17,GSturmb|en.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Freitag
+OL,3,
+OL,4,GAm Freitag (1. Weihnachtstag) meist
+OL,5,Gbedeckt und in die Osth{lfte
+OL,6,Gverlagernder Regen. An den Alpen
+OL,7,Ganhaltend kr{ftiger Regen und auf 1500
+OL,8,Gbis 2000 m ansteigende
+OL,9,GSchneefallgrenze. In der Westh{lfte
+OL,10,Gsp{ter nur noch vereinzelt Spr}hregen,
+OL,11,Gteils auch trocken. H|chsttemperaturen
+OL,12,Gzwischen 5 Grad im Bayerwald und 13
+OL,13,GGrad am Niederrhein. Schwacher bis
+OL,14,Gm{~iger Wind aus West bis S}dwest.  In
+OL,15,Gder Nacht zum Samstag oft bedeckt,
+OL,16,Gaber auch im Osten und an den Alpen
+OL,17,Gallm{hlich nachlassender Niederschlag
+OL,18,Gund nur noch |rtlich Spr}hregen.
+OL,19,GGebietsweise Nebel. Tiefstwerte
+OL,20,Gzwischen 11 und 5 Grad, im Bergland
+OL,21,Gund an den Alpen bis 2 Grad.
+OL,22,
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-PN,17702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GIn der Nacht zum Freitag weiterhin
-OL,5,Gmeist bedeckt und regionale
-OL,6,GRegenf{lle, an den Alpen auch l{nger
-OL,7,Ganhaltend, dort weiter ansteigende
-OL,8,GSchneefallgrenze in Richtung 1500 m.
-OL,9,GTemperaturr}ckgang auf 9 bis 3 Grad.
-OL,10,GNachlassender Wind.
-OL,23,D]G170 <-        ]DN{chster Tag -> 178
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
