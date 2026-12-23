@@ -3,43 +3,55 @@ PN,40301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
+OL,1,D]G ZDFtext  B]D    Eishockey     D 1/3
 OL,2,D]G  Sport  D]G          DEL2
 OL,4,B28.Spieltag
 OL,6,BMittwoch, 23.Dezember
-OL,7,GDresden   -GRavensbu.G-:-G(-:- -:- -:-)
-OL,8,GRosenheim -GBietighe.G-:-G(-:- -:- -:-)
-OL,9,GWei~wasser-GBad Nauh.G-:-G(-:- -:- -:-)
-OL,10,GD}sseldorf-GMemmingenG-:-G(-:- -:- -:-)
-OL,11,GFreiburg  -GKassel   G-:-G(-:- -:- -:-)
-OL,12,GRegensburg-GLandshut G-:-G(-:- -:- -:-)
-OL,13,GWeiden    -GCrimmit. G-:-G(-:- -:- -:-)
+OL,7,GDresden   -GRaven.BnPG2:1G(1:1 0:0 0:0)
+OL,8,GRosenheim -GBietighe.G3:1G(0:0 0:1 3:0)
+OL,9,GWei~wasser-GBad Nauh.G5:0G(0:0 0:0 5:0)
+OL,10,GD}sseldorf-GMemmingenG5:1G(0:0 3:1 2:0)
+OL,11,GFreiburg  -GKassel   G2:1G(0:0 2:1 0:0)
+OL,12,GRegensburg-GLands.BnVG2:3G(0:1 1:0 1:1)
+OL,13,GWeiden    -GCrimmit. G1:3G(0:0 1:2 0:1)
 OL,15,B29.Spieltag
 OL,17,BSamstag, 26.Dezember
 OL,18,GLandshut  -GRosenheimG-:-G(-:- -:- -:-)
 OL,19,GKassel    -GWei~wass.G-:-G(-:- -:- -:-)
 OL,20,GBietigheim-GWeiden   G-:-G(-:- -:- -:-)
 OL,21,GCrimmit.  -GDresden  G-:-G(-:- -:- -:-)
-OL,23,D]G400 <-                   Tabelle ->
+OL,22,GBad Nauhe.-GRegensbu.G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                    weiter ->
 PN,40302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
+OL,1,D]G ZDFtext  B]D    Eishockey     D 2/3
+OL,2,D]G  Sport  D]G          DEL2
+OL,4,B29.Spieltag
+OL,6,BSamstag, 26.Dezember
+OL,7,GMemmingen -GFreiburg G-:-G(-:- -:- -:-)
+OL,8,GRavensburg-GD}sseldo.G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                   Tabelle ->
+PN,40303
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 3/3
 OL,2,D]G  Sport  D]G     DEL2 - Tabelle
-OL,4,BStand: 20.Dezember
-OL,5,B 1.D}sseldorf 27 15  4  3  5  98:68  56
-OL,6,B 2.Rosenheim  28 15  2  0 11  92:69  49
-OL,7,B 3.Dresden    28 14  2  2 10  95:89  48
-OL,8,B 4.Regensburg 27 12  3  4  8  93:79  46
-OL,9,B 5.Landshut   27 13  2  3  9  81:79  46
-OL,10,B 6.Bietigheim 27 13  1  3 10  92:88  44
-OL,11,G 7.Wei~wasser 27 10  5  3  9  82:76  43
-OL,12,G 8.Kassel     27  7  7  4  9  71:74  39
-OL,13,G 9.Ravensburg 27  9  4  3 11  90:92  38
-OL,14,G10.Freiburg   27 10  2  4 11  71:80  38
-OL,15,B11.Crimmit.   27 10  2  2 13  74:78  36
-OL,16,B12.Bad Nauhe. 27  8  4  2 13  83:77  34
-OL,17,B13.Memmingen  27  8  1  4 14  79:102 30
-OL,18,B14.Weiden     27  7  0  2 18  66:116 23
+OL,4,BStand: 23.Dezember
+OL,5,B 1.D}sseldorf 28 16  4  3  5 103:69  59
+OL,6,B 2.Rosenheim  29 16  2  0 11  95:70  52
+OL,7,B 3.Dresden    29 14  3  2 10  97:90  50
+OL,8,B 4.Landshut   28 13  3  3  9  84:81  48
+OL,9,B 5.Regensburg 28 12  3  5  8  95:82  47
+OL,10,B 6.Wei~wasser 28 11  5  3  9  87:76  46
+OL,11,G 7.Bietigheim 28 13  1  3 11  93:91  44
+OL,12,G 8.Freiburg   28 11  2  4 11  73:81  41
+OL,13,G 9.Crimmit.   28 11  2  2 13  77:79  39
+OL,14,G10.Ravensburg 28  9  4  4 11  91:94  39
+OL,15,B11.Kassel     28  7  7  4 10  72:76  39
+OL,16,B12.Bad Nauhe. 28  8  4  2 14  83:82  34
+OL,17,B13.Memmingen  28  8  1  4 15  80:107 30
+OL,18,B14.Weiden     28  7  0  2 19  67:119 23
 OL,23,D]G400 <-                   HBL -> 404

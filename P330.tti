@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,33001
-SC,0001
+PN,33000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Mittwoch, 23. Dezember
 OL,3,                       EX1D102X241226Xss
-OL,4,  04:00 - 04:45 Uhr          EXVPSX0400G
-OL,5,FFGebirgswelten
-OL,6,FFRocky Mountains - Wo der Westen noch
-OL,7,FFwild istCUT
-OL,9, Die Rocky Mountains, }ber 3100 Kilome-
-OL,10, ter Steine und Berge. Eine beeindru-
-OL,11, ckende Landschaft, die nicht nur die
-OL,12, Geologie und das Klima des nordamerika-
-OL,13, nischen Kontinents entscheidend pr{gt.
-OL,15,FDie Rocky Mountains sind auch wichtiger
-OL,16,FTeil des US-amerikanischen Gr}ndungsmy-
-OL,17,Fthos. Es waren die Pioniere und Siedler
-OL,18,Faus Europa, die, um ein neues Leben zu
-OL,19,Fbeginnen und neues Land im Westen zu
-OL,20,Ferobern, die monumentalen Rocky Moun-
-OL,21,Ftains bezwangen.
+OL,4,  04:45 - 05:15 Uhr          EXVPSX0445G
+OL,5,FFhallo deutschlandCUT
+OL,6,
+OL,7,V(FTikTok-Shop: Gef{hrliche Schn{ppchen?
+OL,8,   Warnungen vor Billig-Elektronik
+OL,9,V(FZehn Jahre nach George Michaels Tod
+OL,10,   Eine unvergessene Pop-Legende
+OL,11,V(FWeihnachtsabend mit Horst Lichter
+OL,12,   Nelson M}ller liefert Festtagsmen}
+OL,13,V(FModeration:
+OL,14,   Sandra Maria Gronewald
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,33002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  04:00 - 04:45 Uhr          EXVPSX0400G
-OL,5,FFGebirgswelten
-OL,6,FFRocky Mountains - Wo der Westen noch
-OL,7,FFwild istCUT
-OL,9,FKamera: Fabian Gatza, Jan Seifert, Mi-
-OL,10,Fchael Garrett
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -7,16 +7,15 @@ OL,1,D]G ZDFtextC  ]D     Gewinnzahlen
 OL,2,D] GService              SKL
 OL,3,K
 OL,4,F160.Lotterie / 1.Klasse
-OL,5,FDas Millionenspiel
-OL,6,FLosnummern je 1 Millionen Euro:
-OL,8,FSonntag, 20.12.2026
-OL,9, 3.868.560
-OL,11,FMontag, 21.12.2026
-OL,12, 0.488.612
-OL,14,FDienstag, 22.12.2026
-OL,15, 3.570.984
-OL,17,FMittwoch, 23.12.2026
-OL,18, 1.208.740
+OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
+OL,7,FLosnummer 1 Million Euro:
+OL,8, 4.616.395
+OL,10,FLosnummer je 100.000 Euro:
+OL,11, 1.005.361  4.509.108
+OL,13,FLosnummer 50.000 Euro:
+OL,14, 3.269.090
+OL,16,FLosnummer 10.000 Euro:
+OL,17, 4.555.467
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -28,19 +27,19 @@ CT,8,T
 OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 1/8
 OL,2,D] GService              SKL
 OL,3,K
-OL,4, 23.12.2026, 17:10     CgesternG/ heute
+OL,4, 23.12.2026, 23:10     CgesternG/ heute
 OL,6,FEuro-Joker / 10.000 Euro st}ndlich
 OL,9,F01.00 G3.345.002    F13.00 G0.590.488
 OL,10,F02.00 G3.262.976    F14.00 G3.850.538
 OL,11,F03.00 G3.232.549    F15.00 G0.318.979
 OL,12,F04.00 G0.351.006    F16.00 G3.515.819
 OL,13,F05.00 G3.416.721    F17.00 G0.301.793
-OL,14,F06.00 G2.848.265    F18.00 C0.529.185
-OL,15,F07.00 G2.135.846    F19.00 C2.555.538
-OL,16,F08.00 G3.958.160    F20.00 C0.366.264
-OL,17,F09.00 G2.431.188    F21.00 C0.550.773
-OL,18,F10.00 G1.892.596    F22.00 C4.379.821
-OL,19,F11.00 G2.978.857    F23.00 C1.265.854
+OL,14,F06.00 G2.848.265    F18.00 G0.710.235
+OL,15,F07.00 G2.135.846    F19.00 G4.239.533
+OL,16,F08.00 G3.958.160    F20.00 G2.443.536
+OL,17,F09.00 G2.431.188    F21.00 G0.041.970
+OL,18,F10.00 G1.892.596    F22.00 G4.936.399
+OL,19,F11.00 G2.978.857    F23.00 G1.994.318
 OL,20,F12.00 G0.847.564    F24.00 C0.104.222
 OL,21,       G                 - ohne Gew{hr -
 OL,22,K
@@ -63,6 +62,88 @@ OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
 PN,56204
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 2/2
+OL,2,D] GService              SKL
+OL,3,K
+OL,4,F160.Lotterie / 1.Klasse
+OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
+OL,7,FEndziffer je 1.000 Euro:
+OL,8, -.--2.335  -.--3.952  -.--5.788
+OL,9, -.--6.251  -.--8.403  -.--8.640
+OL,11,FEndziffer je 200 Euro:
+OL,12, -.---.-08  -.---.-14
+OL,14,FEs sind keine Erg{nzungsz}ge
+OL,15,Fangefallen.
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56205
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 2/6
+OL,2,D] GService              SKL
+OL,3,K
+OL,4,F160.Lotterie / 1.Klasse
+OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
+OL,7,FLosnummer 1 Million Euro:
+OL,8, 4.616.395
+OL,10,FLosnummer je 100.000 Euro:
+OL,11, 1.005.361  4.509.108
+OL,13,FLosnummer 50.000 Euro:
+OL,14, 3.269.090
+OL,16,FLosnummer 10.000 Euro:
+OL,17, 4.555.467
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56206
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 3/3
+OL,2,D] GService              SKL
+OL,3,K
+OL,4,FSKL Traum-Joker, SKL-Adventskalender
+OL,6,FSonntag, 20.12.2026
+OL,7,FLosnummer 5.000FEuro:
+OL,8, 2.689.373  3.575.730  4.392.299
+OL,10,FMontag, 21.12.2026
+OL,11,FEndziffer je 1.000 Euro:
+OL,12, -.447.837  -.758.478  -.946.937
+OL,14,FDienstag, 22.12.2026
+OL,15,FEndziffer je 2.000 Euro:
+OL,16, -.561.991 -.602.567
+OL,18,FMittwoch, 23.12.2026
+OL,19,FLosnummer 10.000 Euro:
+OL,20, 0.555.880
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56207
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 3/7
+OL,2,D] GService              SKL
+OL,3,K
+OL,4,F160.Lotterie / 1.Klasse
+OL,5,FDas Millionenspiel,FSamstag, 19.12.2026
+OL,7,FLosnummer 1 Million Euro:
+OL,8, 4.616.395
+OL,10,FLosnummer je 100.000 Euro:
+OL,11, 1.005.361  4.509.108
+OL,13,FLosnummer 50.000 Euro:
+OL,14, 3.269.090
+OL,16,FLosnummer 10.000 Euro:
+OL,17, 4.555.467
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56208
 SC,0003
 PS,8240
 CT,8,T
@@ -83,30 +164,28 @@ OL,18, 1.208.740
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56205
+PN,56209
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 4/6
+OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 4/4
 OL,2,D] GService              SKL
 OL,3,K
-OL,4,FSKL Traum-Joker, SKL-Adventskalender
-OL,6,FSonntag, 20.12.2026
-OL,7,FLosnummer 5.000FEuro:
-OL,8, 2.689.373  3.575.730  4.392.299
-OL,10,FMontag, 21.12.2026
-OL,11,FEndziffer je 1.000 Euro:
-OL,12, -.447.837  -.758.478  -.946.937
-OL,14,FDienstag, 22.12.2026
-OL,15,FEndziffer je 2.000 Euro:
-OL,16, -.561.991 -.602.567
-OL,18,FMittwoch, 23.12.2026
-OL,19,FLosnummer 10.000 Euro:
-OL,20, 0.555.880
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 500.000 Euro:
+OL,7, 0.575.720
+OL,9,FGold im Wert von 100.000 Euro:
+OL,10, 0.848.863
+OL,12,FLosnummer je 10.000 Euro:
+OL,13, 4.864.448
+OL,15,FLosnummer je 1.000 Euro:
+OL,16, -.489.124  -.805.909
+OL,18,FLosnummer je 100 Euro:
+OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56206
+PN,56210
 SC,0004
 PS,8240
 CT,8,T
@@ -126,7 +205,7 @@ OL,17, 4.555.467
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56207
+PN,56211
 SC,0005
 PS,8240
 CT,8,T
@@ -145,30 +224,29 @@ OL,15,Fangefallen.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56208
+PN,56212
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 5/7
+OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 5/5
 OL,2,D] GService              SKL
 OL,3,K
-OL,4,FSKL Traum-Joker, SKL-Adventskalender
-OL,6,FSonntag, 20.12.2026
-OL,7,FLosnummer 5.000FEuro:
-OL,8, 2.689.373  3.575.730  4.392.299
-OL,10,FMontag, 21.12.2026
-OL,11,FEndziffer je 1.000 Euro:
-OL,12, -.447.837  -.758.478  -.946.937
-OL,14,FDienstag, 22.12.2026
-OL,15,FEndziffer je 2.000 Euro:
-OL,16, -.561.991 -.602.567
-OL,18,FMittwoch, 23.12.2026
-OL,19,FLosnummer 10.000 Euro:
-OL,20, 0.555.880
+OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
+OL,6,FLosnummer je 50 Euro:
+OL,7, -.--1.302  -.--4.367
+OL,9,FLosnummer je 10 Euro:
+OL,10, -.---.004  -.---.758
+OL,12,FLosnummer je 5 Euro:
+OL,13, -.---.-35  -.---.-50
+OL,15,FLosnummer je 2,50 Euro:
+OL,16, -.---.108  -.---.409  -.---.417
+OL,17, -.---.458  -.---.802  -.---.-77
+OL,18, -.---.-81  -.---.-84  -.---.-90
+OL,19, -.---.--5
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56209
+PN,56213
 SC,0006
 PS,8240
 CT,8,T
@@ -191,28 +269,7 @@ OL,20, 0.555.880
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56210
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 6/7
-OL,2,D] GService              SKL
-OL,3,K
-OL,4,FSKL-Traum-Joker, Dienstag, 22.12.2026
-OL,6,FLosnummer je 500.000 Euro:
-OL,7, 0.575.720
-OL,9,FGold im Wert von 100.000 Euro:
-OL,10, 0.848.863
-OL,12,FLosnummer je 10.000 Euro:
-OL,13, 4.864.448
-OL,15,FLosnummer je 1.000 Euro:
-OL,16, -.489.124  -.805.909
-OL,18,FLosnummer je 100 Euro:
-OL,19, -.-48.998  -.-49.883
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56211
+PN,56214
 SC,0007
 PS,8240
 CT,8,T
@@ -233,7 +290,7 @@ OL,19, -.-48.998  -.-49.883
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56212
+PN,56215
 SC,0008
 PS,8240
 CT,8,T

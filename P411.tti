@@ -10,8 +10,8 @@ OL,6,BDienstag, 22.Dezember
 OL,7,GGiesen        -GSV Warnem}nde      G3:1
 OL,8,GD}ren         -GRottenburg         G3:1
 OL,10,BMittwoch, 23.Dezember
-OL,11,GL}neburg      -GBR Volleys   B19:00 Uhr
-OL,13,GLudwigsburg   -GFriedrichsha.B19:30 Uhr
+OL,11,GL}neburg      -GBR Volleys         G3:1
+OL,13,GLudwigsburg   -GFriedrichsha.      G2:3
 OL,15,BSonntag, 27.Dezember
 OL,16,GD}ren         -GLudwigsburg  B17:00 Uhr
 OL,18,GVolley Goats  -GKarlsruhe    B17:30 Uhr
@@ -22,12 +22,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
-OL,4,BStand: 22.Dezember
-OL,5,B 1.BR Volleys            12  36:4    35
-OL,6,B 2.D}ren                 13  35:10   32
-OL,7,B 3.L}neburg              11  30:6    29
-OL,8,B 4.Friedrichshafen       12  27:19   24
-OL,9,B 5.Ludwigsburg           11  26:16   21
+OL,4,BStand: 23.Dezember
+OL,5,B 1.BR Volleys            13  37:7    35
+OL,6,B 2.L}neburg              12  33:7    32
+OL,7,B 3.D}ren                 13  35:10   32
+OL,8,B 4.Friedrichshafen       13  30:21   26
+OL,9,B 5.Ludwigsburg           12  28:19   22
 OL,10,B 6.Giesen                12  25:20   21
 OL,11,B 7.Volley Goats          12  22:25   17
 OL,12,B 8.Karlsruhe             12  20:24   16

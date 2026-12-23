@@ -6,14 +6,13 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 1/5
 OL,2,D]G  Sport  D]G    Champions League
 OL,4,BGruppe A
-OL,6,BDienstag, 8.Dezember
-OL,7,GGalatasaray   -GPanathinaikos      G3:0
-OL,9,BMittwoch, 9.Dezember
-OL,10,CBR Volleys    -GLjubilj.           G3:1
-OL,12,BMittwoch, 6.Januar
-OL,13,GPanathinaikos -CBR Volleys   B18:00 Uhr
-OL,15,BDonnerstag, 7.Januar
-OL,16,GLjubilj.      -GGalatasaray  B20:15 Uhr
+OL,6,BMittwoch, 6.Januar
+OL,7,GPanathinaikos -CBR Volleys   B18:00 Uhr
+OL,9,BDonnerstag, 7.Januar
+OL,10,GLjubilj.      -GGalatasaray  B20:15 Uhr
+OL,12,BDonnerstag, 21.Januar
+OL,13,GGalatasaray   -CBR Volleys   B18:00 Uhr
+OL,14,GLjubilj.      -GPanathinaikosB20:15 Uhr
 OL,18,BStand: 9.Dezember
 OL,19,G 1.Galatasaray       1  1  0   3:0    3
 OL,20,B 2.BR Volleys        1  1  0   3:1    3
@@ -47,13 +46,13 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 3/5
 OL,2,D]G  Sport  D]G    Champions League
 OL,4,BGruppe C
-OL,6,BDienstag, 8.Dezember
-OL,7,GZawiercie     -GCV Guaguas         G3:1
-OL,9,BMittwoch, 9.Dezember
-OL,10,CL}neburg      -GCEZ Karlovar.      G0:3
-OL,12,BMittwoch, 6.Januar
-OL,13,GCEZ Karlovars.-GZawiercie    B18:00 Uhr
-OL,14,GCV Guaguas    -CL}neburg     B19:30 Uhr
+OL,6,BMittwoch, 6.Januar
+OL,7,GCEZ Karlovars.-GZawiercie    B18:00 Uhr
+OL,8,GCV Guaguas    -CL}neburg     B19:30 Uhr
+OL,10,BMittwoch, 20.Januar
+OL,11,GCV Guaguas    -GCEZ Karlovar.B20:00 Uhr
+OL,13,BMittwoch, 17.Februar
+OL,14,CL}neburg      -GZawiercie    B19:00 Uhr
 OL,18,BStand: 9.Dezember
 OL,19,G 1.CEZ Karlovarsko   1  1  0   3:0    3
 OL,20,B 2.Zawiercie         1  1  0   3:1    3

@@ -12,14 +12,20 @@ OL,7,F16:00 heute - in EuropaCUTF........F314
 OL,8, 16:10 Die Rosenheim-Cops ..........G316
 OL,9,       Tod auf der WalzCUT AD
 OL,10,F17:00 heuteCUT
-OL,11,C17:10 hallo deutschland UT ........C317
-OL,12,F18:06 SOKO Wismar .................F318
+OL,11, 17:10 hallo deutschlandCUTG........G330
+OL,12,F18:06 SOKO Wismar .................F317
 OL,13,      FUnsterblichCUT AD
 OL,14, 18:54 Lotto am Mittwoch - Die
 OL,15,       Gewinnzahlen ................G557
 OL,16,F19:00 heuteCUTF....................F310
 OL,17, 19:20 WetterCUT
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-       A]Gab 19:25 Uhr -> 303G
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

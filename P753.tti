@@ -29,6 +29,27 @@ PN,75302
 SC,0002
 PS,8240
 CT,8,T
+OL,1,D]G ZDFtext  B]D    Rallye-WM     D 4/4
+OL,2,D]G  Sport  D]G       Ergebnisse
+OL,4,B13.Lauf: Italien
+OL,5,B1.Etappe (01.10.)
+OL,6,B
+OL,7,B                                   Zeit
+OL,8,G 1.O.Solberg    SWE/Toyota       2:01,4
+OL,9,G 2.S.Ogier      FRA/Toyota         +0,8
+OL,10,G 3.E.Evans      GBR/Toyota         +1,1
+OL,11,G 4.S.Pajari     FIN/Toyota.        +1,5
+OL,12,G 5.T.Neuville   BEL/Hyunda.        +2,3
+OL,13,G 6.T.Katsuta    JPN/Toyota         +2,7
+OL,14,G 7.A.Fourmaux   FRA/Hyunda.        +3,0
+OL,15,G 8.J.Armstrong  IRL/M-Spor.        +3,7
+OL,16,G 9.J.McErlean   IRL/M-Spor.        +4,2
+OL,17,G10.T.Suninen    FIN/               +4,6
+OL,23,D]G750 <-             Wertungen -> 755
+PN,75303
+SC,0002
+PS,8240
+CT,8,T
 OL,1,D]G ZDFtext  B]D     Formel 1     D 2/2
 OL,2,D]G  Sport  D]G    WM-Kalender 2026
 OL,4,B    Sieger      Zweiter     Dritter
