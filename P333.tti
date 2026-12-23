@@ -2,9 +2,13 @@ DE,ZDF HD
 PN,33300
 SC,0000
 PS,8241
-OL,19,DKK]G          JETZT IM ZDF
-OL,20, KKF11:15 SOKO Wismar ..............F308
-OL,21, KK      FTod auf SeeCUT AD
-OL,22, KK   P^,Q,,S,,,,,,,,,,,,,,,,,,,,,,,,,,,
-OL,23, KK 12:00 ARD-MittagsmagazinCUTG....G309
-OL,26,@}Ha|iQ|jHJfJJIJF@KJJF@
+OL,1,
+OL,2,
+OL,3,
+OL,4,
+OL,20,DKK]G          JETZT IM ZDF
+OL,21, KKF17:10 hallo deutschlandCUTF.....F317
+OL,22, KK   P^,Q,S,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,23, KK 18:06 SOKO WismarCUT ADG........G318
+OL,26,@}Ha|iQ}jKJFHJLJF@KLJFd
+FL,4FF,4FF,4FF,4FF,4FF,4FF

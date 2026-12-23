@@ -1,31 +1,40 @@
 DE,ZDF HD
-PN,31900
-SC,0000
+PN,31901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Mittwoch, 23. Dezember
 OL,3,                       EX1D102X231226Xss
-OL,4,  22:15 - 23:00 Uhr          EXVPSX2215G
-OL,5,FFTerra X
-OL,6,FFSebastian Str|bel - Menschen der Anden
-OL,7,FFAm Ende der WeltCUT AD
-OL,8,
-OL,9, Sebastian Str|bel will trotz eisigen
-OL,10, Wetters seinen ersten Sechstausender
-OL,11, besteigen. Danach geht es nach Patago-
-OL,12, nien - zu Gauchos und Kondoren, auf dem
-OL,13, Pferd zu Viehh}tern und zur Schafschur.
-OL,14,
-OL,15,FAuf einer Expedition zu einem Gletscher
-OL,16,Fhilft er, ein Tsunami-Fr}hwarnsystem zu
-OL,17,Freparieren. Drau~en mit den Viehh}tern
-OL,18,Fauf dem R}cken der Pferde und bei einem
-OL,19,FAsado-Grillen am Abend lernt er mehr
-OL,20,F}ber die verschwindende Gaucho-Kultur.
-OL,21,
-OL,22,
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFbesseresser: Die Wahrheit }ber Iglo
+OL,6,FFFood Stories mit Sebastian LegeCUT
+OL,8, "Captain Iglo" gilt als Werbeikone.
+OL,9, Dank ihm ist Iglo zur beliebtesten Mar-
+OL,10, ke im Tiefk}hlfach geworden. Sebastian
+OL,11, Lege zeigt, mit welchen Tricks Iglo un-
+OL,12, ser Vertrauen gewonnen hat.
+OL,14,FKaum eine Marke steht so sehr f}r Tief-
+OL,15,Fk}hlgerichte wie Iglo. So gut wie jeder
+OL,16,Fkennt die Fischst{bchen, den Spinat mit
+OL,17,Fdem Blubb und das Schlemmerfilet. Se-
+OL,18,Fbastian Lege, Florian Reza und Lilly
+OL,19,FTemme l}ften das Geheimnis von Iglos
+OL,20,FErfolg.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFbesseresser: Die Wahrheit }ber Iglo
+OL,6,FFFood Stories mit Sebastian LegeCUT
+OL,8,FKamera: Markus M}ller, Andre Beckers-
+OL,9,Fj}rgen
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@pDN\rr

@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Mittwoch, 23. Dezember
 OL,3,                       EX1D102X231226Xss
-OL,4,  23:00 - 00:00 Uhr          EXVPSX2300G
-OL,5,FFWelke & Pastewka - Wiedersehen macht
-OL,6,FFFreude!CUT
-OL,7,
-OL,8, Oliver Welke und Bastian Pastewka be-
-OL,9, gr}~en in "Wiedersehen macht Freude!"
-OL,10, Moderatorin und Comedienne Hella von
-OL,11, Sinnen.
-OL,12,
-OL,13,FNeben ]berraschungen der Redaktion
-OL,14,Fbringen Olli, Bastian und Hella von
-OL,15,FSinnen auch Highlights ihrer Fernseh-
-OL,16,Fhistorie mit.
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFFriesland - M|rderische Bescherung
+OL,6,FFKrimireihe D/2026CUT AD
+OL,8, Weihnachten r}ckt n{her, doch von Be-
+OL,9, sinnlichkeit ist in Ostfriesland noch
+OL,10, wenig zu sp}ren: Brockhorst, S}her und
+OL,11, Henk ermitteln im Todesfall auf einer
+OL,12, Weihnachtsbaumplantage.
+OL,14,FBrockhorst wehrt sich gegen alles, was
+OL,15,Fmit Weihnachten zu tun hat. S}her, Henk
+OL,16,Fund IT-Expertin Kim lassen sich davon
+OL,17,Faber nicht die Vorfreude verderben.
+OL,18,FAuch bei Insa Scherzinger, die }ber die
+OL,19,FFeiertage zu Besuch in der Heimat ist,
+OL,20,Fprallt Brockhorst mit seiner Laune ab.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFFriesland - M|rderische Bescherung
+OL,6,FFKrimireihe D/2026CUT AD
+OL,8, Henk Cassens ...... Maxim Mehmet
+OL,9, S}her \zl}g}l ..... Sophie Dal
+OL,10, Insa Scherzinger .. Theresa Underberg
+OL,11, Jonas Schoonhoven . Pablo Konrad
+OL,12, K. J. Brockhorst .. Felix V|rtler
+OL,13, Yunus ............. Yunus Cumartpay
+OL,15,FRegie: Marc Rensing
+OL,16,FBuch/Autor: Dominik Hochwald, Mariann
+OL,17,FKaiser
+OL,18,FKamera: Paul Pieck
+OL,19,FSchnitt: Anne-Kathrein Thiele
+OL,20,FMusik: Therese Strasser
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

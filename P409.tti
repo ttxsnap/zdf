@@ -13,7 +13,7 @@ OL,9,GASVEL Lyon    -GFC Barcelona   G 85:93
 OL,10,CM}nchen       -GOlympiakos     G 71:94
 OL,11,GVirtus Bologna-GReal Madrid    G113:105
 OL,13,BMittwoch, 23.Dezember
-OL,14,GDubai         -GPanathinaikosB17:00 Uhr
+OL,14,GDubai         -GPanathinaikos  E 15:9
 OL,15,GZalgiris Kaun.-GValencia     B19:00 Uhr
 OL,16,GCr.Zvezda     -GBaskonia     B20:00 Uhr
 OL,17,GMaccabi TA    -GAnadolu Efes B20:05 Uhr
@@ -25,12 +25,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 2/2
 OL,2,D]G  Sport  D]G  EuroLeague - Tabelle
-OL,3,BStand: 22.Dezember
+OL,3,ELive-Tabelle
 OL,4,G 1.Olympiakos      19  1644:1480  30:8
 OL,5,G 2.Fenerbahce      19  1607:1467  28:10
-OL,6,G 3.Panathinaikos   18  1531:1412  26:10
-OL,7,G 4.Valencia        18  1682:1582  24:12
-OL,8,G 5.Dubai           18  1573:1526  24:12
+OL,6,G 3.Panathinaikos   19  1540:1427  26:12
+OL,7,G 4.Dubai           19  1588:1535  26:12
+OL,8,G 5.Valencia        18  1682:1582  24:12
 OL,9,G 6.Cr.Zvezda       18  1573:1492  22:14
 OL,10,B 7.Zalgiris Kaunas 18  1594:1604  20:16
 OL,11,B 8.Paris Basket    18  1570:1599  20:16
