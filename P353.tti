@@ -1,39 +1,31 @@
 DE,ZDF HD
-PN,35301
-SC,0001
+PN,35300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Morgen    G 1/2
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,4, 00:15 Das Beste vom Feste .........G371
-OL,5,       H|hepunkte deutscher
-OL,6,       FernsehweihnachtC4:3
-OL,7,F01:00 ZDF.reportage
-OL,8,      FAdventskreuzfahrt ...........F372
-OL,9,      FAhoi auf dem RheinCUT
-OL,10, 01:30 ZDF.reportage
-OL,11,       Zum Nordkap mit Hurtigruten  G373
-OL,12,       Selfie am PolarkreisCUT
-OL,13,F02:00 ZDF.reportage
-OL,14,      FZum Nordkap mit Hurtigruten  F374
-OL,15,      FPolarlicht, Fjorde, InfluencerCUT
-OL,16, 02:30 Gebirgswelten ...............G375
-OL,17,       H|henrausch und Leidenschaft in
-OL,18,       den AlpenCUT
-OL,19,F03:15 Gebirgswelten ...............F376
-OL,20,      FGeheimnisvolle AndenCUT
+OL,1,D] GZDFtext  A]G        Morgen
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,
+OL,4, 02:55 Terra X
+OL,5,       Sebastian Str|bel - Menschen der
+OL,6,       Anden .......................G372
+OL,7,       D}nne LuftCUT AD
+OL,8,F03:40 Bares f}r Rares -
+OL,9,      FLieblingsst}cke .............F373
+OL,10,      FDie Tr|del-Show mit Horst Lichter
+OL,11,      CUT
+OL,12, 04:20 Lotta zieht umCUTG...........G374
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-       A]G             -> 354G
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Morgen    G 2/2
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,4, 04:00 Gebirgswelten ...............G377
-OL,5,       Rocky Mountains - Wo der Westen
-OL,6,       noch wild istCUT
-OL,7,F04:45 hallo deutschlandCUTF........F362
-OL,8, 05:15 Die Kinder von Bullerb}CUTG..G378
-OL,23,D]G300 <-       A]G             -> 354G
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

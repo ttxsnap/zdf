@@ -5,19 +5,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GNiederlande - Eredivisie
-OL,4,B17.Spieltag
-OL,6,BFreitag, 18.Dezember
-OL,7,GTelstar       -GWillem II    G2:0G(2:0)
-OL,9,BSamstag, 19.Dezember
-OL,10,GExcelsior     -GAZ Alkmaar   G1:3G(1:1)
-OL,11,GSittard       -GSp.Rotterdam G1:2G(1:0)
-OL,12,GFC Utrecht    -GHeerenveen   G0:0
-OL,14,BSonntag, 20.Dezember
-OL,15,GNEC Nijmegen  -GADO Den Haag G3:0G(1:0)
-OL,16,GFeyenoord     -GT.Enschede   G1:4G(1:0)
-OL,17,GSC Cambuur    -GGroningen    G1:2G(0:0)
-OL,18,GGo Ahead Eagl.-GAjax         G0:0
-OL,19,GPSV Eindhoven -GPEC Zwolle   G1:0G(0:0)
+OL,4,B18.Spieltag
+OL,6,BFreitag, 8.Januar
+OL,7,GT.Enschede    -GSittard      B20:00 Uhr
+OL,9,BSamstag, 9.Januar
+OL,10,GSp.Rotterdam  -GExcelsior    B16:30 Uhr
+OL,11,GPEC Zwolle    -GFC Utrecht   B18:45 Uhr
+OL,12,GWillem II     -GAjax         B20:00 Uhr
+OL,13,GAZ Alkmaar    -GHeerenveen   B21:00 Uhr
+OL,15,BSonntag, 10.Januar
+OL,16,GNEC Nijmegen  -GSC Cambuur   B12:15 Uhr
+OL,17,GADO Den Haag  -GTelstar      B14:30 Uhr
+OL,18,GFeyenoord     -GPSV EindhovenB14:30 Uhr
+OL,19,GGroningen     -GGo Ahead Eag.B16:45 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,45902
 SC,0002

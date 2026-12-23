@@ -3,58 +3,57 @@ PN,74801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/13
 OL,2,D]G Programm
 OL,4,       CMittwoch, 23. Dezember
-OL,5, 10:30  Notruf Hafenkante
-OL,6,        Kopfjagd in Hamburg
-OL,7,F11:15  SOKO Wismar
-OL,8,       FTod auf See
-OL,9, 16:10  Die Rosenheim-Cops
-OL,10,        Tod auf der Walz
-OL,11,F18:00  SOKO Wismar
-OL,12,       FUnsterblich
-OL,13, 20:15  Friesland - M|rderische
-OL,14,        Bescherung
-OL,15,        Krimireihe D/2026
-OL,16,F22:15  Terra X
-OL,17,       FSebastian Str|bel - Menschen der
-OL,18,       FAnden
-OL,19,       FAm Ende der Welt
+OL,5, 11:15  SOKO Wismar
+OL,6,        Tod auf See
+OL,7,F16:10  Die Rosenheim-Cops
+OL,8,       FTod auf der Walz
+OL,9, 18:06  SOKO Wismar
+OL,10,        Unsterblich
+OL,11,F20:15  Friesland - M|rderische
+OL,12,       FBescherung
+OL,13,       FKrimireihe D/2026
+OL,14, 22:15  Terra X
+OL,15,        Sebastian Str|bel - Menschen der
+OL,16,        Anden
+OL,17,        Am Ende der Welt
+OL,18,       CDonnerstag, 24. Dezember
+OL,19,F06:55  Der Gr}ffelo
+OL,20,       FKleine Maus auf gro~er Mission
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iQmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
-OL,26,AHF@sKLHFjuJPHfJxJQHfJxkQHF@
+OL,26,@}Ha|iQmjHHfJmKIHF@oJKHFHokKHF@qJLHF@qKL
+OL,26,AHFdsJPHfJvJQHfJ|IR{JCHfj{kCHFP
 PN,74802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/13
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 06:55  Der Gr}ffelo
-OL,6,        Kleine Maus auf gro~er Mission
-OL,7,F07:20  Die Vogelscheuchenhochzeit
-OL,8,       FNach dem Kinderbuch von Julia
-OL,9,       FDonaldson und Axel Scheffler
-OL,10, 07:45  Niko 2 - Kleines Rentier, gro~er
-OL,11,        Held
-OL,12,        3D-Animationsspecial
-OL,13,F08:55  Niko 3 - Reise zu den
-OL,14,       FPolarlichtern
-OL,15,       F3D-Animationsspecial
-OL,16, 10:10  Pippi Langstrumpf
-OL,17,F11:50  Michel in der Suppensch}ssel
-OL,18, 13:20  Michel bringt die Welt in
-OL,19,        Ordnung
-OL,20,F15:00  Der magische Apfel
+OL,5, 07:20  Die Vogelscheuchenhochzeit
+OL,6,        Nach dem Kinderbuch von Julia
+OL,7,        Donaldson und Axel Scheffler
+OL,8,F07:45  Niko 2 - Kleines Rentier, gro~er
+OL,9,       FHeld
+OL,10,       F3D-Animationsspecial
+OL,11, 08:55  Niko 3 - Reise zu den
+OL,12,        Polarlichtern
+OL,13,        3D-Animationsspecial
+OL,14,F10:10  Pippi Langstrumpf
+OL,15, 11:50  Michel in der Suppensch}ssel
+OL,16,F13:20  Michel bringt die Welt in
+OL,17,       FOrdnung
+OL,18, 15:00  Der magische Apfel
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IRmJCHfjojCHFPrjCHfbuJDHfjxJHHFHyjH
-OL,26,AHFhzjIHFP|jJHF@|KKHFX
+OL,26,@}Ha|IRmjCHFPpjCHfbsJDHfjvJHHFHwjHHFhxjI
+OL,26,AHFPzjJHF@zKKHFX
 PN,74803
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/13
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 24. Dezember
 OL,5, 19:15  Terra X
@@ -81,7 +80,7 @@ PN,74804
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/13
 OL,2,D]G Programm
 OL,4,       CFreitag, 25. Dezember
 OL,5, 08:35  Aschenputtel
@@ -105,7 +104,7 @@ PN,74805
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/13
 OL,2,D]G Programm
 OL,4,       CFreitag, 25. Dezember
 OL,5, 19:15  Terra X
@@ -132,7 +131,7 @@ PN,74806
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 6/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 6/13
 OL,2,D]G Programm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 07:45  Pippi geht von Bord
@@ -158,7 +157,7 @@ PN,74807
 SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 7/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 7/13
 OL,2,D]G Programm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 20:15  Das Traumschiff
@@ -184,7 +183,7 @@ PN,74808
 SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 8/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 8/13
 OL,2,D]G Programm
 OL,4,       CSonntag, 27. Dezember
 OL,5, 16:15  Die Rosenheim-Cops
@@ -210,7 +209,7 @@ PN,74809
 SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 9/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 9/13
 OL,2,D]G Programm
 OL,4,       CMontag, 28. Dezember
 OL,5, 14:57  ZDFsportstudio live
@@ -236,7 +235,7 @@ PN,74810
 SC,0010
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G10/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G10/13
 OL,2,D]G Programm
 OL,4,       CDienstag, 29. Dezember
 OL,5, 10:35  Notruf Hafenkante
@@ -263,7 +262,7 @@ PN,74811
 SC,0011
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G11/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G11/13
 OL,2,D]G Programm
 OL,4,       CMittwoch, 30. Dezember
 OL,5, 10:30  Notruf Hafenkante
@@ -277,14 +276,37 @@ OL,12,       FDie Spur des Staubes
 OL,13, 20:15  Der Kommissar und der See -
 OL,14,        Sp{tlese
 OL,15,        Krimi D/2026
+OL,16,       CDonnerstag, 31. Dezember
+OL,17,F06:00  Tafiti - Ab durch die W}ste
+OL,18,       FNach der Kinderbuchreihe
+OL,19,       F"Tafiti" von Julia Boehme und
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
 OL,26,@}Ha|IXmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
-OL,26,AHF@sKLHFjuJPHfJukPHfb
+OL,26,AHF@sKLHFjuJPHfJ|iXyJCHF@ykCHfJ
 PN,74812
 SC,0012
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G12/12
+OL,1,D]G ZDFtext  A]G       H|rfilme   G12/13
+OL,2,D]G Programm
+OL,4,       CDonnerstag, 31. Dezember
+OL,5, 07:15  Alles f}r die Katz - Neun Leben
+OL,6,        sind nicht genug
+OL,7,        Animationsfilm
+OL,8,F08:40  Der Teufel mit den drei goldenen
+OL,9,       FHaaren
+OL,10,       FFrei nach dem M{rchen der Br}der
+OL,11,       FGrimm
+OL,12, 09:55  Dornr|schen
+OL,13,        Frei nach dem M{rchen der Br}der
+OL,14,        Grimm
+OL,23,D]A       ]GUntertitel-Vorschau -> 749
+OL,26,@}Ha|iXmjCHfJpJDHF`tjDHfjtkHHfJ
+PN,74813
+SC,0013
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       H|rfilme   G13/13
 OL,2,D]G Programm
 OL,4, H|rfilme werden in analoger bzw. digi-
 OL,5, taler Ausstrahlungsweise }bertragen.

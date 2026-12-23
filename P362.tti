@@ -1,30 +1,44 @@
 DE,ZDF HD
-PN,36200
-SC,0000
+PN,36201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  17:10 - 18:00 Uhr          EXVPSX1710G
-OL,5,FFhallo deutschlandCUT
-OL,6,
-OL,7,V(FTikTok-Shop: Gef{hrliche Schn{ppchen?
-OL,8,   Warnungen vor Billig-Elektronik
-OL,9,V(FModeration:
-OL,10,   Sandra Maria Gronewald
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  13:20 - 14:55 Uhr          EXVPSX1320G
+OL,5,FFMichel bringt die Welt in OrdnungCUT
+OL,6,CCAD
+OL,8, Michel aus L|nneberga ist ein aufge-
+OL,9, weckter kleiner Blondschopf. Mit seinen
+OL,10, verr}ckten Ideen h{lt er alle in Trab,
+OL,11, besonders seinen Vater Anton Svensson.
+OL,12, Was Michel wohl diesmal anstellt?
+OL,14,FMichel dressiert das Ferkel, das er in
+OL,15,Feiner Fr}hlingsnacht gerettet hat. Die
+OL,16,Fbeiden werden unzertrennlich. Gemeinsam
+OL,17,Ffuttern sie die vergorenen Kirschenres-
+OL,18,Fte, Hahn und Hennen lassen es sich auch
+OL,19,Fschmecken. Am Ende sind Michel, das
+OL,20,FFerkel und das Federvieh betrunken.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  13:20 - 14:55 Uhr          EXVPSX1320G
+OL,5,FFMichel bringt die Welt in OrdnungCUT
+OL,6,CCAD
+OL,8, Michel ............ Jan Ohlsson
+OL,9, Ida ............... Lena Wisborg
+OL,10, Vater Anton ....... Allan Edwall
+OL,11, Mutter Alma ....... Emy Storm
+OL,12, Alfred ............ Bj|rn Gustafson
+OL,13, Lina .............. Maud Hansson
+OL,15,FRegie: Olle Hellbom
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

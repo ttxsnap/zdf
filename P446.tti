@@ -5,22 +5,23 @@ PS,8240
 OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
-OL,4,CVormittag   G21.12.2026     CMio.  MA %
+OL,4,CVormittag   G22.12.2026     CMio.  MA %
 OL,5,
-OL,6,G03:00 Terra X History        0,148  6,6
-OL,7,F03:15 Terra X History        0,182  8,9
-OL,8,G04:00 Terra X History        0,186  9,8
-OL,9,F04:44 Bares f}r Rares - Lieb 0,145  8,2
-OL,10,G04:58 ZDF.reportage          0,210 11,6
-OL,11,F05:29 MoMa ZDF+ARD           0,631 22,2
-OL,12,G09:03 Volle Kanne - Service  0,570 14,3
-OL,13,F10:30 Notruf Hafenkante      0,676 16,6
-OL,14,G11:15 SOKO Wismar            0,983 21,1
-OL,15,F11:58 MiMa ZDF+ARD           1,143 19,1
+OL,6,G03:00 Ghostbusters: Frozen E 0,069  3,2
+OL,7,F03:50 Auckland Detectives    0,072  3,9
+OL,8,G05:20 Bares f}r Rares - Lieb 0,081  4,9
+OL,9,F05:29 MoMa ZDF+ARD           0,569 20,6
+OL,10,G09:04 Volle Kanne - Service  0,558 13,5
+OL,11,F10:31 Notruf Hafenkante      0,790 18,2
+OL,12,G11:15 SOKO Wismar            0,950 19,8
+OL,13,F11:58 MiMa ZDF+ARD           1,008 17,1
+OL,14,
+OL,15,
 OL,16,
 OL,17,
 OL,18,
 OL,19,
+OL,20,
 OL,21,
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]   A]GMarktanteile Nachmittag -> 447

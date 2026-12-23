@@ -3,28 +3,28 @@ PN,30200
 SC,0000
 PS,8240
 OL,1,D] GZDFtext  A]G        Heute
-OL,2,D]G Programm  Dienstag, 22. Dezember
+OL,2,D]G Programm  Mittwoch, 23. Dezember
 OL,3,
-OL,4, 15:00 ZDFheuteCUT
-OL,5,F15:05 Bares f}r Rares .............F313
-OL,6,      FDie Tr|del-Show mit Horst Lichter
-OL,7,      CUT
-OL,8, 16:00 heute - in EuropaCUTG........G314
-OL,9,F16:10 Die Rosenheim-Cops ..........F316
-OL,10,      FZu Tode gefahrenCUT AD
-OL,11, 17:00 heuteCUT
-OL,12,F17:10 hallo deutschlandCUTF........F327
-OL,13, 18:05 SOKO K|ln ...................G317
-OL,14,       MaschenmordCUT AD
-OL,15,F19:00 heuteCUTF....................F310
-OL,16, 19:20 WetterCUT
-OL,17,F19:25 Die Rosenheim-Cops ..........F318
-OL,18,      FEine griechische Trag|dieCUT AD
+OL,4, 15:05 Bares f}r Rares .............G312
+OL,5,       Die Tr|del-Show mit Horst Lichter
+OL,6,      CUT
+OL,7,F16:00 heute - in EuropaCUT
+OL,8, 16:10 Die Rosenheim-Cops ..........G313
+OL,9,       Tod auf der WalzCUT AD
+OL,10,F17:00 heuteCUT
+OL,11, 17:10 hallo deutschlandCUTG........G314
+OL,12,F18:06 SOKO Wismar .................F316
+OL,13,      FUnsterblichCUT AD
+OL,14, 18:54 Lotto am Mittwoch - Die
+OL,15,       Gewinnzahlen ................G557
+OL,16,F19:00 heuteCUTF....................F310
+OL,17, 19:20 WetterCUT
+OL,18,
 OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,D]G300 <-       A]Gab 20:15 Uhr -> 303G
+OL,23,D]G300 <-       A]Gab 19:25 Uhr -> 303G
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

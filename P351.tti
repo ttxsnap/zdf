@@ -3,28 +3,29 @@ PN,35100
 SC,0000
 PS,8240
 OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,2,D]G Programm  Donnerstag, 24. Dezember
 OL,3,
-OL,4, 15:05 Bares f}r Rares .............G360
-OL,5,       Die Tr|del-Show mit Horst Lichter
-OL,6,      CUT
-OL,7,F16:00 heute - in EuropaCUT
-OL,8, 16:10 Die Rosenheim-Cops ..........G361
-OL,9,       Tod auf der WalzCUT AD
-OL,10,F17:00 heuteCUT
-OL,11, 17:10 hallo deutschlandCUTG........G362
-OL,12,F18:00 SOKO Wismar .................F363
-OL,13,      FUnsterblichCUT AD
-OL,14, 18:54 Lotto am Mittwoch - Die
-OL,15,       Gewinnzahlen
-OL,16,F19:00 heuteCUTF....................F364
-OL,17, 19:20 WetterCUT
+OL,4, 13:20 Michel bringt die Welt in Ordnung
+OL,5,      CUT ADG.......................G362
+OL,6,F14:55 ZDFheuteCUT
+OL,7, 15:00 Der magische ApfelCUT AD 5.1 G363
+OL,8,F16:30 Das Traumschiff .............F364
+OL,9,      FUruguay
+OL,10,      FLiebesfilm D/2017CUT
+OL,11, 18:00 Weihnachten mit dem
+OL,12,       Bundespr{sidenten ...........G365
+OL,13,       Ein festliches Konzert aus der
+OL,14,       Marienkirche in Wolfenb}ttelCUT
+OL,15,F19:00 heuteCUTF....................F366
+OL,16, 19:14 WetterCUT
+OL,17,
 OL,18,
 OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,D]G300 <-       A]Gab 19:25 Uhr -> 352G
+OL,23,D]G300 <-       A]Gab 19:15 Uhr -> 352G
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

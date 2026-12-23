@@ -6,22 +6,22 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 1/3
 OL,2,D]G Bouquet   Mittwoch, 23.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F00:05 - Deutschlandfunk Radionacht
-OL,7,G00:05 - Fazit
-OL,8,F01:00 - Nachrichten
-OL,9,G01:05 - Im Dialog
-OL,10,F02:00 - Nachrichten
-OL,11,G02:05 - Im Dialog
-OL,12,F03:00 - Nachrichten
-OL,13,G03:05 - Information
-OL,14,F03:52 - Kalenderblatt
-OL,15,G03:57 - Sternzeit
-OL,16,F04:00 - Nachrichten
-OL,17,G04:05 - Fr}hausgabe
-OL,18,F04:55 - Kommentar
-OL,19,G05:00 - Nachrichten
-OL,20,F05:05 - Fr}hausgabe
-OL,21,G05:30 - Nachrichten
+OL,6,F10:10 - Im Dialog
+OL,7,G11:00 - Nachrichten
+OL,8,F12:00 - Nachrichten
+OL,9,G12:10 - Informationen am Mittag
+OL,10,F12:30 - Nachrichten
+OL,11,G12:50 - Internationale Presseschau
+OL,12,F13:00 - Nachrichten
+OL,13,G13:30 - Hintergrund Umwelt
+OL,14,F14:00 - Nachrichten
+OL,15,G14:10 - Wissen aktuell
+OL,16,F14:57 - Sternzeit
+OL,17,G15:00 - Nachrichten
+OL,18,F15:10 - Kultur aktuell
+OL,19,G16:00 - Nachrichten
+OL,20,F16:10 - Kalenderblatt
+OL,21,G16:15 - Im Dialog kompakt
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74102
 SC,0002
@@ -30,22 +30,22 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
 OL,2,D]G Bouquet   Mittwoch, 23.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F05:49 - Fr}hausgabe
-OL,7,G05:55 - Presseschau
-OL,8,F06:00 - Nachrichten
-OL,9,G06:10 - Informationen am Morgen
-OL,10,F06:30 - Nachrichten
-OL,11,G07:00 - Nachrichten
-OL,12,F07:05 - Presseschau
-OL,13,G07:30 - Nachrichten
-OL,14,F07:35 - Wirtschaft
-OL,15,G07:54 - Sport
-OL,16,F08:00 - Nachrichten
-OL,17,G08:30 - Nachrichten
-OL,18,F08:35 - Wirtschaft
-OL,19,G08:50 - Presseschau
-OL,20,F09:00 - Nachrichten
-OL,21,G09:10 - Europa
+OL,6,F17:10 - Informationen am Abend
+OL,7,G17:11 - Wirtschaft
+OL,8,F17:20 - Medien
+OL,9,G17:30 - Nachrichten
+OL,10,F17:50 - Medien
+OL,11,G17:55 - Sport
+OL,12,F18:00 - Nachrichten
+OL,13,G18:20 - Kommentar
+OL,14,F18:30 - Hintergrund Sachbuch
+OL,15,G19:00 - nachrichtenleicht &#8211; Die N
+OL,16,F19:05 - Zur Diskussion
+OL,17,G20:00 - Nachrichten
+OL,18,F20:05 - Querk|pfe
+OL,19,G21:00 - Nachrichten
+OL,20,F21:05 - Musikforum
+OL,21,G22:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74103
 SC,0003
@@ -54,20 +54,20 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
 OL,2,D]G Bouquet   Mittwoch, 23.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F09:55 - Morgenandacht
-OL,7,G10:00 - Nachrichten
-OL,8,F10:10 - Im Dialog
-OL,9,G11:00 - Nachrichten
-OL,10,F12:00 - Nachrichten
-OL,11,G12:10 - Informationen am Mittag
-OL,12,F12:30 - Nachrichten
-OL,13,G12:50 - Internationale Presseschau
-OL,14,F13:00 - Nachrichten
-OL,15,G13:30 - Hintergrund Umwelt
-OL,16,F14:00 - Nachrichten
-OL,17,G14:10 - Wissen aktuell
-OL,18,F14:57 - Sternzeit
-OL,19,G15:00 - Nachrichten
-OL,20,F15:10 - Kultur aktuell
-OL,21,G16:00 - Nachrichten
+OL,6,F23:10 - Sp{tausgabe
+OL,7,G23:25 - Presseschau
+OL,8,F23:30 - Der Tag
+OL,9,G23:57 - National- und Europahymne
+OL,10,F00:00 - Nachrichten
+OL,11,G00:05 - Deutschlandfunk Radionacht
+OL,12,F00:05 - Fazit
+OL,13,G01:00 - Nachrichten
+OL,14,F01:05 - Im Dialog
+OL,15,G02:00 - Nachrichten
+OL,16,F02:05 - Im Dialog
+OL,17,G03:00 - Nachrichten
+OL,18,F03:05 - Information
+OL,19,G03:52 - Kalenderblatt
+OL,20,F03:57 - Sternzeit
+OL,21,G04:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->

@@ -1,30 +1,39 @@
 DE,ZDF HD
-PN,30900
-SC,0000
+PN,30901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,                       EX1D102X221226Xss
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
 OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
 OL,5,FFARD-Mittagsmagazin
 OL,6,FFmit TagesschauCUT
-OL,7,
-OL,8,V(FSelbstlose Geste eines Obdachlosen
-OL,9,   Spendenwelle nach selbstloser Tat
-OL,10,V(FTeures Heiz|l
-OL,11,   Verbraucher werden immer sparsamer
-OL,12,V(FWeihnachtliche Regierungsbilanz
-OL,13,   Welche Reformen liegen unterm Baum?
-OL,14,V(FRekordlotterie El Gordo in Spanien
-OL,15,   Milliarden-Gewinne begeistern Spanien
-OL,16,V(FIm Studio: Dr. Luise Lotte Kramer
-OL,17,   Zum Thema Weihnachtserkrankungen
-OL,18,V(FModeration:
-OL,19,   Tino B|ttcher und Mariama Jamanka
-OL,20,
-OL,21,
-OL,22,
+OL,8,V(FClint Eastwood gestorben
+OL,9,   Tod einer Hollywood-Legende
+OL,10,V(FWeihnachtszoff entgehen
+OL,11,   Tipps einer Kommunikationstrainerin
+OL,12,V(FShopping-Endspurt vor Heiligabend
+OL,13,   Erste Bilanz des Einzelhandels
+OL,14,V(FWeihnachtssingen mit Musik-Stars
+OL,15,   Hinter den Kulissen im Stadion
+OL,16,V(FSollte es ein B|llerverbot geben?
+OL,17,   Diskussion vor Silvester
+OL,18,V(FStars des Jahres im R}ckblick
+OL,19,   Gast: Susanne Klehn, Promi-Expertin
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
+OL,5,FFARD-Mittagsmagazin
+OL,6,FFmit TagesschauCUT
+OL,8,V(FModeration:
+OL,9,   Tino B|ttcher und Mariama Jamanka
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

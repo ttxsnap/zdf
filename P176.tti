@@ -1,30 +1,35 @@
 DE,ZDF HD
-PN,17600
-SC,0000
+PN,17601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,3,
 OL,4,GAm Donnerstag (Heiligabend) im Norden
-OL,5,Gund Nordosten sowie im S}dwesten teils
-OL,6,Gaufgelockerte Bew|lkung und trockene
-OL,7,GAbschnitte. Sonst meist bedeckt mit
-OL,8,Gschauerartig verst{rkten Regenf{llen.
-OL,9,GIm Bergland und an den Alpen teils
-OL,10,Gergiebiger Regen, oberhalb von 1000
-OL,11,Gbis 1500 m Schneefall. H|chstwerte
-OL,12,Gzwischen 7 und 12 Grad, im |stlichen
-OL,13,GBergland um 5 Grad. M{~iger bis
-OL,14,Gfrischer, in B|en steifer, teils
-OL,15,Gst}rmischer Westwind. Auf den Gipfeln
-OL,16,Gschwere Sturmb|en.  In der Nacht zum
-OL,17,GFreitag meist bedeckt und verbreitet
-OL,18,GRegen, im Bergland und an den Alpen
-OL,19,Gteils ergiebig, oberhalb rund 1200 m
-OL,20,Gviel Schnee. Temperaturr}ckgang auf 9
-OL,21,Gbis 3 Grad. Nachlassender Wind.
-OL,22,
+OL,5,Gund Nordosten teils aufgelockerte
+OL,6,GBew|lkung und trockene Abschnitte.
+OL,7,GSonst meist bedeckt mit schauerartig
+OL,8,Gverst{rkten Regenf{llen. Im Bergland
+OL,9,Gund an den Alpen teils ergiebiger
+OL,10,GRegen, oberhalb von 1000 bis 1500 m
+OL,11,GSchneefall. H|chstwerte zwischen 7 und
+OL,12,G12 Grad, im |stlichen Bergland um 4
+OL,13,GGrad. M{~iger bis frischer, in B|en
+OL,14,Gsteifer, teils st}rmischer Westwind.
+OL,15,GAuf den Gipfeln schwere Sturmb|en.  In
+OL,16,Gder Nacht zum Freitag meist bedeckt
+OL,17,Gund verbreitet Regen, im Bergland und
+OL,18,Gan den Alpen teils ergiebig, oberhalb
+OL,19,Grund 1200 m viel Schnee.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,4,GNur von Vorpommern bis Ostsachsen
+OL,5,Ggeringere Niederschlagsneigung.
+OL,6,GTemperaturr}ckgang auf 9 bis 3 Grad.
+OL,7,GNachlassender Wind.
+OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

@@ -1,30 +1,51 @@
 DE,ZDF HD
-PN,36400
-SC,0000
+PN,36401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
-OL,6,
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, te ]berblick aus der Nachrichtenredak-
-OL,9, tion des ZDF mit Vertiefung und Einord-
-OL,10, nung zu den wichtigsten Ereignissen in
-OL,11, Deutschland und der Welt.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  16:30 - 18:00 Uhr          EXVPSX1630G
+OL,5,FFDas Traumschiff
+OL,6,FFUruguay
+OL,7,FFLiebesfilm D/2017CUT
+OL,9, Das "Traumschiff" nimmt diesmal Kurs
+OL,10, auf Montevideo. Kapit{n Burger, seiner
+OL,11, Crew und den G{sten an Bord steht eine
+OL,12, ereignisreiche Reise in das Land der
+OL,13, Gauchos und des Tangos bevor.
+OL,15,FRobert und Ariane Hambach sind auf An-
+OL,16,Fraten ihres Ehe-Therapeuten an Bord, um
+OL,17,Fsich wieder n{herzukommen. W{hrend in
+OL,18,Fden ersten Jahren ihrer Beziehung das
+OL,19,FMotto "Gegens{tze ziehen sich an" domi-
+OL,20,Fniert hat, f}hlen sie sich mittlerweile
+OL,21,Fvom Partner nur noch missverstanden.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  16:30 - 18:00 Uhr          EXVPSX1630G
+OL,5,FFDas Traumschiff
+OL,6,FFUruguay
+OL,7,FFLiebesfilm D/2017CUT
+OL,9, Kapit{n V. Burger . Sascha Hehn
+OL,10, Beatrice .......... Heide Keller
+OL,11, Dr. Sander ........ Nick Wilder
+OL,12, Oskar Schifferle .. Harald Schmidt
+OL,13, Caroline Helmer ... Christine Neubauer
+OL,14, Nadine Helmer ..... Tabita Johannes
+OL,16,FRegie: Stefan Bartmann
+OL,17,FBuch/Autor: Jac Dueppen, Katrin Ammon,
+OL,18,FJan Schr|ter, J}rgen Werner
+OL,19,FKamera: Marc Prill
+OL,20,FSchnitt: Usch Born
+OL,21,FMusik: Hans G}nter Wagener
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

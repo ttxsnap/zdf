@@ -1,30 +1,41 @@
 DE,ZDF HD
-PN,36000
-SC,0000
+PN,36001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  15:05 - 16:00 Uhr          EXVPSX1505G
-OL,5,FFBares f}r Rares
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Wertvoll oder wertlos? Ob alter Krims-
-OL,9, krams oder edle Rarit{t: In Horst Lich-
-OL,10, ters Tr|del-Show kann jeder seltene
-OL,11, Fundst}cke aus Keller oder Garage
-OL,12, sch{tzen lassen.
-OL,13,
-OL,14,FDie Geschichte der Kuriosit{ten, viele
-OL,15,FSch{tze und noch mehr Rarit{ten, ham-
-OL,16,Fmerhartes Verhandeln mit Lachen, Tr{nen
-OL,17,Fund manchen ]berraschungen - das alles
-OL,18,Fbietet Horst Lichter in "Bares f}r Ra-
-OL,19,Fres".
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  10:10 - 11:45 Uhr          EXVPSX1010G
+OL,5,FFPippi LangstrumpfCUT AD 4:3
+OL,7, Ein Paar F}~e in ausgelatschten Schu-
+OL,8, hen, die gem}tlich auf einem Kopfkissen
+OL,9, ruhen. Das ist das Erste, was Tommy und
+OL,10, Annika von ihrer neuen Nachbarin zu se-
+OL,11, hen bekommen.
+OL,13,FSie wollen nachschauen, ob es stimmt,
+OL,14,Fdass in der Villa Kunterbunt ein merk-
+OL,15,Fw}rdiges M{dchen eingezogen ist. Tante
+OL,16,FPrusselius, die ihre Nase immer in Din-
+OL,17,Fge steckt, die sie nichts angehen, hat-
+OL,18,Fte tats{chlich recht.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  10:10 - 11:45 Uhr          EXVPSX1010G
+OL,5,FFPippi LangstrumpfCUT AD 4:3
+OL,7, Pippi ............. Inger Nilsson
+OL,8, Tommy ............. P{r Sundberg
+OL,9, Annika ............ Maria Persson
+OL,10, Frl. Prusselius ... Margot Trooger
+OL,11, 1. Landstreicher .. Hans Clarin
+OL,12, 2. Landstreicher .. Paul Esser
+OL,14,FRegie: Olle Hellbom
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

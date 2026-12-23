@@ -1,30 +1,43 @@
 DE,ZDF HD
-PN,35800
-SC,0000
+PN,35801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
-OL,5,FFARD-Mittagsmagazin
-OL,6,FFmit TagesschauCUT
-OL,7,
-OL,8,V(FWeihnachtszoff vermeiden
-OL,9,   Tipps einer Kommunikationstrainerin
-OL,10,V(FShopping-Endspurt vor Heiligabend
-OL,11,   Erste Bilanz des Einzelhandels
-OL,12,V(FWeihnachtssingen im Dresdner Stadion
-OL,13,   Hinter den Kulissen
-OL,14,V(FWer ist Schuld an Maradonas Tod?
-OL,15,   Urteil im Prozess um den Fu~ballstar
-OL,16,V(FSollte es ein B|llerverbot geben?
-OL,17,   Diskussion vor Silvester
-OL,18,V(FStars des Jahres im R}ckblick
-OL,19,   Gast: Susanne Klehn, Promi-Expertin
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  07:45 - 08:55 Uhr          EXVPSX0745G
+OL,5,FFNiko 2 - Kleines Rentier, gro~er Held
+OL,6,CCUT AD 5.1
+OL,8, Niko, das kleine Rentier, hat gro~en
+OL,9, [rger mit seinem kleinen Stiefbruder
+OL,10, Jonni, den der neue Mann seiner Mutter
+OL,11, Oona mit in die Beziehung gebracht hat.
+OL,13,FEr st|rt ihn nicht nur bei seinen Aben-
+OL,14,Fteuern, sondern tut so, als w{re Oona
+OL,15,Fauch seine Mutter. Als Jonni jedoch von
+OL,16,Fb|sen Adlern entf}hrt wird, z|gert Niko
+OL,17,Fkeine Sekunde und st}rzt sich in das
+OL,18,Fgef{hrliche Abenteuer, Jonni den Klauen
+OL,19,Fder Entf}hrer zu entrei~en.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  07:45 - 08:55 Uhr          EXVPSX0745G
+OL,5,FFNiko 2 - Kleines Rentier, gro~er Held
+OL,6,CCUT AD 5.1
+OL,8, Trickfigur: ....... mit der Stimme von:
+OL,9, Niko .............. David Kunze
+OL,10, Wilma ............. Yvonne Catterfeld
+OL,11, und andere
+OL,13,FRegie: Kari Juusonen
+OL,14,FBuch/Autor: Hannu Toumainen, Marteinn
+OL,15,FThorisson
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

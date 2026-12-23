@@ -1,30 +1,40 @@
 DE,ZDF HD
-PN,37100
-SC,0000
+PN,37101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  00:15 - 01:00 Uhr          EXVPSX0015G
-OL,5,FFDas Beste vom Feste
-OL,6,FFH|hepunkte deutscher Fernsehweihnacht
-OL,7,CC4:3
-OL,8,
-OL,9, Zur Weihnacht wurde dem TV-Publikum
-OL,10, schon immer ein programmlicher Fest-
-OL,11, schmaus geboten. ZDF-Autor Gert Anhalt
-OL,12, hat einige adventliche TV-H|he-H|he-
-OL,13, punkte wiederentdeckt.
-OL,14,
-OL,15,FSchlagerstars stimmen besinnlichen Ge-
-OL,16,Fs{nge an, ein Fernsehkoch gibt Schlank-
-OL,17,Fheitstipps, die Feuerwehr warnt vor
-OL,18,Fbrennenden Christb{umen - abwechslungs-
-OL,19,Freich und teilweise skurril sind die
-OL,20,FArchivfunde aus drei Jahrzehnten unse-
-OL,21,Fres weihnachtlichen Fernsehangebots.
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  00:50 - 02:55 Uhr          EXVPSX0050G
+OL,5,FFJames Bond 007 - GoldenEye
+OL,6,FFGB/1995CUT AD 5.1 2K
+OL,8, Im Jahr 1986 infiltrieren James Bond
+OL,9, und sein Partner 006, Alec Trevelyan,
+OL,10, eine sowjetische Waffenfabrik.
+OL,12,FW{hrend der Mission scheint Trevelyan
+OL,13,Fvon Colonel Ourumov get|tet zu werden,
+OL,14,Fw{hrend Bond die Flucht gelingt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  00:50 - 02:55 Uhr          EXVPSX0050G
+OL,5,FFJames Bond 007 - GoldenEye
+OL,6,FFGB/1995CUT AD 5.1 2K
+OL,8, James Bond ........ Pierce Brosnan
+OL,9, Natalya Simonova .. Izabella Scorupco
+OL,10, Alec Trevelyan .... Sean Bean
+OL,11, Xenia Onatopp ..... Famke Janssen
+OL,12, M ................. Judi Dench
+OL,13, Miss Monneypenny .. Samantha Bond
+OL,15,FRegie: Martin Campbell
+OL,16,FBuch/Autor: Jeffrey Caine, Bruce Feir-
+OL,17,Fstein
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

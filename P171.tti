@@ -3,22 +3,22 @@ PN,17100
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Mi 23.12.26 05:00 Uhr
+OL,2,D]G Wetter     Mi 23.12.26 11:00 Uhr
 OL,3,
-OL,4,FWetter heute Vormittag und H|chstwerte
+OL,4,FWetter heute Nachmittag und H|chstwerte
 OL,5,
-OL,6,                    GNorden    1` -   8`
-OL,7,Z^V    l|4 0 Vh0    GOsten     0` -   6`
-OL,8,Z^V    zV}V|~=    GS}den     2` -   8`
-OL,9,Z^V "oVVVVVVVVV4   GWesten    2` -   8`
+OL,6,                    GNorden    2` -   9`
+OL,7,Z^V    l|4 0 Vh0    GOsten     2` -   7`
+OL,8,Z^V    zV}V|~=    GS}den     3` -   8`
+OL,9,Z^V "oVVVVVVVVV4   GWesten    4` -   9`
 OL,10,Z^V  ~VVVVVVVVV1
 OL,11,Z^V bVVVVVVVVVV}  _V|Gleichter Regen,
 OL,12,Z^Vh~VVVVVVVVVVV0    GNieselregen,
-OL,13,Z^VzVVVVVVVVVRR?5    Gstark bew|lkt
-OL,14,Z^RkVVVVVVVVV/' ! _R|Gwolkig
-OL,15,Z^R*VVVVVVVV}
+OL,13,Z^VzVVVVVVVVVVV?5    Gstark bew|lkt
+OL,14,Z^VkVVVVVVVVV/' !
+OL,15,Z^V*VVVVVVVV}
 OL,16,Z^V"VVVVVVVVVt0
-OL,17,Z^V   VVVVVVVR}
+OL,17,Z^V   VVVVVVVV}
 OL,18,Z^V  `VVVVVVV?%
 OL,19,Z^V  j/VVVV/o0
 OL,20,Z^V      "!

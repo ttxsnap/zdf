@@ -1,31 +1,46 @@
 DE,ZDF HD
-PN,31300
-SC,0000
+PN,31301
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Dienstag, 22. Dezember
-OL,3,                       EX1D102X221226Xss
-OL,4,  15:05 - 16:00 Uhr          EXVPSX1505G
-OL,5,FFBares f}r Rares
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Wertvoll oder wertlos? Ob alter Krims-
-OL,9, krams oder edle Rarit{t: In Horst Lich-
-OL,10, ters Tr|del-Show kann jeder seltene
-OL,11, Fundst}cke aus Keller oder Garage
-OL,12, sch{tzen lassen.
-OL,13,
-OL,14,FDie Geschichte der Kuriosit{ten, viele
-OL,15,FSch{tze und noch mehr Rarit{ten, ham-
-OL,16,Fmerhartes Verhandeln mit Lachen, Tr{nen
-OL,17,Fund manchen ]berraschungen - das alles
-OL,18,Fbietet Horst Lichter in "Bares f}r Ra-
-OL,19,Fres".
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFTod auf der WalzCUT AD
+OL,8, Nach dem Richtfest liegt Gastgeber
+OL,9, Dietmar H}ttner erschlagen neben dem
+OL,10, Zementmischer. Witwe Anna H}ttner wirkt
+OL,11, ersch}ttert. Doch die Cops glauben,
+OL,12, dass sie etwas mit dem Mord zu tun hat.
+OL,14,FEs stellt sich heraus, dass Frau H}tt-
+OL,15,Fner das Haus und die Firma ihres Mannes
+OL,16,Ferbt. Als dann noch herauskommt, dass
+OL,17,Fsie eine Aff{re mit dem Zimmermann
+OL,18,FFrank Hennenberger hatte, ger{t die Da-
+OL,19,Fme zusehends unter Druck. Wollte sie
+OL,20,Fihren Mann bewusst loswerden?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X231226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFTod auf der WalzCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Tobias Hartl ...... Michael A. Grimm
+OL,10, Michael Mohr ...... Max M}ller
+OL,11, Miriam Stockl ..... Marisa Burger
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Patrizia Ortmann .. Diana Staehly
+OL,15,FRegie: J|rg Schneider
+OL,16,FBuch/Autor: Kerstin Oesterlin, Jessica
+OL,17,FSchellack
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,58 +3,39 @@ PN,71701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
-OL,2,D]GZDFvision  Dienstag, 22. Dezember
-OL,4, 13:40  Der Uhrmacherlehrling
-OL,5,        Tschechisch-slowakischer
-OL,6,        M{rchenfilmCUT AD 5.1
-OL,7,C15:15  Die Schwarzwaldklinik
-OL,8,       CGewichtsprobleme UT 4:3
-OL,9, 16:00  Die Schwarzwaldklinik
-OL,10,        Christas schwerster TagCUT 4:3
-OL,11,C16:40  Die Schwarzwaldklinik
-OL,12,       CDer Tag der gl}cklichen PaareCUT
-OL,13,       C4:3
-OL,14, 17:25  Die Schwarzwaldklinik
-OL,15,        Carola will nach obenCUT 4:3
-OL,16,C18:05  Die Schwarzwaldklinik
-OL,17,       CDer Anfang vom Ende UT 4:3
-OL,18, 18:50  Die Schwarzwaldklinik
-OL,19,        Wie du mir, so ich dirCUT 4:3
-OL,20,C19:30  Die Schwarzwaldklinik
-OL,21,       CFamilienleben UT 4:3
-OL,23,D]G             A]Gab 20:15 Uhr -> 717/2
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
+OL,2,D]GZDFvision  Mittwoch, 23. Dezember
+OL,4, 16:40  Die Schwarzwaldklinik
+OL,5,        Der QuacksalberCUT 4:3
+OL,6,C17:25  Die Schwarzwaldklinik
+OL,7,       CArzt zum Nulltarif UT 4:3
+OL,8, 18:05  Die Schwarzwaldklinik
+OL,9,        Ein kleiner TeufelCUT 4:3
+OL,10,C18:50  Die Schwarzwaldklinik
+OL,11,       CDer kranke Professor UT 4:3
+OL,12, 19:30  Die Schwarzwaldklinik
+OL,13,        Udos KonfliktCUT 4:3
+OL,14,C20:15  Wilsberg - Oh du t|dliche ...
+OL,15,       CKrimireihe D/2009 UT AD
+OL,16, 21:45  Wilsberg - Alle Jahre wieder
+OL,17,        Krimireihe D/2017CUT AD
+OL,23,D]G             A]Gab 23:30 Uhr -> 717/2
 PN,71702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
-OL,2,D]GZDFvision  Dienstag, 22. Dezember
-OL,4, 20:15  Inspector Barnaby
-OL,5,        Haus voller Hass
-OL,6,        GB/2004CUT 2K
-OL,7,C21:50  Inspector Barnaby
-OL,8,       CEin missratener Sohn
-OL,9,       CGB/2008 UT
-OL,10, 23:25  Inspector Barnaby
-OL,11,        Wer mit Geistern spielt...
-OL,12,        Krimi GB/2013CUT 2K
-OL,13,C00:55  Zwerg Nase
-OL,14,       CNach dem M{rchen "Der Zwerg
-OL,15,       CNase" von Wilhelm Hauff
-OL,16,       CM{rchenfilm D/CZ/2021 UT AD 5.1
-OL,17, 02:25  Der Reisekamerad
-OL,18,        Frei nach dem M{rchen von Hans
-OL,19,        Christian AndersenC4:3
-OL,23,D]G             A]Gab 03:55 Uhr -> 717/3
-PN,71703
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
-OL,2,D]GZDFvision  Dienstag, 22. Dezember
-OL,4, 03:55  Des Kaisers neue Kleider
-OL,5,        Frei nach dem M{rchen von Hans
-OL,6,        Christian AndersenCUT
-OL,7,C05:20  Herr Bergmanns Rotk{ppchen
-OL,23,D]G             A]Gab 05:50 Uhr -> 718
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
+OL,2,D]GZDFvision  Mittwoch, 23. Dezember
+OL,4, 23:30  In The Line Of Fire - Die zweite
+OL,5,        Chance
+OL,6,        USA/1993C2K
+OL,7,C01:25  Wild Christmas
+OL,8,       CUSA/2000
+OL,9, 03:00  Wie }berleben wir Weihnachten?
+OL,10,        USA/2004C2K
+OL,11,C04:25  Lichters Reise: Wunderbares Rom
+OL,12, 04:40  F}nf Freunde ...
+OL,13,        als Retter in der Not (1)C4:3
+OL,14,C05:05  F}nf Freunde ...
+OL,15,       Cals Retter in der Not (2) 4:3
+OL,23,D]G             A]Gab 05:30 Uhr -> 718
