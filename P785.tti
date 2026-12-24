@@ -60,15 +60,15 @@ OL,9,C 5.D.Millinger          GER          90
 OL,10,G  .
 OL,11,C13.N.Huber              GER          36
 OL,12,C16.M.Schweizer          GER          32
-OL,14,BParallel GS (M)
-OL,15,G 1.B.Karl               AUT         239
-OL,16,G 2.D.Caviezel           SUI         229
-OL,17,G 3.A.Auner              AUT         221
-OL,18,G 4.A.March              ITA         209
-OL,19,G 5.S.Lee                KOR         199
+OL,14,BSlalom (M)
+OL,15,G 1.A.Gaudet             CAN         100
+OL,16,G 2.I.Khurtin                         80
+OL,17,G 3.A.Auner              AUT          60
+OL,18,G 4.W.Overstake          USA          50
+OL,19,G 5.T.Zamfirov           BUL          45
 OL,20,G  .
-OL,21,C13.S.Baumeister         GER         117
-OL,22,C20.E.Huber              GER          91
+OL,21,C25.O.Prantl             GER           8
+OL,22,C32.S.Baumeister         GER           1
 OL,23,D]G770 <-                    weiter ->
 PN,78504
 SC,0004
@@ -76,15 +76,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Snowboard     D 4/7
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
-OL,4,BSlalom (M)
-OL,5,G 1.A.Gaudet             CAN         100
-OL,6,G 2.I.Khurtin                         80
-OL,7,G 3.A.Auner              AUT          60
-OL,8,G 4.W.Overstake          USA          50
-OL,9,G 5.T.Zamfirov           BUL          45
+OL,4,BParallel GS (M)
+OL,5,G 1.B.Karl               AUT         239
+OL,6,G 2.D.Caviezel           SUI         229
+OL,7,G 3.A.Auner              AUT         221
+OL,8,G 4.A.March              ITA         209
+OL,9,G 5.S.Lee                KOR         199
 OL,10,G  .
-OL,11,C25.O.Prantl             GER           8
-OL,12,C32.S.Baumeister         GER           1
+OL,11,C13.S.Baumeister         GER         117
+OL,12,C20.E.Huber              GER          91
 OL,14,BSBX (M)
 OL,15,G 1.A.Chollet            FRA         136
 OL,16,G 2.E.Grondin            CAN         112

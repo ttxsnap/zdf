@@ -5,25 +5,25 @@ PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]G   Aktueller Spieltag
 OL,3,
-OL,4,B14.Spieltag
-OL,5,BFreitag, 18.Dezember
-OL,6,GFC Bayern     -GWerder BremenG2:0G(1:0)
+OL,4,B15.Spieltag
+OL,5,BFreitag, 8.Januar
+OL,6,GBor.Dortmund  -GMainz 05     B20:30 Uhr
 OL,7,              B-> 255
-OL,8,BSamstag, 19.Dezember
-OL,9,GB.Leverkusen  -GE.Frankfurt  G4:1G(1:0)
-OL,10,GFC Augsburg   -GSC Paderborn G3:2G(0:1)
-OL,11,GMainz 05      -G1.FC K|ln    G2:2G(2:1)
-OL,12,GSV Elversberg -GHamburger SV G1:1G(0:0)
-OL,13,              B-> 257-263
-OL,14,GRB Leipzig    -GBor.Dortmund G2:0G(1:0)
-OL,15,              B-> 265
-OL,16,BSonntag, 20.Dezember
-OL,17,GSC Freiburg   -GVfB StuttgartG2:1G(1:0)
-OL,18,              B-> 267
-OL,19,GUnion Berlin  -GHoffenheim   G1:5G(0:3)
-OL,20,              B-> 269
-OL,21,GFC Schalke 04 -GM'gladbach   G2:1G(1:0)
-OL,22,              B-> 271
+OL,8,BSamstag, 9.Januar
+OL,9,GVfB Stuttgart -GFC Augsburg  B15:30 Uhr
+OL,10,GHoffenheim    -GSV ElversbergB15:30 Uhr
+OL,11,GE.Frankfurt   -GFC Schalke 04B15:30 Uhr
+OL,12,G1.FC K|ln     -GSC Freiburg  B15:30 Uhr
+OL,13,GSC Paderborn  -GRB Leipzig   B15:30 Uhr
+OL,14,              B-> 257-265
+OL,15,GM'gladbach    -GFC Bayern    B18:30 Uhr
+OL,16,              B-> 267
+OL,17,BSonntag, 10.Januar
+OL,18,GWerder Bremen -GUnion Berlin B15:30 Uhr
+OL,19,              B-> 269
+OL,20,GHamburger SV  -GB.Leverkusen B17:30 Uhr
+OL,21,              B-> 271
+OL,22,
 OL,23,D]G250 <-               Tabelle -> 253
 OL,24,
 OL,26,@

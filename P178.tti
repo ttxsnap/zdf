@@ -1,37 +1,30 @@
 DE,ZDF HD
-PN,17801
-SC,0001
+PN,17800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,1,D]G ZDFtext  ]D     Aussichten
 OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GAm Sonntag wechselnd, meist jedoch
-OL,5,Gstark bew|lkt und gebietsweise
-OL,6,G}berwiegend leichter Regen, in
-OL,7,GHochlagen teils auch Schnee. Im Norden
-OL,8,Gund Westen im Tagesverlauf
-OL,9,Gvor}bergehend trocken und
-OL,10,GAuflockerungen. H|chstwerte 5 bis 9
-OL,11,GGrad. Im Nordosten anfangs noch
-OL,12,Glebhafter, sonst schwacher bis m{~iger
-OL,13,Gwestlicher Wind, in einigen Hochlagen
-OL,14,Gsowie anfangs an der Ostsee st}rmische
-OL,15,GB|en.  In der Nacht zum Montag im
-OL,16,GS}dosten anfangs noch leichte
-OL,17,GNiederschl{ge, bald nachlassend und
-OL,18,Gauflockernde Bew|lkung.
+OL,3,
+OL,4,GAm Sonntag stark, im S}den und sp{ter
+OL,5,Gim Nordwesten teils wechselnd
+OL,6,Gbew|lkt und gebietsweise leichter
+OL,7,GRegen, in Hochlagen auch Schnee.
+OL,8,GH|chstwerte 5 bis 10 Grad. Schwacher
+OL,9,Gbis m{~iger westlicher Wind, im
+OL,10,GHochschwarzwald st}rmische B|en.  In
+OL,11,Gder Nacht zum Montag im S}dosten und
+OL,12,GOsten anfangs leichte Niederschl{ge,
+OL,13,Gbald nachlassend und auflockernde
+OL,14,GBew|lkung. Sonst meist bedeckt, sp{ter
+OL,15,Gim {u~ersten Norden und Nordwesten
+OL,16,Gleichter Regen. Tiefstwerte im Norden
+OL,17,G8 bis 4, sonst 6 bis 1 Grad, im S}den
+OL,18,G|rtlich leichter Frost. An den K}sten
+OL,19,Gst}rmische B|en aus West bis  S}dwest.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G170 <-          ]DPollenflug -> 179
-PN,17802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GSonst meist bedeckt und von Nordwesten
-OL,5,GRegen, morgens eventuell die Mitte und
-OL,6,Gdie Osth{lfte erreichend. Tiefstwerte
-OL,7,Gim Norden 8 bis 4, sonst 6 bis 1 Grad,
-OL,8,Gim S}den |rtlich leichter Frost. An
-OL,9,Gden K}sten und auf den Bergen
-OL,10,Gst}rmische B|en aus West.
-OL,23,D]G170 <-          ]DPollenflug -> 179
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
