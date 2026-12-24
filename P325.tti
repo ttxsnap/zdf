@@ -1,30 +1,44 @@
 DE,ZDF HD
-PN,32500
-SC,0000
+PN,32501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  01:30 - 02:00 Uhr          EXVPSX0130G
-OL,5,FFZDF.reportage
-OL,6,FFZum Nordkap mit Hurtigruten
-OL,7,FFSelfie am PolarkreisCUT
-OL,9, Sie gilt als eine der sch|nsten Post-
-OL,10, schifffahrten der Welt: die Hurtigru-
-OL,11, ten-Tour entlang der norwegischen K}s-
-OL,12, te.
-OL,13,
-OL,14,FIm Winter ein au~ergew|hnliches Natur-
-OL,15,Ferlebnis f}r die Passagiere, aber auch
-OL,16,Fharte Arbeit f}r die Crew. Die Post-
-OL,17,Fund Frachtschiffe sind seit Jahren auch
-OL,18,Fbei Touristen beliebt - als Alternative
-OL,19,Fzu normalen Kreuzfahrtschiffen.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  04:20 - 05:40 Uhr          EXVPSX0420G
+OL,5,FFLotta zieht umCUT
+OL,7, Als Lotta einen kratzigen Pullover an-
+OL,8, stelle ihres weichen Samtkleides anzie-
+OL,9, hen soll, ist sie ziemlich w}tend. Sie
+OL,10, beschlie~t, von zu Hause auszuziehen
+OL,11, und auf Tante Bergs Dachboden zu leben.
+OL,13,FDoch als es Nacht wird, sind unterm
+OL,14,FDach sehr seltsame Ger{usche zu h|ren,
+OL,15,Fja, es wird schnell richtig gruselig.
+OL,16,FLotta ist deshalb sehr erleichtert, als
+OL,17,FPapa sie findet. Eigentlich fragt sie
+OL,18,Fsich, wie man daheim so lange ohne sie
+OL,19,Fhat auskommen k|nnen.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zdKWOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  04:20 - 05:40 Uhr          EXVPSX0420G
+OL,5,FFLotta zieht umCUT
+OL,7, Lotta ............. Grete Havnesk|ld
+OL,8, Mia ............... Linn Gloppestad
+OL,9, Mama .............. Beatrice J{ras
+OL,10, Papa .............. Claes Malmberg
+OL,11, Tante Berg ........ Margreth Weivers
+OL,12, Jonas ............. Martin Anderson
+OL,14,FRegie: Johanna Hald
+OL,15,FKamera: Olof Johnson
+OL,16,FMusik: Stefan Nilsson
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

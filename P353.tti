@@ -3,17 +3,17 @@ PN,35300
 SC,0000
 PS,8240
 OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,2,D]G Programm  Freitag, 25. Dezember
 OL,3,
-OL,4, 02:55 Terra X
-OL,5,       Sebastian Str|bel - Menschen der
-OL,6,       Anden .......................G372
-OL,7,       D}nne LuftCUT AD
-OL,8,F03:40 Bares f}r Rares -
-OL,9,      FLieblingsst}cke .............F373
-OL,10,      FDie Tr|del-Show mit Horst Lichter
-OL,11,      CUT
-OL,12, 04:20 Lotta zieht umCUTG...........G374
+OL,4, 03:25 Terra X
+OL,5,       Eisige Welten II ............G370
+OL,6,       AntarktisCUT
+OL,7,F04:05 Bares f}r Rares -
+OL,8,      FLieblingsst}cke .............F362
+OL,9,      FDie Tr|del-Show mit Horst Lichter
+OL,10,      CUT
+OL,11, 04:20 Im Bann der Schneek|niginCUT
+OL,12,      CADG..........................G371
 OL,13,
 OL,14,
 OL,15,
@@ -25,5 +25,7 @@ OL,20,
 OL,21,
 OL,22,
 OL,23,D]G300 <-       A]G             -> 354G
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

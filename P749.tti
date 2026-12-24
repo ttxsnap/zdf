@@ -5,27 +5,27 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/10
 OL,2,D]G Programm          Untertitel
-OL,4,       CMittwoch, 23. Dezember
-OL,5, 04:45  hallo deutschland
-OL,6,F05:15  Die Kinder von Bullerb}
-OL,7,       FEin richtig sch|nes
-OL,8,       FWeihnachtsfest
-OL,9,       CDonnerstag, 24. Dezember
-OL,10, 05:40  Morgen, Findus, wird's was geben
-OL,11,        Zeichentrickspielfilm nach dem
-OL,12,        Kinderbuch von Sven Nordqvist
-OL,13,F06:55  Der Gr}ffelo
-OL,14,       FKleine Maus auf gro~er Mission
-OL,15, 07:20  Die Vogelscheuchenhochzeit
-OL,16,        Nach dem Kinderbuch von Julia
-OL,17,        Donaldson und Axel Scheffler
-OL,18,F07:45  Niko 2 - Kleines Rentier, gro~er
-OL,19,       FHeld
-OL,20,       F3D-Animationsspecial
+OL,4,       CDonnerstag, 24. Dezember
+OL,5, 10:10  Pippi Langstrumpf
+OL,6,F11:45  ZDFheute
+OL,7, 11:50  Michel in der Suppensch}ssel
+OL,8,F13:20  Michel bringt die Welt in
+OL,9,       FOrdnung
+OL,10, 14:55  ZDFheute
+OL,11,F15:00  Der magische Apfel
+OL,12, 16:30  Das Traumschiff
+OL,13,        Uruguay
+OL,14,        Liebesfilm D/2017
+OL,15,F18:00  Weihnachten mit dem
+OL,16,       FBundespr{sidenten
+OL,17,       FEin festliches Konzert aus der
+OL,18,       FMarienkirche in Wolfenb}ttel
+OL,19, 19:00  heute
+OL,20,F19:14  Wetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IRmJBHfbnjBHfJrjBHF`uJCHfjwjCHFPzjC
-OL,26,AHfbzKDHfj
+OL,26,@}Ha|IRmJHHFHnjHHfbojHHFhpjIHFPrJJHfjsjJ
+OL,26,AHF@tJKHFXwJLHF@{jLHF@|jLHFJ|kLHfJ
 PN,74902
 SC,0002
 PS,8240
@@ -33,27 +33,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 2/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 08:55  Niko 3 - Reise zu den
-OL,6,        Polarlichtern
-OL,7,        3D-Animationsspecial
-OL,8,F10:10  Pippi Langstrumpf
-OL,9, 11:45  ZDFheute
-OL,10,F11:50  Michel in der Suppensch}ssel
-OL,11, 13:20  Michel bringt die Welt in
-OL,12,        Ordnung
-OL,13,F14:55  ZDFheute
-OL,14, 15:00  Der magische Apfel
-OL,15,F16:30  Das Traumschiff
-OL,16,       FUruguay
-OL,17,       FLiebesfilm D/2017
-OL,18, 18:00  Weihnachten mit dem
-OL,19,        Bundespr{sidenten
-OL,20,        Ein festliches Konzert aus der
-OL,21,        Marienkirche in Wolfenb}ttel
+OL,5, 19:15  Terra X
+OL,6,        Nordamerikas versteckte
+OL,7,        Paradiese
+OL,8,        Film von Anja Kindler und Iris
+OL,9,        Gesang
+OL,10,F20:15  Der "Bares f}r Rares"-
+OL,11,       FWeihnachtsabend - mit Horst
+OL,12,       FLichter
+OL,13, 22:30  Evangelische Christvesper
+OL,14,        Gott ist in den Rosen
+OL,15,F23:15  ZDFheute
+OL,16, 23:20  Nord Nord Mord - Sievers und die
+OL,17,        Stille Nacht
+OL,18,        Krimireihe D/2021
+OL,19,F00:50  James Bond 007 - GoldenEye
+OL,20,       FGB/1995
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IRmJDHfjpJHHFHqjHHfbrjHHFhsjIHFPuJJ
-OL,26,AHfjvjJHF@wJKHFXzJLHF@zkLHF@
+OL,26,@}Ha|IRmjLHfJrJPHfJuJQHFXwjQHfJxjQHFP|iR
+OL,26,A{J@HFh{KAHfj
 PN,74903
 SC,0003
 PS,8240
@@ -61,59 +60,30 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 19:00  heute
-OL,6,F19:14  Wetter
-OL,7, 19:15  Terra X
-OL,8,        Nordamerikas versteckte
-OL,9,        Paradiese
-OL,10,        Film von Anja Kindler und Iris
-OL,11,        Gesang
-OL,12,F20:15  Der "Bares f}r Rares"-
-OL,13,       FWeihnachtsabend - mit Horst
-OL,14,       FLichter
-OL,15, 22:30  Evangelische Christvesper
-OL,16,        Gott ist in den Rosen
-OL,17,F23:15  ZDFheute
-OL,18, 23:20  Nord Nord Mord - Sievers und die
-OL,19,        Stille Nacht
-OL,20,        Krimireihe D/2021
+OL,5, 02:55  Terra X
+OL,6,        Sebastian Str|bel - Menschen der
+OL,7,        Anden
+OL,8,        D}nne Luft
+OL,9,F03:40  Bares f}r Rares -
+OL,10,       FLieblingsst}cke
+OL,11,       FDie Tr|del-Show mit Horst
+OL,12,       FLichter
+OL,13, 04:20  Lotta zieht um
+OL,14,       CFreitag, 25. Dezember
+OL,15,F05:40  Pippi au~er Rand und Band
+OL,16, 07:05  Michel muss mehr M{nnchen machen
+OL,17,F08:35  Aschenputtel
+OL,18,       FFrei nach dem M{rchen der Br}der
+OL,19,       FGrimm
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IRmjLHF@njLHFJojLHfJtJPHfJwJQHFXyjQ
-OL,26,AHfJzjQHFPzK@HFh
+OL,26,@}Ha|iRmJAHfjqjAHF`uJBHFPwjBHF`xjCHfByJD
+OL,26,AHfZyKHHF@
 PN,74904
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/10
-OL,2,D]G Programm          Untertitel
-OL,4,       CDonnerstag, 24. Dezember
-OL,5, 00:50  James Bond 007 - GoldenEye
-OL,6,        GB/1995
-OL,7,F02:55  Terra X
-OL,8,       FSebastian Str|bel - Menschen der
-OL,9,       FAnden
-OL,10,       FD}nne Luft
-OL,11, 03:40  Bares f}r Rares -
-OL,12,        Lieblingsst}cke
-OL,13,        Die Tr|del-Show mit Horst
-OL,14,        Lichter
-OL,15,F04:20  Lotta zieht um
-OL,16,       CFreitag, 25. Dezember
-OL,17, 05:40  Pippi au~er Rand und Band
-OL,18,F07:05  Michel muss mehr M{nnchen machen
-OL,19, 08:35  Aschenputtel
-OL,20,        Frei nach dem M{rchen der Br}der
-OL,21,        Grimm
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iRmJ@HFhoJAHfjsjAHF`wJBHFPyjBHF`zjC
-OL,26,AHfB{JDHfZ{KHHF@
-PN,74905
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 10:00  Weihnachten in Rom
@@ -136,11 +106,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iRmJHHF@pJIHFXqJIHfZtJJHfByjJHfZzjJ
 OL,26,AHF`zkKHFH
-PN,74906
-SC,0006
+PN,74905
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 17:10  Bares f}r Rares -
@@ -161,11 +131,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@vdISOh}Ha|iRmjKHFHqjLHF@sjLHFDujLHfJyJP
 OL,26,AHfJzjQHfRzkQHFX
-PN,74907
-SC,0007
+PN,74906
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 23:30  Neuschwanstein: M{rchen werden
@@ -189,11 +159,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iRmjQHFX|ISqJ@HFhtJAHfZwjAHfRzJBHfB
 OL,26,AzKBHFP
-PN,74908
-SC,0008
+PN,74907
+SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 8/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 04:20  Im Bann der Schneek|nigin
@@ -216,11 +186,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmJBHFPpjBHfbrJCHFHtJCHfZwjCHfbxjD
 OL,26,AHF@xKHHF`
-PN,74909
-SC,0009
+PN,74908
+SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 10:40  Rapunzel und die R}ckkehr der
@@ -244,11 +214,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmJHHF`oJIHFDpJIHFHqjIHfbsjJHfItjJ
 OL,26,AHfJwJKHfbyJLHfJ|jLHF@|kLHfJ
-PN,74910
-SC,0010
+PN,74909
+SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G10/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 19:15  Album 2026 - Bilder eines Jahres
@@ -272,3 +242,27 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmjLHfJoJPHfJrjPHfbujQHfJvjQHFP|iS
 OL,26,Ayj@HFP|jAHfJ|KBHfb
+PN,74910
+SC,0010
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G10/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CSamstag, 26. Dezember
+OL,5, 04:45  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,       CSonntag, 27. Dezember
+OL,10,F05:35  Bibi & Tina - M{dchen gegen
+OL,11,       FJungs
+OL,12, 07:15  Heidi
+OL,13,        Familienfilm D/CH/FRA/2015
+OL,14,F09:03  37`Leben
+OL,15,       FUnsere WG - unser Fest
+OL,16, 09:30  Katholischer Gottesdienst
+OL,17,        Freut euch! Jetzt erst recht!
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iSmJBHfbrjBHfZtjCHfJvjDHfAxjDHFXxKH
+OL,26,AHfJ

@@ -1,29 +1,45 @@
 DE,ZDF HD
-PN,36800
-SC,0000
+PN,36801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  20:15 - 22:30 Uhr          EXVPSX2015G
-OL,5,FFDer "Bares f}r Rares"-Weihnachtsabend
-OL,6,FF- mit Horst LichterCUT
-OL,7,
-OL,8, Heiligabend im H{ndlerraum feiert Horst
-OL,9, Lichter mit Experten, H{ndlern und dem
-OL,10, Sternekoch Nelson M}ller. Zusammen ko-
-OL,11, chen, erz{hlen und lachen sie, ein ge-
-OL,12, lungener Weihnachtsabend mit Freunden.
-OL,13,
-OL,14,FFr|hlich und besinnlich wird es, wenn
-OL,15,FHorst Lichter und die Bares-Familie ih-
-OL,16,Fre pers|nlichen Weihnachtsrituale und
-OL,17,FAnekdoten aus der Kindheit erz{hlen.
-OL,18,FSie blicken auf besondere Momente aus
-OL,19,Fdem "Bares"-Jahr zur}ck und genie~en
-OL,20,FNelson M}llers Festessen.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  00:50 - 02:35 Uhr          EXVPSX0050G
+OL,5,FFJames Bond 007 - Der Morgen stirbt nie
+OL,6,FFGB/USA/1997CUT AD 5.1 2K
+OL,8, Ein machtbesessener Medienmogul will
+OL,9, sein Imperium auf die ganze Welt aus-
+OL,10, weiten und versucht, Gro~britannien und
+OL,11, China in einen Krieg zu verwickeln. Ei-
+OL,12, ne heikle Mission f}r James Bond.
+OL,14,FEr wird beauftragt, diesen irrwitzigen
+OL,15,FPlan, bei dem Satelliten manipuliert
+OL,16,Fund ein Stealth-Schiff eingesetzt wer-
+OL,17,Fden, zu vereiteln. Zu Hilfe kommen ihm
+OL,18,Fdabei eine ehemalige Geliebte, die nun
+OL,19,Fmit seinem Gegner verheiratet ist, und
+OL,20,Feine kampferprobte chinesische Agentin.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
+PN,36802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  00:50 - 02:35 Uhr          EXVPSX0050G
+OL,5,FFJames Bond 007 - Der Morgen stirbt nie
+OL,6,FFGB/USA/1997CUT AD 5.1 2K
+OL,8, James Bond ........ Pierce Brosnan
+OL,9, Elliot Carver ..... Jonathan Pryce
+OL,10, Wai Lin ........... Michelle Yeoh
+OL,11, Paris Carver ...... Teri Hatcher
+OL,12, M ................. Judi Dench
+OL,13, Miss Moneypenny ... Samantha Bond
+OL,15,FRegie: Roger Spottiswoode
+OL,16,FBuch/Autor: Bruce Feirstein
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

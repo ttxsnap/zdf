@@ -1,30 +1,50 @@
 DE,ZDF HD
-PN,32100
-SC,0000
+PN,32101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  23:00 - 00:00 Uhr          EXVPSX2300G
-OL,5,FFWelke & Pastewka - Wiedersehen macht
-OL,6,FFFreude!CUT
-OL,8, Oliver Welke und Bastian Pastewka be-
-OL,9, gr}~en in "Wiedersehen macht Freude!"
-OL,10, Moderatorin und Comedienne Hella von
-OL,11, Sinnen.
-OL,12,
-OL,13,FNeben ]berraschungen der Redaktion
-OL,14,Fbringen Olli, Bastian und Hella von
-OL,15,FSinnen auch Highlights ihrer Fernseh-
-OL,16,Fhistorie mit.
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  23:20 - 00:50 Uhr          EXVPSX2320G
+OL,5,FFNord Nord Mord - Sievers und die
+OL,6,FFStille Nacht
+OL,7,FFKrimireihe D/2021CUT AD
+OL,9, Zwischen dem vierten Advent und Hei-
+OL,10, ligabend wird es stiller auf Sylt. Aber
+OL,11, nicht f}r alle: Der Besitzer des Tradi-
+OL,12, tionsunternehmens Betten Reuter liegt
+OL,13, tot neben dem ge|ffneten Wandtresor.
+OL,15,FSeine Ehefrau Regina und seine Tochter
+OL,16,FFreya sagen aus, sie seien von zwei
+OL,17,Fverkleideten Weihnachtsm{nnern }berfal-
+OL,18,Flen worden. Einer von ihnen habe Reuter
+OL,19,Ferschossen. Ein pikanter Fall f}r die
+OL,20,FSylter Kommissare, denn Hinnerk Feld-
+OL,21,Fmann ist mit Freya heimlich liiert.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  23:20 - 00:50 Uhr          EXVPSX2320G
+OL,5,FFNord Nord Mord - Sievers und die
+OL,6,FFStille Nacht
+OL,7,FFKrimireihe D/2021CUT AD
+OL,9, Carl Sievers ...... P. H. Brix
+OL,10, Ina Behrendsen .... Julia Brendler
+OL,11, Hinnerk Feldmann .. Oliver Wnuk
+OL,12, Tabea Krawinkel ... V. Trauttmansdorff
+OL,13, Dr. Karp .......... Anne Weber
+OL,14, Freya Reuter ...... Lena D|rrie
+OL,16,FRegie: Sven Nagel
+OL,17,FBuch/Autor: Thomas O. Walendy
+OL,18,FKamera: Heinz Wehsling
+OL,19,FSchnitt: Johannes Sch{fer
+OL,20,FMusik: Mario Grigorov
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

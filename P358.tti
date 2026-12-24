@@ -1,43 +1,31 @@
 DE,ZDF HD
-PN,35801
-SC,0001
+PN,35800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  07:45 - 08:55 Uhr          EXVPSX0745G
-OL,5,FFNiko 2 - Kleines Rentier, gro~er Held
-OL,6,CCUT AD 5.1
-OL,8, Niko, das kleine Rentier, hat gro~en
-OL,9, [rger mit seinem kleinen Stiefbruder
-OL,10, Jonni, den der neue Mann seiner Mutter
-OL,11, Oona mit in die Beziehung gebracht hat.
-OL,13,FEr st|rt ihn nicht nur bei seinen Aben-
-OL,14,Fteuern, sondern tut so, als w{re Oona
-OL,15,Fauch seine Mutter. Als Jonni jedoch von
-OL,16,Fb|sen Adlern entf}hrt wird, z|gert Niko
-OL,17,Fkeine Sekunde und st}rzt sich in das
-OL,18,Fgef{hrliche Abenteuer, Jonni den Klauen
-OL,19,Fder Entf}hrer zu entrei~en.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  10:00 - 12:30 Uhr          EXVPSX1000G
+OL,5,FFWeihnachten in Rom
+OL,6,FFGottesdienst und Segen Urbi et Orbi
+OL,7,FFmit Papst Leo XIV.CUT
+OL,8,
+OL,9, Papst Leo XIV. feiert am Weihnachtstag
+OL,10, einen feierlichen Gottesdienst im Pe-
+OL,11, tersdom. Im Anschluss spendet er den
+OL,12, Segen Urbi et Orbi und richtet seine
+OL,13, Weihnachtsbotschaft an die Welt.
+OL,14,
+OL,15,FTraditionell wenden sich die P{pste zum
+OL,16,FFest mit einer speziellen Friedensbot-
+OL,17,Fschaft an die Menschen. F}r Leo XIV.
+OL,18,Fsind Vers|hnung und Frieden zentrale
+OL,19,FThemen seines Pontifikats. Entsprechend
+OL,20,Fsucht er den Dialog zu den M{chtigen in
+OL,21,FPolitik und Gesellschaft.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  07:45 - 08:55 Uhr          EXVPSX0745G
-OL,5,FFNiko 2 - Kleines Rentier, gro~er Held
-OL,6,CCUT AD 5.1
-OL,8, Trickfigur: ....... mit der Stimme von:
-OL,9, Niko .............. David Kunze
-OL,10, Wilma ............. Yvonne Catterfeld
-OL,11, und andere
-OL,13,FRegie: Kari Juusonen
-OL,14,FBuch/Autor: Hannu Toumainen, Marteinn
-OL,15,FThorisson
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

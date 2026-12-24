@@ -3,27 +3,29 @@ PN,36600
 SC,0000
 PS,8240
 OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  19:00 - 19:14 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  20:15 - 23:25 Uhr          EXVPSX2015G
+OL,5,FFDie Helene Fischer-ShowCUT AD 5.1
 OL,6,
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, te ]berblick aus der Nachrichtenredak-
-OL,9, tion des ZDF mit Vertiefung und Einord-
-OL,10, nung zu den wichtigsten Ereignissen in
-OL,11, Deutschland und der Welt.
+OL,7, Ein unvergesslicher Weihnachtsabend:
+OL,8, Helene Fischer pr{sentiert ihre atembe-
+OL,9, raubende Show mit nationalen und inter-
+OL,10, nationalen Stars aus der Messehalle
+OL,11, D}sseldorf.
 OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
+OL,13,FDas Publikum erwartet ein Programm mit
+OL,14,Fbesonderer Musik, }berraschenden Cho-
+OL,15,Freografien und Duetten, ber}hrenden Mo-
+OL,16,Fmenten und einzigartigen Highlights.
+OL,17,FDie Sendung ist eine Gemeinschaftspro-
+OL,18,Fduktion von ZDF, ORF und SRF.
 OL,19,
 OL,20,
 OL,21,
 OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

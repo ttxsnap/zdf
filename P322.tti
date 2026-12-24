@@ -1,31 +1,40 @@
 DE,ZDF HD
-PN,32200
-SC,0000
+PN,32201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  00:00 - 00:15 Uhr          EXVPSX0000G
-OL,5,FFheute journal update
-OL,6,
-OL,7, Die aktualisierte Sp{tausgabe des "heu-
-OL,8, te journal" rundet den Nachrichtentag
-OL,9, im ZDF ab - mit den neuesten Nachrich-
-OL,10, ten, Hintergrundberichten, Schaltge-
-OL,11, spr{chen und Interviews.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  00:50 - 02:55 Uhr          EXVPSX0050G
+OL,5,FFJames Bond 007 - GoldenEye
+OL,6,FFGB/1995CUT AD 5.1 2K
+OL,8, Im Jahr 1986 infiltrieren James Bond
+OL,9, und sein Partner 006, Alec Trevelyan,
+OL,10, eine sowjetische Waffenfabrik.
+OL,12,FW{hrend der Mission scheint Trevelyan
+OL,13,Fvon Colonel Ourumov get|tet zu werden,
+OL,14,Fw{hrend Bond die Flucht gelingt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qdEKOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  00:50 - 02:55 Uhr          EXVPSX0050G
+OL,5,FFJames Bond 007 - GoldenEye
+OL,6,FFGB/1995CUT AD 5.1 2K
+OL,8, James Bond ........ Pierce Brosnan
+OL,9, Natalya Simonova .. Izabella Scorupco
+OL,10, Alec Trevelyan .... Sean Bean
+OL,11, Xenia Onatopp ..... Famke Janssen
+OL,12, M ................. Judi Dench
+OL,13, Miss Monneypenny .. Samantha Bond
+OL,15,FRegie: Martin Campbell
+OL,16,FBuch/Autor: Jeffrey Caine, Bruce Feir-
+OL,17,Fstein
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

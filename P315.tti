@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,31500
-SC,0000
+PN,31501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  21:45 - 22:15 Uhr          EXVPSX2145G
-OL,5,FFheute journal
-OL,6,FFWetterCUT
-OL,7,
-OL,8,V(FNeue Angriffswelle auf Ukraine
-OL,9,   Stromausf{lle in Kiew
-OL,10,V(FBelastung durch steigende Preise
-OL,11,   Familien unter Druck
-OL,12,V(FTod von Clint Eastwood
-OL,13,   Erinnerung an eine Legende
-OL,14,
-OL,15,FModeration: Dunja Hayali
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  15:00 - 16:30 Uhr          EXVPSX1500G
+OL,5,FFDer magische ApfelCUT AD 5.1
+OL,7, Die junge Heilerin Hannah tr{umt von
+OL,8, Freiheit. Als dunkle M{chte das K|nig-
+OL,9, reich bedrohen, entdeckt sie, wie viel
+OL,10, in ihr steckt.
+OL,12,FAm K|nigshof begegnet Hannah dem erfin-
+OL,13,Fderischen Prinzen Albert und freundet
+OL,14,Fsich mit Dalia an, der Tochter einer
+OL,15,Fm{chtigen Priesterin. Gemeinsam geraten
+OL,16,Fsie in einen Konflikt, der das Reich
+OL,17,Fver{ndert.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@vdEKrp
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  15:00 - 16:30 Uhr          EXVPSX1500G
+OL,5,FFDer magische ApfelCUT AD 5.1
+OL,7, Hannah ............ Viktoria Juristova
+OL,8, Prinz Albert ...... Adam Joura
+OL,9, Helena ............ Anna Javorkova
+OL,10, Moriana ........... Kristina Turjanova
+OL,11, Zora .............. Zuzana Kanocz
+OL,12, Matej ............. David Hartl
+OL,14,FRegie: Jakub Machala
+OL,15,FBuch/Autor: Vanda Feriancova, Katarina
+OL,16,FMolakova, Jakub Machala
+OL,17,FKamera: Nick Kollar
+OL,18,FSchnitt: Alena Spustova, Libor Nemes-
+OL,19,Fkal, Josef Erla
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@odLYrwbyfrpqDQbrprDMZrtfrpsdO_rwwDN\rp
+OL,26,AdrtxDBDrpHrpyDIRrpzdKWrpdy

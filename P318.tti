@@ -1,40 +1,31 @@
 DE,ZDF HD
-PN,31801
-SC,0001
+PN,31800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFbesseresser: Die Wahrheit }ber Iglo
-OL,6,FFFood Stories mit Sebastian LegeCUT
-OL,8, "Captain Iglo" gilt als Werbeikone.
-OL,9, Dank ihm ist Iglo zur beliebtesten Mar-
-OL,10, ke im Tiefk}hlfach geworden. Sebastian
-OL,11, Lege zeigt, mit welchen Tricks Iglo un-
-OL,12, ser Vertrauen gewonnen hat.
-OL,14,FKaum eine Marke steht so sehr f}r Tief-
-OL,15,Fk}hlgerichte wie Iglo. So gut wie jeder
-OL,16,Fkennt die Fischst{bchen, den Spinat mit
-OL,17,Fdem Blubb und das Schlemmerfilet. Se-
-OL,18,Fbastian Lege, Florian Reza und Lilly
-OL,19,FTemme l}ften das Geheimnis von Iglos
-OL,20,FErfolg.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
+OL,5,FFTerra X
+OL,6,FFNordamerikas versteckte Paradiese
+OL,7,FFFilm von Anja Kindler und Iris Gesang
+OL,8,CCUT AD
+OL,9,
+OL,10, Die unber}hrten Landschaften Nordameri-
+OL,11, kas z{hlen zu den sch|nsten unserer Er-
+OL,12, de. "Terra X" entf}hrt in abgelegene,
+OL,13, menschenleere und wilde Gegenden in Ka-
+OL,14, nada und den USA.
+OL,15,
+OL,16,FAnja Kindler und Iris Gesang unterneh-
+OL,17,Fmen eine fantastische Reise zu unter-
+OL,18,Fschiedlichsten Landschaften. Vom hohen
+OL,19,FNorden des nordamerikanischen Kontin-
+OL,20,Fents bis weit in den Wilden Westen, den
+OL,21,Fentlegenen Osten und tief in den S}den.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFbesseresser: Die Wahrheit }ber Iglo
-OL,6,FFFood Stories mit Sebastian LegeCUT
-OL,8,FKamera: Markus M}ller, Andre Beckers-
-OL,9,Fj}rgen
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@pDN\rr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

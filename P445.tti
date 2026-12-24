@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,4,CTop 10 ZDF  G22.12.2026     CMio.  MA %
-OL,6,G 1 Die Rosenheim-Cops 19:26  3,515 17,6
-OL,7,F 2 Pretty Woman       20:14  3,325 14,6
-OL,8,G 3 heute              18:59  3,114 17,9
-OL,9,F 4 SOKO K|ln          18:08  3,101 19,6
-OL,10,G 5 heute journal      22:07  2,944 15,0
-OL,11,F 6 Die Rosenheim-Cops 16:13  2,632 26,0
-OL,12,G 7 hallo deutschland  17:14  2,253 18,1
-OL,13,F 8 heute - in Europa  15:58  2,247 24,7
-OL,14,G 9 Bares f}r Rares    15:05  2,069 24,3
-OL,15,F10 heute              16:59  1,995 18,5
+OL,4,CTop 10 ZDF  G23.12.2026     CMio.  MA %
+OL,6,G 1 Friesland - ...    20:14  5,911 25,4
+OL,7,F 2 heute journal      21:44  3,223 14,9
+OL,8,G 3 SOKO Wismar        18:06  3,112 20,2
+OL,9,F 4 heute              18:59  3,027 17,5
+OL,10,G 5 Die Rosenheim-Cops 16:13  2,448 23,4
+OL,11,F 6 Bares f}r Rares    15:05  2,168 22,8
+OL,12,G 7 hallo deutschland  17:13  2,121 17,0
+OL,13,F 8 heute - in Europa  15:58  2,110 21,5
+OL,14,G 9 besseresser: Die W 19:27  1,959 10,1
+OL,15,F10 heute              16:59  1,927 17,2
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]        A]GTop 5 ZDFneo & ZDFinfo ->
 PN,44502
@@ -24,16 +24,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CTop 5 ZDFneoG22.12.2026     CMio.  MA %
-OL,6,G1 Inspector Barnaby   20:15  1,050  4,6
-OL,7,F2 Inspector Barnaby   21:50  0,891  5,1
-OL,8,G3 Inspector Barnaby   23:24  0,550  6,4
-OL,9,F4 Schwarzwaldklinik   17:23  0,287  2,3
-OL,10,G5 Schwarzwaldklinik   18:05  0,286  1,8
-OL,12,CTop 5 ZDFinfoG22.12.2026
-OL,14,G1 Wissenschaft extrem 19:30  0,365  1,8
-OL,15,F2 Die Deutschen II: L 18:02  0,313  2,0
-OL,16,G3 Wissenschaft extrem 18:46  0,302  1,7
-OL,17,F4 Wissenschaft extrem 20:15  0,217  1,0
-OL,18,G5 Die sieben Superkri 15:06  0,213  2,5
+OL,4,CTop 5 ZDFneoG23.12.2026     CMio.  MA %
+OL,6,G1 Wilsberg            21:43  1,001  5,4
+OL,7,F2 Wilsberg            20:15  0,613  2,6
+OL,8,G3 Die drei goldenen D 13:55  0,388  4,7
+OL,9,F4 Schwarzwaldklinik   19:31  0,366  1,9
+OL,10,G5 Schwarzwaldklinik   18:06  0,322  2,1
+OL,12,CTop 5 ZDFinfoG23.12.2026
+OL,14,G1 Schindlers Liste -  18:44  0,206  1,2
+OL,15,F2 ]berleben hinter Gi 15:49  0,181  1,8
+OL,16,G3 Hitlers Sklaven: Au 19:29  0,180  0,9
+OL,17,F4 Verbotene Liebe - Q 22:29  0,169  1,0
+OL,18,G5 ]berleben hinter Gi 16:31  0,162  1,5
 OL,23,D]    A]GMarktanteile Vormittag -> 446

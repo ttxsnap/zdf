@@ -4,43 +4,47 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
-OL,2,D]GZDFvision  Mittwoch, 23. Dezember
-OL,4, 05:20  Herr Bergmanns Rotk{ppchen
-OL,5,C05:50  Oliver Maass
-OL,6,       CDas Spiel mit der Zaubergeige
-OL,7,       C(1) 4:3
-OL,8, 06:40  Oliver Maass
-OL,9,        Das Spiel mit der Zaubergeige
-OL,10,        (2)C4:3
-OL,11,C07:30  Oliver Maass
-OL,12,       CDas Spiel mit der Zaubergeige
-OL,13,       C(3) 4:3
-OL,14, 08:25  Oliver Maass
-OL,15,        Das Spiel mit der Zaubergeige
-OL,16,        (4)C4:3
-OL,17,C09:15  Oliver Maass
-OL,18,       CDas Spiel mit der Zaubergeige
-OL,19,       C(5) 4:3
-OL,23,D]G             A]Gab 10:05 Uhr -> 716/2
+OL,2,D]GZDFvision  Donnerstag, 24. Dezember
+OL,4, 05:30  Nesth{kchen
+OL,5,        Teil 1C4:3
+OL,6,C06:20  Nesth{kchen
+OL,7,       CTeil 2 4:3
+OL,8, 07:15  Nesth{kchen
+OL,9,        Teil 3C4:3
+OL,10,C08:05  Nesth{kchen
+OL,11,       CTeil 4 4:3
+OL,12, 08:55  Nesth{kchen
+OL,13,        Teil 5C4:3
+OL,14,C09:45  Nesth{kchen
+OL,15,       CTeil 6 4:3
+OL,16, 10:35  Die Schwarzwaldklinik
+OL,17,        Eine starke FrauCUT 4:3
+OL,18,C11:20  Die Schwarzwaldklinik
+OL,19,       CSorge um Benjamin UT 4:3
+OL,20, 12:00  Die Schwarzwaldklinik
+OL,21,        Die n{chste GenerationCUT 4:3
+OL,23,D]G             A]Gab 13:45 Uhr -> 716/2
 PN,71602
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
-OL,2,D]GZDFvision  Mittwoch, 23. Dezember
-OL,4, 10:05  Oliver Maass
-OL,5,        Das Spiel mit der Zaubergeige
-OL,6,        (6)C4:3
-OL,7,C11:00  Die Schneek|nigin
-OL,8,       CFrei nach dem M{rchen von Hans
-OL,9,       CChristian Andersen UT AD
-OL,10, 12:25  Die Goldene Gans
-OL,11,        Eine M{rchenkom|die nach den
-OL,12,        Br}dern GrimmCUT AD 5.1
-OL,13,C13:55  Die drei goldenen Dukaten UT AD
-OL,14,       C5.1
-OL,15, 15:15  Die Schwarzwaldklinik
-OL,16,        HafturlaubCUT 4:3
-OL,17,C16:00  Die Schwarzwaldklinik
-OL,18,       CAuf Leben und Tod UT 4:3
-OL,23,D]G             A]Gab 16:40 Uhr -> 717
+OL,2,D]GZDFvision  Donnerstag, 24. Dezember
+OL,4, 13:45  Die Schwarzwaldklinik
+OL,5,        Neue ZeitenCUT 4:3
+OL,6,C15:20  Das gr|~te Fest des Jahres
+OL,7,       CWeihnachten bei unseren
+OL,8,       CFernsehfamilien 4:3
+OL,9, 16:45  Der treue Johannes
+OL,10,        Frei nach einem M{rchen der
+OL,11,        Br}der GrimmC4:3
+OL,12,C18:15  Stille Nacht - Ein Kaminfeuer
+OL,13, 20:15  Ich heirate eine Familie . . .
+OL,14,        1 + 1 = 5 (1)CUT 4:3
+OL,15,C21:00  Ich heirate eine Familie . . .
+OL,16,       C1 + 1 = 5 (2) UT 4:3
+OL,17, 21:45  Ich heirate eine Familie . . .
+OL,18,        Der Alltag beginntCUT 4:3
+OL,19,C22:25  Ich heirate eine Familie . . .
+OL,20,       CKinderkrankheiten UT 4:3
+OL,23,D]G             A]Gab 23:10 Uhr -> 717

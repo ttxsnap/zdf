@@ -3,7 +3,7 @@ PN,74701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CDonnerstag, 24. Dezember
 OL,5, 16:30  Das Traumschiff
@@ -31,7 +31,7 @@ PN,74702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CFreitag, 25. Dezember
 OL,5, 15:40  Das Traumschiff
@@ -59,7 +59,7 @@ PN,74703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 21:45  Kreuzfahrt ins Gl}ck
@@ -87,7 +87,7 @@ PN,74704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 28. Dezember
 OL,5, 22:55  Stockholm Bloodbath
@@ -112,7 +112,7 @@ PN,74705
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CDonnerstag, 31. Dezember
 OL,5, 11:20  Rosamunde Pilcher: Vollkommen
@@ -138,7 +138,7 @@ PN,74706
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CFreitag, 1. Januar
 OL,5, 21:45  Kreuzfahrt ins Gl}ck
@@ -162,7 +162,7 @@ PN,74707
 SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/7
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/8
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSonntag, 3. Januar
 OL,5, 20:15  Rosamunde Pilcher: F}r immer
@@ -186,3 +186,16 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqiAmJPHfJrJQHfJqIBvJPHfJyJQHfJqiB|J@
 OL,26,AHFH|k@Hfb
+PN,74708
+SC,0008
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/8
+OL,2,D]G Programm           Spielfilm
+OL,4,       CMontag, 4. Januar
+OL,5, 01:45  The Equalizer 3 - The Final
+OL,6,        Chapter
+OL,7,        USA/2023
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}HaqiBmj@HfbmkAHfR

@@ -66,14 +66,13 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 4/5
 OL,2,D]G  Sport  D]G    Champions League
 OL,4,BGruppe D
-OL,6,BDienstag, 8.Dezember
-OL,7,GASV Lube      -GTrentino           G3:2
-OL,9,BDonnerstag, 10.Dezember
-OL,10,GPr.Warszawa   -GMaaseik            G3:1
-OL,12,BMittwoch, 6.Januar
-OL,13,GMaaseik       -GASV Lube     B20:30 Uhr
-OL,15,BDonnerstag, 7.Januar
-OL,16,GTrentino      -GPr.Warszawa  B20:30 Uhr
+OL,6,BMittwoch, 6.Januar
+OL,7,GMaaseik       -GASV Lube     B20:30 Uhr
+OL,9,BDonnerstag, 7.Januar
+OL,10,GTrentino      -GPr.Warszawa  B20:30 Uhr
+OL,12,BMittwoch, 20.Januar
+OL,13,GPr.Warszawa   -GASV Lube     B20:30 Uhr
+OL,14,GTrentino      -GMaaseik      B20:30 Uhr
 OL,18,BStand: 10.Dezember
 OL,19,G 1.Pr.Warszawa       1  1  0   3:1    3
 OL,20,B 2.ASV Lube          1  1  0   3:2    2

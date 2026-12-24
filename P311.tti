@@ -1,30 +1,50 @@
 DE,ZDF HD
-PN,31100
-SC,0000
+PN,31101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  14:00 - 14:15 Uhr          EXVPSX1400G
-OL,5,FFheute - in Deutschland
-OL,6,
-OL,7,V(FWeihnachtsmarkt mit Besucherr}ckgang
-OL,8,   Verregnete Bilanz der Budenbesitzer
-OL,9,V(FNach dem Tresorraub in Gelsenkirchen
-OL,10,   Gutachten belastet Sparkasse
-OL,11,V(FZuspruch und W{rme aus dem Bus
-OL,12,   Obdachlosen-Projekt in D}sseldorf
-OL,13,V(FModeration:
-OL,14,   Yve Fehring
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  08:55 - 10:10 Uhr          EXVPSX0855G
+OL,5,FFNiko 3 - Reise zu den PolarlichternCUT
+OL,6,CCAD 5.1
+OL,8, Niko hat seinen gr|~ten Traum erreicht:
+OL,9, Er ist Mitglied der fliegenden Truppe
+OL,10, des Weihnachtsmanns. Doch sein Gl}ck
+OL,11, ger{t ins Wanken, als Rentierm{dchen
+OL,12, Stella in die Truppe aufgenommen wird.
+OL,14,FZwischen den beiden entsteht zun{chst
+OL,15,FKonkurrenz, aus der sich nach und nach
+OL,16,Feine Freundschaft entwickelt. Schlie~-
+OL,17,Flich vertraut Niko Stella eines der
+OL,18,Fbestgeh}teten Geheimnisse des Nordens
+OL,19,Fan: das Versteck des Schlittens des
+OL,20,FWeihnachtsmanns.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  08:55 - 10:10 Uhr          EXVPSX0855G
+OL,5,FFNiko 3 - Reise zu den PolarlichternCUT
+OL,6,CCAD 5.1
+OL,8, Trickfigur: ....... mit der Stimme von:
+OL,9, Niko .............. Tom Erik Rosener
+OL,10, Wilma ............. Lucy Ebert
+OL,11, Wilma ............. Josefine Preu~
+OL,12, Julius ............ Olaf Reichmann
+OL,13, und andere
+OL,15,FRegie: Kari Juusonen, J|rgen Lerdam
+OL,16,FBuch/Autor: Kari Juusonen, Hannu Tuo-
+OL,17,Fmainen, Marteinn Thorisson
+OL,18,FSchnitt: Benjamin Mercer F.C.E.
+OL,19,FMusik: Eimear Noone, Craig Stuart Gar-
+OL,20,Ffinkle
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@wDLXo|{dDIrt

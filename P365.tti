@@ -1,39 +1,31 @@
 DE,ZDF HD
-PN,36501
-SC,0001
+PN,36500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  18:00 - 19:00 Uhr          EXVPSX1800G
-OL,5,FFWeihnachten mit dem Bundespr{sidenten
-OL,6,FFEin festliches Konzert aus der
-OL,7,FFMarienkirche in Wolfenb}ttelCUT
-OL,9, Das Weihnachtskonzert mit Bundespr{si-
-OL,10, dent Frank-Walter Steinmeier und First
-OL,11, Lady Elke B}denbender findet in diesem
-OL,12, Jahr in Wolfenb}ttel statt. Moderiert
-OL,13, wird der Abend von Johannes B. Kerner.
-OL,15,FInternational gefeierte Solistinnen und
-OL,16,FSolisten pr{sentieren ein Konzertpro-
-OL,17,Fgramm mit bekannten Weihnachtsliedern
-OL,18,Fund musikalischen ]berraschungen. Den
-OL,19,Ffestlichen Rahmen daf}r bietet die Ma-
-OL,20,Frienkirche in Wolfenb}ttel.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
+OL,5,FFTerra X
+OL,6,FFDie Arktis - Eisige Sch|nheit am Ende
+OL,7,FFder Welt
+OL,8,FFFilm von Freddie R|ckenhausCUT
+OL,9,
+OL,10, Gewaltige Gletscher, schimmernde Eis-
+OL,11, berge und endlose Weiten: Die Arktis
+OL,12, ist eine der spektakul{rsten Landschaf-
+OL,13, ten unseres Planeten.
+OL,14,
+OL,15,F"Terra X" geht auf eine au~ergew|hnli-
+OL,16,Fche Reise in den hohen Norden: mit Hun-
+OL,17,Fdeschlitten durch Gr|nland, zu Eisb{ren
+OL,18,Fund Walen, abgelegenen Siedlungen und
+OL,19,FForschungsstationen und auf einem Eis-
+OL,20,Fbrecher bis zum Nordpol.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  18:00 - 19:00 Uhr          EXVPSX1800G
-OL,5,FFWeihnachten mit dem Bundespr{sidenten
-OL,6,FFEin festliches Konzert aus der
-OL,7,FFMarienkirche in Wolfenb}ttelCUT
-OL,9,FRegie: Michael Maier
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@ndFMOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,29 +1,42 @@
 DE,ZDF HD
-PN,31300
-SC,0000
+PN,31301
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  15:05 - 16:00 Uhr          EXVPSX1505G
-OL,5,FFBares f}r Rares
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Wertvoll oder wertlos? Ob alter Krims-
-OL,9, krams oder edle Rarit{t: In Horst Lich-
-OL,10, ters Tr|del-Show kann jeder seltene
-OL,11, Fundst}cke aus Keller oder Garage
-OL,12, sch{tzen lassen.
-OL,13,
-OL,14,FDie Geschichte der Kuriosit{ten, viele
-OL,15,FSch{tze und noch mehr Rarit{ten, ham-
-OL,16,Fmerhartes Verhandeln mit Lachen, Tr{nen
-OL,17,Fund manchen ]berraschungen - das alles
-OL,18,Fbietet Horst Lichter in "Bares f}r Ra-
-OL,19,Fres".
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  11:50 - 13:20 Uhr          EXVPSX1150G
+OL,5,FFMichel in der Suppensch}sselCUT AD
+OL,7, Zu einer Zeit, in der man weder Strom,
+OL,8, Telefon noch Auto kannte, lebte auf dem
+OL,9, Kattult-Hof in der in Smaland gelegenen
+OL,10, Gemeinde L|nneberga ein kleiner blonder
+OL,11, Junge: Michel.
+OL,13,FMichel ist klug, fantasievoll und
+OL,14,Fselbstst{ndig. Leider richtet er mit
+OL,15,Fseinen Ideen viel Unheil an. Meistens
+OL,16,Fwill er gar keinen Streich aushecken,
+OL,17,Faber dann landet er zur Strafe doch
+OL,18,Fwieder im Schuppen und schnitzt Holzfi-
+OL,19,Fguren.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
+PN,31302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  11:50 - 13:20 Uhr          EXVPSX1150G
+OL,5,FFMichel in der Suppensch}sselCUT AD
+OL,7, Michel ............ Jan Ohlsson
+OL,8, Ida ............... Lena Wisborg
+OL,9, Vater Anton ....... Allan Edwall
+OL,10, Mutter Alma ....... Emy Storm
+OL,11, Alfred ............ Bj|rn Gustafson
+OL,12, Lina .............. Maud Hansson
+OL,14,FRegie: Olle Hellbom
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

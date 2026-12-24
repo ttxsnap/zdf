@@ -16,12 +16,15 @@ OL,11,GN.Y.Knicks    -GUtah Jazz      G114:127
 OL,12,GMemphis Griz. -GToronto Rapt.  G141:104
 OL,13,GN.Orleans P.  -GOklahoma Th.   G 98:108
 OL,14,GMilwauk.Bucks -GMinn.Timberw.  G 96:104
-OL,15,GPhoenix Suns  -GIndiana Pac.   E 71:99
-OL,16,GSacramento K. -GDallas Mavs    E 50:59
-OL,17,GL.A.Lakers    -GDenver Nugge.  E 58:71
-OL,18,GL.A.Clippers  -GG.S.Warriors   E 34:22
+OL,15,GPhoenix Suns  -GIndiana Pac.   G 82:111
+OL,16,GSacramento K. -GDallas Mavs    G111:117
+OL,17,GL.A.Lakers    -GDenver Nugge.  G110:132
+OL,18,GL.A.Clippers  -GG.S.Warriors   G114:109
 OL,19,B25.12.
 OL,20,GN.Y.Knicks    -GS.Antonio Sp.
 OL,21,GBoston Celt.  -GMiami Heat
+OL,22,
 OL,23,D]G420 <-              Tabellen -> 422
+OL,24,
+OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

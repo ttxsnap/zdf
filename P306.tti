@@ -1,29 +1,38 @@
 DE,ZDF HD
-PN,30600
-SC,0000
+PN,30601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
-OL,5,FFVolle Kanne - Service t{glichCUT
-OL,6,
-OL,7,V(FG{ste: Impulso Tenors
-OL,8,   Musiker
-OL,9,V(FGesundheitsupdate
-OL,10,   Dr. Christoph Specht informiert
-OL,11,V(FKaminkommode selbst gebaut
-OL,12,   Einsatz f}r Mick Wewers
-OL,13,V(FErwachsene und ihre Kuscheltiere
-OL,14,   Eine oft ganz besondere Beziehung
-OL,15,
-OL,16,FModeration: Florian Weiss
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  05:40 - 06:55 Uhr          EXVPSX0540G
+OL,5,FFMorgen, Findus, wird's was gebenCUT
+OL,7, Pettersson will seinem sprechenden Ka-
+OL,8, ter dessen hei~esten Weihnachtswunsch
+OL,9, erf}llen, n{mlich, dass Findus wie
+OL,10, menschliche Kinder von einem Weih-
+OL,11, nachtsmann beschert wird.
+OL,13,FDoch wie soll ein Weihnachtsmann die
+OL,14,Fbeiden besuchen, wo doch niemand wissen
+OL,15,Fdarf, dass Findus sprechen kann?
+OL,16,FSchlie~lich hat Pettersson eine Idee.
+OL,17,FEr will eine Maschine bauen, die einen
+OL,18,Fkleinen Weihnachtsmann zur Bescherung
+OL,19,Fausfahren soll.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
+PN,30602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 24. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  05:40 - 06:55 Uhr          EXVPSX0540G
+OL,5,FFMorgen, Findus, wird's was gebenCUT
+OL,7,FRegie: J|rgen Lerdam, Anders S|rensen
+OL,8,FBuch/Autor: Torbj|rn Jansson
+OL,9,FMusik: Wolfgang Simm
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

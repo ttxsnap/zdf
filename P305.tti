@@ -1,29 +1,42 @@
 DE,ZDF HD
-PN,30500
-SC,0000
+PN,30501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Mittwoch, 23. Dezember
-OL,3,                       EX1D102X231226Xss
-OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
-OL,5,FFZDF-MorgenmagazinCUT
-OL,6,
-OL,7, Das "ZDF-Morgenmagazin" - der Blick in
-OL,8, den Tag mit aktuellen, hintergr}ndigen
-OL,9, Berichten und Gespr{chen aus Politik,
-OL,10, Wirtschaft, Sport und Kultur. Live aus
-OL,11, dem ZDF-Hauptstadtstudio.
-OL,12,
-OL,13,FHalbst}ndlich informiert die "ZDFheute"
-OL,14,Faus Mainz. Hinzu kommen Service-Beitr{-
-OL,15,Fge mit Verbrauchertipps. Im "Moma-Cafe"
-OL,16,Ftreten Musiker live vor Publikum auf.
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,3,                       EX1D102X241226Xss
+OL,4,  05:15 - 05:40 Uhr          EXVPSX0515G
+OL,5,FFDie Kinder von Bullerb}CUT
+OL,7, In Bullerb} trifft man Vorbereitungen
+OL,8, f}r das Weihnachtsfest. Am Weihnachts-
+OL,9, morgen wird gebadet, und dann ziehen
+OL,10, die Kinder ihre feinsten Sachen an.
+OL,11, Sehns}chtig warten alle auf den Abend.
+OL,13,FAm n{chsten Tag ist ein Besuch bei Tan-
+OL,14,Fte Jenny vorgesehen. Dort k|nnen die
+OL,15,FKinder Schlittschuh laufen. Lasse gibt
+OL,16,Fmit seinen Eisk}nsten so sehr an, dass
+OL,17,Fer die Warnungen der anderen }berh|rt
+OL,18,Fund im Eis einbricht. Mit viel M}he
+OL,19,Fkann er gerettet werden.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@wDSfrr
+PN,30502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 23. Dezember
+OL,3,                       EX1D102X241226Xss
+OL,4,  05:15 - 05:40 Uhr          EXVPSX0515G
+OL,5,FFDie Kinder von Bullerb}CUT
+OL,7, Lisa .............. Linda Bergstr|m
+OL,8, Lasse ............. C. D. Wendenius
+OL,9, Bosse ............. Henrik Larsson
+OL,10, Ole ............... Harald L|nnbro
+OL,11, Britta ............ Ellen Demerus
+OL,12, Inga .............. Anna Sahlin
+OL,14,FRegie: Lasse Hallstr|m
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
