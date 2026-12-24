@@ -60,14 +60,15 @@ OL,9,G 5.M.Poluzzi            ITA          68
 OL,10,G  .
 OL,11,C 9.Y.Perach             GER          56
 OL,12,C10.A.Morgan             GER          52
-OL,14,BParallel GS (F)
-OL,15,G 1.S.Nadyrshina                     420
-OL,16,G 2.M.Dekker             NED         316
-OL,17,G 3.Z.Maderova           CZE         275
-OL,18,G 4.E.Caffont            ITA         251
-OL,19,G 5.L.Dalmasso           ITA         224
+OL,14,BSlalom (F)
+OL,15,G 1.L.Dalmasso           ITA         100
+OL,16,G 2.M.Travinicheva                    80
+OL,17,G 3.S.Nadyrshina                      60
+OL,18,G 4.Z.Maderova           CZE          50
+OL,19,G 5.M.Dekker             NED          45
 OL,20,G  .
-OL,21,C15.M.Hochreiter         GER          81
+OL,21,C20.M.Hochreiter         GER          13
+OL,22,C29.A.Buccioni           GER           4
 OL,23,D]G770 <-                    weiter ->
 PN,78404
 SC,0004
