@@ -1,35 +1,30 @@
 DE,ZDF HD
-PN,17601
-SC,0001
+PN,17600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GAm Donnerstag (Heiligabend) im Norden
-OL,5,Gund Nordosten teils aufgelockerte
-OL,6,GBew|lkung und trockene Abschnitte.
-OL,7,GSonst meist bedeckt mit schauerartig
-OL,8,Gverst{rkten Regenf{llen. Im Bergland
-OL,9,Gund an den Alpen teils ergiebiger
-OL,10,GRegen, oberhalb von 1000 bis 1500 m
-OL,11,GSchneefall. H|chstwerte zwischen 7 und
-OL,12,G12 Grad, im |stlichen Bergland um 4
-OL,13,GGrad. M{~iger bis frischer, in B|en
-OL,14,Gsteifer, teils st}rmischer Westwind.
-OL,15,GAuf den Gipfeln schwere Sturmb|en.  In
-OL,16,Gder Nacht zum Freitag meist bedeckt
-OL,17,Gund verbreitet Regen, im Bergland und
-OL,18,Gan den Alpen teils ergiebig, oberhalb
-OL,19,Grund 1200 m viel Schnee.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Freitag
+OL,3,
+OL,4,GAm Freitag (1. Weihnachtstag) meist
+OL,5,Gbedeckt, an den Alpen anhaltend
+OL,6,Gkr{ftiger Regen und auf 1500 bis 2000
+OL,7,Gm ansteigende Schneefallgrenze. Sonst
+OL,8,Gzeitweise leichter Regen oder
+OL,9,GSpr}hregen, teils auch trocken.
+OL,10,GH|chsttemperaturen zwischen 5 Grad im
+OL,11,GBayerwald und 13 Grad am Niederrhein.
+OL,12,GSchwacher bis m{~iger Wind aus West
+OL,13,Gbis S}dwest.  In der Nacht zum Samstag
+OL,14,Goft bedeckt, im Osten und an den Alpen
+OL,15,Gallm{hlich nachlassender Niederschlag
+OL,16,Gund nur noch |rtlich Spr}hregen.
+OL,17,GGebietsweise Nebel. Tiefstwerte
+OL,18,Gzwischen 11 und 5 Grad, im Bergland
+OL,19,Gund an den Alpen bis 2 Grad.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-PN,17602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GNur von Vorpommern bis Ostsachsen
-OL,5,Ggeringere Niederschlagsneigung.
-OL,6,GTemperaturr}ckgang auf 9 bis 3 Grad.
-OL,7,GNachlassender Wind.
-OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

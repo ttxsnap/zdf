@@ -3,24 +3,24 @@ PN,17100
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Mi 23.12.26 23:00 Uhr
+OL,2,D]G Wetter     Do 24.12.26 05:00 Uhr
 OL,3,
-OL,4,FWetter heute Nacht und Tiefstwerte
+OL,4,FWetter heute Vormittag und H|chstwerte
 OL,5,
-OL,6,                    GNorden    0` -   8`
-OL,7,Z^V    l|4 0 Vh0    GOsten    -1` -   6`
-OL,8,Z^V    zV}V|~=    GS}den     2` -   9`
-OL,9,Z^V "oVTVVVVTVV4   GWesten    1` -   9`
-OL,10,Z^V  ~VVVVVVTTT1
-OL,11,Z^V bVVVVVVVTTT}  _V|GSchneeregen,
-OL,12,Z^Th~TVVTVVVVVVT0    Gleichter Regen,
-OL,13,Z^VzTTVVVVVVVVV?5    GNieselregen
-OL,14,Z^VkTVVVVVVVV/' !
-OL,15,Z^V*TVVVVVVV}
-OL,16,Z^V"VVVVVVVVVt0
-OL,17,Z^V   VVVVVVVV}
-OL,18,Z^V  `VVVVVVV?%
-OL,19,Z^V  j/VVVV/o0
+OL,6,                    GNorden    5` -  10`
+OL,7,Z^V    l|4 0 Vh0    GOsten     5` -  10`
+OL,8,Z^V    zV}V|~=    GS}den     6` -  11`
+OL,9,Z^V "oVVVVVVVVV4   GWesten    7` -  11`
+OL,10,Z^V  ~VVVVVVVVV1
+OL,11,Z^V bVVVVVVVVVV}  _T|GRegenschauer,
+OL,12,Z^Th~VVVTVVVVVVV0    GRegen, starkes
+OL,13,Z^VzTVVVVVVVVVV?5    GNieseln
+OL,14,Z^VkTTTTVVVVT/' ! _V|GRegenschauer,
+OL,15,Z^V*TVVTTVVV}        Gleichter Regen,
+OL,16,Z^V"VVVVVVTVVt0      Gleichtes
+OL,17,Z^V   VVVTVVVT}      GNieseln
+OL,18,Z^V  `VVVTTTT?%
+OL,19,Z^V  j/VTTT/o0
 OL,20,Z^V      "!
 OL,21,
 OL,22,

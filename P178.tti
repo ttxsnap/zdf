@@ -1,30 +1,36 @@
 DE,ZDF HD
-PN,17800
-SC,0000
+PN,17801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Samstag
-OL,3,
-OL,4,GAm Samstag (2. Weihnachtstag) meist
-OL,5,Gbedeckt oder neblig-tr}b, |rtlich
-OL,6,GSpr}hregen. In der Mitte und im S}den
-OL,7,Gim Tagesverlauf stellenweise
-OL,8,Gauflockernde Bew|lkung, in den
-OL,9,GHochlagen S}ddeutschlands teils
-OL,10,Gsonnig. H|chstwerte 7 bis 13 Grad.
-OL,11,GSchwacher bis m{~iger S}d- bis
-OL,12,GS}dwestwind, an der Nordsee mit
-OL,13,Gsteifen B|en.  In der Nacht zum
-OL,14,GSonntag von Westen Regen, in Hochlagen
-OL,15,Gteils Schnee, ausgangs der Nacht die
-OL,16,GAlpen erreichend. Ganz im S}dosten
-OL,17,Gnoch l{nger trocken, teils neblig.
-OL,18,GTiefstwerte 7 bis 2 Grad, in Hochlagen
-OL,19,Gum 0 Grad.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,2,D]G Wetter      Vorhersage Sonntag
+OL,4,GAm Sonntag unterschiedlich, meist
+OL,5,Gstark bew|lkt und gebietsweise meist
+OL,6,Gleichter Regen, in Hochlagen teils
+OL,7,Gauch Schnee. Im Norden und Westen im
+OL,8,GTagesverlauf vor}bergehend trocken und
+OL,9,GAuflockerungen. H|chstwerte 5 bis 9
+OL,10,GGrad. Im Nordosten anfangs noch
+OL,11,Glebhafter, sonst schwacher bis m{~iger
+OL,12,Gwestlicher Wind, in einigen Hochlagen
+OL,13,Gsowie anfangs an der Ostsee st}rmische
+OL,14,GB|en.  In der Nacht zum Montag im
+OL,15,GS}dosten anfangs noch leichte
+OL,16,GNiederschl{ge, bald nachlassend und
+OL,17,Gauflockernde Bew|lkung.
 OL,23,D]G170 <-          ]DPollenflug -> 179
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Sonntag
+OL,4,GSonst meist bedeckt und von Nordwesten
+OL,5,GRegen, morgens eventuell die Mitte und
+OL,6,Gdie Osth{lfte erreichend. Tiefstwerte
+OL,7,Gim Norden 8 bis 4, sonst 6 bis 1 Grad,
+OL,8,Gim S}den |rtlich leichter Frost. An
+OL,9,Gden K}sten und auf den Bergen
+OL,10,Gst}rmische B|en aus West.
+OL,23,D]G170 <-          ]DPollenflug -> 179

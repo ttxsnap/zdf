@@ -44,3 +44,29 @@ OL,20,B16.Auxerre       14  3  4  7  16:29  13
 OL,21,G17.Angers SCO    14  3  2  9  13:30  11
 OL,22,G18.Le Havre AC   14  2  2 10  14:28   8
 OL,23,D]G450 <-              Portugal -> 458
+PN,45703
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
+OL,2,D]G  Sport  D]GPortugal - Primeira Liga
+OL,4,BStand: 22.Dezember
+OL,5,G 1.FC Porto      15 14  1  0  38:12  43
+OL,6,G 2.SL Benfica    15 13  1  1  46:14  40
+OL,7,B 3.Sp.Lissabon   15 10  3  2  34:16  33
+OL,8,G 4.Santa Clara   15  7  5  3  21:13  26
+OL,9,B 5.Sp.Braga      15  7  3  5  22:19  24
+OL,10,G 6.Gil Vicente   15  7  3  5  15:14  24
+OL,11,G 7.FC Arouca     15  6  5  4  17:13  23
+OL,12,G 8.Academico Vi. 15  6  3  6  20:22  21
+OL,13,G 9.FC Alverca    15  5  3  7  21:21  18
+OL,14,G10.FC Famalicao  15  4  5  6  23:25  17
+OL,15,G11.CD Nacional   15  5  2  8  15:25  17
+OL,16,G12.Moreirense    15  4  4  7  18:27  16
+OL,17,G13.Vit.Guimaraes 15  3  6  6  15:15  15
+OL,18,G14.Amadora       15  3  6  6  22:27  15
+OL,19,G15.Rio Ave FC    15  3  3  9  15:32  12
+OL,20,B16.Casa Pia AC   15  2  5  8  10:25  11
+OL,21,G17.M.Funchal     14  2  3  9  14:29   9
+OL,22,G18.Estoril       14  1  3 10   9:26   6
+OL,23,D]G450 <-           Niederlande -> 459
