@@ -6,33 +6,6 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CDonnerstag, 24. Dezember
-OL,5, 22:30  Evangelische Christvesper
-OL,6,        Gott ist in den Rosen
-OL,7,F23:15  ZDFheute
-OL,8, 23:20  Nord Nord Mord - Sievers und die
-OL,9,        Stille Nacht
-OL,10,        Krimireihe D/2021
-OL,11,F00:50  James Bond 007 - GoldenEye
-OL,12,       FGB/1995
-OL,13, 02:55  Terra X
-OL,14,        Sebastian Str|bel - Menschen der
-OL,15,        Anden
-OL,16,        D}nne Luft
-OL,17,F03:40  Bares f}r Rares -
-OL,18,       FLieblingsst}cke
-OL,19,       FDie Tr|del-Show mit Horst
-OL,20,       FLichter
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IRmJQHFXojQHfJpjQHFP|iRsJ@HFhuJAHfj
-OL,26,AyjAHF`yKBHFP
-PN,74902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/11
-OL,2,D]G Programm          Untertitel
-OL,4,       CDonnerstag, 24. Dezember
 OL,5, 04:20  Lotta zieht um
 OL,6,       CFreitag, 25. Dezember
 OL,7,F05:40  Pippi au~er Rand und Band
@@ -51,6 +24,34 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iRmJBHFPojBHF`pjCHfBqJDHfZtJHHF@wJI
 OL,26,AHFXxJIHfZxKJHfB
+PN,74902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/11
+OL,2,D]G Programm          Untertitel
+OL,4,       CFreitag, 25. Dezember
+OL,5, 14:05  Rosamunde Pilcher: Stadt, Land,
+OL,6,        Kuss
+OL,7,        Nach der Kurzgeschichte "A
+OL,8,        perfect day"
+OL,9,        Liebesfilm D/2021
+OL,10,F15:35  ZDFheute
+OL,11, 15:40  Das Traumschiff
+OL,12,        Palau
+OL,13,        Liebesfilm D/2016
+OL,14,F17:10  Bares f}r Rares -
+OL,15,       FLieblingsst}cke
+OL,16,       FDie Tr|del-Show mit Horst
+OL,17,       FLichter
+OL,18, 19:00  heute
+OL,19,        Wetter
+OL,20,F19:08  Weihnachtsansprache des
+OL,21,       FBundespr{sidenten
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iRmJJHfBrjJHfZsjJHF`vjKHFHzjLHF@|jL
+OL,26,AHFD|kLHfJ
 PN,74903
 SC,0003
 PS,8240
@@ -58,60 +59,31 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
-OL,5, 15:40  Das Traumschiff
-OL,6,        Palau
-OL,7,        Liebesfilm D/2016
-OL,8,F17:10  Bares f}r Rares -
-OL,9,       FLieblingsst}cke
-OL,10,       FDie Tr|del-Show mit Horst
-OL,11,       FLichter
-OL,12, 19:00  heute
-OL,13,        Wetter
-OL,14,F19:08  Weihnachtsansprache des
-OL,15,       FBundespr{sidenten
-OL,16, 19:15  Terra X
-OL,17,        Die Arktis - Eisige Sch|nheit am
-OL,18,        Ende der Welt
-OL,19,        Film von Freddie R|ckenhaus
-OL,20,F20:15  Die Helene Fischer-Show
-OL,21, 23:25  ZDFheute
+OL,5, 19:15  Terra X
+OL,6,        Die Arktis - Eisige Sch|nheit am
+OL,7,        Ende der Welt
+OL,8,        Film von Freddie R|ckenhaus
+OL,9,F20:15  Die Helene Fischer-Show
+OL,10, 23:25  ZDFheute
+OL,11,F23:30  Neuschwanstein: M{rchen werden
+OL,12,       FMusik
+OL,13,       FOpen-Air-Konzert mit
+OL,14,       Finternationalen Stars
+OL,15, 00:50  James Bond 007 - Der Morgen
+OL,16,        stirbt nie
+OL,17,        GB/USA/1997
+OL,18,F02:35  Terra X
+OL,19,       FOrcas der Antarktis
+OL,20,       FJ{ger im Eis
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@ydISOh}Ha|iRmjJHF`pjKHFHtjLHF@vjLHFDxjL
-OL,26,AHfJ|JPHfJ}jQHfR}kQHFX
+OL,26,@ndISOh}Ha|iRmjLHfJqJPHfJrjQHfRsjQHFX|IS
+OL,26,AwJ@HFhzJAHfZzkAHfR
 PN,74904
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/11
-OL,2,D]G Programm          Untertitel
-OL,4,       CFreitag, 25. Dezember
-OL,5, 23:30  Neuschwanstein: M{rchen werden
-OL,6,        Musik
-OL,7,        Open-Air-Konzert mit
-OL,8,        internationalen Stars
-OL,9,F00:50  James Bond 007 - Der Morgen
-OL,10,       Fstirbt nie
-OL,11,       FGB/USA/1997
-OL,12, 02:35  Terra X
-OL,13,        Orcas der Antarktis
-OL,14,        J{ger im Eis
-OL,15,F03:25  Terra X
-OL,16,       FEisige Welten II
-OL,17,       FAntarktis
-OL,18, 04:05  Bares f}r Rares -
-OL,19,        Lieblingsst}cke
-OL,20,        Die Tr|del-Show mit Horst
-OL,21,        Lichter
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iRmjQHFX|ISqJ@HFhtJAHfZwjAHfRzJBHfB
-OL,26,AzKBHFP
-PN,74905
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 03:25  Terra X
@@ -135,11 +107,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmjAHfRpJBHfBtJBHFPwjBHfbyJCHFH{JC
 OL,26,AHfZ{kCHfb
-PN,74906
-SC,0006
+PN,74905
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/11
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 07:45  Pippi geht von Bord
@@ -162,11 +134,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmjCHfbnjDHF@sJHHF`uJIHFDvJIHFHwjI
 OL,26,AHfbyjJHfIzjJHfJzKKHfb
-PN,74907
-SC,0007
+PN,74906
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/11
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 16:45  Die Rosenheim-Cops
@@ -189,11 +161,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmJKHfboJLHfJrjLHF@tjLHfJvJPHfJyjP
 OL,26,AHfb|jQHfJ|kQHFP
-PN,74908
-SC,0008
+PN,74907
+SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 8/11
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 23:20  James Bond 007 - Die Welt ist
@@ -217,11 +189,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmjQHFP|iSpj@HFPsjAHfJuJBHfbzjBHfZ
 OL,26,A|jCHfJ|kDHfA
-PN,74909
-SC,0009
+PN,74908
+SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/11
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
 OL,5, 09:03  37`Leben
@@ -240,10 +212,38 @@ OL,17,        Lichter
 OL,18,F14:00  Bares f}r Rares - H{ndlerst}cke
 OL,19, 14:45  Duell der Gartenprofis - Mein
 OL,20,        gr}nes Paradies
+OL,21,F15:25  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iSmjDHfAojDHFXqJHHfJujHHfjvJIHF@zJJ
-OL,26,AHF@{JJHfb{kJHfR
+OL,26,AHF@{JJHfb}jJHfR}kJHFX
+PN,74909
+SC,0009
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/11
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 27. Dezember
+OL,5, 15:30  plan b: Ein Meer voller Zukunft
+OL,6,        L|sungen f}r die Welt unter
+OL,7,        Wasser
+OL,8,F16:15  Die Rosenheim-Cops
+OL,9,       FEndlich tot
+OL,10, 17:00  heute
+OL,11,F17:15  Die Rosenheim-Cops
+OL,12,       FVergiftetes Gl}ck
+OL,13, 18:00  Ein Fall f}r zwei
+OL,14,        Advokaten und M|rder
+OL,15,F18:55  Aktion Mensch - Gl}ckszahlen der
+OL,16,       FWoche
+OL,17, 19:00  heute
+OL,18,        Wetter
+OL,19,F19:10  Backstage - Die Bergretter
+OL,20,       FFilm von Julia Disselmeyer
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iSmjJHFXpJKHfJrjKHF@sjKHfJuJLHF@wJL
+OL,26,AHfjyjLHF@{jLHFH{kLHFX
 PN,74910
 SC,0010
 PS,8240
@@ -251,25 +251,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G10/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
-OL,5, 15:25  ZDFheute
-OL,6,F15:30  plan b: Ein Meer voller Zukunft
-OL,7,       FL|sungen f}r die Welt unter
-OL,8,       FWasser
-OL,9, 16:15  Die Rosenheim-Cops
-OL,10,        Endlich tot
-OL,11,F17:00  heute
-OL,12, 17:15  Die Rosenheim-Cops
-OL,13,        Vergiftetes Gl}ck
-OL,14,F18:00  Ein Fall f}r zwei
-OL,15,       FAdvokaten und M|rder
-OL,16, 18:55  Aktion Mensch - Gl}ckszahlen der
-OL,17,        Woche
-OL,18,F19:00  heute
-OL,19,       FWetter
+OL,5, 19:30  Terra X
+OL,6,        Die gro~en Fragen
+OL,7,        Gibt es wahre Wunder?
+OL,8,F20:15  Vulkanherzen
+OL,9,       FFamilienfilm D/2026
+OL,10, 21:45  heute journal
+OL,11,        Wetter
+OL,12,F22:00  Inspector Barnaby
+OL,13,       FVon Hunden und Menschen
+OL,14,       FKrimireihe GB/2023
+OL,15, 23:30  Terra X History
+OL,16,        Stra~enfeger - Unsere liebsten
+OL,17,        TV-Serien
+OL,18,F00:15  ZDFheute
+OL,19, 00:20  Terra X History
+OL,20,        Krimis, Heimat und Klimbim. Das
+OL,21,        Beste aus der Glotze
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iSmjJHfRnjJHFXqJKHfJsjKHF@tjKHfJvJL
-OL,26,AHF@xJLHfjzjLHF@zkLHFH
+OL,26,@xdJUOh}Ha|iSmjLHFXpJPHfJrjPHfbtJQHF@wjQ
+OL,26,AHFX|ITzJ@HfJ{J@HFP{k@HfB
 PN,74911
 SC,0011
 PS,8240
@@ -277,19 +279,21 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G11/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
-OL,5, 19:10  Backstage - Die Bergretter
-OL,6,        Film von Julia Disselmeyer
-OL,7,F19:30  Terra X
-OL,8,       FDie gro~en Fragen
-OL,9,       FGibt es wahre Wunder?
-OL,10, 20:15  Vulkanherzen
-OL,11,        Familienfilm D/2026
-OL,12,F21:45  heute journal
-OL,13,       FWetter
-OL,14, 22:00  Inspector Barnaby
-OL,15,        Von Hunden und Menschen
-OL,16,        Krimireihe GB/2023
+OL,5, 01:05  Terra X History
+OL,6,        Deutschland, deine Schlager.
+OL,7,        1945 bis 1979
+OL,8,F01:50  Terra X History
+OL,9,       FDeutschland, deine Schlager.
+OL,10,       F1980 bis heute
+OL,11, 02:35  Terra X History
+OL,12,        Mythos Disco - Nachtleben in Ost
+OL,13,        und West
+OL,14,F03:20  Terra X History
+OL,15,       FNeue Deutsche Welle - der Sound
+OL,16,       Fder 80er
+OL,17, 04:05  Terra X History
+OL,18,        Hits unterm Hakenkreuz
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iSmjLHFHojLHFXrJPHfJtjPHfbvJQHF@vkQ
-OL,26,AHFX
+OL,26,@wDN\Oh}Ha|ITmj@HfBpj@HFhsJAHfZvjAHFPyJB
+OL,26,AHfByKBHFh

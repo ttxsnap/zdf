@@ -5,25 +5,27 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/12
 OL,2,D]G Programm
-OL,4,       CDonnerstag, 24. Dezember
-OL,5, 23:20  Nord Nord Mord - Sievers und die
-OL,6,        Stille Nacht
-OL,7,        Krimireihe D/2021
-OL,8,F00:50  James Bond 007 - GoldenEye
-OL,9,       FGB/1995
-OL,10, 02:55  Terra X
-OL,11,        Sebastian Str|bel - Menschen der
-OL,12,        Anden
-OL,13,        D}nne Luft
-OL,14,       CFreitag, 25. Dezember
-OL,15,F05:40  Pippi au~er Rand und Band
-OL,16, 07:05  Michel muss mehr M{nnchen machen
-OL,17,F08:35  Aschenputtel
-OL,18,       FFrei nach dem M{rchen der Br}der
-OL,19,       FGrimm
+OL,4,       CFreitag, 25. Dezember
+OL,5, 05:40  Pippi au~er Rand und Band
+OL,6,F07:05  Michel muss mehr M{nnchen machen
+OL,7, 08:35  Aschenputtel
+OL,8,        Frei nach dem M{rchen der Br}der
+OL,9,        Grimm
+OL,10,F12:35  Ich hab den Weihnachtsmann
+OL,11,       Fgek}sst
+OL,12,       FWeihnachtsfilm D/2024
+OL,13, 14:05  Rosamunde Pilcher: Stadt, Land,
+OL,14,        Kuss
+OL,15,        Nach der Kurzgeschichte "A
+OL,16,        perfect day"
+OL,17,        Liebesfilm D/2021
+OL,18,F15:40  Das Traumschiff
+OL,19,       FPalau
+OL,20,       FLiebesfilm D/2016
+OL,21, 20:15  Die Helene Fischer-Show
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IRmjQHFP|iRpJ@HFhrJAHfjrkAHF`wjBHF`
-OL,26,AxjCHfByJDHfZyKHHF@
+OL,26,@}Ha|iRmjBHF`njCHfBoJDHfZoKHHF@rJIHfZuJJ
+OL,26,AHfBzjJHF`zkKHFH}JPHfJ}kQHfR
 PN,74802
 SC,0002
 PS,8240
@@ -31,51 +33,47 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/12
 OL,2,D]G Programm
 OL,4,       CFreitag, 25. Dezember
-OL,5, 12:35  Ich hab den Weihnachtsmann
-OL,6,        gek}sst
-OL,7,        Weihnachtsfilm D/2024
-OL,8,F14:05  Rosamunde Pilcher: Stadt, Land,
-OL,9,       FKuss
-OL,10,       FNach der Kurzgeschichte "A
-OL,11,       Fperfect day"
-OL,12,       FLiebesfilm D/2021
-OL,13, 15:40  Das Traumschiff
-OL,14,        Palau
-OL,15,        Liebesfilm D/2016
-OL,16,F20:15  Die Helene Fischer-Show
-OL,17, 00:50  James Bond 007 - Der Morgen
-OL,18,        stirbt nie
-OL,19,        GB/USA/1997
+OL,5, 00:50  James Bond 007 - Der Morgen
+OL,6,        stirbt nie
+OL,7,        GB/USA/1997
+OL,8,F02:35  Terra X
+OL,9,       FOrcas der Antarktis
+OL,10,       FJ{ger im Eis
+OL,11, 04:20  Im Bann der Schneek|nigin
+OL,12,        Animationsfilm
+OL,13,       CSamstag, 26. Dezember
+OL,14,F06:35  Die Heinzels - Neue M}tzen, neue
+OL,15,       FMission
+OL,16,       FComedy-3D-Animationsfilm
+OL,17, 07:45  Pippi geht von Bord
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iRmJIHfZpJJHfBujJHF`ukKHFHxJPHfJ|IS
-OL,26,AyJ@HFhyKAHfZ
+OL,26,@}Ha|ISmJ@HFhpJAHfZsJBHFPvJCHfZyjCHfbykD
+OL,26,AHF@
 PN,74803
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/12
 OL,2,D]G Programm
-OL,4,       CFreitag, 25. Dezember
-OL,5, 02:35  Terra X
-OL,6,        Orcas der Antarktis
-OL,7,        J{ger im Eis
-OL,8,F04:20  Im Bann der Schneek|nigin
-OL,9,       FAnimationsfilm
-OL,10,       CSamstag, 26. Dezember
-OL,11, 06:35  Die Heinzels - Neue M}tzen, neue
-OL,12,        Mission
-OL,13,        Comedy-3D-Animationsfilm
-OL,14,F07:45  Pippi geht von Bord
-OL,15, 09:00  Der R{uber Hotzenplotz
-OL,16,        Basierend auf dem
-OL,17,        Kinderbuchklassiker von Otfried
-OL,18,        Preu~ler
-OL,19,        Abenteuerfilm CH/D/2024
-OL,20,F10:40  Rapunzel und die R}ckkehr der
-OL,21,       FFalken
+OL,4,       CSamstag, 26. Dezember
+OL,5, 09:00  Der R{uber Hotzenplotz
+OL,6,        Basierend auf dem
+OL,7,        Kinderbuchklassiker von Otfried
+OL,8,        Preu~ler
+OL,9,        Abenteuerfilm CH/D/2024
+OL,10,F10:40  Rapunzel und die R}ckkehr der
+OL,11,       FFalken
+OL,12, 12:10  Michel in der Suppensch}ssel
+OL,13,F13:45  Eine fast perfekte Bescherung
+OL,14,       FWeihnachtsfilm D/2025
+OL,15, 15:15  Inga Lindstr|m: Liebe verj{hrt
+OL,16,        nicht
+OL,17,        Liebesgeschichte aus Schweden
+OL,18,F16:45  Die Rosenheim-Cops
+OL,19,       FM|rderische Gesellschaft
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|ISmJAHfZpJBHFPsJCHfZvjCHfbwjDHF@|JH
-OL,26,AHF`|KIHFD
+OL,26,@}Ha|ISmjDHF@rJHHF`tJIHFHujIHfbwjJHfJzJK
+OL,26,AHfbzKLHfJ
 PN,74804
 SC,0004
 PS,8240
@@ -83,157 +81,154 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/12
 OL,2,D]G Programm
 OL,4,       CSamstag, 26. Dezember
-OL,5, 12:10  Michel in der Suppensch}ssel
-OL,6,F13:45  Eine fast perfekte Bescherung
-OL,7,       FWeihnachtsfilm D/2025
-OL,8, 15:15  Inga Lindstr|m: Liebe verj{hrt
-OL,9,        nicht
-OL,10,        Liebesgeschichte aus Schweden
-OL,11,F16:45  Die Rosenheim-Cops
-OL,12,       FM|rderische Gesellschaft
-OL,13, 20:15  Das Traumschiff
-OL,14,        Nil
-OL,15,        Liebesfilm D/2026
-OL,16,F23:20  James Bond 007 - Die Welt ist
-OL,17,       Fnicht genug
-OL,18,       FUSA/GB/1999
-OL,19, 01:20  James Bond 007 - Der Mann mit
-OL,20,        dem goldenen Colt
-OL,21,        GB/USA/1974
+OL,5, 20:15  Das Traumschiff
+OL,6,        Nil
+OL,7,        Liebesfilm D/2026
+OL,8,F23:20  James Bond 007 - Die Welt ist
+OL,9,       Fnicht genug
+OL,10,       FUSA/GB/1999
+OL,11, 01:20  James Bond 007 - Der Mann mit
+OL,12,        dem goldenen Colt
+OL,13,        GB/USA/1974
+OL,14,F03:15  Die Rosenheim-Cops
+OL,15,       FM|rderische Gesellschaft
+OL,16,       CSonntag, 27. Dezember
+OL,17, 05:35  Bibi & Tina - M{dchen gegen
+OL,18,        Jungs
+OL,19,F07:15  Heidi
+OL,20,       FFamilienfilm D/CH/FRA/2015
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|ISmJIHFHnjIHfbpjJHfJsJKHfbsKLHfJuJP
-OL,26,AHfJukPHfbxjQHFP|iS{j@HFP{kAHfJ
+OL,26,@}Ha|ISmJPHfJmkPHfbpjQHFP|iSsj@HFPvjAHfJ
+OL,26,AyjBHfZ{jCHfJ{kDHfA
 PN,74805
 SC,0005
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/12
 OL,2,D]G Programm
-OL,4,       CSamstag, 26. Dezember
-OL,5, 03:15  Die Rosenheim-Cops
-OL,6,        M|rderische Gesellschaft
-OL,7,       CSonntag, 27. Dezember
-OL,8,F05:35  Bibi & Tina - M{dchen gegen
-OL,9,       FJungs
-OL,10, 07:15  Heidi
-OL,11,        Familienfilm D/CH/FRA/2015
-OL,12,F16:15  Die Rosenheim-Cops
-OL,13,       FEndlich tot
-OL,14, 17:15  Die Rosenheim-Cops
-OL,15,        Vergiftetes Gl}ck
-OL,16,F18:00  Ein Fall f}r zwei
-OL,17,       FAdvokaten und M|rder
-OL,18, 20:15  Vulkanherzen
-OL,19,        Familienfilm D/2026
+OL,4,       CSonntag, 27. Dezember
+OL,5, 16:15  Die Rosenheim-Cops
+OL,6,        Endlich tot
+OL,7,F17:15  Die Rosenheim-Cops
+OL,8,       FVergiftetes Gl}ck
+OL,9, 18:00  Ein Fall f}r zwei
+OL,10,        Advokaten und M|rder
+OL,11,F20:15  Vulkanherzen
+OL,12,       FFamilienfilm D/2026
+OL,13, 22:00  Inspector Barnaby
+OL,14,        Von Hunden und Menschen
+OL,15,        Krimireihe GB/2023
+OL,16,       CMontag, 28. Dezember
+OL,17,F10:30  Notruf Hafenkante
+OL,18,       FWackeldackel
+OL,19, 11:15  ZDFsportstudio live
+OL,20,        Wintersport
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iSmjAHfJpjBHfZrjCHfJrkDHfAtJKHfJvjK
-OL,26,AHfJxJLHF@xKLHfjzJPHfJzkPHfb
+OL,26,@}Ha|iSmJKHfJojKHfJqJLHF@qKLHfjsJPHfJuJQ
+OL,26,AHF@|ITyJHHFX{jHHfJ{KJHFH
 PN,74806
 SC,0006
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 6/12
 OL,2,D]G Programm
-OL,4,       CSonntag, 27. Dezember
-OL,5, 22:00  Inspector Barnaby
-OL,6,        Von Hunden und Menschen
-OL,7,        Krimireihe GB/2023
-OL,8,       CMontag, 28. Dezember
-OL,9,F10:30  Notruf Hafenkante
-OL,10,       FWackeldackel
-OL,11, 11:15  ZDFsportstudio live
-OL,12,        Wintersport
-OL,13,F14:57  ZDFsportstudio live
-OL,14,       FWintersport
-OL,15, 17:29  ZDFsportstudio live
-OL,16,        Wintersport
-OL,17,F20:15  Die falsche Tochter
-OL,18,       FFluchttier
-OL,19, 20:50  Die falsche Tochter
-OL,20,        Ein sicherer Ort
+OL,4,       CMontag, 28. Dezember
+OL,5, 14:57  ZDFsportstudio live
+OL,6,        Wintersport
+OL,7,F17:29  ZDFsportstudio live
+OL,8,       FWintersport
+OL,9, 20:15  Die falsche Tochter
+OL,10,        Fluchttier
+OL,11,F20:50  Die falsche Tochter
+OL,12,       FEin sicherer Ort
+OL,13, 21:40  Die falsche Tochter
+OL,14,        Nullrunde
+OL,15,F22:55  Stockholm Bloodbath
+OL,16,       FSWE/DK/2024
+OL,17, 01:15  Gropiusstadt Supernova
+OL,18,        Drama D/2026
+OL,19,F02:25  Stockholm Bloodbath
+OL,20,       FSWE/DK/2024
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iSmJQHF@|ITqJHHFXsjHHfJujHHfJwjHHfJ
-OL,26,AwKIHFcyJPHfJ{JPHFh{kPHF`
+OL,26,@}Ha|ITmjHHfJojHHfJoKIHFcqJPHfJsJPHFhujP
+OL,26,AHF`wJQHfj|iTyj@HfJ{JAHfR{KBHfb
 PN,74807
 SC,0007
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 7/12
 OL,2,D]G Programm
-OL,4,       CMontag, 28. Dezember
-OL,5, 21:40  Die falsche Tochter
-OL,6,        Nullrunde
-OL,7,F22:55  Stockholm Bloodbath
-OL,8,       FSWE/DK/2024
-OL,9, 01:15  Gropiusstadt Supernova
-OL,10,        Drama D/2026
-OL,11,F02:25  Stockholm Bloodbath
-OL,12,       FSWE/DK/2024
-OL,13,       CDienstag, 29. Dezember
-OL,14, 10:35  Notruf Hafenkante
-OL,15,        Entgleisung
-OL,16,F16:00  ZDFsportstudio live
-OL,17,       FWintersport
-OL,18, 17:35  ZDFsportstudio live
-OL,19,        Wintersport
-OL,20,F19:25  Die Rosenheim-Cops
-OL,21,       FKayas Geheimnis
+OL,4,       CDienstag, 29. Dezember
+OL,5, 10:35  Notruf Hafenkante
+OL,6,        Entgleisung
+OL,7,F16:00  ZDFsportstudio live
+OL,8,       FWintersport
+OL,9, 17:35  ZDFsportstudio live
+OL,10,        Wintersport
+OL,11,F19:25  Die Rosenheim-Cops
+OL,12,       FKayas Geheimnis
+OL,13, 20:15  Die falsche Tochter
+OL,14,        Showtime
+OL,15,F21:00  Die falsche Tochter
+OL,16,       FUm jeden Preis
+OL,17, 21:45  Die falsche Tochter
+OL,18,        Absprung
+OL,19,F23:00  James Bond 007 - Stirb an einem
+OL,20,       Fanderen Tag
+OL,21,       FUSA/2002
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|ITmjPHF`oJQHfj|iTqj@HfJsJAHfRsKBHfb
-OL,26,AvJHHfZvkHHfJxJKHF@zJKHF@zkKHfR|jLHfR|KP
-OL,26,BHfJ
+OL,26,@}Ha|iTmJHHfZmkHHfJoJKHF@qJKHF@qkKHfRsjL
+OL,26,AHfRuJPHfJwjPHF@yjPHfb{jQHF@{k@HfB
 PN,74808
 SC,0008
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 8/12
 OL,2,D]G Programm
-OL,4,       CDienstag, 29. Dezember
-OL,5, 20:15  Die falsche Tochter
-OL,6,        Showtime
-OL,7,F21:00  Die falsche Tochter
-OL,8,       FUm jeden Preis
-OL,9, 21:45  Die falsche Tochter
-OL,10,        Absprung
-OL,11,F23:00  James Bond 007 - Stirb an einem
-OL,12,       Fanderen Tag
-OL,13,       FUSA/2002
-OL,14,       CMittwoch, 30. Dezember
-OL,15, 10:30  Notruf Hafenkante
-OL,16,        AB negativ
-OL,17,F11:15  SOKO Wismar
-OL,18,       FFrau im Schatten
-OL,19, 16:10  Die Rosenheim-Cops
-OL,20,        Schn{ppchenjagd mit Leiche
+OL,4,       CMittwoch, 30. Dezember
+OL,5, 10:30  Notruf Hafenkante
+OL,6,        AB negativ
+OL,7,F11:15  SOKO Wismar
+OL,8,       FFrau im Schatten
+OL,9, 16:10  Die Rosenheim-Cops
+OL,10,        Schn{ppchenjagd mit Leiche
+OL,11,F18:00  SOKO Wismar
+OL,12,       FDie Spur des Staubes
+OL,13, 20:15  Der Kommissar und der See -
+OL,14,        Sp{tlese
+OL,15,        Krimi D/2026
+OL,16,       CDonnerstag, 31. Dezember
+OL,17,F06:00  Tafiti - Ab durch die W}ste
+OL,18,       FNach der Kinderbuchreihe
+OL,19,       F"Tafiti" von Julia Boehme und
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iTmJPHfJojPHF@qjPHfbsjQHF@sk@HfB|IX
-OL,26,AwJHHFXyjHHfJyKIHF@{JKHFH{kKHF@
+OL,26,@}Ha|IXmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
+OL,26,AHF@sKLHFjuJPHfJ|iXyJCHF@ykCHfJ
 PN,74809
 SC,0009
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 9/12
 OL,2,D]G Programm
-OL,4,       CMittwoch, 30. Dezember
-OL,5, 18:00  SOKO Wismar
-OL,6,        Die Spur des Staubes
-OL,7,F20:15  Der Kommissar und der See -
-OL,8,       FSp{tlese
-OL,9,       FKrimi D/2026
-OL,10,       CDonnerstag, 31. Dezember
-OL,11, 06:00  Tafiti - Ab durch die W}ste
-OL,12,        Nach der Kinderbuchreihe
-OL,13,        "Tafiti" von Julia Boehme und
-OL,14,F07:15  Alles f}r die Katz - Neun Leben
-OL,15,       Fsind nicht genug
-OL,16,       FAnimationsfilm
-OL,17, 08:40  Der Teufel mit den drei goldenen
-OL,18,        Haaren
-OL,19,        Frei nach dem M{rchen der Br}der
-OL,20,        Grimm
+OL,4,       CDonnerstag, 31. Dezember
+OL,5, 07:15  Alles f}r die Katz - Neun Leben
+OL,6,        sind nicht genug
+OL,7,        Animationsfilm
+OL,8,F08:40  Der Teufel mit den drei goldenen
+OL,9,       FHaaren
+OL,10,       FFrei nach dem M{rchen der Br}der
+OL,11,       FGrimm
+OL,12, 09:55  Dornr|schen
+OL,13,        Frei nach dem M{rchen der Br}der
+OL,14,        Grimm
+OL,15,F11:20  Rosamunde Pilcher: Vollkommen
+OL,16,       Funerwartet
+OL,17,       FNach der Kurzgeschichte "The
+OL,18,       Flight"
+OL,19,       FLiebesfilm D/2015
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|IXmJLHF@mKLHFjoJPHfJ|iXsJCHF@vjCHfJ
-OL,26,AyJDHF`ykDHfj
+OL,26,@}Ha|iXmjCHfJpJDHF`tjDHfjwjHHFPwKIHFh
+OL,26,A
 PN,74810
 SC,0010
 PS,8240
@@ -241,25 +236,24 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G10/12
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 31. Dezember
-OL,5, 09:55  Dornr|schen
-OL,6,        Frei nach dem M{rchen der Br}der
-OL,7,        Grimm
-OL,8,F11:20  Rosamunde Pilcher: Vollkommen
-OL,9,       Funerwartet
-OL,10,       FNach der Kurzgeschichte "The
-OL,11,       Flight"
-OL,12,       FLiebesfilm D/2015
-OL,13, 12:50  Das Traumschiff
-OL,14,        Bali
-OL,15,        D/2012
-OL,16,F14:25  Das Traumschiff
-OL,17,       FMauritius
-OL,18,       FLiebesfilm D/2014
-OL,19, 17:25  Die Rosenheim-Cops
-OL,20,        Ein eiskalter Mord
+OL,5, 12:50  Das Traumschiff
+OL,6,        Bali
+OL,7,        D/2012
+OL,8,F14:25  Das Traumschiff
+OL,9,       FMauritius
+OL,10,       FLiebesfilm D/2014
+OL,11, 17:25  Die Rosenheim-Cops
+OL,12,        Ein eiskalter Mord
+OL,13,       CFreitag, 1. Januar
+OL,14,F07:15  Pippi in Taka-Tuka-Land
+OL,15, 08:45  Michel muss mehr M{nnchen machen
+OL,16,F15:45  Die Helene Fischer-Show
+OL,17, 19:15  Terra X
+OL,18,        Beethoven
+OL,19,        Mit Louis Philippson
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iXmjDHfjpjHHFPuJIHFhxJJHfRxKKHF@{jK
-OL,26,AHfR{kLHF@
+OL,26,@}Ha|iXmJIHFhpJJHfRpKKHF@sjKHfRqi@vjCHfJ
+OL,26,AwJDHfbwKHHFHxjJHfbyjLHfJyKPHfJ
 PN,74811
 SC,0011
 PS,8240
@@ -267,15 +261,13 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G11/12
 OL,2,D]G Programm
 OL,4,       CFreitag, 1. Januar
-OL,5, 07:15  Pippi in Taka-Tuka-Land
-OL,6,F08:45  Michel muss mehr M{nnchen machen
-OL,7, 15:45  Die Helene Fischer-Show
-OL,8,F19:15  Terra X
-OL,9,       FBeethoven
-OL,10,       FMit Louis Philippson
+OL,5, 20:15  Das Traumschiff
+OL,6,        Vietnam: Phu Quoc
+OL,7,        Liebesfilm D/2026
+OL,8,F23:20  Holland
+OL,9,       FUSA/2025
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Haqi@mjCHfJnJDHfbnKHHFHojJHfbpjLHfJpKP
-OL,26,AHfJ
+OL,26,@}Haqi@mJPHfJmkPHfbpjQHFPpk@HF@
 PN,74812
 SC,0012
 PS,8240
