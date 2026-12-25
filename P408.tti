@@ -3,7 +3,7 @@ PN,40801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
+OL,1,D]G ZDFtext  B]D    Basketball    D 1/3
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B13.Spieltag
 OL,6,BSamstag, 26.Dezember
@@ -20,12 +20,23 @@ OL,16,GBamberg       -GW}rzburg     B18:00 Uhr
 OL,18,B14.Spieltag
 OL,20,BMontag, 28.Dezember
 OL,21,GM}nchen       -GLudwigsburg  B20:00 Uhr
-OL,23,D]G400 <-                   Tabelle ->
+OL,23,D]G400 <-                    weiter ->
 PN,40802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Basketball    D 2/2
+OL,1,D]G ZDFtext  B]D    Basketball    D 2/3
+OL,2,D]G  Sport  D]G          BBL
+OL,4,B14.Spieltag
+OL,6,BDienstag, 29.Dezember
+OL,7,GTrier         -GMitteld.BC   B18:30 Uhr
+OL,8,GW}rzburg      -GJena         B20:00 Uhr
+OL,23,D]G400 <-                   Tabelle ->
+PN,40803
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Basketball    D 3/3
 OL,2,D]G  Sport  D]G     BBL - Tabelle
 OL,4,BStand: 20.Dezember
 OL,5,G 1.M}nchen        12 11  1 1124:838  22

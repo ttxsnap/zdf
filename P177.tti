@@ -1,30 +1,35 @@
 DE,ZDF HD
-PN,17700
-SC,0000
+PN,17701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Sonntag
-OL,3,
-OL,4,GAm Sonntag anfangs stark bew|lkt und
-OL,5,Gmitunter leichter Regen, im
-OL,6,GTagesverlauf gebietsweise wechselnd
-OL,7,Gbew|lkt oder l{nger sonnig.
-OL,8,GSchneefallgrenze auf 500 bis 900 m
-OL,9,Gsinkend und in Hochlagen etwas Schnee.
-OL,10,GH|chstwerte 5 bis 10 Grad. M{~iger
-OL,11,Gwestlicher Wind, im Bergland und an
-OL,12,Gder See kr{ftig auffrischend.  In der
-OL,13,GNacht zum Montag im {u~ersten
-OL,14,GNordwesten einsetzender leichter
-OL,15,GRegen, bis zum Morgen die Eifel, den
-OL,16,GHarz und Vorpommern erreichend. Sonst
-OL,17,Gmeist niederschlagsfrei. Tiefstwerte
-OL,18,Gim Norden 8 bis 4, sonst 5 bis 0 Grad,
-OL,19,Gim S}den |rtlich leichter Frost. An
-OL,20,Gden K}sten und in den Bergen
-OL,21,Gst}rmische B|en aus S}dwest.
-OL,22,
+OL,4,GAm Sonntag stark bew|lkt und in der
+OL,5,Gersten Tagesh{lfte verbreitet, ab
+OL,6,GMittag nur noch gebietsweise leichter
+OL,7,GRegen. Im S}dosten l{nger andauernde
+OL,8,GRegenf{lle. Schneefallgrenze auf 900
+OL,9,Gbis 500 m sinkend und in Hochlagen
+OL,10,Getwas Schnee. H|chstwerte 5 bis 10
+OL,11,GGrad. M{~iger westlicher Wind, im
+OL,12,GBergland und an der See kr{ftig
+OL,13,Gauffrischend.  In der Nacht zum Montag
+OL,14,Gim {u~ersten Nordwesten einsetzender
+OL,15,Gleichter Regen, bis zum Morgen die
+OL,16,GEifel, den Harz und Vorpommern
+OL,17,Gerreichend. Sonst meist
+OL,18,Gniederschlagsfrei.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Sonntag
+OL,4,GTiefstwerte im Norden 8 bis 4, sonst 5
+OL,5,Gbis 0 Grad, im S}den |rtlich leichter
+OL,6,GFrost. An den K}sten und in den Bergen
+OL,7,Gst}rmische B|en aus S}dwest, auf den
+OL,8,GGipfeln Sturmb|en.
+OL,23,D]G170 <-        ]DN{chster Tag -> 178

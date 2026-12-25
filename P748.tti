@@ -3,7 +3,7 @@ PN,74801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/12
 OL,2,D]G Programm
 OL,4,       CFreitag, 25. Dezember
 OL,5, 20:15  Die Helene Fischer-Show
@@ -27,7 +27,7 @@ PN,74802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/12
 OL,2,D]G Programm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 09:00  Der R{uber Hotzenplotz
@@ -52,7 +52,7 @@ PN,74803
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/12
 OL,2,D]G Programm
 OL,4,       CSamstag, 26. Dezember
 OL,5, 20:15  Das Traumschiff
@@ -78,7 +78,7 @@ PN,74804
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/12
 OL,2,D]G Programm
 OL,4,       CSonntag, 27. Dezember
 OL,5, 16:15  Die Rosenheim-Cops
@@ -104,7 +104,7 @@ PN,74805
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/12
 OL,2,D]G Programm
 OL,4,       CMontag, 28. Dezember
 OL,5, 14:57  ZDFsportstudio live
@@ -130,7 +130,7 @@ PN,74806
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 6/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 6/12
 OL,2,D]G Programm
 OL,4,       CDienstag, 29. Dezember
 OL,5, 10:35  Notruf Hafenkante
@@ -157,7 +157,7 @@ PN,74807
 SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 7/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 7/12
 OL,2,D]G Programm
 OL,4,       CMittwoch, 30. Dezember
 OL,5, 10:30  Notruf Hafenkante
@@ -182,7 +182,7 @@ PN,74808
 SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 8/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 8/12
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 31. Dezember
 OL,5, 07:15  Alles f}r die Katz - Neun Leben
@@ -207,7 +207,7 @@ PN,74809
 SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G 9/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G 9/12
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 31. Dezember
 OL,5, 12:50  Das Traumschiff
@@ -232,7 +232,7 @@ PN,74810
 SC,0010
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G10/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G10/12
 OL,2,D]G Programm
 OL,4,       CFreitag, 1. Januar
 OL,5, 20:15  Das Traumschiff
@@ -246,14 +246,31 @@ OL,12,        Mit Louis Philippson
 OL,13,       CSamstag, 2. Januar
 OL,14,F16:10  Die Rosenheim-Cops
 OL,15,       FEiskalt abserviert
+OL,16, 18:05  SOKO Linz
+OL,17,        Die Unsichtbaren
+OL,18,F19:25  Lena Lorenz - L}genbaby (2)
+OL,19,       FFamilienserie D/2023
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
 OL,26,@}Haqi@mJPHfJmkPHfbpjQHFPpk@HF@qIArJBHF@
-OL,26,ArKBHfb
+OL,26,ArKBHfbvJKHFHvkKHF@xJLHfBzjLHfRzKPHfJ
+OL,26,B
 PN,74811
 SC,0011
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       H|rfilme   G11/11
+OL,1,D]G ZDFtext  A]G       H|rfilme   G11/12
+OL,2,D]G Programm
+OL,4,       CSamstag, 2. Januar
+OL,5, 20:15  Ein starkes Team - Der K|nig vom
+OL,6,        Prenzlauer Berg
+OL,7,        Krimireihe D/2026
+OL,23,D]A       ]GUntertitel-Vorschau -> 749
+OL,26,@}HaqIAmJPHfJmkPHfb
+PN,74812
+SC,0012
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       H|rfilme   G12/12
 OL,2,D]G Programm
 OL,4, H|rfilme werden in analoger bzw. digi-
 OL,5, taler Ausstrahlungsweise }bertragen.

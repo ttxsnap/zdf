@@ -1,31 +1,40 @@
 DE,ZDF HD
-PN,31700
-SC,0000
+PN,31701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Freitag, 25. Dezember
 OL,3,                       EX1D102X251226Xss
-OL,4,  20:15 - 23:25 Uhr          EXVPSX2015G
-OL,5,FFDie Helene Fischer-ShowCUT AD 5.1
-OL,6,
-OL,7, Ein unvergesslicher Weihnachtsabend:
-OL,8, Helene Fischer pr{sentiert ihre atembe-
-OL,9, raubende Show mit nationalen und inter-
-OL,10, nationalen Stars aus der Messehalle
-OL,11, D}sseldorf.
-OL,12,
-OL,13,FDas Publikum erwartet ein Programm mit
-OL,14,Fbesonderer Musik, }berraschenden Cho-
-OL,15,Freografien und Duetten, ber}hrenden Mo-
-OL,16,Fmenten und einzigartigen Highlights.
-OL,17,FDie Sendung ist eine Gemeinschaftspro-
-OL,18,Fduktion von ZDF, ORF und SRF.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  23:30 - 00:50 Uhr          EXVPSX2330G
+OL,5,FFNeuschwanstein: M{rchen werden Musik
+OL,6,FFOpen-Air-Konzert mit internationalen
+OL,7,FFStarsCUT
+OL,9, Gro~e Gef}hle, gro~e Stimmen, gro~es
+OL,10, Kino: Vor der stimmungsvollen Kulisse
+OL,11, von Schloss Neuschwanstein feiern Musi-
+OL,12, calstars unvergessliche Melodien der
+OL,13, Disney-Filmwelt.
+OL,15,FDas m{rchenhafte Schloss Neuschwanstein
+OL,16,Fbildet den Rahmen f}r dieses spektaku-
+OL,17,Fl{re Open-Air-Konzert. Das ZDF zeigt
+OL,18,Fdie emotionalen H|hepunkte des Abends,
+OL,19,Finterpretiert von den Musicalstars
+OL,20,FChristine Allado, Laura Dawkes, Trevor
+OL,21,FDion Nicholas und Dean John-Wilson.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  23:30 - 00:50 Uhr          EXVPSX2330G
+OL,5,FFNeuschwanstein: M{rchen werden Musik
+OL,6,FFOpen-Air-Konzert mit internationalen
+OL,7,FFStarsCUT
+OL,9,FRegie: Andreas Morell
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

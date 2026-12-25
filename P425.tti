@@ -8,8 +8,8 @@ OL,2,D]G  Sport  D]G    NFL - Ergebnisse
 OL,3,B24.12.
 OL,4,GPhil.Eagles   -GHouston Texa.    G13:17
 OL,5,B25.12.
-OL,6,GChicago Bears -GGreen Bay Pa.
-OL,7,GDenver Broncos-GBuffalo Bills
+OL,6,GChicago Bears -GGreen Bay Pa.    G21:19
+OL,7,GDenver Broncos-GBuffalo Bills    E 3:3
 OL,8,GSeattle Seah. -GLA Rams
 OL,9,B26.12.
 OL,10,GIndianap.Colts-GCincin.Benga.
@@ -35,7 +35,7 @@ OL,2,D]G  Sport  D]G     NFL - Tabellen
 OL,4,BStand: 25.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
-OL,8,GBuffalo Bills    14  12  2  0   424:309
+OL,8,GBuffalo Bills    15  12  2  1   427:312
 OL,9,GN.England Pat.   14   8  6  0   314:306
 OL,10,GN.Y.Jets         14   5  9  0   301:328
 OL,11,GMiami Dolphins   14   1 13  0   209:371
@@ -61,7 +61,7 @@ OL,10,GIndianap.Colts   14   4 10  0   282:351
 OL,11,GTennessee Tit.   14   3 11  0   288:392
 OL,13,BAFC West
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GDenver Broncos   14  11  3  0   337:299
+OL,15,GDenver Broncos   15  11  3  1   340:302
 OL,16,GKansas C.Chiefs  14   9  5  0   338:239
 OL,17,GLas Vegas Raid.  14   5  9  0   339:412
 OL,18,GLA Chargers      14   2 12  0   252:370
@@ -81,10 +81,10 @@ OL,10,GDallas Cowboys   14   5  9  0   408:417
 OL,11,GPhil.Eagles      15   4 11  0   274:383
 OL,13,BNFC North
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GChicago Bears    14  11  3  0   385:298
+OL,15,GChicago Bears    15  12  3  0   406:317
 OL,16,GDetroit Lions    14  11  3  0   401:319
 OL,17,GMinnesota Vik.   14  10  4  0   278:228
-OL,18,GGreen Bay Pack.  14   8  6  0   337:314
+OL,18,GGreen Bay Pack.  15   8  7  0   356:335
 OL,23,D]G420 <-                    weiter ->
 PN,42505
 SC,0005

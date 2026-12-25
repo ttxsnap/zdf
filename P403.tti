@@ -3,23 +3,41 @@ PN,40301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
+OL,1,D]G ZDFtext  B]D    Eishockey     D 1/3
 OL,2,D]G  Sport  D]G          DEL2
 OL,4,B29.Spieltag
 OL,6,BSamstag, 26.Dezember
 OL,7,GLandshut  -GRosenheimG-:-G(-:- -:- -:-)
-OL,9,GKassel    -GWei~wass.G-:-G(-:- -:- -:-)
-OL,10,GBietigheim-GWeiden   G-:-G(-:- -:- -:-)
-OL,11,GCrimmit.  -GDresden  G-:-G(-:- -:- -:-)
-OL,13,GBad Nauhe.-GRegensbu.G-:-G(-:- -:- -:-)
-OL,14,GMemmingen -GFreiburg G-:-G(-:- -:- -:-)
-OL,15,GRavensburg-GD}sseldo.G-:-G(-:- -:- -:-)
-OL,23,D]G400 <-                   Tabelle ->
+OL,8,GKassel    -GWei~wass.G-:-G(-:- -:- -:-)
+OL,9,GBietigheim-GWeiden   G-:-G(-:- -:- -:-)
+OL,10,GCrimmit.  -GDresden  G-:-G(-:- -:- -:-)
+OL,11,GBad Nauhe.-GRegensbu.G-:-G(-:- -:- -:-)
+OL,12,GMemmingen -GFreiburg G-:-G(-:- -:- -:-)
+OL,13,GRavensburg-GD}sseldo.G-:-G(-:- -:- -:-)
+OL,15,B30.Spieltag
+OL,17,BMontag, 28.Dezember
+OL,18,GKassel    -GRosenheimG-:-G(-:- -:- -:-)
+OL,19,GMemmingen -GDresden  G-:-G(-:- -:- -:-)
+OL,20,GBietigheim-GWei~wass.G-:-G(-:- -:- -:-)
+OL,21,GD}sseldorf-GLandshut G-:-G(-:- -:- -:-)
+OL,22,GCrimmit.  -GFreiburg G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                    weiter ->
 PN,40302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
+OL,1,D]G ZDFtext  B]D    Eishockey     D 2/3
+OL,2,D]G  Sport  D]G          DEL2
+OL,4,B30.Spieltag
+OL,6,BMontag, 28.Dezember
+OL,7,GBad Nauhe.-GWeiden   G-:-G(-:- -:- -:-)
+OL,8,GRavensburg-GRegensbu.G-:-G(-:- -:- -:-)
+OL,23,D]G400 <-                   Tabelle ->
+PN,40303
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Eishockey     D 3/3
 OL,2,D]G  Sport  D]G     DEL2 - Tabelle
 OL,4,BStand: 23.Dezember
 OL,5,B 1.D}sseldorf 28 16  4  3  5 103:69  59
