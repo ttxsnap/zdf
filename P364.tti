@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,36400
-SC,0000
+PN,36401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  19:08 - 19:15 Uhr          EXVPSX1908G
-OL,5,FFWeihnachtsansprache des
-OL,6,FFBundespr{sidentenCUT
-OL,7,
-OL,8, Traditionell richtet sich Bundespr{si-
-OL,9, dent Frank-Walter Steinmeier am 25. De-
-OL,10, zember mit seiner Weihnachtsansprache
-OL,11, an die B}rgerinnen und B}rger. 2026
-OL,12, h{lt er sie zum letzten Mal.
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  16:45 - 18:15 Uhr          EXVPSX1645G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFM|rderische GesellschaftCUT AD
+OL,8, Die winterliche Idylle in Oberbayern
+OL,9, tr}gt. In einem See entdecken zwei Spa-
+OL,10, zierg{ngerinnen eine Wasserleiche. Die
+OL,11, Kommissare Stadler und Hansen nehmen
+OL,12, die Ermittlungen auf.
+OL,14,FDer Tote ist der seit Monaten vermisste
+OL,15,FSebastian Herrling, der damals zu einer
+OL,16,FKlettertour aufgebrochen und nie wieder
+OL,17,Fheimgekehrt war. Schnell stellt Patho-
+OL,18,Flogin Mai fest, dass der Mann er-
+OL,19,Fschlagen und dann im See versenkt wur-
+OL,20,Fde.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  16:45 - 18:15 Uhr          EXVPSX1645G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFM|rderische GesellschaftCUT AD
+OL,8, Anton Stadler ..... Dieter Fischer
+OL,9, Sven Hansen ....... Igor Jeftic
+OL,10, Miriam Stockl ..... Marisa Burger
+OL,11, Michael Mohr ...... Max M}ller
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Gert Achtziger .... Alexander Duda
+OL,15,FRegie: Herwig Fischer
+OL,16,FBuch/Autor: Kerstin Oesterlin, Jessica
+OL,17,FSchellack
+OL,18,FKamera: Simon Zeller, Manuel Steer
+OL,19,FSchnitt: Mailin Mergner
+OL,20,FMusik: J. J. Gerndt
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdO_rq

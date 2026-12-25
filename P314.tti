@@ -1,44 +1,31 @@
 DE,ZDF HD
-PN,31401
-SC,0001
+PN,31400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  13:20 - 14:55 Uhr          EXVPSX1320G
-OL,5,FFMichel bringt die Welt in OrdnungCUT
-OL,6,CCAD
-OL,8, Michel aus L|nneberga ist ein aufge-
-OL,9, weckter kleiner Blondschopf. Mit seinen
-OL,10, verr}ckten Ideen h{lt er alle in Trab,
-OL,11, besonders seinen Vater Anton Svensson.
-OL,12, Was Michel wohl diesmal anstellt?
-OL,14,FMichel dressiert das Ferkel, das er in
-OL,15,Feiner Fr}hlingsnacht gerettet hat. Die
-OL,16,Fbeiden werden unzertrennlich. Gemeinsam
-OL,17,Ffuttern sie die vergorenen Kirschenres-
-OL,18,Fte, Hahn und Hennen lassen es sich auch
-OL,19,Fschmecken. Am Ende sind Michel, das
-OL,20,FFerkel und das Federvieh betrunken.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  17:10 - 19:00 Uhr          EXVPSX1710G
+OL,5,FFBares f}r Rares - Lieblingsst}cke
+OL,6,FFDie Tr|del-Show mit Horst LichterCUT
+OL,7,
+OL,8, Horst Lichter, seine Experten und H{nd-
+OL,9, ler pr{sentieren und kommentieren ihre
+OL,10, "Lieblingsst}cke" aus den vergangenen
+OL,11, Sendungen.
+OL,12,
+OL,13,FOb antikes Rollsiegel oder skurriler
+OL,14,FSperrm}llfund: Die drei Experten von
+OL,15,F"Bares f}r Rares" bewerten alle Objekte
+OL,16,Fmit Sachverstand und Liebe zum Detail.
+OL,17,FDie sch|nsten und skurrilsten Exponate
+OL,18,Fstellen sie jetzt noch einmal vor.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  13:20 - 14:55 Uhr          EXVPSX1320G
-OL,5,FFMichel bringt die Welt in OrdnungCUT
-OL,6,CCAD
-OL,8, Michel ............ Jan Ohlsson
-OL,9, Ida ............... Lena Wisborg
-OL,10, Vater Anton ....... Allan Edwall
-OL,11, Mutter Alma ....... Emy Storm
-OL,12, Alfred ............ Bj|rn Gustafson
-OL,13, Lina .............. Maud Hansson
-OL,15,FRegie: Olle Hellbom
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

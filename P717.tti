@@ -4,31 +4,44 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
-OL,2,D]GZDFvision  Donnerstag, 24. Dezember
-OL,4, 23:10  Ich heirate eine Familie . . .
-OL,5,        Die Kinder sind unterwegsCUT 4:3
-OL,6,C23:55  Ich heirate eine Familie . . .
-OL,7,       CFamilienzuwachs: Wie sagen wir's
-OL,8,       Cden Kindern? UT 4:3
-OL,9, 00:40  Ich heirate eine Familie . . .
-OL,10,        Familienzuwachs: Werner
-OL,11,        informiert sich . . .CUT 4:3
-OL,12,C01:25  Ich heirate eine Familie . . .
-OL,13,       CDer blaue Brief UT 4:3
-OL,14, 02:15  Das gr|~te Fest des Jahres
-OL,15,        Weihnachten bei unseren
-OL,16,        FernsehfamilienC4:3
-OL,17,C03:35  Die Schwarzwaldklinik
-OL,18,       CUdos Konflikt UT 4:3
-OL,19, 04:20  Dr. B|hmermanns Struwwelpeter
-OL,23,D]G             A]Gab 04:50 Uhr -> 717/2
+OL,2,D]GZDFvision  Freitag, 25. Dezember
+OL,4, 16:00  Die Schwarzwaldklinik
+OL,5,        Mit Geld geht allesCUT 4:3
+OL,6,C16:40  Die Schwarzwaldklinik
+OL,7,       CGefahr f}r Udo UT 4:3
+OL,8, 17:25  Die Schwarzwaldklinik
+OL,9,        Der zudringliche PatientCUT 4:3
+OL,10,C18:05  Die Schwarzwaldklinik
+OL,11,       CDie Rentnerinitiative UT 4:3
+OL,12, 18:50  Die Schwarzwaldklinik
+OL,13,        HerzstillstandCUT 4:3
+OL,14,C19:30  Die Schwarzwaldklinik
+OL,15,       CArzt unter Verdacht UT 4:3
+OL,16, 20:15  Hallo Spencer - Der Film
+OL,17,        Spielfilm D/2024CUT AD
+OL,18,C21:40  B|hmermanns perfekte Weihnachten
+OL,19,       CUT
+OL,20, 22:10  Dr. B|hmermanns Struwwelpeter
+OL,21,C22:40  Herr Bergmanns Rotk{ppchen
+OL,23,D]G             A]Gab 23:10 Uhr -> 717/2
 PN,71702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
-OL,2,D]GZDFvision  Donnerstag, 24. Dezember
-OL,4, 04:50  Anna
-OL,5,        Ist sie f}r Beifall noch zu
-OL,6,        jung? (1)CUT AD 4:3
-OL,23,D]G             A]Gab 05:40 Uhr -> 718
+OL,2,D]GZDFvision  Freitag, 25. Dezember
+OL,4, 23:10  Der Eisenhans
+OL,5,        Frei nach dem M{rchen der Br}der
+OL,6,        GrimmCUT AD
+OL,7,C00:35  Die sechs Schw{ne
+OL,8,       CFrei nach dem M{rchen der Br}der
+OL,9,       CGrimm UT AD 5.1
+OL,10, 02:05  B|hmermanns perfekte Weihnachten
+OL,11,       CUT
+OL,12,C02:35  Die Schwarzwaldklinik
+OL,13,       CDie n{chste Generation UT 4:3
+OL,14, 04:15  Patrik Pacard
+OL,15,        Entscheidung im Fjord (1)C4:3
+OL,16,C05:10  Patrik Pacard
+OL,17,       CEntscheidung im Fjord (2) 4:3
+OL,23,D]G             A]Gab 06:00 Uhr -> 718

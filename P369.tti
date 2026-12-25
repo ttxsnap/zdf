@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,36900
-SC,0000
+PN,36901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Freitag, 25. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
 OL,3,                       EX1D102X261226Xss
-OL,4,  02:35 - 03:25 Uhr          EXVPSX0235G
-OL,5,FFTerra X
-OL,6,FFOrcas der Antarktis
-OL,7,FFJ{ger im EisCUT AD
-OL,8,
-OL,9, Orcas jagen im Team mit Wellen, Timing
-OL,10, und Pr{zision. Wie steuern sie dieses
-OL,11, Zusammenspiel? "Terra X" folgt den
-OL,12, Schwertwalen in die Antarktis und zeigt
-OL,13, aus n{chster N{he, wie sie jagen.
-OL,14,
-OL,15,FEine Film- und Forschungsexpedition be-
-OL,16,Fgleitet die Orcas im ewigen Eis mit
-OL,17,FDrohnen, Spezialkameras und Geduld. Im
-OL,18,FFokus: ihre abgestimmte Jagdtechnik
-OL,19,Fund die Frage, wie Wissen weitergegeben
-OL,20,Fwird.
-OL,21,
-OL,22,
+OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
+OL,5,FFKreuzfahrt ins Gl}ck
+OL,6,FFHochzeitsreise nach Sardinien
+OL,7,FFLiebesfilm D/2017CUT
+OL,9, Hochzeitsplanerin Laura wird auf dieser
+OL,10, Reise nach Sardinien ein neuer Kollege
+OL,11, an die Seite gestellt. Tom Cramer ist
+OL,12, ein charmanter, sportlicher und begeis-
+OL,13, terungsf{higer Allesk|nner.
+OL,15,FEr liebt Herausforderungen und ist als
+OL,16,FTauchlehrer schon viel in der Welt her-
+OL,17,Fumgekommen. Auf Toms erster Reise holt
+OL,18,Fein Alt-68er-P{rchen auf dem Traum-
+OL,19,Fschiff nach, was es eigentlich niemals
+OL,20,Ftun wollte: heiraten.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
+OL,5,FFKreuzfahrt ins Gl}ck
+OL,6,FFHochzeitsreise nach Sardinien
+OL,7,FFLiebesfilm D/2017CUT
+OL,9, Laura Russo ....... Amy Mu~ul
+OL,10, Tom Cramer ........ Jan Hartmann
+OL,11, Kapit{n V. Burger . Sascha Hehn
+OL,12, Dr. Sander ........ Nick Wilder
+OL,13, Suse Bremer ....... Katerina Jacob
+OL,14, Yvonne Sch{fer .... Mira Bartuschek
+OL,16,FRegie: Christoph Kl}nker
+OL,17,FBuch/Autor: Martin Wilke, Jochen S.
+OL,18,FFranken
+OL,19,FKamera: Holger Grei~
+OL,20,FSchnitt: Ann-Sophie Schweizer
+OL,21,FMusik: Hans G}nter Wagener
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

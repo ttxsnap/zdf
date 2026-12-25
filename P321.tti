@@ -1,50 +1,31 @@
 DE,ZDF HD
-PN,32101
-SC,0001
+PN,32100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  23:20 - 00:50 Uhr          EXVPSX2320G
-OL,5,FFNord Nord Mord - Sievers und die
-OL,6,FFStille Nacht
-OL,7,FFKrimireihe D/2021CUT AD
-OL,9, Zwischen dem vierten Advent und Hei-
-OL,10, ligabend wird es stiller auf Sylt. Aber
-OL,11, nicht f}r alle: Der Besitzer des Tradi-
-OL,12, tionsunternehmens Betten Reuter liegt
-OL,13, tot neben dem ge|ffneten Wandtresor.
-OL,15,FSeine Ehefrau Regina und seine Tochter
-OL,16,FFreya sagen aus, sie seien von zwei
-OL,17,Fverkleideten Weihnachtsm{nnern }berfal-
-OL,18,Flen worden. Einer von ihnen habe Reuter
-OL,19,Ferschossen. Ein pikanter Fall f}r die
-OL,20,FSylter Kommissare, denn Hinnerk Feld-
-OL,21,Fmann ist mit Freya heimlich liiert.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  03:25 - 04:05 Uhr          EXVPSX0325G
+OL,5,FFTerra X
+OL,6,FFEisige Welten II
+OL,7,FFAntarktisCUT
+OL,8,
+OL,9, Antarktika: die lebensfeindlichste al-
+OL,10, ler Eiswelten. Ein ganzer Kontinent,
+OL,11, der mit Schnee und Eis bedeckt ist und
+OL,12, voller ]berraschungen steckt. An den
+OL,13, K}sten leben {u~erst robuste Tierarten.
+OL,14,
+OL,15,FAuf S}dgeorgien etwa tummeln sich
+OL,16,Fselbst im Winter K|nigspinguine zu Tau-
+OL,17,Fsenden und br}ten. Erstmals gelang es,
+OL,18,Feinen kilometerlangen Marsch der Tiere
+OL,19,Fin Richtung Meer zu filmen. Dort m}ssen
+OL,20,Fsie die Nahrung f}r ihre K}ken jagen.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  23:20 - 00:50 Uhr          EXVPSX2320G
-OL,5,FFNord Nord Mord - Sievers und die
-OL,6,FFStille Nacht
-OL,7,FFKrimireihe D/2021CUT AD
-OL,9, Carl Sievers ...... P. H. Brix
-OL,10, Ina Behrendsen .... Julia Brendler
-OL,11, Hinnerk Feldmann .. Oliver Wnuk
-OL,12, Tabea Krawinkel ... V. Trauttmansdorff
-OL,13, Dr. Karp .......... Anne Weber
-OL,14, Freya Reuter ...... Lena D|rrie
-OL,16,FRegie: Sven Nagel
-OL,17,FBuch/Autor: Thomas O. Walendy
-OL,18,FKamera: Heinz Wehsling
-OL,19,FSchnitt: Johannes Sch{fer
-OL,20,FMusik: Mario Grigorov
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,31 +1,40 @@
 DE,ZDF HD
-PN,31800
-SC,0000
+PN,31801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
-OL,5,FFTerra X
-OL,6,FFNordamerikas versteckte Paradiese
-OL,7,FFFilm von Anja Kindler und Iris Gesang
-OL,8,CCUT AD
-OL,9,
-OL,10, Die unber}hrten Landschaften Nordameri-
-OL,11, kas z{hlen zu den sch|nsten unserer Er-
-OL,12, de. "Terra X" entf}hrt in abgelegene,
-OL,13, menschenleere und wilde Gegenden in Ka-
-OL,14, nada und den USA.
-OL,15,
-OL,16,FAnja Kindler und Iris Gesang unterneh-
-OL,17,Fmen eine fantastische Reise zu unter-
-OL,18,Fschiedlichsten Landschaften. Vom hohen
-OL,19,FNorden des nordamerikanischen Kontin-
-OL,20,Fents bis weit in den Wilden Westen, den
-OL,21,Fentlegenen Osten und tief in den S}den.
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  23:30 - 00:50 Uhr          EXVPSX2330G
+OL,5,FFNeuschwanstein: M{rchen werden Musik
+OL,6,FFOpen-Air-Konzert mit internationalen
+OL,7,FFStarsCUT
+OL,9, Gro~e Gef}hle, gro~e Stimmen, gro~es
+OL,10, Kino: Vor der stimmungsvollen Kulisse
+OL,11, von Schloss Neuschwanstein feiern Musi-
+OL,12, calstars unvergessliche Melodien der
+OL,13, Disney-Filmwelt.
+OL,15,FDas m{rchenhafte Schloss Neuschwanstein
+OL,16,Fbildet den Rahmen f}r dieses spektaku-
+OL,17,Fl{re Open-Air-Konzert. Das ZDF zeigt
+OL,18,Fdie emotionalen H|hepunkte des Abends,
+OL,19,Finterpretiert von den Musicalstars
+OL,20,FChristine Allado, Laura Dawkes, Trevor
+OL,21,FDion Nicholas und Dean John-Wilson.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  23:30 - 00:50 Uhr          EXVPSX2330G
+OL,5,FFNeuschwanstein: M{rchen werden Musik
+OL,6,FFOpen-Air-Konzert mit internationalen
+OL,7,FFStarsCUT
+OL,9,FRegie: Andreas Morell
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

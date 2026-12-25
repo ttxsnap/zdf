@@ -1,40 +1,31 @@
 DE,ZDF HD
-PN,36701
-SC,0001
+PN,36700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  23:30 - 00:50 Uhr          EXVPSX2330G
-OL,5,FFNeuschwanstein: M{rchen werden Musik
-OL,6,FFOpen-Air-Konzert mit internationalen
-OL,7,FFStarsCUT
-OL,9, Gro~e Gef}hle, gro~e Stimmen, gro~es
-OL,10, Kino: Vor der stimmungsvollen Kulisse
-OL,11, von Schloss Neuschwanstein feiern Musi-
-OL,12, calstars unvergessliche Melodien der
-OL,13, Disney-Filmwelt.
-OL,15,FDas m{rchenhafte Schloss Neuschwanstein
-OL,16,Fbildet den Rahmen f}r dieses spektaku-
-OL,17,Fl{re Open-Air-Konzert. Das ZDF zeigt
-OL,18,Fdie emotionalen H|hepunkte des Abends,
-OL,19,Finterpretiert von den Musicalstars
-OL,20,FChristine Allado, Laura Dawkes, Trevor
-OL,21,FDion Nicholas und Dean John-Wilson.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
+OL,5,FFAlbum 2026 - Bilder eines Jahres
+OL,6,FFMit Anmerkungen von Gert AnhaltCUT
+OL,7,
+OL,8, 2026 - ein Jahr, das sicherlich noch
+OL,9, lange nachhallen wird - politisch, ge-
+OL,10, sellschaftlich, emotional. Der Jahres-
+OL,11, r}ckblick des ZDF ruft die pr{genden
+OL,12, Momenten und Bilder noch einmal auf.
+OL,13,
+OL,14,FZwei Kriege, zwei sportliche Weltfeste,
+OL,15,Ff}nf aufr}ttelnde Landtagswahlen, ein
+OL,16,FKanzler im Kreuzfeuer, ein trauriger
+OL,17,FWal, viele Erdbeben, ein Rekordsommer
+OL,18,Fund immer wieder Donald Trump - die
+OL,19,FMixtur f}r den ZDF-Jahresr}ckblick ist
+OL,20,Fbrisant und packend.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  23:30 - 00:50 Uhr          EXVPSX2330G
-OL,5,FFNeuschwanstein: M{rchen werden Musik
-OL,6,FFOpen-Air-Konzert mit internationalen
-OL,7,FFStarsCUT
-OL,9,FRegie: Andreas Morell
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

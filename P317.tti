@@ -1,39 +1,31 @@
 DE,ZDF HD
-PN,31701
-SC,0001
+PN,31700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  18:00 - 19:00 Uhr          EXVPSX1800G
-OL,5,FFWeihnachten mit dem Bundespr{sidenten
-OL,6,FFEin festliches Konzert aus der
-OL,7,FFMarienkirche in Wolfenb}ttelCUT
-OL,9, Das Weihnachtskonzert mit Bundespr{si-
-OL,10, dent Frank-Walter Steinmeier und First
-OL,11, Lady Elke B}denbender findet in diesem
-OL,12, Jahr in Wolfenb}ttel statt. Moderiert
-OL,13, wird der Abend von Johannes B. Kerner.
-OL,15,FInternational gefeierte Solistinnen und
-OL,16,FSolisten pr{sentieren ein Konzertpro-
-OL,17,Fgramm mit bekannten Weihnachtsliedern
-OL,18,Fund musikalischen ]berraschungen. Den
-OL,19,Ffestlichen Rahmen daf}r bietet die Ma-
-OL,20,Frienkirche in Wolfenb}ttel.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Freitag, 25. Dezember
+OL,3,                       EX1D102X251226Xss
+OL,4,  20:15 - 23:25 Uhr          EXVPSX2015G
+OL,5,FFDie Helene Fischer-ShowCUT AD 5.1
+OL,6,
+OL,7, Ein unvergesslicher Weihnachtsabend:
+OL,8, Helene Fischer pr{sentiert ihre atembe-
+OL,9, raubende Show mit nationalen und inter-
+OL,10, nationalen Stars aus der Messehalle
+OL,11, D}sseldorf.
+OL,12,
+OL,13,FDas Publikum erwartet ein Programm mit
+OL,14,Fbesonderer Musik, }berraschenden Cho-
+OL,15,Freografien und Duetten, ber}hrenden Mo-
+OL,16,Fmenten und einzigartigen Highlights.
+OL,17,FDie Sendung ist eine Gemeinschaftspro-
+OL,18,Fduktion von ZDF, ORF und SRF.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Donnerstag, 24. Dezember
-OL,3,                       EX1D102X241226Xss
-OL,4,  18:00 - 19:00 Uhr          EXVPSX1800G
-OL,5,FFWeihnachten mit dem Bundespr{sidenten
-OL,6,FFEin festliches Konzert aus der
-OL,7,FFMarienkirche in Wolfenb}ttelCUT
-OL,9,FRegie: Michael Maier
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

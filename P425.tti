@@ -6,7 +6,7 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 1/5
 OL,2,D]G  Sport  D]G    NFL - Ergebnisse
 OL,3,B24.12.
-OL,4,GPhil.Eagles   -GHouston Texa.    E13:17
+OL,4,GPhil.Eagles   -GHouston Texa.    G13:17
 OL,5,B25.12.
 OL,6,GChicago Bears -GGreen Bay Pa.
 OL,7,GDenver Broncos-GBuffalo Bills
@@ -32,7 +32,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 25.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GBuffalo Bills    14  12  2  0   424:309
@@ -52,7 +52,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 25.Dezember
 OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GJacksonville J.  14  10  4  0   376:233
@@ -72,7 +72,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 25.Dezember
 OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       14   8  5  1   314:328
@@ -92,7 +92,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 22.Dezember
+OL,4,BStand: 25.Dezember
 OL,6,BNFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GCarolina Panth.  14   8  6  0   406:374
