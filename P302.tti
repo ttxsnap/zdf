@@ -14,9 +14,9 @@ OL,9,F15:35 ZDFheuteCUT
 OL,10, 15:40 Das Traumschiff .............G313
 OL,11,       Palau
 OL,12,       Liebesfilm D/2016CUT AD
-OL,13,F17:10 Bares f}r Rares -
-OL,14,      FLieblingsst}cke .............F314
-OL,15,      FDie Tr|del-Show mit Horst Lichter
+OL,13,C17:10 Bares f}r Rares -
+OL,14,      CLieblingsst}cke .............C314
+OL,15,      CDie Tr|del-Show mit Horst Lichter
 OL,16,      CUT
 OL,17, 19:00 heute .......................G310
 OL,18,       WetterCUT
@@ -25,7 +25,6 @@ OL,20,      FBundespr{sidentenCUTF........F315
 OL,21,
 OL,22,
 OL,23,D]G300 <-       A]Gab 19:15 Uhr -> 303G
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

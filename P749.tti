@@ -3,34 +3,7 @@ PN,74901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/12
-OL,2,D]G Programm          Untertitel
-OL,4,       CFreitag, 25. Dezember
-OL,5, 10:00  Weihnachten in Rom
-OL,6,        Gottesdienst und Segen Urbi et
-OL,7,        Orbi mit Papst Leo XIV.
-OL,8,F12:30  ZDFheute
-OL,9, 12:35  Ich hab den Weihnachtsmann
-OL,10,        gek}sst
-OL,11,        Weihnachtsfilm D/2024
-OL,12,F14:05  Rosamunde Pilcher: Stadt, Land,
-OL,13,       FKuss
-OL,14,       FNach der Kurzgeschichte "A
-OL,15,       Fperfect day"
-OL,16,       FLiebesfilm D/2021
-OL,17, 15:35  ZDFheute
-OL,18,F15:40  Das Traumschiff
-OL,19,       FPalau
-OL,20,       FLiebesfilm D/2016
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iRmJHHF@pJIHFXqJIHfZtJJHfByjJHfZzjJ
-OL,26,AHF`zkKHFH
-PN,74902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 17:10  Bares f}r Rares -
@@ -51,11 +24,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@vdISOh}Ha|iRmjKHFHqjLHF@sjLHFDujLHfJyJP
 OL,26,AHfJzjQHfRzkQHFX
-PN,74903
-SC,0003
+PN,74902
+SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 23:30  Neuschwanstein: M{rchen werden
@@ -79,11 +52,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iRmjQHFX|ISqJ@HFhtJAHfZwjAHfRzJBHfB
 OL,26,AzKBHFP
-PN,74904
-SC,0004
+PN,74903
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 25. Dezember
 OL,5, 04:20  Im Bann der Schneek|nigin
@@ -106,11 +79,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmJBHFPpjBHfbrJCHFHtJCHfZwjCHfbxjD
 OL,26,AHF@xKHHF`
-PN,74905
-SC,0005
+PN,74904
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 10:40  Rapunzel und die R}ckkehr der
@@ -134,11 +107,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmJHHF`oJIHFDpJIHFHqjIHfbsjJHfItjJ
 OL,26,AHfJwJKHfbyJLHfJ|jLHF@|kLHfJ
-PN,74906
-SC,0006
+PN,74905
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 19:15  Album 2026 - Bilder eines Jahres
@@ -162,11 +135,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmjLHfJoJPHfJrjPHfbujQHfJvjQHFP|iS
 OL,26,Ayj@HFP|jAHfJ|KBHfb
-PN,74907
-SC,0007
+PN,74906
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
 OL,5, 04:45  Bares f}r Rares -
@@ -190,11 +163,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iSmJBHfbrjBHfZtjCHfJvjDHfAxjDHFXzJH
 OL,26,AHfJzkHHfj
-PN,74908
-SC,0008
+PN,74907
+SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 8/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
 OL,5, 11:55  ZDFheute
@@ -211,93 +184,118 @@ OL,15,       FL|sungen f}r die Welt unter
 OL,16,       FWasser
 OL,17, 16:15  Die Rosenheim-Cops
 OL,18,        Endlich tot
-OL,19,F17:00  heute
-OL,20, 17:15  Die Rosenheim-Cops
-OL,21,        Vergiftetes Gl}ck
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iSmjHHfjnJIHF@rJJHF@sJJHfbujJHfRvjJ
-OL,26,AHFXyJKHfJ{jKHF@|jKHfJ|KLHF@
+OL,26,AHFXyJKHfJykKHF@
+PN,74908
+SC,0008
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/11
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 27. Dezember
+OL,5, 17:00  heute
+OL,6,F17:15  Die Rosenheim-Cops
+OL,7,       FVergiftetes Gl}ck
+OL,8, 18:00  Ein Fall f}r zwei
+OL,9,        Advokaten und M|rder
+OL,10,F18:55  Aktion Mensch - Gl}ckszahlen der
+OL,11,       FWoche
+OL,12, 19:00  heute
+OL,13,        Wetter
+OL,14,F19:10  Backstage - Die Bergretter
+OL,15,       FFilm von Julia Disselmeyer
+OL,16, 19:30  Terra X
+OL,17,        Die gro~en Fragen
+OL,18,        Gibt es wahre Wunder?
+OL,19,F20:15  Vulkanherzen
+OL,20,       FFamilienfilm D/2026
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iSmjKHF@njKHfJpJLHF@rJLHfjtjLHF@vjL
+OL,26,AHFHxjLHFX{JPHfJ{kPHfb
 PN,74909
 SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
-OL,5, 18:00  Ein Fall f}r zwei
-OL,6,        Advokaten und M|rder
-OL,7,F18:55  Aktion Mensch - Gl}ckszahlen der
-OL,8,       FWoche
-OL,9, 19:00  heute
-OL,10,        Wetter
-OL,11,F19:10  Backstage - Die Bergretter
-OL,12,       FFilm von Julia Disselmeyer
-OL,13, 19:30  Terra X
-OL,14,        Die gro~en Fragen
-OL,15,        Gibt es wahre Wunder?
-OL,16,F20:15  Vulkanherzen
-OL,17,       FFamilienfilm D/2026
-OL,18, 21:45  heute journal
-OL,19,        Wetter
+OL,5, 21:45  heute journal
+OL,6,        Wetter
+OL,7,F22:00  Inspector Barnaby
+OL,8,       FVon Hunden und Menschen
+OL,9,       FKrimireihe GB/2023
+OL,10, 23:30  Terra X History
+OL,11,        Stra~enfeger - Unsere liebsten
+OL,12,        TV-Serien
+OL,13,F00:15  ZDFheute
+OL,14, 00:20  Terra X History
+OL,15,        Krimis, Heimat und Klimbim. Das
+OL,16,        Beste aus der Glotze
+OL,17,F01:05  Terra X History
+OL,18,       FDeutschland, deine Schlager.
+OL,19,       F1945 bis 1979
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iSmJLHF@oJLHfjqjLHF@sjLHFHujLHFXxJP
-OL,26,AHfJzjPHfbzKQHF@
+OL,26,@sdJUOh}Ha|iSmjPHfboJQHF@rjQHFX|ITuJ@HfJ
+OL,26,AvJ@HFPyj@HfByk@HFh
 PN,74910
 SC,0010
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G10/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G10/11
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
-OL,5, 22:00  Inspector Barnaby
-OL,6,        Von Hunden und Menschen
-OL,7,        Krimireihe GB/2023
-OL,8,F23:30  Terra X History
-OL,9,       FStra~enfeger - Unsere liebsten
-OL,10,       FTV-Serien
-OL,11, 00:15  ZDFheute
-OL,12,F00:20  Terra X History
-OL,13,       FKrimis, Heimat und Klimbim. Das
-OL,14,       FBeste aus der Glotze
-OL,15, 01:05  Terra X History
-OL,16,        Deutschland, deine Schlager.
-OL,17,        1945 bis 1979
-OL,18,F01:50  Terra X History
-OL,19,       FDeutschland, deine Schlager.
-OL,20,       F1980 bis heute
+OL,5, 01:50  Terra X History
+OL,6,        Deutschland, deine Schlager.
+OL,7,        1980 bis heute
+OL,8,F02:35  Terra X History
+OL,9,       FMythos Disco - Nachtleben in Ost
+OL,10,       Fund West
+OL,11, 03:20  Terra X History
+OL,12,        Neue Deutsche Welle - der Sound
+OL,13,        der 80er
+OL,14,F04:05  Terra X History
+OL,15,       FHits unterm Hakenkreuz
+OL,16, 04:50  Bares f}r Rares -
+OL,17,        Lieblingsst}cke
+OL,18,        Die Tr|del-Show mit Horst
+OL,19,        Lichter
+OL,20,       CMontag, 28. Dezember
+OL,21,F05:30  ARD-Morgenmagazin
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qdJUOh}Ha|iSmJQHF@pjQHFX|ITsJ@HfJtJ@HFP
-OL,26,Awj@HfBzj@HFhzKAHfZ
+OL,26,@tDN\Oh}Ha|ITmj@HFhpJAHfZsjAHFPvJBHfBxJB
+OL,26,AHFh}jBHFX}kDHF@
 PN,74911
 SC,0011
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G11/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G11/11
 OL,2,D]G Programm          Untertitel
-OL,4,       CSonntag, 27. Dezember
-OL,5, 02:35  Terra X History
-OL,6,        Mythos Disco - Nachtleben in Ost
-OL,7,        und West
-OL,8,F03:20  Terra X History
-OL,9,       FNeue Deutsche Welle - der Sound
-OL,10,       Fder 80er
-OL,11, 04:05  Terra X History
-OL,12,        Hits unterm Hakenkreuz
-OL,13,F04:50  Bares f}r Rares -
-OL,14,       FLieblingsst}cke
-OL,15,       FDie Tr|del-Show mit Horst
-OL,16,       FLichter
-OL,17,       CMontag, 28. Dezember
-OL,18, 05:30  ARD-Morgenmagazin
-OL,19,F09:00  Tagesschau
-OL,20, 09:05  Volle Kanne - Service t{glich
+OL,4,       CMontag, 28. Dezember
+OL,5, 09:00  Tagesschau
+OL,6,F09:05  Volle Kanne - Service t{glich
+OL,7, 10:30  Notruf Hafenkante
+OL,8,        Wackeldackel
+OL,9,F11:15  ZDFsportstudio live
+OL,10,       FWintersport
+OL,11, 14:10  Am Limit - Skistars hautnah
+OL,12,        Unter Druck
+OL,13,F14:55  ZDFheute
+OL,14, 14:57  ZDFsportstudio live
+OL,15,        Wintersport
+OL,16,F16:55  ZDFheute
+OL,17, 17:00  Die besten Wintersport-Momente
+OL,18,        2026
+OL,19,        Film von Henrik Diekert
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDN\Oh}Ha|ITmJAHfZpjAHFPsJBHfBuJBHFhzjB
-OL,26,AHFX{jDHF@|jDHfB|KHHFX
+OL,26,@}Ha|ITmjDHF@njDHfBoJHHFXqjHHfJsjHHfJsKI
+OL,26,AHF@uJJHfjvjHHfJvkIHfIxJKHfjyjHHfJykHHFb
+OL,26,B
 PN,74912
 SC,0012
 PS,8240
@@ -305,8 +303,7 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G12/12
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 28. Dezember
-OL,5, 10:30  Notruf Hafenkante
-OL,6,        Wackeldackel
+OL,5, 16:55  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmJHHFXmkHHfJ
+OL,26,@}Ha|ITmJKHfjmkKHF@
