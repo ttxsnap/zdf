@@ -7,8 +7,8 @@ OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Belgien - Pro League
 OL,4,B16.Spieltag
 OL,6,BSamstag, 26.Dezember
-OL,7,GFC Br}gge     -GCharleroi SC B13:30 Uhr
-OL,8,GKortrijk      -GCercle       B16:00 Uhr
+OL,7,GFC Br}gge     -GCharleroi SC G2:2G(1:0)
+OL,8,GKortrijk      -GCercle       E0:0G(0:0)
 OL,9,GOud-Heverlee  -GKVC Westerlo B18:15 Uhr
 OL,10,GLa Louviere   -GSK Beveren   B20:45 Uhr
 OL,11,GStand.L}ttich -GSt.Gilloise  B20:45 Uhr
@@ -24,12 +24,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]G  Belgien - Pro League
-OL,4,BStand: 20.Dezember
+OL,4,ELive-Tabelle
 OL,5,G 1.St.Gilloise   15 12  3  0  40:10  39
-OL,6,B 2.FC Br}gge     15 11  2  2  37:16  35
+OL,6,B 2.FC Br}gge     16 11  3  2  39:18  36
 OL,7,G 3.Anderlecht    15 10  2  3  21:12  32
-OL,8,B 4.KAA Gent      15  9  2  4  25:15  29
-OL,9,G 5.Charleroi SC  15  9  2  4  30:21  29
+OL,8,B 4.Charleroi SC  16  9  3  4  32:23  30
+OL,9,G 5.KAA Gent      15  9  2  4  25:15  29
 OL,10,G 6.KRC Genk      15  6  4  5  27:22  22
 OL,11,G 7.Stand.L}ttich 15  6  3  6  25:24  21
 OL,12,G 8.Zulte Waregem 15  5  4  6  23:27  19
@@ -37,10 +37,10 @@ OL,13,G 9.Lommel        15  4  6  5  20:20  18
 OL,14,G10.SK Beveren    15  5  3  7  18:24  18
 OL,15,G11.St.Truiden    15  4  5  6  34:30  17
 OL,16,G12.KVC Westerlo  15  5  2  8  30:37  17
-OL,17,G13.Oud-Heverlee  15  4  4  7  16:21  16
-OL,18,G14.Antwerpen     15  4  4  7  23:29  16
-OL,19,G15.Cercle        15  4  4  7  21:29  16
+OL,17,G13.Cercle        16  4  5  7  21:29  17
+OL,18,G14.Oud-Heverlee  15  4  4  7  16:21  16
+OL,19,G15.Antwerpen     15  4  4  7  23:29  16
 OL,20,G16.Mechelen      15  3  4  8  16:33  13
 OL,21,B17.La Louviere   15  3  3  9  20:32  12
-OL,22,B18.Kortrijk      15  1  3 11   8:32   6
+OL,22,B18.Kortrijk      16  1  4 11   8:32   7
 OL,23,D]G450 <-          Griechenland -> 462

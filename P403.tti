@@ -7,10 +7,10 @@ OL,1,D]G ZDFtext  B]D    Eishockey     D 1/3
 OL,2,D]G  Sport  D]G          DEL2
 OL,4,B29.Spieltag
 OL,6,BSamstag, 26.Dezember
-OL,7,GLandshut  -GRosenheimG-:-G(-:- -:- -:-)
-OL,8,GKassel    -GWei~wass.G-:-G(-:- -:- -:-)
-OL,9,GBietigheim-GWeiden   G-:-G(-:- -:- -:-)
-OL,10,GCrimmit.  -GDresden  G-:-G(-:- -:- -:-)
+OL,7,GLandshut  -GRosenheimG4:1G(1:1 2:0 1:0)
+OL,8,GKassel    -GWei~wass.E0:0G(0:0 : :)
+OL,9,GBietigheim-GWeiden   E2:0G(2:0 : :)
+OL,10,GCrimmit.  -GDresden  E0:0G(0:0 : :)
 OL,11,GBad Nauhe.-GRegensbu.G-:-G(-:- -:- -:-)
 OL,12,GMemmingen -GFreiburg G-:-G(-:- -:- -:-)
 OL,13,GRavensburg-GD}sseldo.G-:-G(-:- -:- -:-)
@@ -39,19 +39,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Eishockey     D 3/3
 OL,2,D]G  Sport  D]G     DEL2 - Tabelle
-OL,4,BStand: 23.Dezember
+OL,4,ELive-Tabelle
 OL,5,B 1.D}sseldorf 28 16  4  3  5 103:69  59
-OL,6,B 2.Rosenheim  29 16  2  0 11  95:70  52
-OL,7,B 3.Dresden    29 14  3  2 10  97:90  50
-OL,8,B 4.Landshut   28 13  3  3  9  84:81  48
+OL,6,B 2.Rosenheim  30 16  2  0 12  96:74  52
+OL,7,B 3.Dresden    30 14  3  2 10  97:90  51
+OL,8,B 4.Landshut   29 14  3  3  9  88:82  51
 OL,9,B 5.Regensburg 28 12  3  5  8  95:82  47
-OL,10,B 6.Wei~wasser 28 11  5  3  9  87:76  46
-OL,11,G 7.Bietigheim 28 13  1  3 11  93:91  44
+OL,10,B 6.Wei~wasser 29 11  5  3  9  87:76  47
+OL,11,G 7.Bietigheim 29 14  1  3 11  95:91  47
 OL,12,G 8.Freiburg   28 11  2  4 11  73:81  41
-OL,13,G 9.Crimmit.   28 11  2  2 13  77:79  39
-OL,14,G10.Ravensburg 28  9  4  4 11  91:94  39
-OL,15,B11.Kassel     28  7  7  4 10  72:76  39
+OL,13,G 9.Crimmit.   29 11  2  2 13  77:79  40
+OL,14,G10.Kassel     29  7  7  4 10  72:76  40
+OL,15,B11.Ravensburg 28  9  4  4 11  91:94  39
 OL,16,B12.Bad Nauhe. 28  8  4  2 14  83:82  34
 OL,17,B13.Memmingen  28  8  1  4 15  80:107 30
-OL,18,B14.Weiden     28  7  0  2 19  67:119 23
+OL,18,B14.Weiden     29  7  0  2 20  67:121 23
 OL,23,D]G400 <-                   HBL -> 404

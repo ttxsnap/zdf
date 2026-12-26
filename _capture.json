@@ -2,7 +2,7 @@
  "service": "ZDF HD",
  "pid": 6130,
  "pages": 430,
- "subpages": 881,
+ "subpages": 882,
  "hex_pages": [
   "1EE",
   "1EF",
@@ -12,14 +12,15 @@
   "1F3",
   "1FE"
  ],
- "saved": "2026-12-26T10:19:15+0000",
+ "saved": "2026-12-26T16:19:53+0000",
  "header": {
   "page": "100",
-  "raw": "100\u0003ZDFtext\u0002Sa\u000226.12.26\u000311:19:03"
+  "raw": "100\u0003ZDFtext\u0002Sa\u000226.12.26\u000317:19:39"
  },
- "x26_pages": 306,
+ "x26_pages": 305,
  "rolling_pages": [
   "111",
+  "460",
   "561",
   "562"
  ],
@@ -33,7 +34,7 @@
   "1FE": "PF,6,3"
  },
  "dvr_overflows": 0,
- "cn_db": 31.98,
+ "cn_db": 31.45,
  "mhz": 354,
  "kept_missing": {}
 }

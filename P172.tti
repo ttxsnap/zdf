@@ -3,20 +3,20 @@ PN,17200
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Sa 26.12.26 11:00 Uhr
+OL,2,D]G Wetter     Sa 26.12.26 17:00 Uhr
 OL,3,
 OL,4,FWetter heute Nacht und Tiefstwerte
 OL,5,
-OL,6,                    GNorden    6` -  10`
-OL,7,Z^V    l|4 0 Vh0    GOsten     5` -  11`
-OL,8,Z^V    zV}V|~=    GS}den     3` -   9`
-OL,9,Z^R "oVVVVVVVVV4   GWesten    4` -   9`
+OL,6,                    GNorden    5` -  10`
+OL,7,Z^V    l|4 0 Vh0    GOsten     5` -  10`
+OL,8,Z^V    zV}V|~=    GS}den     2` -   9`
+OL,9,Z^V "oVVVVVVVVV4   GWesten    4` -   9`
 OL,10,Z^V  ~VVVVVVVVV1
 OL,11,Z^V bVVVVVVVVVV}  _V|Gleichter Regen,
-OL,12,Z^Vh~VVVVVVVVVVV0    Gstark bew|lkt,
-OL,13,Z^VzVVVVVVVVVVV?5    Gbedeckt
+OL,12,Z^Vh~VVVVVVVVVVV0    GNieselregen,
+OL,13,Z^VzVVVVVVVVVVV?5    Gstark bew|lkt
 OL,14,Z^RkVVVVVVVVV/' ! _R|Gwolkig
-OL,15,Z^V*VVVVVVVV}
+OL,15,Z^R*VVVVVVVV}
 OL,16,Z^V"VVVVVVVVVt0
 OL,17,Z^V   VVVVVVVV}
 OL,18,Z^V  `VVVVVVV?%

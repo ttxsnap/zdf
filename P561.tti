@@ -6,18 +6,17 @@ CT,8,T
 OL,1,D]G ZDFtext  C]D     Gewinnzahlen
 OL,2,D]G Service              NKL
 OL,3,K
-OL,4,F156.Lotterie / 1.Klasse
-OL,6,FJackpot-Ziehung vom 2.12.2026
-OL,8, Der Jackpot der 3. Klasse betrug 14
-OL,9, Millionen Euro. In der Vorziehung wurde
-OL,10, die Ziffer 6 gezogen.
-OL,12, Gem{~ Teil 1 @ 8 Abs. 3 der Amtlichen
-OL,13, Lotteriebestimmungen ist der Jackpot
-OL,14, deshalb auf die 4. Klasse }bertragen
-OL,15, worden. Der Jackpot der 4. Klasse
-OL,16, betr{gt dadurch 16 Millionen Euro.
-OL,18, Die Ziehung findet am 22. Januar 2027
-OL,19, statt.
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FLosnummern je 1 Million Euro:
+OL,9,FSamstag, 19.12.2026
+OL,10, 1.977.528
+OL,12,FMontag, 21.12.2026
+OL,13, 4.686.331
+OL,15,FMittwoch, 23.12.2026
+OL,16, 2.057.631
+OL,18,FSamstag, 26.12.2026
+OL,19, 3.206.632
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -26,21 +25,20 @@ PN,56102
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 1/3
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 1/4
 OL,2,D]G Service              NKL
 OL,3,K
-OL,4,F156.Lotterie / 1.Klasse
-OL,6,FJackpot-Ziehung vom 2.12.2026
-OL,8, Der Jackpot der 3. Klasse betrug 14
-OL,9, Millionen Euro. In der Vorziehung wurde
-OL,10, die Ziffer 6 gezogen.
-OL,12, Gem{~ Teil 1 @ 8 Abs. 3 der Amtlichen
-OL,13, Lotteriebestimmungen ist der Jackpot
-OL,14, deshalb auf die 4. Klasse }bertragen
-OL,15, worden. Der Jackpot der 4. Klasse
-OL,16, betr{gt dadurch 16 Millionen Euro.
-OL,18, Die Ziehung findet am 22. Januar 2027
-OL,19, statt.
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FLosnummern je 1 Million Euro:
+OL,9,FSamstag, 19.12.2026
+OL,10, 1.977.528
+OL,12,FMontag, 21.12.2026
+OL,13, 4.686.331
+OL,15,FMittwoch, 23.12.2026
+OL,16, 2.057.631
+OL,18,FSamstag, 26.12.2026
+OL,19, 3.206.632
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -52,7 +50,7 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 1/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F156.Lotterie / 1.Klasse
-OL,6,FJackpot-Ziehung vom 2.12.2026
+OL,6,FJackpot-Ziehung vom 25.12.2026
 OL,8, Der Jackpot der 3. Klasse betrug 14
 OL,9, Millionen Euro. In der Vorziehung wurde
 OL,10, die Ziffer 6 gezogen.
@@ -70,7 +68,7 @@ PN,56104
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
@@ -91,20 +89,20 @@ PN,56105
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/4
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
-OL,7,FLosnummern je 1 Million Euro:
-OL,9,FSamstag, 19.12.2026
-OL,10, 1.977.528
-OL,12,FMontag, 21.12.2026
-OL,13, 4.686.331
-OL,15,FMittwoch, 23.12.2026
-OL,16, 2.057.631
-OL,18,FSamstag, 26.12.2026
-OL,19, 3.206.632
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDonnerstag, 17.12.2026
+OL,10, -.-14.169  -.-15.141
+OL,12,FSonntag, 20.12.2026
+OL,13, -.-31.826  -.-56.756
+OL,15,FDienstag, 22.12.2026
+OL,16, -.-78.373  -.-93.357
+OL,18,FDonnerstag, 24.12.2026
+OL,19, -.-67.060 -.-75.899
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -112,20 +110,20 @@ PN,56106
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/6
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/5
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
-OL,7,FLosnummern je 1 Million Euro:
-OL,9,FSamstag, 19.12.2026
-OL,10, 1.977.528
-OL,12,FMontag, 21.12.2026
-OL,13, 4.686.331
-OL,15,FMittwoch, 23.12.2026
-OL,16, 2.057.631
-OL,18,FSamstag, 26.12.2026
-OL,19, 3.206.632
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDonnerstag, 17.12.2026
+OL,10, -.-14.169  -.-15.141
+OL,12,FSonntag, 20.12.2026
+OL,13, -.-31.826  -.-56.756
+OL,15,FDienstag, 22.12.2026
+OL,16, -.-78.373  -.-93.357
+OL,18,FDonnerstag, 24.12.2026
+OL,19, -.-67.060 -.-75.899
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -158,41 +156,22 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/3
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDonnerstag, 17.12.2026
-OL,10, -.-14.169  -.-15.141
-OL,12,FSonntag, 20.12.2026
-OL,13, -.-31.826  -.-56.756
-OL,15,FDienstag, 22.12.2026
-OL,16, -.-78.373  -.-93.357
-OL,18,FDonnerstag, 24.12.2026
-OL,19, -.-67.060 -.-75.899
+OL,5,FHauptziehung, Freitag, 25.12.2026
+OL,6,FLosnummer 1 Million Euro:
+OL,7, 1.471.022
+OL,9,FLosnummer je 100.000 Euro:
+OL,10, 3.779.534  4.373.345  4.420.392
+OL,12,FEndziffer je 10.000 Euro:
+OL,13, -.983.478
+OL,15,FEndziffer je 1.000 Euro:
+OL,16, -.-38.919  -.-39.950  -.-46.600
+OL,17, -.-51.907  -.-95.658  -.-98.445
+OL,19,FEndziffer je 160 Euro:
+OL,20, -.---.225
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
 PN,56109
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/5
-OL,2,D]G Service              NKL
-OL,3,K
-OL,4,F157.Lotterie / 3.Klasse
-OL,5,FT{gliche Ziehung
-OL,7,FEndziffern je 10.000 Euro:
-OL,9,FDonnerstag, 17.12.2026
-OL,10, -.-14.169  -.-15.141
-OL,12,FSonntag, 20.12.2026
-OL,13, -.-31.826  -.-56.756
-OL,15,FDienstag, 22.12.2026
-OL,16, -.-78.373  -.-93.357
-OL,18,FDonnerstag, 24.12.2026
-OL,19, -.-67.060 -.-75.899
-OL,21,                         - ohne Gew{hr -
-OL,22,K
-OL,23,D]G555 <-                     C   ]D->
-PN,56110
 SC,0004
 PS,8240
 CT,8,T
@@ -215,6 +194,30 @@ OL,20, -.---.225
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
+PN,56110
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 4/4
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Samstag, 25.12.2026
+OL,7,FRente monatl. 5.000 Euro f}r 10 Jahre:
+OL,8, 0.322.261  1.191.515  4.772.819
+OL,9,FRente monatl. 2.500 Euro f}r 10 Jahre:
+OL,10, 0.302,581  0.692.292
+OL,11,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,12, 1.943.345
+OL,14,FBetrag in H|he von 250.000 Euro:
+OL,15, 2.933.365
+OL,16,FBetrag in H|he von 50.000 Euro:
+OL,17, 1.297.578
+OL,18,FBetrag in H|he von 20 Euro:
+OL,19, -.---.027
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
 PN,56111
 SC,0005
 PS,8240
@@ -223,11 +226,19 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 5/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Samstag, 26.12.2026
-OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,8, 4.042.950
-OL,10,FBetrag in H|he von 20 Euro:
-OL,11, -.---.905
+OL,5,FExtra-Joker, Samstag, 25.12.2026
+OL,7,FRente monatl. 5.000 Euro f}r 10 Jahre:
+OL,8, 0.322.261  1.191.515  4.772.819
+OL,9,FRente monatl. 2.500 Euro f}r 10 Jahre:
+OL,10, 0.302,581  0.692.292
+OL,11,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,12, 1.943.345
+OL,14,FBetrag in H|he von 250.000 Euro:
+OL,15, 2.933.365
+OL,16,FBetrag in H|he von 50.000 Euro:
+OL,17, 1.297.578
+OL,18,FBetrag in H|he von 20 Euro:
+OL,19, -.---.027
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
