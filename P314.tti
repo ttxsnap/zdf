@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,31400
-SC,0000
+PN,31401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  19:08 - 19:15 Uhr          EXVPSX1908G
-OL,5,FFWeihnachtsansprache des
-OL,6,FFBundespr{sidentenCUT
-OL,7,
-OL,8, Traditionell richtet sich Bundespr{si-
-OL,9, dent Frank-Walter Steinmeier am 25. De-
-OL,10, zember mit seiner Weihnachtsansprache
-OL,11, an die B}rgerinnen und B}rger. 2026
-OL,12, h{lt er sie zum letzten Mal.
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  13:45 - 15:13 Uhr          EXVPSX1345G
+OL,5,FFEine fast perfekte Bescherung
+OL,6,FFWeihnachtsfilm D/2025CUT AD
+OL,8, Ausgerechnet an Weihnachten m}ssen die
+OL,9, Anwohner des Berliner Landwehrkanals
+OL,10, wegen eines Bombenfunds evakuiert wer-
+OL,11, den und Heiligabend in einer kalten
+OL,12, Turnhalle verbringen.
+OL,14,FDie zusammengew}rfelte Zufallsgemein-
+OL,15,Fschaft aus Weihnachtsmuffeln, Gl{ubi-
+OL,16,Fgen, Andersgl{ubigen und Gleichg}ltigen
+OL,17,Fversucht das Beste aus der Situation zu
+OL,18,Fmachen. ]berraschend nimmt eine Liebes-
+OL,19,Fgeschichte ihren rasanten Verlauf und
+OL,20,Fein Familiendrama spitzt sich zu.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  13:45 - 15:13 Uhr          EXVPSX1345G
+OL,5,FFEine fast perfekte Bescherung
+OL,6,FFWeihnachtsfilm D/2025CUT AD
+OL,8, Liz Schott ........ C. Eixenberger
+OL,9, Bodo Hartmann ..... Steve Windolf
+OL,10, Ulrike Schott ..... Andrea L'Arronge
+OL,11, Bernie Schott ..... Bernhard Sch}tz
+OL,12, L. Nguyen-B}rkle .. Minh-Khai Phan-Thi
+OL,13, Stefan B}rkle ..... Marc Oliver Schulze
+OL,15,FRegie: Ulli Baumann
+OL,16,FBuch/Autor: Regine Bielefeldt
+OL,17,FKamera: Julia Schlingmann
+OL,18,FSchnitt: Carolin Heinz
+OL,19,FMusik: Natalie Hausmann
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

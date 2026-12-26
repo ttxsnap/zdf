@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,31900
-SC,0000
+PN,31901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 25. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
 OL,3,                       EX1D102X261226Xss
-OL,4,  02:35 - 03:25 Uhr          EXVPSX0235G
-OL,5,FFTerra X
-OL,6,FFOrcas der Antarktis
-OL,7,FFJ{ger im EisCUT AD
-OL,8,
-OL,9, Orcas jagen im Team mit Wellen, Timing
-OL,10, und Pr{zision. Wie steuern sie dieses
-OL,11, Zusammenspiel? "Terra X" folgt den
-OL,12, Schwertwalen in die Antarktis und zeigt
-OL,13, aus n{chster N{he, wie sie jagen.
-OL,14,
-OL,15,FEine Film- und Forschungsexpedition be-
-OL,16,Fgleitet die Orcas im ewigen Eis mit
-OL,17,FDrohnen, Spezialkameras und Geduld. Im
-OL,18,FFokus: ihre abgestimmte Jagdtechnik
-OL,19,Fund die Frage, wie Wissen weitergegeben
-OL,20,Fwird.
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDas Traumschiff
+OL,6,FFNil
+OL,7,FFLiebesfilm D/2026CUT AD
+OL,9, [gypten wird f}r die Passagiere des
+OL,10, "Traumschiffs" zu einer Zeitreise vol-
+OL,11, ler Geheimnisse, gro~er Gef}hle und Mo-
+OL,12, mente f}r die Ewigkeit.
+OL,14,FProfessor Dr. Alexander Kranz reist mit
+OL,15,Fseinem Sohn Julius nach [gypten, um
+OL,16,FEhefrau Britta zu besuchen. Claudia und
+OL,17,FOliver Fenwick k{mpfen um ihre Ehe,
+OL,18,Fw{hrend Hanna Liebhold und Martin Grimm
+OL,19,Fauf einer Nil-Dahabiya neue Abenteuer
+OL,20,Ferwarten.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDas Traumschiff
+OL,6,FFNil
+OL,7,FFLiebesfilm D/2026CUT AD
+OL,9, Kapit{n Max Parger  Florian Silbereisen
+OL,10, Hanna Liebhold .... Barbara Wussow
+OL,11, S. M. Grimm ....... Daniel Morgenroth
+OL,12, Dr. Jessica Delgado C. M. Fernandes
+OL,13, Dr. Britta Kranz .. Nina Kronj{ger
+OL,14, Prof. Dr. A. Kranz  Marcus Mittermeier
+OL,16,FBuch/Autor: J}rgen Werner
+OL,17,FKamera: Christoph Chassee
+OL,18,FSchnitt: Friederike von Normann
+OL,19,FMusik: Victoria Hillestadt, Julian Er-
+OL,20,Fhardt
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@yDLXrr

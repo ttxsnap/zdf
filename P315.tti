@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31500
-SC,0000
+PN,31501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
-OL,5,FFTerra X
-OL,6,FFDie Arktis - Eisige Sch|nheit am Ende
-OL,7,FFder Welt
-OL,8,FFFilm von Freddie R|ckenhausCUT
-OL,9,
-OL,10, Gewaltige Gletscher, schimmernde Eis-
-OL,11, berge und endlose Weiten: Die Arktis
-OL,12, ist eine der spektakul{rsten Landschaf-
-OL,13, ten unseres Planeten.
-OL,14,
-OL,15,F"Terra X" geht auf eine au~ergew|hnli-
-OL,16,Fche Reise in den hohen Norden: mit Hun-
-OL,17,Fdeschlitten durch Gr|nland, zu Eisb{ren
-OL,18,Fund Walen, abgelegenen Siedlungen und
-OL,19,FForschungsstationen und auf einem Eis-
-OL,20,Fbrecher bis zum Nordpol.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  15:15 - 16:45 Uhr          EXVPSX1515G
+OL,5,FFInga Lindstr|m: Liebe verj{hrt nicht
+OL,6,FFLiebesgeschichte aus SchwedenCUT AD
+OL,8, Maren will in der Bretagne eine Surf-
+OL,9, schule er|ffnen. Zuvor }berwindet sie
+OL,10, sich, nun doch zur Silberhochzeit ihrer
+OL,11, Eltern zu fahren. Doch sie ahnt nicht,
+OL,12, was sie mit ihrem Geschenk lostritt.
+OL,14,FIhre Mutter Anna und Schwester Nelli
+OL,15,Ffreuen sich sehr }ber Marens Besuch.
+OL,16,FNur Vater Adam ist unfreundlich wie im-
+OL,17,Fmer. Gut, dass ihr Ex-Mitsch}ler Lenn-
+OL,18,Fart auch zu Besuch in der Heimat ist.
+OL,19,FMarens Geschenk, ein Bild von einem
+OL,20,FTr|dler, wirft jedoch gro~e Fragen auf.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@ndFMOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  15:15 - 16:45 Uhr          EXVPSX1515G
+OL,5,FFInga Lindstr|m: Liebe verj{hrt nicht
+OL,6,FFLiebesgeschichte aus SchwedenCUT AD
+OL,8, Maren ............. Lena Meckel
+OL,9, Lennart ........... Tommy Schlesser
+OL,10, Anna .............. Ursula Buschhorn
+OL,11, Adam .............. Carl Achleitner
+OL,12, Oskar ............. Thomas Balou Martin
+OL,13, Nelli ............. Meriel Hinsching
+OL,15,FRegie: Oliver Dieckmann
+OL,16,FBuch/Autor: Aline Ruiz Fernandez, Oli-
+OL,17,Fver Dieckmann
+OL,18,FKamera: Sebastian Wieg{rtner
+OL,19,FSchnitt: Christian Nauheimer
+OL,20,FMusik: Martina Eisenreich
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,31 +1,46 @@
 DE,ZDF HD
-PN,32100
-SC,0000
+PN,32101
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 25. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
 OL,3,                       EX1D102X261226Xss
-OL,4,  04:05 - 04:20 Uhr          EXVPSX0405G
-OL,5,FFBares f}r Rares - Lieblingsst}cke
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Horst Lichter, seine Experten und H{nd-
-OL,9, ler pr{sentieren und kommentieren ihre
-OL,10, "Lieblingsst}cke" aus den vergangenen
-OL,11, Sendungen.
-OL,12,
-OL,13,FOb antikes Rollsiegel oder skurriler
-OL,14,FSperrm}llfund: Die drei Experten von
-OL,15,F"Bares f}r Rares" bewerten alle Objekte
-OL,16,Fmit Sachverstand und Liebe zum Detail.
-OL,17,FDie sch|nsten und skurrilsten Exponate
-OL,18,Fstellen sie jetzt noch einmal vor.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  23:20 - 01:20 Uhr          EXVPSX2320G
+OL,5,FFJames Bond 007 - Die Welt ist nicht
+OL,6,FFgenug
+OL,7,FFUSA/GB/1999CUT AD 5.1 2K
+OL,9, Nach der Ermordung ihres Vaters, des
+OL,10, \lmagnaten Sir Robert King, wird Elek-
+OL,11, tra King unter den Schutz von James
+OL,12, Bond gestellt.
+OL,14,FSir Robert, ein langj{hriger Freund von
+OL,15,FM, wurde von dem Terroristen Renard er-
+OL,16,Fmordet, der offenbar auch die Fertig-
+OL,17,Fstellung der 1.300 Kilometer langen
+OL,18,FKing-Pipeline bedroht. Diese soll \l
+OL,19,Faus Aserbaidschan in den Westen trans-
+OL,20,Fportieren.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  23:20 - 01:20 Uhr          EXVPSX2320G
+OL,5,FFJames Bond 007 - Die Welt ist nicht
+OL,6,FFgenug
+OL,7,FFUSA/GB/1999CUT AD 5.1 2K
+OL,9, James Bond ........ Pierce Brosnan
+OL,10, Elektra ........... Sophie Marceau
+OL,11, Renard ............ Robert Carlyle
+OL,12, Christmas Jones ... Denise Richards
+OL,13, Valentin Zukovsky . Robbie Coltrane
+OL,14, M ................. Judi Dench
+OL,16,FRegie: Michael Apted
+OL,17,FBuch/Autor: Neal Purvis, Robert Wade
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,62 +3,47 @@ PN,71901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 05:10  Hancock
-OL,5,        USA/2008C2K
-OL,6,C06:35  Liebe. Jetzt! Christmas Edition
-OL,7,       CWeihnachtszauber
-OL,8, 06:55  Liebe. Jetzt! Christmas Edition
-OL,9,        Es ist kompliziert
-OL,10,C07:15  Die Sch|ne und das Biest
-OL,11,       CFRA/D/2014 2K
-OL,12, 08:55  Momo
-OL,13,        Deutscher Spielfilm von 1985
-OL,14,        BRD/1985
-OL,15,C10:35  Jagdfieber
-OL,16,       CUSA/2006 2K
-OL,17, 11:55  Jagdfieber 2
-OL,18,        USA/2008C2K
-OL,23,D]G             A]Gab 13:00 Uhr -> 719/2
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
+OL,2,D]GZDFvision  Montag, 28. Dezember
+OL,4, 05:05  Die Sch|ne und das Biest
+OL,5,        FRA/D/2014C2K
+OL,6,C06:50  Kuck mal wer da spricht!
+OL,7,       CUSA/1989
+OL,8, 08:15  Kuck mal, wer da spricht 2
+OL,9,        USA/1990
+OL,10,C09:30  Kuck mal, wer da jetzt spricht
+OL,11,       CUSA/1993
+OL,12, 11:00  Manhattan Love Story
+OL,13,        USA/2002CUT 2K
+OL,14,C12:40  Julie & Julia
+OL,15,       CUSA/2009 2K
+OL,16, 14:35  Die Bestimmung - Divergent
+OL,17,        USA/2014CUT AD
+OL,18,C16:45  Die Bestimmung - Insurgent
+OL,19,       CUSA/2015 UT AD
+OL,20, 18:30  Die Bestimmung - Allegiant
+OL,21,        USA/2016CUT AD
+OL,23,D]G             A]Gab 20:15 Uhr -> 719/2
 PN,71902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 13:00  Jagdfieber 3
-OL,5,        USA/2010C2K
-OL,6,C14:10  Hugo Cabret
-OL,7,       CUSA/2011 5.1 2K
-OL,8, 16:10  Wickie und die starken M{nner
-OL,9,        D/2009
-OL,10,C17:25  Wolkig mit Aussicht auf
-OL,11,       CFleischb{llchen
-OL,12,       CUSA/2009
-OL,13, 18:50  Wolkig mit Aussicht auf
-OL,14,        Fleischb{llchen 2
-OL,15,        USA/2013C2K
-OL,16,C20:15  Die Bestimmung - Divergent
-OL,17,       CUSA/2014 UT AD
-OL,18, 22:20  Die Bestimmung - Insurgent
-OL,19,        USA/2015CUT AD
-OL,23,D]G             A]Gab 00:05 Uhr -> 719/3
-PN,71903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 00:05  Die Bestimmung - Allegiant
-OL,5,        USA/2016CUT AD
-OL,6,C01:50  Schlaflos in Seattle
-OL,7,       CUSA/1993 2K
-OL,8, 03:30  Aufgelegt!
-OL,9,        USA/2000C2K
-OL,10,C05:00  "heute-show"-Online Clip
-OL,11,       CTill Reiners: B}rokratie (2)
-OL,12,       CSo bremst der Staat uns aus
-OL,13, 05:05  Die Sch|ne und das Biest
-OL,14,        FRA/D/2014C2K
-OL,23,D]G             A]Gab 06:50 Uhr -> 720
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
+OL,2,D]GZDFvision  Montag, 28. Dezember
+OL,4, 20:15  Inspector Barnaby
+OL,5,        Die Piraten von Midsomer
+OL,6,        Krimireihe GB/2021CUT AD 5.1 2K
+OL,7,C21:45  Inspector Barnaby
+OL,8,       CMord ist keine Hexerei
+OL,9,       CKrimireihe GB/2021 UT AD 5.1 2K
+OL,10, 23:15  Inspector Barnaby
+OL,11,        Weltuntergang f}r einen Prepper
+OL,12,        Krimireihe GB/2022CUT AD 5.1 2K
+OL,13,C00:45  Inspector Barnaby
+OL,14,       CDie Last der L}gen
+OL,15,       CKrimireihe GB/2022 UT AD 5.1 2K
+OL,16, 02:15  Wolf - Das Tier im Manne
+OL,17,        USA/1994C2K
+OL,18,C04:10  Die Frau in Schwarz
+OL,19,       CGB/2012 2K
+OL,23,D]G             A]Gab 05:40 Uhr -> 720

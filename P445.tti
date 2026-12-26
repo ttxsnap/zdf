@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,4,CTop 10 ZDF  G24.12.2026     CMio.  MA %
-OL,6,G 1 Michel bringt die  13:21  1,581 16,8
-OL,7,F 2 heute              18:59  1,333 13,6
-OL,8,G 3 ZDFheute           14:55  1,292 13,5
-OL,9,F 4 Michel in der Supp 11:49  1,185 14,2
-OL,10,G 5 Der 'Bares f}r Rar 20:14  1,116  7,8
-OL,11,F 6 Terra X            19:15  0,968  9,1
-OL,12,G 7 Nord Nord Mord     23:22  0,894  9,0
-OL,13,F 8 Das Traumschiff    16:30  0,850  9,3
-OL,14,G 9 ZDFheute           11:46  0,821 11,4
-OL,15,F10 Pippi Langstrumpf  10:10  0,735 11,5
+OL,4,CTop 10 ZDF  G25.12.2026     CMio.  MA %
+OL,6,G 1 Die Helene Fischer 20:14  3,604 17,4
+OL,7,F 2 heute / Wetter     18:59  2,850 17,2
+OL,8,G 3 Weihnachtsansprach 19:07  2,377 14,4
+OL,9,F 4 ZDFheute           23:27  2,171 15,0
+OL,10,G 5 Terra X            19:15  1,812 10,1
+OL,11,F 6 Bares f}r Rares -  17:08  1,571 11,2
+OL,12,G 7 Das Traumschiff    15:39  1,142  9,8
+OL,13,F 8 ZDFheute           12:30  0,843 10,0
+OL,14,G 9 Rosamunde Pilcher  14:03  0,822  8,3
+OL,15,F10 Weihnachten in Rom 09:58  0,800  9,8
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]        A]GTop 5 ZDFneo & ZDFinfo ->
 PN,44502
@@ -24,16 +24,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CTop 5 ZDFneoG24.12.2026     CMio.  MA %
-OL,6,G1 Ich heirate eine Fa 23:53  0,352  3,8
-OL,7,F2 Ich heirate eine Fa 23:11  0,349  3,0
-OL,8,G3 Ich heirate eine Fa 22:26  0,337  2,5
-OL,9,F4 Ich heirate eine Fa 00:42  0,320  4,7
-OL,10,G5 Ich heirate eine Fa 21:44  0,270  1,8
-OL,12,CTop 5 ZDFinfoG24.12.2026
-OL,14,G1 Terra X History     14:18  0,372  3,9
-OL,15,F2 Terra X History     15:03  0,359  3,8
-OL,16,G3 Terra X History     23:59  0,327  3,6
-OL,17,F4 Terra X History     23:13  0,292  2,5
-OL,18,G5 Terra X History     11:20  0,256  3,6
+OL,4,CTop 5 ZDFneoG25.12.2026     CMio.  MA %
+OL,6,G1 Schwarzwaldklinik   19:31  0,436  2,4
+OL,7,F2 Ich heirate eine Fa 12:54  0,431  4,7
+OL,8,G3 Ich heirate eine Fa 15:10  0,415  3,9
+OL,9,F4 Ich heirate eine Fa 13:36  0,412  4,4
+OL,10,G5 Ich heirate eine Fa 12:09  0,393  4,5
+OL,12,CTop 5 ZDFinfoG25.12.2026
+OL,14,G1 ZDFzeit             10:42  0,279  3,4
+OL,15,F2 besseresser: Die Tr 20:13  0,276  1,2
+OL,16,G3 ZDFzeit             09:58  0,263  3,7
+OL,17,F4 ZDFzeit             11:27  0,246  2,8
+OL,18,G5 ALDI: Die Insider - 12:11  0,240  2,8
 OL,23,D]    A]GMarktanteile Vormittag -> 446

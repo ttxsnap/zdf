@@ -4,63 +4,66 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
-OL,2,D]GZDFvision  Freitag, 25. Dezember
-OL,4, 17:15  besseresser challenge
-OL,5,        Knusperflocken, Happy Hippo +
-OL,6,        Franzbr|tcheneis
-OL,7,C18:00  besseresser challenge
-OL,8,       CDrachenzungen, Ferdi Fuchs +
-OL,9,       CWassermeloneneis
-OL,10, 18:45  besseresser: Italienische
-OL,11,        ImitateCUT
-OL,12,        Sebastian Lege packt aus
-OL,13,C19:30  besseresser: Fragw}rdiges US-
-OL,14,       CFood UT
-OL,15,       CSebastian Lege packt aus
-OL,16, 20:15  besseresser: Die Tricks der
-OL,17,        Lebensmittelindustrie weltweit
-OL,18,       CUT
-OL,19,        Sebastian Lege deckt auf
+OL,2,D]GZDFvision  Samstag, 26. Dezember
+OL,4, 16:35  R{tselhafte Venus von Willendorf
+OL,5,        - Die Frau in der Steinzeit
+OL,6,C17:20  R{tsel der Menschheit: Liebe und
+OL,7,       CSex
+OL,8, 18:00  Geheimnisvoller Amazonas - Das
+OL,9,        R{tsel der Urv|lkerCUT
+OL,10,C18:45  Das Geheimnis der Denisova-
+OL,11,       CMenschen
+OL,12,       CAuf den Spuren der EvolutionCUT
+OL,13, 19:30  Lady Sapiens - Auf den Spuren
+OL,14,        eines Steinzeit-MythosCUT
+OL,15,C20:15  Geschichte der Liebe UT
+OL,16,       CSteinzeit - Am Anfang war die
+OL,17,       CLust
+OL,18, 21:00  Geschichte der LiebeCUT
+OL,19,        Antike - Sex und Macht
 OL,23,D]G             A]Gab 21:45 Uhr -> 712/2
 PN,71202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
-OL,2,D]GZDFvision  Freitag, 25. Dezember
-OL,4, 21:45  besseresser challenge: USA vs.
-OL,5,        MexikoCUT
-OL,6,        Das gro~e Lebensmittel-Duell
-OL,7,C22:25  besseresser: Die Tricks von
-OL,8,       CFerrero, Katjes & Co. UT
-OL,9,       CSebastian Lege deckt auf
-OL,10, 23:10  ZDFzeit
-OL,11,        besseresser: Die Tricks in Coca-
-OL,12,        Cola, Maggi und Co.CUT
-OL,13,        Sebastian Lege deckt auf
-OL,14,C23:55  besseresser: Die Tricks in
-OL,15,       CToastbrot & Co. UT
-OL,16,       CSebastian Lege deckt auf
-OL,17, 00:40  besseresser: Seltsame
-OL,18,        Spezialit{ten der BritenCUT
-OL,19,        Sebastian Lege packt aus
-OL,20,C01:25  Ermittler! UT
-OL,21,       CWeibliche Intuition
-OL,23,D]G             A]Gab 02:10 Uhr -> 712/3
+OL,2,D]GZDFvision  Samstag, 26. Dezember
+OL,4, 21:45  Geschichte der LiebeCUT
+OL,5,        Mittelalter - Verbotene Begierde
+OL,6,C22:30  Geschichte der Liebe UT
+OL,7,       CAufkl{rung - Die Macht der
+OL,8,       CGef}hle
+OL,9, 23:15  Geschichte der LiebeCUT
+OL,10,        Moderne - Die Sexuelle Befreiung
+OL,11,C00:00  Humans - Geschichte der
+OL,12,       CMenschheit UT
+OL,13,       CVergessene Verwandte
+OL,14, 00:45  Humans - Geschichte der
+OL,15,        MenschheitCUT
+OL,16,        Aufbruch aus Afrika
+OL,17,C01:30  Humans - Geschichte der
+OL,18,       CMenschheit UT
+OL,19,       CKampf ums ]berleben
+OL,23,D]G             A]Gab 02:15 Uhr -> 712/3
+OL,26,@sdGOOhvdGOOhydGOOh
 PN,71203
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
-OL,2,D]GZDFvision  Freitag, 25. Dezember
-OL,4, 02:10  Ermittler!CUT
-OL,5,        Im Netz der T{ter
-OL,6,C02:55  Ermittler! UT
-OL,7,       CEiskalt geplant
-OL,8, 03:35  Inside The Criminal Mind
-OL,9,        Serienkiller
-OL,10,C04:20  Inside The Criminal Mind
-OL,11,       CKidnapper
-OL,12, 05:10  Ermittler!CUT
-OL,13,        Staging - Inszenierte Taten
-OL,23,D]G             A]Gab 05:50 Uhr -> 713
+OL,2,D]GZDFvision  Samstag, 26. Dezember
+OL,4, 02:15  Humans - Geschichte der
+OL,5,        MenschheitCUT
+OL,6,        Neue Welten
+OL,7,C03:00  Humans - Geschichte der
+OL,8,       CMenschheit UT
+OL,9,       CVon J{gern zu Siedlern
+OL,10, 03:45  R{tselhafte W}stendrachenCUT
+OL,11,        ]berleben in der Jungsteinzeit
+OL,12,C04:25  R{tselhafte W}stendrachen UT
+OL,13,       CEntdeckung einer fr}hen Kultur
+OL,14, 05:10  Im Schatten der Dinos - Die
+OL,15,        ersten S{ugetiereCUT
+OL,16,        Spurensuche in der Urzeit
+OL,23,D]G             A]Gab 05:55 Uhr -> 713
+OL,26,@ldGOOhodGOOh

@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,35000
-SC,0000
+PN,35001
+SC,0001
 PS,8240
-OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,
-OL,4, 04:20 Im Bann der Schneek|niginCUT
-OL,5,      CADG..........................G354
-OL,6,F05:45 Die Kinder von Bullerb}CUTF..F355
-OL,7, 06:10 Bibi und TinaCUT 4:3G........G356
-OL,8,F06:35 Die Heinzels - Neue M}tzen, neue
-OL,9,      FMissionCUT AD 5.1F...........F357
-OL,10, 07:45 Pippi geht von BordCUT AD 4:3G358
-OL,11,F09:00 Der R{uber Hotzenplotz ......F359
-OL,12,      FBasierend auf dem
-OL,13,      FKinderbuchklassiker von Otfried
-OL,14,      FPreu~ler
-OL,15,      FAbenteuerfilm CH/D/2024CUT AD 5.1
-OL,16, 10:40 Rapunzel und die R}ckkehr der
-OL,17,       FalkenCUT AD 5.1G............G360
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,D]G300 <-       A]Gab 12:08 Uhr -> 351G
-OL,24,
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 04:45 Bares f}r Rares -
+OL,5,       Lieblingsst}cke .............G354
+OL,6,       Die Tr|del-Show mit Horst Lichter
+OL,7,      CUT
+OL,8,F05:35 Bibi & Tina - M{dchen gegen Jungs
+OL,9,      CUT AD 5.1F...................F355
+OL,10, 07:15 Heidi .......................G356
+OL,11,       Familienfilm D/CH/FRA/2015CUT AD
+OL,12,      C5.1
+OL,13,F09:03 37`Leben ....................F357
+OL,14,      FUnsere WG - unser FestCUT
+OL,15, 09:30 Katholischer Gottesdienst ...G358
+OL,16,       Freut euch! Jetzt erst recht!CUT
+OL,17,F10:15 Bares f}r Rares -
+OL,18,      FLieblingsst}cke .............F354
+OL,19,      FDie Tr|del-Show mit Horst Lichter
+OL,20,      CUT
+OL,23,D]G300 <-       A]Gab 11:55 Uhr -> 350/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,4, 11:55 ZDFheuteCUT
+OL,5,F12:00 Bares f}r Rares -
+OL,6,      FLieblingsst}cke .............F354
+OL,7,      FDie Tr|del-Show mit Horst Lichter
+OL,8,      CUT
+OL,9, 14:00 Bares f}r Rares - H{ndlerst}cke
+OL,10,      CUTG..........................G359
+OL,11,F14:45 Duell der Gartenprofis - Mein
+OL,12,      Fgr}nes ParadiesCUTF..........F360
+OL,13, 15:25 ZDFheuteCUT
+OL,14,F15:30 plan b: Ein Meer voller
+OL,15,      FZukunft .....................F361
+OL,16,      FL|sungen f}r die Welt unter
+OL,17,      FWasserCUT
+OL,18, 16:15 Die Rosenheim-Cops ..........G362
+OL,19,       Endlich totCUT AD
+OL,23,D]G300 <-       A]Gab 17:00 Uhr -> 351G
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

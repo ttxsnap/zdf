@@ -5,21 +5,21 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Europawetter  D 1/3
 OL,2,D]G Wetter
-OL,4,FBeobachtungen      CSa 26.12.26 04 Uhr
-OL,5,FA - L                   GNeu um 05 Uhr
-OL,7,GAlicante       leicht bew|lkt  F 16,0`C
+OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
+OL,5,FA - L                   GNeu um 11 Uhr
+OL,7,GAlicante       wolkenlos       F 16,0`C
 OL,8,GAmsterdam      leicht bew|lkt  F 10,6`C
 OL,9,GAthen          bedeckt         F 15,9`C
 OL,10,GBarcelona      leicht bew|lkt  F 11,3`C
-OL,11,GBelgrad        bedeckt         F  4,1`C
+OL,11,GBelgrad        stark bew|lkt   F  3,9`C
 OL,12,GBratislava     leicht bew|lkt  F  3,0`C
-OL,13,GBr}ssel        bedeckt         F 10,3`C
-OL,14,GBudapest       wolkig          F  4,9`C
-OL,15,GDublin         bedeckt         F   - `C
+OL,13,GBr}ssel        bedeckt         F  8,8`C
+OL,14,GBudapest       wolkig          F  0,7`C
+OL,15,GDublin         stark bew|lkt   F 13,7`C
 OL,16,GGran Canaria   wolkig          F 19,8`C
-OL,17,GHelsinki       bedeckt         F  4,2`C
+OL,17,GHelsinki       bedeckt         F  4,8`C
 OL,18,GKiew           Nebel           F  0,3`C
-OL,19,GKopenhagen     st}rmisch       F  8,2`C
+OL,19,GKopenhagen     Dunst           F  8,1`C
 OL,20,GLissabon       Nebel           F 14,0`C
 OL,23,D]G170 <-            ]DSt{dte L - R ->
 PN,18102
@@ -28,23 +28,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Europawetter  D 2/3
 OL,2,D]G Wetter
-OL,4,FBeobachtungen      CSa 26.12.26 04 Uhr
-OL,5,FL - R                   GNeu um 05 Uhr
-OL,7,GLjubljana      Nebel           F  3,2`C
+OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
+OL,5,FL - R                   GNeu um 11 Uhr
+OL,7,GLjubljana      bedeckt         F  3,6`C
 OL,8,GLondon         Regen           F 11,7`C
 OL,9,GMadrid         leicht bew|lkt  F -1,6`C
 OL,10,GMallorca       leicht bew|lkt  F 13,7`C
-OL,11,GMalta          leicht bew|lkt  F 14,1`C
-OL,12,GMinsk          bedeckt         F  2,5`C
-OL,13,GMoskau         bedeckt         F -3,6`C
+OL,11,GMalta          leicht bew|lkt  F 14,5`C
+OL,12,GMinsk          leichter Regen  F  2,2`C
+OL,13,GMoskau         Nebel           F -2,2`C
 OL,14,GNikosia        wolkig          F 15,5`C
-OL,15,GNizza          leicht bew|lkt  F 10,4`C
+OL,15,GNizza          wolkenlos       F 13,0`C
 OL,16,GOslo           leichter Regen  F  5,5`C
-OL,17,GParis          bedeckt         F  9,6`C
-OL,18,GPrag           Nieselregen     F  6,2`C
+OL,17,GParis          wolkig          F  9,9`C
+OL,18,GPrag           Nebel           F  5,9`C
 OL,19,GReykjavik      wolkig          F   - `C
-OL,20,GRiga           bedeckt         F  3,0`C
-OL,21,GRom            wolkenlos       F  7,8`C
+OL,20,GRiga           bedeckt         F  4,0`C
+OL,21,GRom            leicht bew|lkt  F -1,7`C
 OL,23,D]G170 <-            ]DSt{dte S - Z ->
 PN,18103
 SC,0003
@@ -52,21 +52,21 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Europawetter  D 3/3
 OL,2,D]G Wetter
-OL,4,FBeobachtungen      CSa 26.12.26 04 Uhr
-OL,5,FS - Z                   GNeu um 05 Uhr
-OL,7,GSarajevo       bedeckt         F  2,6`C
+OL,4,FBeobachtungen      CSa 26.12.26 10 Uhr
+OL,5,FS - Z                   GNeu um 11 Uhr
+OL,7,GSarajevo       bedeckt         F  1,9`C
 OL,8,GSkopje         bedeckt         F  6,3`C
-OL,9,GSofia          bedeckt         F  2,6`C
-OL,10,GSt. Petersburg bedeckt         F  2,2`C
-OL,11,GStockholm      bedeckt         F  4,0`C
-OL,12,GTallin         bedeckt         F  3,9`C
-OL,13,GTeneriffa      wolkenlos       F 19,0`C
-OL,14,GTirana         leicht bew|lkt  F  3,6`C
-OL,15,GToulouse       stark bew|lkt   F  3,7`C
-OL,16,GVenedig        wolkig          F  6,1`C
-OL,17,GVilnius        Nebel           F  1,1`C
-OL,18,GWarschau       Nebel           F  4,7`C
-OL,19,GWien           wolkig          F  4,4`C
-OL,20,GZagreb         leicht bew|lkt  F -0,9`C
-OL,21,GZ}rich         wolkig          F  4,1`C
+OL,9,GSofia          leichter Regen  F  3,0`C
+OL,10,GSt. Petersburg bedeckt         F  2,8`C
+OL,11,GStockholm      bedeckt         F  5,3`C
+OL,12,GTallin         bedeckt         F  4,2`C
+OL,13,GTeneriffa      wolkenlos       F 20,6`C
+OL,14,GTirana         wolkenlos       F 10,6`C
+OL,15,GToulouse       wolkig          F  5,6`C
+OL,16,GVenedig        leicht bew|lkt  F  8,3`C
+OL,17,GVilnius        Nebel           F  0,7`C
+OL,18,GWarschau       Nebel           F  4,3`C
+OL,19,GWien           bedeckt         F  5,9`C
+OL,20,GZagreb         wolkig          F  2,2`C
+OL,21,GZ}rich         wolkig          F  4,8`C
 OL,23,D]G170 <-          ]DWeltwetter -> 182

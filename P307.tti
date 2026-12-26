@@ -1,42 +1,31 @@
 DE,ZDF HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  07:05 - 08:35 Uhr          EXVPSX0705G
-OL,5,FFMichel muss mehr M{nnchen machenCUT AD
-OL,7, Michel lebt mit seinen Eltern, der
-OL,8, Kr|sa-Maja, der Magd Lina und Alfred,
-OL,9, dem Knecht, der sein besonderer Freund
-OL,10, ist, auf dem Katthult-Hof im schwedi-
-OL,11, schen L|nneberga.
-OL,13,FEigentlich will Michel lieb und artig
-OL,14,Fsein, aber das gelingt nicht immer. Mal
-OL,15,Fist es ein Ungeschick, mal ein dummer
-OL,16,FZufall, meistens aber Michels unge-
-OL,17,Fbremste Neugier. Zur Strafe sperrt ihn
-OL,18,Fder Vater dann in den Schuppen, wo Mi-
-OL,19,Fchel eifrig Holzm{nnchen schnitzt.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  06:10 - 06:35 Uhr          EXVPSX0610G
+OL,5,FFBibi und TinaCUT 4:3
+OL,6,
+OL,7, Zur}ck von einem Ausritt zum M}hlen-
+OL,8, bach, geht es den Pferden von Bibi und
+OL,9, Tina schlecht. Dr. Eichhorn vermutet,
+OL,10, dass sich Amadeus und Sabrina vergiftet
+OL,11, haben.
+OL,12,
+OL,13,FAls Bibi und Tina nach dem Ausl|ser der
+OL,14,FVergiftung suchen, entdecken sie im
+OL,15,FM}hlenbach eine wilde M}llkippe. Klar,
+OL,16,Fdass dadurch das Wasser vergiftet wird.
+OL,17,FAmadeus und Sabrina haben davon getrun-
+OL,18,Fken. Nun wollen Bibi und Tina den Mis-
+OL,19,Fset{ter finden.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  07:05 - 08:35 Uhr          EXVPSX0705G
-OL,5,FFMichel muss mehr M{nnchen machenCUT AD
-OL,7, Michel ............ Jan Ohlsson
-OL,8, Ida ............... Lena Wisborg
-OL,9, Vater Anton ....... Allan Edwall
-OL,10, Mutter Alma ....... Emy Storm
-OL,11, Alfred ............ Bj|rn Gustafson
-OL,12, Lina .............. Maud Hansson
-OL,14,FRegie: Olle Hellbom
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

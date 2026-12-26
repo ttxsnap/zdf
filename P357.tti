@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,35701
-SC,0001
+PN,35700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  06:35 - 07:45 Uhr          EXVPSX0635G
-OL,5,FFDie Heinzels - Neue M}tzen, neue
-OL,6,FFMissionCUT AD 5.1
-OL,8, Heinzelm{dchen Helvi traut ihren Augen
-OL,9, nicht, als sie in der Nacht auf einen
-OL,10, unbekannten Heinzeljungen trifft. Bo
-OL,11, hei~t er und er hat bei einem Streifzug
-OL,12, durch K|ln seine Leute verloren.
-OL,14,FBo ist das j}ngste Mitglied einer Hein-
-OL,15,Fzel-Gang, zu der Anf}hrer Horik, Stunt-
-OL,16,FHeinzelin Ila und Technikfreak Gulfi
-OL,17,Fgeh|ren. Statt wie normale Heinzels
-OL,18,Fheimlich, still und leise den Menschen
-OL,19,Fzu helfen, hat diese schr{ge Heinzel-
-OL,20,FTruppe ganz andere Dinge im Sinn.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  09:03 - 09:30 Uhr          EXVPSX0903G
+OL,5,FF37`Leben
+OL,6,FFUnsere WG - unser FestCUT
+OL,7,
+OL,8, Weihnachten in einer WG in Berlin: Hier
+OL,9, leben zehn junge Menschen, manche ohne,
+OL,10, manche mit Beeintr{chtigung. Wie Jose-
+OL,11, phine, die nach einem Skiunfall hier
+OL,12, ein Zuhause fand.
+OL,13,
+OL,14,FDie Weihnachtszeit ist f}r alle Bewoh-
+OL,15,Fner etwas Besonderes, mit Pl{tzchenba-
+OL,16,Fcken, Weihnachtsmarkt, Stockbrot und
+OL,17,FFeuerschale. Zum Jahreswechsel ziehen
+OL,18,Fsie Bilanz: Was war sch|n? Was macht
+OL,19,FSorgen - wie die geplanten Einschr{n-
+OL,20,Fkungen bei der Pflege.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  06:35 - 07:45 Uhr          EXVPSX0635G
-OL,5,FFDie Heinzels - Neue M}tzen, neue
-OL,6,FFMissionCUT AD 5.1
-OL,8, Trickfigur: ....... mit der Stimme von:
-OL,9, Helvi ............. Jella Haase
-OL,10, Kommissarin Lanski  Annette Frier
-OL,11, Bo ................ Paul Pizzera
-OL,12, Horik ............. Michael Ostrowski
-OL,13, Brimur ............ Bill Mockridge
-OL,15,FRegie: Ute von M}nchow-Pohl
-OL,16,FBuch/Autor: Jan Strathmann
-OL,17,FKamera: Francesco Paglia
-OL,18,FSchnitt: Rene Weinber
-OL,19,FMusik: Alex Komlew
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zdFMrr
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

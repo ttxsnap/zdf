@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,31600
-SC,0000
+PN,31601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 25. Dezember
-OL,3,                       EX1D102X251226Xss
-OL,4,  20:15 - 23:25 Uhr          EXVPSX2015G
-OL,5,FFDie Helene Fischer-ShowCUT AD 5.1
-OL,6,
-OL,7, Ein unvergesslicher Weihnachtsabend:
-OL,8, Helene Fischer pr{sentiert ihre atembe-
-OL,9, raubende Show mit nationalen und inter-
-OL,10, nationalen Stars aus der Messehalle
-OL,11, D}sseldorf.
-OL,12,
-OL,13,FDas Publikum erwartet ein Programm mit
-OL,14,Fbesonderer Musik, }berraschenden Cho-
-OL,15,Freografien und Duetten, ber}hrenden Mo-
-OL,16,Fmenten und einzigartigen Highlights.
-OL,17,FDie Sendung ist eine Gemeinschaftspro-
-OL,18,Fduktion von ZDF, ORF und SRF.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  16:45 - 18:15 Uhr          EXVPSX1645G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFM|rderische GesellschaftCUT AD
+OL,8, Die winterliche Idylle in Oberbayern
+OL,9, tr}gt. In einem See entdecken zwei Spa-
+OL,10, zierg{ngerinnen eine Wasserleiche. Die
+OL,11, Kommissare Stadler und Hansen nehmen
+OL,12, die Ermittlungen auf.
+OL,14,FDer Tote ist der seit Monaten vermisste
+OL,15,FSebastian Herrling, der damals zu einer
+OL,16,FKlettertour aufgebrochen und nie wieder
+OL,17,Fheimgekehrt war. Schnell stellt Patho-
+OL,18,Flogin Mai fest, dass der Mann er-
+OL,19,Fschlagen und dann im See versenkt wur-
+OL,20,Fde.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  16:45 - 18:15 Uhr          EXVPSX1645G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFM|rderische GesellschaftCUT AD
+OL,8, Anton Stadler ..... Dieter Fischer
+OL,9, Sven Hansen ....... Igor Jeftic
+OL,10, Miriam Stockl ..... Marisa Burger
+OL,11, Michael Mohr ...... Max M}ller
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Gert Achtziger .... Alexander Duda
+OL,15,FRegie: Herwig Fischer
+OL,16,FBuch/Autor: Kerstin Oesterlin, Jessica
+OL,17,FSchellack
+OL,18,FKamera: Simon Zeller, Manuel Steer
+OL,19,FSchnitt: Mailin Mergner
+OL,20,FMusik: J. J. Gerndt
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdO_rq

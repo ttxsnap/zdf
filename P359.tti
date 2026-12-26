@@ -1,52 +1,31 @@
 DE,ZDF HD
-PN,35901
-SC,0001
+PN,35900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  09:00 - 10:40 Uhr          EXVPSX0900G
-OL,5,FFDer R{uber Hotzenplotz
-OL,6,FFBasierend auf dem Kinderbuchklassiker
-OL,7,FFvon Otfried Preu~ler
-OL,8,FFAbenteuerfilm CH/D/2024CUT AD 5.1
-OL,10, Als der R{uber Hotzenplotz der Gro~mut-
-OL,11, ter die Kaffeem}hle klaut, glauben Kas-
-OL,12, perl und Seppel nicht, dass Wachtmeis-
-OL,13, ter Dimpfelmoser den Fall l|st. Sie
-OL,14, nehmen die Sache selbst in die Hand.
-OL,16,FUm den R{uber aufzusp}ren, bohren Kas-
-OL,17,Fperl und Seppel ein Loch in eine Kiste
-OL,18,Fvoller Sand und schreiben "Vorsicht,
-OL,19,Fkein Gold" darauf. Tats{chlich lauert
-OL,20,Fder R{uber Hotzenplotz den Buben auf,
-OL,21,Fraubt die Kiste und hinterl{sst bei der
-OL,22,FFlucht eine Sandspur.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  14:00 - 14:45 Uhr          EXVPSX1400G
+OL,5,FFBares f}r Rares - H{ndlerst}ckeCUT
+OL,6,
+OL,7, Bei "Bares f}r Rares" wurde schon so
+OL,8, manches Geheimnis gel}ftet, und unz{h-
+OL,9, lige Antiquit{ten wechselten im H{nd-
+OL,10, lerraum den Besitzer.
+OL,11,
+OL,12,FDoch immer wieder kommt die Frage auf,
+OL,13,Fwas eigentlich nach dem Verkauf mit den
+OL,14,FObjekten passiert. Was haben die H{nd-
+OL,15,Fler damit gemacht? Darauf gibt es nun
+OL,16,Fdie Antwort. Bei "Bares f}r Rares -
+OL,17,FH{ndlerst}cke" wird der Fokus auf den
+OL,18,Fweiteren Werdegang der Objekte gelegt.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  09:00 - 10:40 Uhr          EXVPSX0900G
-OL,5,FFDer R{uber Hotzenplotz
-OL,6,FFBasierend auf dem Kinderbuchklassiker
-OL,7,FFvon Otfried Preu~ler
-OL,8,FFAbenteuerfilm CH/D/2024CUT AD 5.1
-OL,10, R{uber Hotzenplotz  Nicholas Ofczarek
-OL,11, P. Zwackelmann .... August Diehl
-OL,12, Gro~mutter ........ Hedi Kriegeskotte
-OL,13, Witwe Schlotterbeck Christiane Paul
-OL,14, Fee Amaryllis ..... Luna Wedler
-OL,15, P. Dimpfelmoser ... Olli Dittrich
-OL,17,FRegie: Michael Krummenacher
-OL,18,FBuch/Autor: Matthias Pacht
-OL,19,FKamera: Marc Achenbach
-OL,20,FSchnitt: Max Fey
-OL,21,FMusik: Niki Reiser
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -10,7 +10,7 @@ OL,5,GN.Y.Knicks    -GS.Antonio Sp.  G 91:93
 OL,6,GBoston Celt.  -GMiami Heat     G131:85
 OL,7,GL.A.Lakers    -GPhilad.76ers   G104:126
 OL,8,GMinn.Timberw. -GOklahoma Th.   G107:114
-OL,9,GG.S.Warriors  -GDenver Nugge.  E 30:24
+OL,9,GG.S.Warriors  -GDenver Nugge.  G108:116
 OL,10,
 OL,11,B26.12.
 OL,12,GWashington W. -GPortl.Blazers
@@ -21,6 +21,10 @@ OL,16,GOrlando Magic -GToronto Rapt.
 OL,17,GChicago Bulls -GDetroit Pist.
 OL,18,GDallas Mavs   -GPhoenix Suns
 OL,19,GL.A.Clippers  -GMemphis Griz.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G420 <-              Tabellen -> 422
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

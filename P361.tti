@@ -1,42 +1,31 @@
 DE,ZDF HD
-PN,36101
-SC,0001
+PN,36100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  12:10 - 13:45 Uhr          EXVPSX1210G
-OL,5,FFMichel in der Suppensch}sselCUT AD
-OL,7, Zu einer Zeit, in der man weder Strom,
-OL,8, Telefon noch Auto kannte, lebte auf dem
-OL,9, Kattult-Hof in der in Smaland gelegenen
-OL,10, Gemeinde L|nneberga ein kleiner blonder
-OL,11, Junge: Michel.
-OL,13,FMichel ist klug, fantasievoll und
-OL,14,Fselbstst{ndig. Leider richtet er mit
-OL,15,Fseinen Ideen viel Unheil an. Meistens
-OL,16,Fwill er gar keinen Streich aushecken,
-OL,17,Faber dann landet er zur Strafe doch
-OL,18,Fwieder im Schuppen und schnitzt Holzfi-
-OL,19,Fguren.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  15:30 - 16:15 Uhr          EXVPSX1530G
+OL,5,FFplan b: Ein Meer voller Zukunft
+OL,6,FFL|sungen f}r die Welt unter WasserCUT
+OL,7,
+OL,8, Klimawandel, ]berfischung, zubetonierte
+OL,9, K}sten - der Mensch setzt dem Meer zu.
+OL,10, Wie k|nnen wir den au~ergew|hnlichen
+OL,11, Lebensraum besser sch}tzen?
+OL,12,
+OL,13,FDie Weltmeere sind Klimahelden, sie
+OL,14,Fdienen als Nahrungsquelle und sind
+OL,15,Fwichtig f}r die Artenvielfalt - und sie
+OL,16,Fsind bedroht. Doch dank mariner Schutz-
+OL,17,Fgebiete, Korallenriffen aus dem 3D-Dru-
+OL,18,Fcker oder kleiner Fischhotels gibt es
+OL,19,FHoffnung.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  12:10 - 13:45 Uhr          EXVPSX1210G
-OL,5,FFMichel in der Suppensch}sselCUT AD
-OL,7, Michel ............ Jan Ohlsson
-OL,8, Ida ............... Lena Wisborg
-OL,9, Vater Anton ....... Allan Edwall
-OL,10, Mutter Alma ....... Emy Storm
-OL,11, Alfred ............ Bj|rn Gustafson
-OL,12, Lina .............. Maud Hansson
-OL,14,FRegie: Olle Hellbom
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

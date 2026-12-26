@@ -1,42 +1,31 @@
 DE,ZDF HD
-PN,35801
-SC,0001
+PN,35800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  07:45 - 09:00 Uhr          EXVPSX0745G
-OL,5,FFPippi geht von BordCUT AD 4:3
-OL,7, Annika und Tommy freuen sich: Im letz-
-OL,8, ten Augenblick ist Pippi von Bord der
-OL,9, "Hoppetosse" gesprungen. Statt nach
-OL,10, Taka-Tuka-Land zu segeln, bleibt sie in
-OL,11, der Villa Kunterbunt.
-OL,13,FEin aufregender Sommer beginnt. Pippi,
-OL,14,Fdas st{rkste M{dchen der Welt, hat im-
-OL,15,Fmer fantastische Ideen. Die Kinder
-OL,16,Fschlucken Krumuluspillen, feiern ein
-OL,17,FGeburtstagsfest, erkunden eine Insel im
-OL,18,FSee, spielen "Sachen suchen" und erle-
-OL,19,Fben viele Abenteuer.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  09:30 - 10:15 Uhr          EXVPSX0930G
+OL,5,FFKatholischer Gottesdienst
+OL,6,FFFreut euch! Jetzt erst recht!CUT
+OL,7,
+OL,8, Im Mittelpunkt des katholischen Gottes-
+OL,9, dienstes wird die gro~e, jubelnde Weih-
+OL,10, nachtsfreude stehen - eine Freude, die
+OL,11, auch angesichts Krisen und Unsicherhei-
+OL,12, ten nicht verstummt.
+OL,13,
+OL,14,FWie die Weihnachtsgeschichte zeigt, war
+OL,15,Fauch bei der Geburt Jesu nicht alles
+OL,16,Fproblemlos. Erst die Geburt im Stall,
+OL,17,Fdann musste die Familie fliehen. Und
+OL,18,Fdoch gibt es Grund zur Freude. Denn
+OL,19,FGott kommt mitten in unsere unheile
+OL,20,FWelt und }bersieht unsere Not nicht.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  07:45 - 09:00 Uhr          EXVPSX0745G
-OL,5,FFPippi geht von BordCUT AD 4:3
-OL,7, Pippi ............. Inger Nilsson
-OL,8, Tommy ............. P{r Sundberg
-OL,9, Annika ............ Maria Persson
-OL,10, Frl. Prusselius ... Margot Trooger
-OL,11, Pippis Vater ...... Beppe Wolgers
-OL,12, und andere
-OL,14,FRegie: Olle Hellbom
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

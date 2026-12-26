@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 25. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 26. Dezember
 OL,3,                       EX1D102X261226Xss
-OL,4,  03:25 - 04:05 Uhr          EXVPSX0325G
-OL,5,FFTerra X
-OL,6,FFEisige Welten II
-OL,7,FFAntarktisCUT
-OL,8,
-OL,9, Antarktika: die lebensfeindlichste al-
-OL,10, ler Eiswelten. Ein ganzer Kontinent,
-OL,11, der mit Schnee und Eis bedeckt ist und
-OL,12, voller ]berraschungen steckt. An den
-OL,13, K}sten leben {u~erst robuste Tierarten.
-OL,14,
-OL,15,FAuf S}dgeorgien etwa tummeln sich
-OL,16,Fselbst im Winter K|nigspinguine zu Tau-
-OL,17,Fsenden und br}ten. Erstmals gelang es,
-OL,18,Feinen kilometerlangen Marsch der Tiere
-OL,19,Fin Richtung Meer zu filmen. Dort m}ssen
-OL,20,Fsie die Nahrung f}r ihre K}ken jagen.
-OL,21,
-OL,22,
+OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
+OL,5,FFKreuzfahrt ins Gl}ck
+OL,6,FFHochzeitsreise nach Sardinien
+OL,7,FFLiebesfilm D/2017CUT
+OL,9, Hochzeitsplanerin Laura wird auf dieser
+OL,10, Reise nach Sardinien ein neuer Kollege
+OL,11, an die Seite gestellt. Tom Cramer ist
+OL,12, ein charmanter, sportlicher und begeis-
+OL,13, terungsf{higer Allesk|nner.
+OL,15,FEr liebt Herausforderungen und ist als
+OL,16,FTauchlehrer schon viel in der Welt her-
+OL,17,Fumgekommen. Auf Toms erster Reise holt
+OL,18,Fein Alt-68er-P{rchen auf dem Traum-
+OL,19,Fschiff nach, was es eigentlich niemals
+OL,20,Ftun wollte: heiraten.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
+OL,5,FFKreuzfahrt ins Gl}ck
+OL,6,FFHochzeitsreise nach Sardinien
+OL,7,FFLiebesfilm D/2017CUT
+OL,9, Laura Russo ....... Amy Mu~ul
+OL,10, Tom Cramer ........ Jan Hartmann
+OL,11, Kapit{n V. Burger . Sascha Hehn
+OL,12, Dr. Sander ........ Nick Wilder
+OL,13, Suse Bremer ....... Katerina Jacob
+OL,14, Yvonne Sch{fer .... Mira Bartuschek
+OL,16,FRegie: Christoph Kl}nker
+OL,17,FBuch/Autor: Martin Wilke, Jochen S.
+OL,18,FFranken
+OL,19,FKamera: Holger Grei~
+OL,20,FSchnitt: Ann-Sophie Schweizer
+OL,21,FMusik: Hans G}nter Wagener
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

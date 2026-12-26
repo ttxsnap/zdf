@@ -4,72 +4,61 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
-OL,2,D]GZDFvision  Samstag, 26. Dezember
-OL,4, 05:10  Patrik Pacard
-OL,5,        Entscheidung im Fjord (2)C4:3
-OL,6,C06:00  Patrik Pacard
-OL,7,       CEntscheidung im Fjord (3) 4:3
-OL,8, 06:50  Patrik Pacard
-OL,9,        Entscheidung im Fjord (4)C4:3
-OL,10,C07:45  Patrik Pacard
-OL,11,       CEntscheidung im Fjord (5) 4:3
-OL,12, 08:35  Patrik Pacard
-OL,13,        Entscheidung im Fjord (6)C4:3
-OL,14,C09:25  Ich heirate eine Familie . . .
-OL,15,       CDer Freund UT 4:3
-OL,16, 10:10  Ich heirate eine Familie . . .
-OL,17,        Der f}nfzigste GeburtstagCUT 4:3
-OL,18,C10:55  Ich heirate eine Familie . . .
-OL,19,       CSchumanns Winterreise (1) UT 4:3
-OL,20, 11:40  Ich heirate eine Familie . . .
-OL,21,        Schumanns Winterreise (2)CUT 4:3
-OL,23,D]G             A]Gab 12:25 Uhr -> 718/2
+OL,2,D]GZDFvision  Sonntag, 27. Dezember
+OL,4, 05:10  Hancock
+OL,5,        USA/2008C2K
+OL,6,C06:35  Liebe. Jetzt! Christmas Edition
+OL,7,       CWeihnachtszauber
+OL,8, 06:55  Liebe. Jetzt! Christmas Edition
+OL,9,        Es ist kompliziert
+OL,10,C07:15  Die Sch|ne und das Biest
+OL,11,       CFRA/D/2014 2K
+OL,12, 08:55  Momo
+OL,13,        Deutscher Spielfilm von 1985
+OL,14,        BRD/1985
+OL,15,C10:35  Jagdfieber
+OL,16,       CUSA/2006 2K
+OL,17, 11:55  Jagdfieber 2
+OL,18,        USA/2008C2K
+OL,23,D]G             A]Gab 13:00 Uhr -> 718/2
 PN,71802
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
-OL,2,D]GZDFvision  Samstag, 26. Dezember
-OL,4, 12:25  Ich heirate eine Familie . . .
-OL,5,        ]berraschungenCUT 4:3
-OL,6,C13:05  Ich heirate eine Familie . . .
-OL,7,       CHeimlichkeiten UT 4:3
-OL,8, 13:50  Ich heirate eine Familie . . .
-OL,9,        Krach im HausCUT 4:3
-OL,10,C14:30  Ich heirate eine Familie . . .
-OL,11,       CNeuigkeiten UT 4:3
-OL,12, 15:15  Ich heirate eine Familie . . .
-OL,13,        Angi muss sich entscheidenCUT
-OL,14,       C4:3
-OL,15,C16:05  Die Schwarzwaldklinik
-OL,16,       CEin M{dchen in Angst UT 4:3
-OL,17, 16:45  Die Schwarzwaldklinik
-OL,18,        RivalenCUT 4:3
-OL,19,C17:25  Die Schwarzwaldklinik
-OL,20,       CSturz mit Folgen UT 4:3
-OL,23,D]G             A]Gab 18:10 Uhr -> 718/3
+OL,2,D]GZDFvision  Sonntag, 27. Dezember
+OL,4, 13:00  Jagdfieber 3
+OL,5,        USA/2010C2K
+OL,6,C14:10  Hugo Cabret
+OL,7,       CUSA/2011 5.1 2K
+OL,8, 16:10  Wickie und die starken M{nner
+OL,9,        D/2009
+OL,10,C17:25  Wolkig mit Aussicht auf
+OL,11,       CFleischb{llchen
+OL,12,       CUSA/2009
+OL,13, 18:50  Wolkig mit Aussicht auf
+OL,14,        Fleischb{llchen 2
+OL,15,        USA/2013C2K
+OL,16,C20:15  Die Bestimmung - Divergent
+OL,17,       CUSA/2014 UT AD
+OL,18, 22:20  Die Bestimmung - Insurgent
+OL,19,        USA/2015CUT AD
+OL,23,D]G             A]Gab 00:05 Uhr -> 718/3
 PN,71803
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
-OL,2,D]GZDFvision  Samstag, 26. Dezember
-OL,4, 18:10  Die Schwarzwaldklinik
-OL,5,        NierenspendeCUT 4:3
-OL,6,C18:50  Die Schwarzwaldklinik
-OL,7,       CTransplantation UT 4:3
-OL,8, 19:30  Die Schwarzwaldklinik
-OL,9,        Hochzeit mit HindernissenCUT 4:3
-OL,10,C20:15  Spider-Man 3
-OL,11,       CActionfilm USA/2007
-OL,12, 22:25  Hancock
-OL,13,        USA/2008C2K
-OL,14,C23:45  Snatch - Schweine und Diamanten
-OL,15,       CUSA/GB/2000 2K
-OL,16, 01:25  Spider-Man 3
-OL,17,        Actionfilm USA/2007
-OL,18,C03:30  Snatch - Schweine und Diamanten
-OL,19,       CUSA/GB/2000 2K
-OL,20, 05:10  Hancock
-OL,21,        USA/2008C2K
-OL,23,D]G             A]Gab 06:35 Uhr -> 719
+OL,2,D]GZDFvision  Sonntag, 27. Dezember
+OL,4, 00:05  Die Bestimmung - Allegiant
+OL,5,        USA/2016CUT AD
+OL,6,C01:50  Schlaflos in Seattle
+OL,7,       CUSA/1993 2K
+OL,8, 03:30  Aufgelegt!
+OL,9,        USA/2000C2K
+OL,10,C05:00  "heute-show"-Online Clip
+OL,11,       CTill Reiners: B}rokratie (2)
+OL,12,       CSo bremst der Staat uns aus
+OL,13, 05:05  Die Sch|ne und das Biest
+OL,14,        FRA/D/2014C2K
+OL,23,D]G             A]Gab 06:50 Uhr -> 719

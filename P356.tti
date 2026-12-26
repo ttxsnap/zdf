@@ -1,31 +1,47 @@
 DE,ZDF HD
-PN,35600
-SC,0000
+PN,35601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  06:10 - 06:35 Uhr          EXVPSX0610G
-OL,5,FFBibi und TinaCUT 4:3
-OL,6,
-OL,7, Zur}ck von einem Ausritt zum M}hlen-
-OL,8, bach, geht es den Pferden von Bibi und
-OL,9, Tina schlecht. Dr. Eichhorn vermutet,
-OL,10, dass sich Amadeus und Sabrina vergiftet
-OL,11, haben.
-OL,12,
-OL,13,FAls Bibi und Tina nach dem Ausl|ser der
-OL,14,FVergiftung suchen, entdecken sie im
-OL,15,FM}hlenbach eine wilde M}llkippe. Klar,
-OL,16,Fdass dadurch das Wasser vergiftet wird.
-OL,17,FAmadeus und Sabrina haben davon getrun-
-OL,18,Fken. Nun wollen Bibi und Tina den Mis-
-OL,19,Fset{ter finden.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  07:15 - 09:03 Uhr          EXVPSX0715G
+OL,5,FFHeidi
+OL,6,FFFamilienfilm D/CH/FRA/2015CUT AD 5.1
+OL,8, Die elternlose Heidi wird von ihrer
+OL,9, Tante beim Gro~vater auf der Alm unter-
+OL,10, gebracht. Zun{chst will der alte Ein-
+OL,11, siedler nichts mit dem Kind zu tun ha-
+OL,12, ben. Doch das {ndert sich schnell.
+OL,14,FNachdem Heidi sich an das abgeschiedene
+OL,15,FLeben gew|hnt hat, taucht ihre Tante
+OL,16,Fwieder auf und nimmt das M{dchen gegen
+OL,17,Fseinen Willen mit nach Frankfurt. Doch
+OL,18,Fein Leben ohne den Opa, die Berge und
+OL,19,Fden Gei~enpeter macht Heidi krank.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  07:15 - 09:03 Uhr          EXVPSX0715G
+OL,5,FFHeidi
+OL,6,FFFamilienfilm D/CH/FRA/2015CUT AD 5.1
+OL,8, Heidi ............. Anuk Steffen
+OL,9, Alm|hi ............ Bruno Ganz
+OL,10, Peter ............. Quirin Agrippi
+OL,11, Klara ............. Isabelle Ottmann
+OL,12, F. Rottenmeier .... Katharina Sch}ttler
+OL,13, Gro~mama Sesemann . Hannelore Hoger
+OL,15,FRegie: Alain Gsponer
+OL,16,FBuch/Autor: Petra Volpe
+OL,17,FKamera: Matthias Fleischer
+OL,18,FSchnitt: Michael Schaerer
+OL,19,FMusik: Niki Reiser
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
