@@ -9,8 +9,8 @@ OL,3,B24.12.
 OL,4,GPhil.Eagles   -GHouston Texa.    G13:17
 OL,5,B25.12.
 OL,6,GChicago Bears -GGreen Bay Pa.    G21:19
-OL,7,GDenver Broncos-GBuffalo Bills    E 3:3
-OL,8,GSeattle Seah. -GLA Rams
+OL,7,GDenver Broncos-GBuffalo Bills    G20:24
+OL,8,GSeattle Seah. -GLA Rams          E20:10
 OL,9,B26.12.
 OL,10,GIndianap.Colts-GCincin.Benga.
 OL,11,GMinnesota Vik.-GWashington
@@ -35,7 +35,7 @@ OL,2,D]G  Sport  D]G     NFL - Tabellen
 OL,4,BStand: 25.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
-OL,8,GBuffalo Bills    15  12  2  1   427:312
+OL,8,GBuffalo Bills    15  13  2  0   448:329
 OL,9,GN.England Pat.   14   8  6  0   314:306
 OL,10,GN.Y.Jets         14   5  9  0   301:328
 OL,11,GMiami Dolphins   14   1 13  0   209:371
@@ -61,7 +61,7 @@ OL,10,GIndianap.Colts   14   4 10  0   282:351
 OL,11,GTennessee Tit.   14   3 11  0   288:392
 OL,13,BAFC West
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GDenver Broncos   15  11  3  1   340:302
+OL,15,GDenver Broncos   15  11  4  0   357:323
 OL,16,GKansas C.Chiefs  14   9  5  0   338:239
 OL,17,GLas Vegas Raid.  14   5  9  0   339:412
 OL,18,GLA Chargers      14   2 12  0   252:370
@@ -102,7 +102,7 @@ OL,11,GN.Orleans St.    14   4 10  0   311:381
 OL,13,BNFC West
 OL,14,F                 Sp   S  N  U    Punkte
 OL,15,GS.F.49ers        14  13  1  0   427:279
-OL,16,GSeattle Seah.    14   9  5  0   339:232
-OL,17,GLA Rams          14   8  6  0   326:267
+OL,16,GSeattle Seah.    15  10  5  0   359:242
+OL,17,GLA Rams          15   8  7  0   336:287
 OL,18,GArizona Card.    14   4 10  0   261:423
 OL,23,D]G420 <-            Ergebnisse -> 426

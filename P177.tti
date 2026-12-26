@@ -1,35 +1,30 @@
 DE,ZDF HD
-PN,17701
-SC,0001
+PN,17700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GAm Sonntag stark bew|lkt und in der
-OL,5,Gersten Tagesh{lfte verbreitet, ab
-OL,6,GMittag nur noch gebietsweise leichter
-OL,7,GRegen. Im S}dosten l{nger andauernde
-OL,8,GRegenf{lle. Schneefallgrenze auf 900
-OL,9,Gbis 500 m sinkend und in Hochlagen
-OL,10,Getwas Schnee. H|chstwerte 5 bis 10
-OL,11,GGrad. M{~iger westlicher Wind, im
-OL,12,GBergland und an der See kr{ftig
-OL,13,Gauffrischend.  In der Nacht zum Montag
-OL,14,Gim {u~ersten Nordwesten einsetzender
-OL,15,Gleichter Regen, bis zum Morgen die
-OL,16,GEifel, den Harz und Vorpommern
-OL,17,Gerreichend. Sonst meist
-OL,18,Gniederschlagsfrei.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Montag
+OL,3,
+OL,4,GAm Montag stark bew|lkt und sehr
+OL,5,Gwechselhaft mit Schauern oder leichtem
+OL,6,GRegen. Nur zwischendurch
+OL,7,GAuflockerungen. H|chstwerte 5 bis 10
+OL,8,GGrad. M{~iger bis frischer S}dwestwind
+OL,9,Gmit steifen bis st}rmischen B|en, an
+OL,10,Gden K}sten und im h|heren Bergland
+OL,11,GSturmb|en.  In der Nacht zum Dienstag
+OL,12,Gverbreitet stark bew|lkt und |rtlich
+OL,13,Getwas Regen. Tiefstwerte 8 bis 3 Grad,
+OL,14,Gim S}den lokal bis -1 Grad.
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-PN,17702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Sonntag
-OL,4,GTiefstwerte im Norden 8 bis 4, sonst 5
-OL,5,Gbis 0 Grad, im S}den |rtlich leichter
-OL,6,GFrost. An den K}sten und in den Bergen
-OL,7,Gst}rmische B|en aus S}dwest, auf den
-OL,8,GGipfeln Sturmb|en.
-OL,23,D]G170 <-        ]DN{chster Tag -> 178
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

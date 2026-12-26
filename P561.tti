@@ -1,5 +1,22 @@
 DE,ZDF HD
 PN,56101
+SC,0000
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Runde
+OL,5,FExtra-Joker, Donnerstag, 24.12.2026
+OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
+OL,8, 1.773.493
+OL,10,FBetrag in H|he von 20 Euro:
+OL,11, -.---.657
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+FL,2FF,2FF,2FF,2FF,2FF,2FF
+PN,56102
 SC,0001
 PS,8240
 CT,8,T
@@ -21,7 +38,72 @@ OL,19, statt.
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56102
+PN,56103
+SC,0001
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 1/3
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F156.Lotterie / 1.Klasse
+OL,6,FJackpot-Ziehung vom 27.11.2026
+OL,8, Der Jackpot der 2. Klasse betrug 12
+OL,9, Millionen Euro. In der Vorziehung wurde
+OL,10, die Ziffer 8 gezogen.
+OL,12, Gem{~ Teil 1 @ 8 Abs. 3 der Amtlichen
+OL,13, Lotteriebestimmungen ist der Jackpot
+OL,14, deshalb auf die 3. Klasse }bertragen
+OL,15, worden. Der Jackpot der 3. Klasse
+OL,16, betr{gt dadurch 14 Millionen Euro.
+OL,18, Die Ziehung findet am 25. Dezember 2026
+OL,19, statt.
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56104
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/2
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FDonnerstag, 24.12.2026
+OL,7,FRente }ber monatl. 3.000 Euro:
+OL,8, 0.647.820
+OL,10,FRente }ber monatl. 300 Euro:
+OL,11, 0.023.880 0.186.368 0.339.036
+OL,12, 0.725.791 0.956.749 0.976.813
+OL,13, 1.033.160 1.299.944 1.488.994
+OL,14, 1.746.842 1.807.566 1.810.314
+OL,15, 1.844.057 2.129.564 2.375.870
+OL,16, 2.523.814 2.720.455 2.847.796
+OL,17, 2.871.005 2.922.972
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56105
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 2/4
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FLosnummern je 1 Million Euro:
+OL,9,FMittwoch, 16.12.2026
+OL,10, 0.581.904
+OL,12,FSamstag, 19.12.2026
+OL,13, 1.977.528
+OL,15,FMontag, 21.12.2026
+OL,16, 4.686.331
+OL,18,FMittwoch, 23.12.2026
+OL,19, 2.057.631
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56106
 SC,0002
 PS,8240
 CT,8,T
@@ -42,7 +124,50 @@ OL,19, 2.057.631
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56103
+PN,56107
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/3
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
+OL,5,FDonnerstag, 24.12.2026
+OL,7,FRente }ber monatl. 3.000 Euro:
+OL,8, 0.647.820
+OL,10,FRente }ber monatl. 300 Euro:
+OL,11, 0.023.880 0.186.368 0.339.036
+OL,12, 0.725.791 0.956.749 0.976.813
+OL,13, 1.033.160 1.299.944 1.488.994
+OL,14, 1.746.842 1.807.566 1.810.314
+OL,15, 1.844.057 2.129.564 2.375.870
+OL,16, 2.523.814 2.720.455 2.847.796
+OL,17, 2.871.005 2.922.972
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56108
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 3/5
+OL,2,D]G Service              NKL
+OL,3,K
+OL,4,F157.Lotterie / 3.Klasse
+OL,5,FT{gliche Ziehung
+OL,7,FEndziffern je 10.000 Euro:
+OL,9,FDonnerstag, 17.12.2026
+OL,10, -.-14.169  -.-15.141
+OL,12,FSonntag, 20.12.2026
+OL,13, -.-31.826  -.-56.756
+OL,15,FDienstag, 22.12.2026
+OL,16, -.-78.373  -.-93.357
+OL,18,FDonnerstag, 24.12.2026
+OL,19, -.-67.060 -.-75.899
+OL,21,                         - ohne Gew{hr -
+OL,22,K
+OL,23,D]G555 <-                     C   ]D->
+PN,56109
 SC,0003
 PS,8240
 CT,8,T
@@ -63,7 +188,7 @@ OL,19, -.-67.060 -.-75.899
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56104
+PN,56110
 SC,0004
 PS,8240
 CT,8,T
@@ -86,7 +211,7 @@ OL,20, -.---.852
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56105
+PN,56111
 SC,0005
 PS,8240
 CT,8,T
@@ -102,7 +227,7 @@ OL,11, -.---.657
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
-PN,56106
+PN,56112
 SC,0006
 PS,8240
 CT,8,T

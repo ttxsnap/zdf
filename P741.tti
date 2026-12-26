@@ -4,70 +4,70 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 1/3
-OL,2,D]G Bouquet   Freitag, 25.12.2026
+OL,2,D]G Bouquet   Samstag, 26.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F21:05 - Musikforum
-OL,7,G22:00 - Nachrichten
-OL,8,F23:00 - Nachrichten
-OL,9,G23:05 - Musikzeit
-OL,10,F23:57 - National- und Europahymne
-OL,11,G00:00 - Nachrichten
-OL,12,F00:05 - Deutschlandfunk Radionacht
-OL,13,G01:00 - Nachrichten
-OL,14,F02:00 - Nachrichten
-OL,15,G03:00 - Nachrichten
-OL,16,F04:00 - Nachrichten
-OL,17,G05:00 - Nachrichten
-OL,18,F06:00 - Nachrichten
-OL,19,G06:05 - Geistliche Musik
-OL,20,F07:00 - Nachrichten
-OL,21,G07:05 - Information und Musik
+OL,6,F00:05 - Deutschlandfunk Radionacht
+OL,7,G01:00 - Nachrichten
+OL,8,F02:00 - Nachrichten
+OL,9,G03:00 - Nachrichten
+OL,10,F04:00 - Nachrichten
+OL,11,G05:00 - Nachrichten
+OL,12,F06:00 - Nachrichten
+OL,13,G06:05 - Geistliche Musik
+OL,14,F07:00 - Nachrichten
+OL,15,G07:05 - Information und Musik
+OL,16,F07:30 - Nachrichten
+OL,17,G08:00 - Nachrichten
+OL,18,F08:25 - Kalenderblatt
+OL,19,G08:30 - Nachrichten
+OL,20,F08:35 - Fokus Religion
+OL,21,G09:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74102
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 2/3
-OL,2,D]G Bouquet   Freitag, 25.12.2026
+OL,2,D]G Bouquet   Samstag, 26.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F08:25 - Kalenderblatt
-OL,7,G08:30 - Nachrichten
-OL,8,F08:35 - Fokus Religion
-OL,9,G09:00 - Nachrichten
-OL,10,F09:05 - Aus den L{ndern
-OL,11,G09:30 - Gesichter Europas
-OL,12,F10:00 - Nachrichten
-OL,13,G10:05 - Gottesdienst
-OL,14,F11:00 - Nachrichten
-OL,15,G11:05 - K|pfe
-OL,16,F12:00 - Nachrichten
-OL,17,G12:05 - Informationen am Mittag
-OL,18,F12:30 - Klassik-Pop-et cetera
-OL,19,G13:30 - Nachrichten
-OL,20,F13:35 - Interview der Woche
-OL,21,G14:00 - Nachrichten
+OL,6,F10:00 - Nachrichten
+OL,7,G10:05 - Gottesdienst
+OL,8,F11:00 - Nachrichten
+OL,9,G11:05 - K|pfe
+OL,10,F12:00 - Nachrichten
+OL,11,G12:05 - Informationen am Mittag
+OL,12,F12:30 - Klassik-Pop-et cetera
+OL,13,G13:30 - Nachrichten
+OL,14,F13:35 - Interview der Woche
+OL,15,G14:00 - Nachrichten
+OL,16,F14:05 - Wissenschaft im Brennpunkt
+OL,17,G14:57 - Sternzeit
+OL,18,F15:00 - Nachrichten
+OL,19,G15:05 - Tatort Kunst
+OL,20,F16:30 - Hintergrund Kultur
+OL,21,G17:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->
 PN,74103
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G  DeutschlandradioG 3/3
-OL,2,D]G Bouquet   Freitag, 25.12.2026
+OL,2,D]G Bouquet   Samstag, 26.12.2026
 OL,4,CDeutschlandfunk
-OL,6,F15:00 - Nachrichten
-OL,7,G15:05 - Tatort Kunst
-OL,8,F16:30 - Hintergrund Kultur
-OL,9,G17:00 - Nachrichten
-OL,10,F17:05 - Tatort Kunst
-OL,11,G18:00 - Nachrichten
-OL,12,F18:05 - Informationen am Abend
-OL,13,G18:25 - Kommentar
-OL,14,F18:30 - Hintergrund Politik
-OL,15,G19:00 - Nachrichten
-OL,16,F19:05 - Der Rest ist Geschichte
-OL,17,G20:00 - Nachrichten
-OL,18,F20:05 - Studio LCB
-OL,19,G22:00 - Nachrichten
-OL,20,F22:05 - Musikzeit
-OL,21,G23:00 - Nachrichten
+OL,6,F18:05 - Informationen am Abend
+OL,7,G18:25 - Kommentar
+OL,8,F18:30 - Hintergrund Politik
+OL,9,G19:00 - Nachrichten
+OL,10,F19:05 - Der Rest ist Geschichte
+OL,11,G20:00 - Nachrichten
+OL,12,F20:05 - Studio LCB
+OL,13,G22:00 - Nachrichten
+OL,14,F22:05 - Musikzeit
+OL,15,G23:00 - Nachrichten
+OL,16,F23:05 - Lange Nacht
+OL,17,G23:57 - National- und Europahymne
+OL,18,F00:00 - Nachrichten
+OL,19,G00:05 - Lange Nacht
+OL,20,F01:00 - Nachrichten
+OL,21,G02:00 - Nachrichten
 OL,23,D]G740 <-                 A]GWeiter ->

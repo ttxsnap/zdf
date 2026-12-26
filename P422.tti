@@ -9,7 +9,7 @@ OL,4,BStand: 25.Dezember
 OL,6,BEastern Conference - Atlantic Division
 OL,7,F                      Sp   S   N    PCT
 OL,8,GBoston Celt.          31  23   8   .742
-OL,9,GPhilad.76ers          31  19  12   .613
+OL,9,GPhilad.76ers          31  20  11   .645
 OL,10,GN.Y.Knicks            31  15  16   .484
 OL,11,GToronto Rapt.         30  12  18   .400
 OL,12,GBrooklyn Nets         30  11  19   .367
@@ -37,10 +37,10 @@ OL,11,GCharl.Hornets         29  11  18   .379
 OL,12,GWashington W.         31  11  20   .355
 OL,14,BWestern Conference - Northwest Division
 OL,15,F                      Sp   S   N    PCT
-OL,16,GMinn.Timberw.         31  21  10   .677
-OL,17,GDenver Nuggets        28  16  12   .571
-OL,18,GPortl.Blazers         30  17  13   .567
-OL,19,GOklahoma Th.          30  16  14   .533
+OL,16,GMinn.Timberw.         32  21  11   .656
+OL,17,GPortl.Blazers         30  17  13   .567
+OL,18,GDenver Nuggets        29  16  13   .552
+OL,19,GOklahoma Th.          31  17  14   .548
 OL,20,GUtah Jazz             31   8  23   .258
 OL,23,D]G420 <-                    weiter ->
 PN,42203
@@ -52,8 +52,8 @@ OL,2,D]G  Sport  D]G     NBA - Tabellen
 OL,4,BStand: 25.Dezember
 OL,6,BWestern Conference - Pacific Division
 OL,7,F                      Sp   S   N    PCT
-OL,8,GL.A.Lakers            31  24   7   .774
-OL,9,GG.S.Warriors          30  15  15   .500
+OL,8,GL.A.Lakers            31  23   8   .742
+OL,9,GG.S.Warriors          31  16  15   .516
 OL,10,GPhoenix Suns          30  15  15   .500
 OL,11,GL.A.Clippers          29   6  23   .207
 OL,12,GSacramento K.         29   4  25   .138

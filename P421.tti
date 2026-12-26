@@ -4,12 +4,14 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NBA - Ergebnisse
+OL,3,
 OL,4,B25.12.
 OL,5,GN.Y.Knicks    -GS.Antonio Sp.  G 91:93
 OL,6,GBoston Celt.  -GMiami Heat     G131:85
-OL,7,GL.A.Lakers    -GPhilad.76ers   E  7:4
-OL,8,GMinn.Timberw. -GOklahoma Th.
-OL,9,GG.S.Warriors  -GDenver Nugge.
+OL,7,GL.A.Lakers    -GPhilad.76ers   G104:126
+OL,8,GMinn.Timberw. -GOklahoma Th.   G107:114
+OL,9,GG.S.Warriors  -GDenver Nugge.  E 30:24
+OL,10,
 OL,11,B26.12.
 OL,12,GWashington W. -GPortl.Blazers
 OL,13,GAtlanta Hawks -GCharl.Hornets
