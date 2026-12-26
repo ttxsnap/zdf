@@ -6,33 +6,6 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 26. Dezember
-OL,5, 16:45  Die Rosenheim-Cops
-OL,6,        M|rderische Gesellschaft
-OL,7,F18:15  Jung und christlich: Glauben
-OL,8,       Ftrotz allem?
-OL,9,       FFilm von Susanne Bohlmann
-OL,10, 19:00  heute
-OL,11,        Wetter
-OL,12,F19:15  Album 2026 - Bilder eines Jahres
-OL,13,       FMit Anmerkungen von Gert Anhalt
-OL,14, 20:15  Das Traumschiff
-OL,15,        Nil
-OL,16,        Liebesfilm D/2026
-OL,17,F21:45  Kreuzfahrt ins Gl}ck
-OL,18,       FHochzeitsreise nach Sardinien
-OL,19,       FLiebesfilm D/2017
-OL,20, 23:15  ZDFheute
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ISmJKHfboJLHfJrjLHF@tjLHfJvJPHfJyjP
-OL,26,AHfb|jQHfJ|kQHFP
-PN,74902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/10
-OL,2,D]G Programm          Untertitel
-OL,4,       CSamstag, 26. Dezember
 OL,5, 23:20  James Bond 007 - Die Welt ist
 OL,6,        nicht genug
 OL,7,        USA/GB/1999
@@ -54,11 +27,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ISmjQHFP|iSpj@HFPsjAHfJuJBHfbzjBHfZ
 OL,26,A|jCHfJ|kDHfA
-PN,74903
-SC,0003
+PN,74902
+SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
 OL,5, 09:03  37`Leben
@@ -77,10 +50,38 @@ OL,17,        Lichter
 OL,18,F14:00  Bares f}r Rares - H{ndlerst}cke
 OL,19, 14:45  Duell der Gartenprofis - Mein
 OL,20,        gr}nes Paradies
+OL,21,F15:25  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|iSmjDHfAojDHFXqJHHfJujHHfjvJIHF@zJJ
-OL,26,AHF@{JJHfb{kJHfR
+OL,26,AHF@{JJHfb}jJHfR}kJHFX
+PN,74903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 27. Dezember
+OL,5, 15:30  plan b: Ein Meer voller Zukunft
+OL,6,        L|sungen f}r die Welt unter
+OL,7,        Wasser
+OL,8,F16:15  Die Rosenheim-Cops
+OL,9,       FEndlich tot
+OL,10, 17:00  heute
+OL,11,F17:15  Die Rosenheim-Cops
+OL,12,       FVergiftetes Gl}ck
+OL,13, 18:00  Ein Fall f}r zwei
+OL,14,        Advokaten und M|rder
+OL,15,F18:55  Aktion Mensch - Gl}ckszahlen der
+OL,16,       FWoche
+OL,17, 19:00  heute
+OL,18,        Wetter
+OL,19,F19:10  Backstage - Die Bergretter
+OL,20,       FFilm von Julia Disselmeyer
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|iSmjJHFXpJKHfJrjKHF@sjKHfJuJLHF@wJL
+OL,26,AHfjyjLHF@{jLHFH{kLHFX
 PN,74904
 SC,0004
 PS,8240
@@ -88,25 +89,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
-OL,5, 15:25  ZDFheute
-OL,6,F15:30  plan b: Ein Meer voller Zukunft
-OL,7,       FL|sungen f}r die Welt unter
-OL,8,       FWasser
-OL,9, 16:15  Die Rosenheim-Cops
-OL,10,        Endlich tot
-OL,11,F17:00  heute
-OL,12, 17:15  Die Rosenheim-Cops
-OL,13,        Vergiftetes Gl}ck
-OL,14,F18:00  Ein Fall f}r zwei
-OL,15,       FAdvokaten und M|rder
-OL,16, 18:55  Aktion Mensch - Gl}ckszahlen der
-OL,17,        Woche
-OL,18,F19:00  heute
-OL,19,       FWetter
+OL,5, 19:30  Terra X
+OL,6,        Die gro~en Fragen
+OL,7,        Gibt es wahre Wunder?
+OL,8,F20:15  Vulkanherzen
+OL,9,       FFamilienfilm D/2026
+OL,10, 21:45  heute journal
+OL,11,        Wetter
+OL,12,F22:00  Inspector Barnaby
+OL,13,       FVon Hunden und Menschen
+OL,14,       FKrimireihe GB/2023
+OL,15, 23:30  Terra X History
+OL,16,        Stra~enfeger - Unsere liebsten
+OL,17,        TV-Serien
+OL,18,F00:15  ZDFheute
+OL,19, 00:20  Terra X History
+OL,20,        Krimis, Heimat und Klimbim. Das
+OL,21,        Beste aus der Glotze
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iSmjJHfRnjJHFXqJKHfJsjKHF@tjKHfJvJL
-OL,26,AHF@xJLHfjzjLHF@zkLHFH
+OL,26,@xdJUOh}Ha|iSmjLHFXpJPHfJrjPHfbtJQHF@wjQ
+OL,26,AHFX|ITzJ@HfJ{J@HFP{k@HfB
 PN,74905
 SC,0005
 PS,8240
@@ -114,59 +117,29 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
-OL,5, 19:10  Backstage - Die Bergretter
-OL,6,        Film von Julia Disselmeyer
-OL,7,F19:30  Terra X
-OL,8,       FDie gro~en Fragen
-OL,9,       FGibt es wahre Wunder?
-OL,10, 20:15  Vulkanherzen
-OL,11,        Familienfilm D/2026
-OL,12,F21:45  heute journal
-OL,13,       FWetter
-OL,14, 22:00  Inspector Barnaby
-OL,15,        Von Hunden und Menschen
-OL,16,        Krimireihe GB/2023
-OL,17,F23:30  Terra X History
-OL,18,       FStra~enfeger - Unsere liebsten
-OL,19,       FTV-Serien
-OL,20, 00:15  ZDFheute
+OL,5, 01:05  Terra X History
+OL,6,        Deutschland, deine Schlager.
+OL,7,        1945 bis 1979
+OL,8,F01:50  Terra X History
+OL,9,       FDeutschland, deine Schlager.
+OL,10,       F1980 bis heute
+OL,11, 02:35  Terra X History
+OL,12,        Mythos Disco - Nachtleben in Ost
+OL,13,        und West
+OL,14,F03:20  Terra X History
+OL,15,       FNeue Deutsche Welle - der Sound
+OL,16,       Fder 80er
+OL,17, 04:05  Terra X History
+OL,18,        Hits unterm Hakenkreuz
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zdJUOh}Ha|iSmjLHFHojLHFXrJPHfJtjPHfbvJQ
-OL,26,AHF@yjQHFX|IT|J@HfJ|K@HFP
+OL,26,@wDN\Oh}Ha|ITmj@HfBpj@HFhsJAHfZvjAHFPyJB
+OL,26,AHfByKBHFh
 PN,74906
 SC,0006
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 6/10
-OL,2,D]G Programm          Untertitel
-OL,4,       CSonntag, 27. Dezember
-OL,5, 00:20  Terra X History
-OL,6,        Krimis, Heimat und Klimbim. Das
-OL,7,        Beste aus der Glotze
-OL,8,F01:05  Terra X History
-OL,9,       FDeutschland, deine Schlager.
-OL,10,       F1945 bis 1979
-OL,11, 01:50  Terra X History
-OL,12,        Deutschland, deine Schlager.
-OL,13,        1980 bis heute
-OL,14,F02:35  Terra X History
-OL,15,       FMythos Disco - Nachtleben in Ost
-OL,16,       Fund West
-OL,17, 03:20  Terra X History
-OL,18,        Neue Deutsche Welle - der Sound
-OL,19,        der 80er
-OL,20,F04:05  Terra X History
-OL,21,       FHits unterm Hakenkreuz
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zDN\Oh}Ha|ITmJ@HFPpj@HfBsj@HFhvJAHfZyjA
-OL,26,AHFP|JBHfB|KBHFh
-PN,74907
-SC,0007
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
 OL,5, 04:50  Bares f}r Rares -
@@ -184,10 +157,40 @@ OL,16,       FWintersport
 OL,17, 14:10  Am Limit - Skistars hautnah
 OL,18,        Unter Druck
 OL,19,F14:55  ZDFheute
+OL,20, 14:57  ZDFsportstudio live
+OL,21,        Wintersport
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Ha|ITmJBHFhrjBHFXsjDHF@tjDHfBuJHHFXwjH
-OL,26,AHfJyjHHfJyKIHF@{JJHfj{KJHfk
+OL,26,AHfJyjHHfJyKIHF@{JJHfj|jHHfJ|kIHfI
+PN,74907
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/10
+OL,2,D]G Programm          Untertitel
+OL,4,       CMontag, 28. Dezember
+OL,5, 16:55  ZDFheute
+OL,6,F17:00  Die besten Wintersport-Momente
+OL,7,       F2026
+OL,8,       FFilm von Henrik Diekert
+OL,9, 17:29  ZDFsportstudio live
+OL,10,        Wintersport
+OL,11,F19:00  heute
+OL,12, 19:20  Wetter
+OL,13,F19:25  Megacitys - Wenn es Nacht wird
+OL,14,       Fin Nairobi
+OL,15,       FFilm von Susann von Lojewski
+OL,16, 20:15  Die falsche Tochter
+OL,17,        Fluchttier
+OL,18,F20:50  Die falsche Tochter
+OL,19,       FEin sicherer Ort
+OL,20, 21:40  Die falsche Tochter
+OL,21,        Nullrunde
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|ITmJKHfjnjHHfJqjHHfJqKIHFcsjLHF@tjL
+OL,26,AHFPujLHfRxJPHfJzJPHFh|jPHF`|KQHfR
 PN,74908
 SC,0008
 PS,8240
@@ -195,55 +198,54 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 8/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 28. Dezember
-OL,5, 14:57  ZDFsportstudio live
-OL,6,        Wintersport
-OL,7,F16:55  ZDFheute
-OL,8, 17:00  Die besten Wintersport-Momente
-OL,9,        2026
-OL,10,        Film von Henrik Diekert
-OL,11,F17:29  ZDFsportstudio live
-OL,12,       FWintersport
-OL,13, 19:00  heute
-OL,14,F19:20  Wetter
-OL,15, 19:25  Megacitys - Wenn es Nacht wird
-OL,16,        in Nairobi
-OL,17,        Film von Susann von Lojewski
-OL,18,F20:15  Die falsche Tochter
-OL,19,       FFluchttier
-OL,20, 20:50  Die falsche Tochter
-OL,21,        Ein sicherer Ort
+OL,5, 22:25  heute journal
+OL,6,        Wetter
+OL,7,F22:55  Stockholm Bloodbath
+OL,8,       FSWE/DK/2024
+OL,9, 01:15  Gropiusstadt Supernova
+OL,10,        Drama D/2026
+OL,11,F02:25  Stockholm Bloodbath
+OL,12,       FSWE/DK/2024
+OL,13, 04:45  Bares f}r Rares -
+OL,14,        Lieblingsst}cke
+OL,15,        Die Tr|del-Show mit Horst
+OL,16,        Lichter
+OL,17,       CDienstag, 29. Dezember
+OL,18,F05:30  ARD-Morgenmagazin
+OL,19, 09:00  Tagesschau
+OL,20,F09:05  Volle Kanne - Service t{glich
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmjHHfJmkIHfIoJKHfjpjHHfJsjHHfJsKI
-OL,26,AHFcujLHF@vjLHFPwjLHfRzJPHfJ|JPHFh|kPHF`
-OL,26,B
+OL,26,@}Ha|ITmJQHfRoJQHfj|iTqj@HfJsJAHfRuJBHfb
+OL,26,AzjBHFX{jDHF@|jDHfB|KHHfZ
 PN,74909
 SC,0009
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 9/10
 OL,2,D]G Programm          Untertitel
-OL,4,       CMontag, 28. Dezember
-OL,5, 21:40  Die falsche Tochter
-OL,6,        Nullrunde
-OL,7,F22:25  heute journal
-OL,8,       FWetter
-OL,9, 22:55  Stockholm Bloodbath
-OL,10,        SWE/DK/2024
-OL,11,F01:15  Gropiusstadt Supernova
-OL,12,       FDrama D/2026
-OL,13, 02:25  Stockholm Bloodbath
-OL,14,        SWE/DK/2024
-OL,15,F04:45  Bares f}r Rares -
-OL,16,       FLieblingsst}cke
-OL,17,       FDie Tr|del-Show mit Horst
-OL,18,       FLichter
-OL,19,       CDienstag, 29. Dezember
-OL,20, 05:30  ARD-Morgenmagazin
+OL,4,       CDienstag, 29. Dezember
+OL,5, 10:35  Notruf Hafenkante
+OL,6,        Entgleisung
+OL,7,F11:15  ZDFsportstudio live
+OL,8,       FWintersport
+OL,9, 14:10  ZDFheute
+OL,10,F15:00  ZDFheute
+OL,11, 15:05  Bares f}r Rares
+OL,12,        Die Tr|del-Show mit Horst
+OL,13,        Lichter
+OL,14,F16:00  ZDFsportstudio live
+OL,15,       FWintersport
+OL,16, 17:30  ZDFheute
+OL,17,F17:35  ZDFsportstudio live
+OL,18,       FWintersport
+OL,19, 19:00  heute
+OL,20,F19:20  Wetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmjPHF`oJQHfRqJQHfj|iTsj@HfJuJAHfR
-OL,26,AwJBHfb|jBHFX|kDHF@
+OL,26,@}Ha|iTmJHHfZojHHfJqJJHFHrjJHF@sjJHfBvJK
+OL,26,AHF@xjKHF`yJKHF@ykKHfR{jLHF@|jLHFP|kLHfR
+OL,26,B
 PN,74910
 SC,0010
 PS,8240
@@ -251,20 +253,20 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G10/10
 OL,2,D]G Programm          Untertitel
 OL,4,       CDienstag, 29. Dezember
-OL,5, 09:00  Tagesschau
-OL,6,F09:05  Volle Kanne - Service t{glich
-OL,7, 10:35  Notruf Hafenkante
-OL,8,        Entgleisung
-OL,9,F11:15  ZDFsportstudio live
-OL,10,       FWintersport
-OL,11, 14:10  ZDFheute
-OL,12,F15:00  ZDFheute
-OL,13, 15:05  Bares f}r Rares
-OL,14,        Die Tr|del-Show mit Horst
-OL,15,        Lichter
-OL,16,F16:00  ZDFsportstudio live
-OL,17,       FWintersport
+OL,5, 19:25  Die Rosenheim-Cops
+OL,6,        Kayas Geheimnis
+OL,7,F20:15  Die falsche Tochter
+OL,8,       FShowtime
+OL,9, 21:00  Die falsche Tochter
+OL,10,        Um jeden Preis
+OL,11,F21:45  Die falsche Tochter
+OL,12,       FAbsprung
+OL,13, 22:30  heute journal
+OL,14,        Wetter
+OL,15,F23:00  James Bond 007 - Stirb an einem
+OL,16,       Fanderen Tag
+OL,17,       FUSA/2002
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iTmjDHF@njDHfBoJHHfZqjHHfJsJJHFHtjJ
-OL,26,AHF@ujJHfBxJKHF@xkKHFX
+OL,26,@}Ha|iTmjLHfRoJPHfJqjPHF@sjPHfbuJQHFXukQ
+OL,26,AHF@

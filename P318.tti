@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,31800
-SC,0000
+PN,31801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Samstag, 26. Dezember
 OL,3,                       EX1D102X261226Xss
-OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
-OL,5,FFAlbum 2026 - Bilder eines Jahres
-OL,6,FFMit Anmerkungen von Gert AnhaltCUT
-OL,7,
-OL,8, 2026 - ein Jahr, das sicherlich noch
-OL,9, lange nachhallen wird - politisch, ge-
-OL,10, sellschaftlich, emotional. Der Jahres-
-OL,11, r}ckblick des ZDF ruft die pr{genden
-OL,12, Momenten und Bilder noch einmal auf.
-OL,13,
-OL,14,FZwei Kriege, zwei sportliche Weltfeste,
-OL,15,Ff}nf aufr}ttelnde Landtagswahlen, ein
-OL,16,FKanzler im Kreuzfeuer, ein trauriger
-OL,17,FWal, viele Erdbeben, ein Rekordsommer
-OL,18,Fund immer wieder Donald Trump - die
-OL,19,FMixtur f}r den ZDF-Jahresr}ckblick ist
-OL,20,Fbrisant und packend.
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDas Traumschiff
+OL,6,FFNil
+OL,7,FFLiebesfilm D/2026CUT AD
+OL,9, [gypten wird f}r die Passagiere des
+OL,10, "Traumschiffs" zu einer Zeitreise vol-
+OL,11, ler Geheimnisse, gro~er Gef}hle und Mo-
+OL,12, mente f}r die Ewigkeit.
+OL,14,FProfessor Dr. Alexander Kranz reist mit
+OL,15,Fseinem Sohn Julius nach [gypten, um
+OL,16,FEhefrau Britta zu besuchen. Claudia und
+OL,17,FOliver Fenwick k{mpfen um ihre Ehe,
+OL,18,Fw{hrend Hanna Liebhold und Martin Grimm
+OL,19,Fauf einer Nil-Dahabiya neue Abenteuer
+OL,20,Ferwarten.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 26. Dezember
+OL,3,                       EX1D102X261226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDas Traumschiff
+OL,6,FFNil
+OL,7,FFLiebesfilm D/2026CUT AD
+OL,9, Kapit{n Max Parger  Florian Silbereisen
+OL,10, Hanna Liebhold .... Barbara Wussow
+OL,11, S. M. Grimm ....... Daniel Morgenroth
+OL,12, Dr. Jessica Delgado C. M. Fernandes
+OL,13, Dr. Britta Kranz .. Nina Kronj{ger
+OL,14, Prof. Dr. A. Kranz  Marcus Mittermeier
+OL,16,FBuch/Autor: J}rgen Werner
+OL,17,FKamera: Christoph Chassee
+OL,18,FSchnitt: Friederike von Normann
+OL,19,FMusik: Victoria Hillestadt, Julian Er-
+OL,20,Fhardt
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@yDLXrr

@@ -17,8 +17,8 @@ OL,14,BEastern Conference - Central Division
 OL,15,F                      Sp   S   N    PCT
 OL,16,GDetroit Pist.         30  17  13   .567
 OL,17,GCleveland C.          31  14  17   .452
-OL,18,GChicago Bulls         30  13  17   .433
-OL,19,GIndiana Pac.          30  13  17   .433
+OL,18,GIndiana Pac.          31  14  17   .452
+OL,19,GChicago Bulls         30  13  17   .433
 OL,20,GMilwauk.Bucks         32   5  27   .156
 OL,23,D]G420 <-                    weiter ->
 PN,42202
@@ -31,19 +31,63 @@ OL,4,BStand: 26.Dezember
 OL,6,BEastern Conference - Southeast Division
 OL,7,F                      Sp   S   N    PCT
 OL,8,GMiami Heat            31  20  11   .645
-OL,9,GAtlanta Hawks         29  18  11   .621
+OL,9,GAtlanta Hawks         30  18  12   .600
 OL,10,GOrlando Magic         29  15  14   .517
-OL,11,GCharl.Hornets         29  11  18   .379
-OL,12,GWashington W.         31  11  20   .355
+OL,11,GCharl.Hornets         30  12  18   .400
+OL,12,GWashington W.         32  12  20   .375
 OL,14,BWestern Conference - Northwest Division
 OL,15,F                      Sp   S   N    PCT
 OL,16,GMinn.Timberw.         32  21  11   .656
 OL,17,GDenver Nuggets        29  17  12   .586
-OL,18,GPortl.Blazers         30  17  13   .567
-OL,19,GOklahoma Th.          31  17  14   .548
-OL,20,GUtah Jazz             31   8  23   .258
+OL,18,GOklahoma Th.          31  17  14   .548
+OL,19,GPortl.Blazers         31  17  14   .548
+OL,20,GUtah Jazz             32   8  24   .250
 OL,23,D]G420 <-                    weiter ->
 PN,42203
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 2/3
+OL,2,D]G  Sport  D]G     NBA - Tabellen
+OL,4,BStand: 26.Dezember
+OL,6,BEastern Conference - Southeast Division
+OL,7,F                      Sp   S   N    PCT
+OL,8,GMiami Heat            31  20  11   .645
+OL,9,GAtlanta Hawks         30  18  11   .617
+OL,10,GOrlando Magic         29  15  14   .517
+OL,11,GCharl.Hornets         30  11  18   .383
+OL,12,GWashington W.         32  12  20   .375
+OL,14,BWestern Conference - Northwest Division
+OL,15,F                      Sp   S   N    PCT
+OL,16,GMinn.Timberw.         32  21  11   .656
+OL,17,GDenver Nuggets        29  17  12   .586
+OL,18,GOklahoma Th.          31  17  14   .548
+OL,19,GPortl.Blazers         31  17  14   .548
+OL,20,GUtah Jazz             32   8  23   .266
+OL,23,D]G420 <-                    weiter ->
+PN,42204
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     US-Sport     D 2/3
+OL,2,D]G  Sport  D]G     NBA - Tabellen
+OL,4,BStand: 26.Dezember
+OL,6,BEastern Conference - Southeast Division
+OL,7,F                      Sp   S   N    PCT
+OL,8,GMiami Heat            31  20  11   .645
+OL,9,GAtlanta Hawks         30  19  11   .633
+OL,10,GOrlando Magic         29  15  14   .517
+OL,11,GWashington W.         32  12  20   .375
+OL,12,GCharl.Hornets         30  11  19   .367
+OL,14,BWestern Conference - Northwest Division
+OL,15,F                      Sp   S   N    PCT
+OL,16,GMinn.Timberw.         32  21  11   .656
+OL,17,GDenver Nuggets        29  17  12   .586
+OL,18,GOklahoma Th.          31  17  14   .548
+OL,19,GPortl.Blazers         31  17  14   .548
+OL,20,GUtah Jazz             32   8  23   .266
+OL,23,D]G420 <-                    weiter ->
+PN,42205
 SC,0003
 PS,8240
 CT,8,T

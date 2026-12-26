@@ -9,10 +9,10 @@ OL,4,B13.Spieltag
 OL,6,BSamstag, 26.Dezember
 OL,7,GRostock       -GBraunschweig   G106:109
 OL,8,GHagen         -GM}nchen        G 93:91
-OL,9,GUlm           -GTrier          E 47:39
-OL,10,GLudwigsburg   -GFrankfurt    B18:30 Uhr
-OL,11,GMitteld.BC    -GChemnitz     B20:00 Uhr
-OL,12,GVechta        -GBonn         B20:00 Uhr
+OL,9,GUlm           -GTrier          G 90:85
+OL,10,GLudwigsburg   -GFrankfurt      G 81:78
+OL,11,GMitteld.BC    -GChemnitz       G 74:87
+OL,12,GVechta        -GBonn           G 83:78
 OL,13,BSonntag, 27.Dezember
 OL,14,GHamburg       -GALBA Berlin  B15:00 Uhr
 OL,15,GJena          -GOldenburg    B16:30 Uhr
@@ -31,6 +31,10 @@ OL,4,B14.Spieltag
 OL,6,BDienstag, 29.Dezember
 OL,7,GTrier         -GMitteld.BC   B18:30 Uhr
 OL,8,GW}rzburg      -GJena         B20:00 Uhr
+OL,9,BMittwoch, 30.Dezember
+OL,10,GBraunschweig  -GHamburg      B18:30 Uhr
+OL,11,GBonn          -GHagen        B20:00 Uhr
+OL,12,GVechta        -GOldenburg    B20:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,40803
 SC,0003
@@ -38,19 +42,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 3/3
 OL,2,D]G  Sport  D]G     BBL - Tabelle
-OL,4,ELive-Tabelle
+OL,4,BStand: 26.Dezember
 OL,5,G 1.M}nchen        13 11  2 1215:931  22
 OL,6,G 2.Rostock        13  9  4 1178:1070 18
-OL,7,G 3.Trier          12  8  4 1081:999  16
-OL,8,G 4.Ludwigsburg    12  8  4 1046:1007 16
-OL,9,G 5.Bonn           12  8  4 1040:967  16
-OL,10,G 6.ALBA Berlin    13  8  5 1148:1116 16
-OL,11,B 7.Frankfurt      11  7  4  971:934  14
-OL,12,B 8.Mitteld.BC     12  7  5 1010:1002 14
-OL,13,B 9.Bamberg        12  7  5 1051:1014 14
-OL,14,B10.Ulm            13  6  7 1040:1066 12
-OL,15,G11.Vechta         12  5  7 1060:1107 10
-OL,16,G12.Chemnitz       12  5  7 1080:1040 10
+OL,7,G 3.Ludwigsburg    13  9  4 1127:1085 18
+OL,8,G 4.Trier          12  8  4 1127:1042 16
+OL,9,G 5.ALBA Berlin    13  8  5 1148:1116 16
+OL,10,G 6.Bonn           13  8  5 1118:1050 16
+OL,11,B 7.Frankfurt      12  7  5 1049:1015 14
+OL,12,B 8.Bamberg        12  7  5 1051:1014 14
+OL,13,B 9.Mitteld.BC     13  7  6 1084:1089 14
+OL,14,B10.Vechta         13  6  7 1143:1185 12
+OL,15,G11.Ulm            13  6  7 1083:1112 12
+OL,16,G12.Chemnitz       13  6  7 1167:1114 12
 OL,17,G13.Oldenburg      12  4  8  896:1030  8
 OL,18,G14.Hamburg        12  4  8 1021:1108  8
 OL,19,G15.W}rzburg       12  4  8 1005:1039  8

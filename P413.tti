@@ -7,7 +7,7 @@ OL,1,D]G ZDFtext  B]D    Volleyball    D 1/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
 OL,4,B12.Spieltag
 OL,6,BSamstag, 26.Dezember
-OL,7,GWiesbaden     -GUSC M}nster  B17:15 Uhr
+OL,7,GWiesbaden     -GUSC M}nster        G3:2
 OL,9,BSonntag, 27.Dezember
 OL,10,GBorken        -GVfB Suhl     B15:30 Uhr
 OL,11,GVilsbiburg    -GSW Erfurt    B16:00 Uhr
@@ -23,12 +23,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
-OL,4,BStand: 20.Dezember
+OL,4,BStand: 26.Dezember
 OL,5,B 1.Schwerin              11  31:5    30
 OL,6,B 2.MTV Stuttgart         11  32:9    30
-OL,7,B 3.Dresdner SC           11  26:13   23
-OL,8,B 4.USC M}nster           11  24:16   22
-OL,9,B 5.Wiesbaden             11  25:16   21
+OL,7,B 3.Wiesbaden             12  28:18   23
+OL,8,B 4.Dresdner SC           11  26:13   23
+OL,9,B 5.USC M}nster           12  26:19   23
 OL,10,B 6.VfB Suhl              11  23:13   21
 OL,11,B 7.Aachen                11  19:23   14
 OL,12,B 8.Vilsbiburg            11  17:24   14

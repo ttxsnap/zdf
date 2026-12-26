@@ -1,50 +1,31 @@
 DE,ZDF HD
-PN,31601
-SC,0001
+PN,31600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Samstag, 26. Dezember
 OL,3,                       EX1D102X261226Xss
-OL,4,  16:45 - 18:15 Uhr          EXVPSX1645G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFM|rderische GesellschaftCUT AD
-OL,8, Die winterliche Idylle in Oberbayern
-OL,9, tr}gt. In einem See entdecken zwei Spa-
-OL,10, zierg{ngerinnen eine Wasserleiche. Die
-OL,11, Kommissare Stadler und Hansen nehmen
-OL,12, die Ermittlungen auf.
-OL,14,FDer Tote ist der seit Monaten vermisste
-OL,15,FSebastian Herrling, der damals zu einer
-OL,16,FKlettertour aufgebrochen und nie wieder
-OL,17,Fheimgekehrt war. Schnell stellt Patho-
-OL,18,Flogin Mai fest, dass der Mann er-
-OL,19,Fschlagen und dann im See versenkt wur-
-OL,20,Fde.
+OL,4,  18:15 - 19:00 Uhr          EXVPSX1815G
+OL,5,FFJung und christlich: Glauben trotz
+OL,6,FFallem?
+OL,7,FFFilm von Susanne BohlmannCUT
+OL,8,
+OL,9, Kirchenkrise, Austritte, verstaubte
+OL,10, Tradition. Doch viele aus der GenY + Z
+OL,11, glauben - bewusst und trotz aller Kri-
+OL,12, tik. Reporter Frank Seibert fragt: Was
+OL,13, finden sie im Glauben, was h{lt sie?
+OL,14,
+OL,15,FLisa will die katholische Kirche ver{n-
+OL,16,Fdern, Joshua findet Halt in der Tradi-
+OL,17,Ftion. Frederick und Vanessa suchen Ge-
+OL,18,Fmeinschaft in Taize, Elias und Mimi le-
+OL,19,Fben Kirche neu - kreativ. F}r alle ist
+OL,20,Fein Leben ohne Glauben unvorstellbar.
+OL,21,FIhre Wege sind dabei sehr verschieden.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  16:45 - 18:15 Uhr          EXVPSX1645G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFM|rderische GesellschaftCUT AD
-OL,8, Anton Stadler ..... Dieter Fischer
-OL,9, Sven Hansen ....... Igor Jeftic
-OL,10, Miriam Stockl ..... Marisa Burger
-OL,11, Michael Mohr ...... Max M}ller
-OL,12, Marie Hofer ....... Karin Thaler
-OL,13, Gert Achtziger .... Alexander Duda
-OL,15,FRegie: Herwig Fischer
-OL,16,FBuch/Autor: Kerstin Oesterlin, Jessica
-OL,17,FSchellack
-OL,18,FKamera: Simon Zeller, Manuel Steer
-OL,19,FSchnitt: Mailin Mergner
-OL,20,FMusik: J. J. Gerndt
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qdO_rq
+OL,26,@zdISrr
+FL,4FF,4FF,4FF,4FF,4FF,4FF

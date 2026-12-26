@@ -7,10 +7,10 @@ OL,1,D]G ZDFtext  B]D     Handball     D 1/2
 OL,2,D]G  Sport  D]GChampions League - Frauen
 OL,4,BGruppe A
 OL,6,BSamstag, 9.Januar
-OL,7,GBrest Bretagne-GEsbjerg
-OL,8,GRK Krim       -CDortmund
-OL,9,GSola HK       -GBuducnost
-OL,10,GCSM Bukarest  -GFerencvaros  B16:00 Uhr
+OL,7,GRK Krim       -CDortmund
+OL,8,GSola HK       -GBuducnost
+OL,9,GCSM Bukarest  -GFerencvaros  B16:00 Uhr
+OL,10,GBrest Bretagne-GEsbjerg      B20:00 Uhr
 OL,14,BStand: 15.November
 OL,15,G 1.Esbjerg        8  7  0  1 252:215 14
 OL,16,G 2.Ferencvaros    8  6  0  2 247:211 12
@@ -29,10 +29,10 @@ OL,1,D]G ZDFtext  B]D     Handball     D 2/2
 OL,2,D]G  Sport  D]GChampions League - Frauen
 OL,4,BGruppe B
 OL,6,BSamstag, 9.Januar
-OL,7,GGy|ri ETO     -GOdense
-OL,8,GNyk|bing      -GKoprivnica
-OL,9,CBlomberg-Lippe-GMetz
-OL,10,GStorhamar     -GGloria Bistr.
+OL,7,GNyk|bing      -GKoprivnica
+OL,8,CBlomberg-Lippe-GMetz
+OL,9,GGy|ri ETO     -GOdense       B18:00 Uhr
+OL,10,GStorhamar     -GGloria Bistr.B18:00 Uhr
 OL,14,BStand: 15.November
 OL,15,G 1.Metz           8  7  1  0 284:216 15
 OL,16,G 2.Gy|ri ETO      8  7  1  0 270:210 15
