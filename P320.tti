@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Sonntag, 27. Dezember
 OL,3,                       EX1D102X271226Xss
-OL,4,  19:30 - 20:15 Uhr          EXVPSX1930G
-OL,5,FFTerra X
-OL,6,FFDie gro~en Fragen
-OL,7,FFGibt es wahre Wunder?CUT
-OL,8,
-OL,9, Was ist ein Wunder? Harald Lesch folgt
-OL,10, spektakul{ren Geschichten, religi|sen
-OL,11, Legenden und erstaunlichen Naturph{no-
-OL,12, menen auf der Spur des Wundersamen.
-OL,13,
-OL,14,FSeit Jahrtausenden versuchen Menschen,
-OL,15,Fmit Wundern dem Unerkl{rlichen Sinn zu
-OL,16,Fgeben. Harald Lesch erkundet die Grenze
-OL,17,Fzwischen Glauben, Zufall und Wissen-
-OL,18,Fschaft und fragt: Gibt es Ereignisse,
-OL,19,Fdie unsere Vorstellung von Wirklichkeit
-OL,20,Fherausfordern?
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFVulkanherzen
+OL,6,FFFamilienfilm D/2026CUT AD
+OL,8, Als seine fr}here gro~e Liebe Stella
+OL,9, ihn um Hilfe bittet, erf{hrt Vulkanfor-
+OL,10, scher Marc Steinhauer, dass die ver-
+OL,11, schwundene Mia nicht nur ihre, sondern
+OL,12, auch seine Tochter ist.
+OL,14,FGemeinsam machen sich Marc und Stella
+OL,15,Fauf die Suche nach Mia und ihrem Freund
+OL,16,FAlejandro. An einer Ausgrabungsst{tte
+OL,17,Fwerden sie Zeugen von deren Entf}hrung
+OL,18,Fdurch die Gro~grundbesitzerin Salazar.
+OL,19,FUm Mia zu retten, m}ssen Marc und Stel-
+OL,20,Fla den Schatz des Piraten Pargo finden.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFVulkanherzen
+OL,6,FFFamilienfilm D/2026CUT AD
+OL,8, Marc Steinhauer ... Sebastian Str|bel
+OL,9, S. v. Adlersberg .. Laura Osswald
+OL,10, Mia von Adlersberg  Josie Hermer
+OL,11, A. d. l. Plata .... Rojan Juan Barani
+OL,12, Carmen Salazar .... Teresa Harder
+OL,13, Jose .............. Martin Umbach
+OL,15,FRegie: Holger Haase
+OL,16,FBuch/Autor: Matthias Dinter, Simon X.
+OL,17,FRost
+OL,18,FKamera: Michael Schreitel
+OL,19,FSchnitt: Torsten Lenz
+OL,20,FMusik: Andy Groll
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@uDBDrr

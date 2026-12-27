@@ -13,7 +13,7 @@ OL,9,GFalkirk       -GDundee Utd   G0:1G(0:1)
 OL,10,GSt.Johnstone  -GAberdeen     G2:3G(2:1)
 OL,12,GKilmarnock    -GRangers FC   G1:4G(0:2)
 OL,14,BSonntag, 27.Dezember
-OL,15,GHearts FC     -GHibernian FC B13:00 Uhr
+OL,15,GHearts FC     -GHibernian FC G1:0G(0:0)
 OL,23,D]G450 <-                   Tabelle ->
 PN,46002
 SC,0002
@@ -21,10 +21,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GSchottland - Premiership
-OL,4,BStand: 26.Dezember
+OL,4,BStand: 27.Dezember
 OL,5,G 1.Rangers FC    19 15  3  1  41:16  48
 OL,6,G 2.Cel.Glasgow   19 14  2  3  45:17  44
-OL,7,G 3.Hearts FC     18 11  2  5  50:28  35
+OL,7,G 3.Hearts FC     19 12  2  5  51:28  38
 OL,8,G 4.Dundee Utd    19  8  5  6  27:30  29
 OL,9,G 5.Falkirk       20  7  6  7  26:22  27
 OL,10,G 6.Dundee FC     20  7  2 11  25:37  23
@@ -32,6 +32,6 @@ OL,11,B 7.Motherwell    20  5  6  9  23:29  21
 OL,12,B 8.St.Johnstone  19  5  6  8  31:38  21
 OL,13,B 9.Aberdeen      20  6  3 11  25:34  21
 OL,14,B10.St.Mirren     20  6  3 11  24:41  21
-OL,15,B11.Hibernian FC  18  5  3 10  22:30  18
+OL,15,B11.Hibernian FC  19  5  3 11  22:31  18
 OL,16,B12.Kilmarnock    20  5  3 12  25:42  18
 OL,23,D]G450 <-               Belgien -> 461

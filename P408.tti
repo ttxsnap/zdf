@@ -14,8 +14,8 @@ OL,10,GLudwigsburg   -GFrankfurt      G 81:78
 OL,11,GMitteld.BC    -GChemnitz       G 74:87
 OL,12,GVechta        -GBonn           G 83:78
 OL,13,BSonntag, 27.Dezember
-OL,14,GHamburg       -GALBA Berlin  B15:00 Uhr
-OL,15,GJena          -GOldenburg    B16:30 Uhr
+OL,14,GHamburg       -GALBA Berlin    G 95:91
+OL,15,GJena          -GOldenburg      E 41:31
 OL,16,GBamberg       -GW}rzburg     B18:00 Uhr
 OL,18,B14.Spieltag
 OL,20,BMontag, 28.Dezember
@@ -35,6 +35,8 @@ OL,9,BMittwoch, 30.Dezember
 OL,10,GBraunschweig  -GHamburg      B18:30 Uhr
 OL,11,GBonn          -GHagen        B20:00 Uhr
 OL,12,GVechta        -GOldenburg    B20:00 Uhr
+OL,13,BDonnerstag, 31.Dezember
+OL,14,GALBA Berlin   -GRostock      B14:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,40803
 SC,0003
@@ -42,23 +44,23 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 3/3
 OL,2,D]G  Sport  D]G     BBL - Tabelle
-OL,4,BStand: 26.Dezember
+OL,4,ELive-Tabelle
 OL,5,G 1.M}nchen        13 11  2 1215:931  22
 OL,6,G 2.Ludwigsburg    13  9  4 1127:1085 18
 OL,7,G 3.Rostock        13  9  4 1178:1070 18
 OL,8,G 4.Trier          12  8  4 1127:1042 16
 OL,9,G 5.Bonn           13  8  5 1118:1050 16
-OL,10,G 6.ALBA Berlin    13  8  5 1148:1116 16
+OL,10,G 6.ALBA Berlin    14  8  6 1239:1211 16
 OL,11,B 7.Bamberg        12  7  5 1051:1014 14
 OL,12,B 8.Frankfurt      12  7  5 1049:1015 14
 OL,13,B 9.Mitteld.BC     13  7  6 1084:1089 14
 OL,14,B10.Vechta         13  6  7 1143:1185 12
 OL,15,G11.Ulm            13  6  7 1083:1112 12
 OL,16,G12.Chemnitz       13  6  7 1167:1114 12
-OL,17,G13.Oldenburg      12  4  8  896:1030  8
-OL,18,G14.Hamburg        12  4  8 1021:1108  8
-OL,19,G15.W}rzburg       12  4  8 1005:1039  8
-OL,20,G16.Hagen          13  4  9 1098:1188  8
+OL,17,G13.Hamburg        13  5  8 1116:1199 10
+OL,18,G14.W}rzburg       12  4  8 1005:1039  8
+OL,19,G15.Hagen          13  4  9 1098:1188  8
+OL,20,G16.Oldenburg      13  4  9  927:1071  8
 OL,21,B17.Braunschweig   14  4 10 1190:1354  8
-OL,22,B18.Jena           12  2 10  907:1065  4
+OL,22,B18.Jena           13  3 10  948:1096  6
 OL,23,D]G400 <-            EuroLeague -> 409
