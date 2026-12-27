@@ -12,8 +12,8 @@ OL,6,GChicago Bears -GGreen Bay Pa.    G21:19
 OL,7,GDenver Broncos-GBuffalo Bills    G20:24
 OL,8,GSeattle Seah. -GLA Rams          G20:13
 OL,9,B26.12.
-OL,10,GIndianap.Colts-GCincin.Benga.    E 6:10
-OL,11,GMinnesota Vik.-GWashington
+OL,10,GIndianap.Colts-GCincin.Benga.    G23:41
+OL,11,GMinnesota Vik.-GWashington       G10:17
 OL,12,B27.12.
 OL,13,GBaltimore Ravs-GCleveland B.
 OL,14,GMiami Dolphins-GLA Chargers
@@ -41,7 +41,7 @@ OL,10,GN.Y.Jets         14   5  9  0   301:328
 OL,11,GMiami Dolphins   14   1 13  0   209:371
 OL,13,BAFC North
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GCincin.Bengals   15  10  5  0   387:322
+OL,15,GCincin.Bengals   15  10  5  0   418:339
 OL,16,GPittsburgh St.   14   8  5  1   276:256
 OL,17,GCleveland B.     14   8  6  0   268:280
 OL,18,GBaltimore Ravs   14   4  9  1   310:366
@@ -57,7 +57,7 @@ OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GJacksonville J.  14  10  4  0   376:233
 OL,9,GHouston Texans   15   6  9  0   341:309
-OL,10,GIndianap.Colts   15   4 11  0   288:361
+OL,10,GIndianap.Colts   15   4 11  0   305:392
 OL,11,GTennessee Tit.   14   3 11  0   288:392
 OL,13,BAFC West
 OL,14,F                 Sp   S  N  U    Punkte
@@ -76,14 +76,14 @@ OL,4,BStand: 26.Dezember
 OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       14   8  5  1   314:328
-OL,9,GWashington       14   6  7  1   308:328
+OL,9,GWashington       15   7  7  1   325:338
 OL,10,GDallas Cowboys   14   5  9  0   408:417
 OL,11,GPhil.Eagles      15   4 11  0   274:383
 OL,13,BNFC North
 OL,14,F                 Sp   S  N  U    Punkte
 OL,15,GChicago Bears    15  12  3  0   406:317
 OL,16,GDetroit Lions    14  11  3  0   401:319
-OL,17,GMinnesota Vik.   14  10  4  0   278:228
+OL,17,GMinnesota Vik.   15  10  5  0   288:245
 OL,18,GGreen Bay Pack.  15   8  7  0   356:335
 OL,23,D]G420 <-                    weiter ->
 PN,42505

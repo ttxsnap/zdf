@@ -3,141 +3,124 @@ PN,74701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/5
 OL,2,D]G Programm           Spielfilm
-OL,4,       CSamstag, 26. Dezember
-OL,5, 23:20  James Bond 007 - Die Welt ist
-OL,6,        nicht genug
-OL,7,        USA/GB/1999
-OL,8,F01:20  James Bond 007 - Der Mann mit
-OL,9,       Fdem goldenen Colt
-OL,10,       FGB/USA/1974
-OL,11,       CSonntag, 27. Dezember
-OL,12, 07:15  Heidi
-OL,13,        Familienfilm D/CH/FRA/2015
-OL,14,F20:15  Vulkanherzen
-OL,15,       FFamilienfilm D/2026
-OL,16, 22:00  Inspector Barnaby
-OL,17,        Von Hunden und Menschen
-OL,18,        Krimireihe GB/2023
-OL,19,       CMontag, 28. Dezember
-OL,20,F22:55  Stockholm Bloodbath
-OL,21,       FSWE/DK/2024
+OL,4,       CSonntag, 27. Dezember
+OL,5, 07:15  Heidi
+OL,6,        Familienfilm D/CH/FRA/2015
+OL,7,F20:15  Vulkanherzen
+OL,8,       FFamilienfilm D/2026
+OL,9, 22:00  Inspector Barnaby
+OL,10,        Von Hunden und Menschen
+OL,11,        Krimireihe GB/2023
+OL,12,       CMontag, 28. Dezember
+OL,13,F22:55  Stockholm Bloodbath
+OL,14,       FSWE/DK/2024
+OL,15, 01:15  Gropiusstadt Supernova
+OL,16,        Drama D/2026
+OL,17,F02:25  Stockholm Bloodbath
+OL,18,       FSWE/DK/2024
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ISmjQHFP|iSpj@HFPpkAHfJtjCHfJtkDHfA
-OL,26,AvJPHfJxJQHF@|IT|JQHfj|k@HfJ
+OL,26,@}Ha|iSmjCHfJmkDHfAoJPHfJqJQHF@|ITuJQHfj
+OL,26,A|iTwj@HfJyJAHfRyKBHfb
 PN,74702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/5
 OL,2,D]G Programm           Spielfilm
-OL,4,       CMontag, 28. Dezember
-OL,5, 01:15  Gropiusstadt Supernova
-OL,6,        Drama D/2026
-OL,7,F02:25  Stockholm Bloodbath
-OL,8,       FSWE/DK/2024
-OL,9,       CDienstag, 29. Dezember
-OL,10, 23:00  James Bond 007 - Stirb an einem
-OL,11,        anderen Tag
-OL,12,        USA/2002
-OL,13,       CMittwoch, 30. Dezember
-OL,14,F20:15  Der Kommissar und der See -
-OL,15,       FSp{tlese
-OL,16,       FKrimi D/2026
+OL,4,       CDienstag, 29. Dezember
+OL,5, 23:00  James Bond 007 - Stirb an einem
+OL,6,        anderen Tag
+OL,7,        USA/2002
+OL,8,       CMittwoch, 30. Dezember
+OL,9,F20:15  Der Kommissar und der See -
+OL,10,       FSp{tlese
+OL,11,       FKrimi D/2026
+OL,12,       CDonnerstag, 31. Dezember
+OL,13, 11:20  Rosamunde Pilcher: Vollkommen
+OL,14,        unerwartet
+OL,15,        Nach der Kurzgeschichte "The
+OL,16,        light"
+OL,17,        Liebesfilm D/2015
+OL,18,F12:50  Das Traumschiff
+OL,19,       FBali
+OL,20,       FD/2012
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iTmj@HfJoJAHfRoKBHfbrjQHF@rk@HfB|IX
-OL,26,AvJPHfJvkPHfb
+OL,26,@}Ha|iTmjQHF@mk@HfB|IXqJPHfJ|iXujHHFPzJI
+OL,26,AHFhzKJHfR
 PN,74703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CDonnerstag, 31. Dezember
-OL,5, 11:20  Rosamunde Pilcher: Vollkommen
-OL,6,        unerwartet
-OL,7,        Nach der Kurzgeschichte "The
-OL,8,        light"
-OL,9,        Liebesfilm D/2015
-OL,10,F12:50  Das Traumschiff
-OL,11,       FBali
-OL,12,       FD/2012
-OL,13, 14:25  Das Traumschiff
-OL,14,        Mauritius
-OL,15,        Liebesfilm D/2014
-OL,16,       CFreitag, 1. Januar
-OL,17,F20:15  Das Traumschiff
-OL,18,       FVietnam: Phu Quoc
-OL,19,       FLiebesfilm D/2026
+OL,5, 14:25  Das Traumschiff
+OL,6,        Mauritius
+OL,7,        Liebesfilm D/2014
+OL,8,       CFreitag, 1. Januar
+OL,9,F20:15  Das Traumschiff
+OL,10,       FVietnam: Phu Quoc
+OL,11,       FLiebesfilm D/2026
+OL,12, 21:45  Kreuzfahrt ins Gl}ck
+OL,13,        Hochzeitsreise nach Norwegen
+OL,14,        Liebesfilm D/2018
+OL,15,F23:20  Holland
+OL,16,       FUSA/2025
+OL,17,       CSamstag, 2. Januar
+OL,18, 19:25  Lena Lorenz - L}genbaby (2)
+OL,19,        Familienserie D/2023
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmjHHFPrJIHFhuJJHfRuKKHF@qi@yJPHfJ
-OL,26,AykPHfb
+OL,26,@}Ha|iXmJJHfRmKKHF@qi@qJPHfJtjPHfbwjQHFP
+OL,26,Awk@HF@qIAzjLHfRzKPHfJ
 PN,74704
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/5
 OL,2,D]G Programm           Spielfilm
-OL,4,       CFreitag, 1. Januar
-OL,5, 21:45  Kreuzfahrt ins Gl}ck
-OL,6,        Hochzeitsreise nach Norwegen
-OL,7,        Liebesfilm D/2018
-OL,8,F23:20  Holland
-OL,9,       FUSA/2025
-OL,10,       CSamstag, 2. Januar
-OL,11, 19:25  Lena Lorenz - L}genbaby (2)
-OL,12,        Familienserie D/2023
-OL,13,F20:15  Ein starkes Team - Der K|nig vom
-OL,14,       FPrenzlauer Berg
-OL,15,       FKrimireihe D/2026
-OL,16, 21:45  Erzgebirgskrimi - Wintermord
-OL,17,        Krimi D/2025
+OL,4,       CSamstag, 2. Januar
+OL,5, 20:15  Ein starkes Team - Der K|nig vom
+OL,6,        Prenzlauer Berg
+OL,7,        Krimireihe D/2026
+OL,8,F21:45  Erzgebirgskrimi - Wintermord
+OL,9,       FKrimi D/2025
+OL,10,       CSonntag, 3. Januar
+OL,11, 20:15  Rosamunde Pilcher: F}r immer
+OL,12,        verborgen in Merren Cove
+OL,13,        Nach der Kurzgeschichte "Ghosts
+OL,14,        of the Past"
+OL,15,        Liebesfilm D/2026
+OL,16,F22:15  Inspector Barnaby
+OL,17,       FDer Kuckuck ruft zum Tod
+OL,18,       FKrimireihe GB/2025
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mjPHfbpjQHFPpk@HF@qIAsjLHfRuJPHfJ
-OL,26,AxjPHfbxkQHfJ
+OL,26,@}HaqIAmJPHfJpjPHfbqiAsJPHfJxJQHfJxkQHfb
+OL,26,A
 PN,74705
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/6
-OL,2,D]G Programm           Spielfilm
-OL,4,       CSonntag, 3. Januar
-OL,5, 20:15  Rosamunde Pilcher: F}r immer
-OL,6,        verborgen in Merren Cove
-OL,7,        Nach der Kurzgeschichte "Ghosts
-OL,8,        of the Past"
-OL,9,        Liebesfilm D/2026
-OL,10,F22:15  Inspector Barnaby
-OL,11,       FDer Kuckuck ruft zum Tod
-OL,12,       FKrimireihe GB/2025
-OL,13,       CMontag, 4. Januar
-OL,14, 20:15  Nord Nord Mord - Sievers und das
-OL,15,        perfekte Dinner
-OL,16,        Krimireihe D/2027
-OL,17,F22:15  The Equalizer 3 - The Final
-OL,18,       FChapter
-OL,19,       FUSA/2023
-OL,20, 00:10  Sterne }ber uns
-OL,21,        Gesellschaftsdrama D/2020
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmJPHfJrJQHfJqIBvJPHfJyJQHfJqiB|J@
-OL,26,AHFH|k@Hfb
-PN,74706
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 4. Januar
-OL,5, 01:45  The Equalizer 3 - The Final
-OL,6,        Chapter
-OL,7,        USA/2023
+OL,5, 20:15  Nord Nord Mord - Sievers und das
+OL,6,        perfekte Dinner
+OL,7,        Krimireihe D/2027
+OL,8,F22:15  The Equalizer 3 - The Final
+OL,9,       FChapter
+OL,10,       FUSA/2023
+OL,11, 00:10  Sterne }ber uns
+OL,12,        Gesellschaftsdrama D/2020
+OL,13,F01:45  The Equalizer 3 - The Final
+OL,14,       FChapter
+OL,15,       FUSA/2023
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiBmj@HfbmkAHfR
+OL,26,@}HaqIBmJPHfJpJQHfJqiBsJ@HFHuj@HfbukAHfR
+OL,26,A
