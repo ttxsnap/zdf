@@ -3,59 +3,17 @@ PN,77801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 1/7
+OL,1,D]G ZDFtext  B]D   Skispringen    D 1/6
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Engelberg/SUI (20.12.)
-OL,5,BHS 140 Einzel
-OL,6,BEndstand nach 2 Durchg{ngen:
-OL,7,B                       1.DG  2.DG  Pkt.
-OL,8,G 1.Y.Ito        JPN   139,0 141,3 280,3
-OL,9,G 2.N.Prevc      SLO   135,1 134,0 269,1
-OL,10,G 3.N.Maruyama   JPN   132,8 134,2 267,0
-OL,11,G 4.E.Kvandal    NOR   132,6 130,0 262,6
-OL,12,G 5.J.Pagnier    FRA   127,8 132,6 260,4
-OL,13,G 6.N.Vodan      SLO   124,2 132,9 257,1
-OL,14,C 7.A.Reisch     GER   124,1 126,3 250,4
-OL,15,G 8.G.Westvold . NOR   122,4 125,8 248,2
-OL,16,G 9.A.Strate     CAN   120,9 122,8 243,7
-OL,17,G10.S.Takanashi  JPN   121,7 121,8 243,5
-OL,18,G  .
-OL,19,C29.A.Holz       GER   102,7  89,1 191,8
-OL,20,C31.A.Scharfenb. GER    96,8     -  96,8
-OL,21,C35.J.Seyfarth   GER    90,5     -  90,5
-OL,22,C40.L.G|rlich    GER    26,5     -  26,5
-OL,23,D]G770 <-                    weiter ->
+OL,4,BVierschanzentournee
+OL,5,BGesamt
+OL,6,B
+OL,23,D]G770 <-                     Mixed ->
 PN,77802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 2/7
-OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Engelberg/SUI (19.12.)
-OL,5,BHS 140 Einzel
-OL,6,BEndstand nach 2 Durchg{ngen:
-OL,7,B                       1.DG  2.DG  Pkt.
-OL,8,G 1.N.Maruyama   JPN   135,9 148,8 284,7
-OL,9,C 2.A.Reisch     GER   133,7 135,8 269,5
-OL,10,G 3.N.Prevc      SLO   131,5 137,7 269,2
-OL,11,G 4.Y.Ito        JPN   133,7 134,6 268,3
-OL,12,G 5.E.Kvandal    NOR   120,5 141,8 262,3
-OL,13,G 6.N.Vodan      SLO   119,8 132,2 252,0
-OL,14,G 7.J.Pagnier    FRA   117,9 133,7 251,6
-OL,15,G 8.S.Mattila    FIN   119,9 131,0 250,9
-OL,16,G 9.G.Westvold . NOR   123,9 126,6 250,5
-OL,17,G10.A.Strate     CAN   124,0 126,4 250,4
-OL,18,G  .
-OL,19,C25.L.G|rlich    GER   113,4 103,4 216,8
-OL,20,C29.J.Seyfarth   GER    98,5  93,4 191,9
-OL,21,C33.A.Scharfenb. GER    88,8     -  88,8
-OL,22,C37.A.Holz       GER    82,2     -  82,2
-OL,23,D]G770 <-                     Mixed ->
-PN,77803
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 3/7
+OL,1,D]G ZDFtext  B]D   Skispringen    D 2/6
 OL,2,D]G  Sport  D]G   Ergebnisse - Mixed
 OL,4,BWeltcup - Lillehammer/NOR (20.11.)
 OL,5,BHS 140 Team
@@ -72,11 +30,11 @@ OL,15,G 8.Italien                        548,1
 OL,16,G 9.China                          256,3
 OL,17,G10.Frankreich                     248,9
 OL,23,D]G770 <-             Weltcupst{nde ->
-PN,77804
-SC,0004
+PN,77803
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 4/7
+OL,1,D]G ZDFtext  B]D   Skispringen    D 3/6
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BGesamt (F)
 OL,6,G 1.N.Prevc              SLO         720
@@ -95,11 +53,11 @@ OL,18,C19.L.G|rlich            GER         126
 OL,19,C30.A.Scharfenberg       GER          42
 OL,20,C33.J.Seyfarth           GER          25
 OL,23,D]G770 <-              Nationen (F) ->
-PN,77805
-SC,0005
+PN,77804
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 5/7
+OL,1,D]G ZDFtext  B]D   Skispringen    D 4/6
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BNationen (F)
 OL,6,G 1.Norwegen                        2115
@@ -113,11 +71,11 @@ OL,13,G 8.Schweden                         266
 OL,14,G 9.Frankreich                       247
 OL,15,G10.China                            215
 OL,23,D]G770 <-                   Termine ->
-PN,77806
-SC,0006
+PN,77805
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 6/7
+OL,1,D]G ZDFtext  B]D   Skispringen    D 5/6
 OL,2,D]G  Sport  D]G    Termine - Frauen
 OL,4,B28.12. 4S-Tournee/GER   Quali Oberstd.
 OL,5,G28.12. 4S-Tournee/GER   Oberstdorf
@@ -139,11 +97,11 @@ OL,20,B29.01. Willingen/GER    HS 147 Team
 OL,21,G30.01. Willingen/GER    HS 147 Einzel
 OL,22,B31.01. Willingen/GER    HS 147 Einzel
 OL,23,D]G770 <-                    weiter ->
-PN,77807
-SC,0007
+PN,77806
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 7/7
+OL,1,D]G ZDFtext  B]D   Skispringen    D 6/6
 OL,2,D]G  Sport  D]G    Termine - Frauen
 OL,4,G05.02. Lake Placid/USA  HS 128 Einzel
 OL,5,B07.02. Lake Placid/USA  HS 128 Team

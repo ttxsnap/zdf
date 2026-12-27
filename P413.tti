@@ -9,8 +9,8 @@ OL,4,B12.Spieltag
 OL,6,BSamstag, 26.Dezember
 OL,7,GWiesbaden     -GUSC M}nster        G3:2
 OL,9,BSonntag, 27.Dezember
-OL,10,GBorken        -GVfB Suhl     B15:30 Uhr
-OL,11,GVilsbiburg    -GSW Erfurt    B16:00 Uhr
+OL,10,GBorken        -GVfB Suhl           G0:3
+OL,11,GVilsbiburg    -GSW Erfurt          G1:3
 OL,13,BDienstag, 29.Dezember
 OL,14,GSchwerin      -GAachen       B18:00 Uhr
 OL,15,GMTV Stuttgart -GDresdner SC  B19:00 Uhr
@@ -23,17 +23,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
-OL,4,BStand: 26.Dezember
+OL,4,BStand: 27.Dezember
 OL,5,B 1.Schwerin              11  31:5    30
 OL,6,B 2.MTV Stuttgart         11  32:9    30
-OL,7,B 3.Wiesbaden             12  28:18   23
-OL,8,B 4.Dresdner SC           11  26:13   23
-OL,9,B 5.USC M}nster           12  26:19   23
-OL,10,B 6.VfB Suhl              11  23:13   21
+OL,7,B 3.VfB Suhl              12  26:13   24
+OL,8,B 4.Wiesbaden             12  28:18   23
+OL,9,B 5.Dresdner SC           11  26:13   23
+OL,10,B 6.USC M}nster           12  26:19   23
 OL,11,B 7.Aachen                11  19:23   14
-OL,12,B 8.Vilsbiburg            11  17:24   14
-OL,13,G 9.SW Erfurt             11  14:26   10
+OL,12,B 8.Vilsbiburg            12  18:27   14
+OL,13,G 9.SW Erfurt             12  17:27   13
 OL,14,G10.Flacht                11   9:29    6
-OL,15,B11.Borken                11   7:30    4
+OL,15,B11.Borken                12   7:33    4
 OL,16,B12.ETV Hamburg           11   7:30    3
 OL,23,D]G400 <-           Tischtennis -> 414

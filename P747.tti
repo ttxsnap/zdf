@@ -6,26 +6,24 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSonntag, 27. Dezember
-OL,5, 20:15  Vulkanherzen
-OL,6,        Familienfilm D/2026
-OL,7,F22:00  Inspector Barnaby
-OL,8,       FVon Hunden und Menschen
-OL,9,       FKrimireihe GB/2023
-OL,10,       CMontag, 28. Dezember
-OL,11, 22:55  Stockholm Bloodbath
-OL,12,        SWE/DK/2024
-OL,13,F01:15  Gropiusstadt Supernova
-OL,14,       FDrama D/2026
-OL,15, 02:25  Stockholm Bloodbath
-OL,16,        SWE/DK/2024
-OL,17,       CDienstag, 29. Dezember
-OL,18,F23:00  James Bond 007 - Stirb an einem
-OL,19,       Fanderen Tag
-OL,20,       FUSA/2002
+OL,5, 22:00  Inspector Barnaby
+OL,6,        Von Hunden und Menschen
+OL,7,        Krimireihe GB/2023
+OL,8,       CMontag, 28. Dezember
+OL,9,F22:55  Stockholm Bloodbath
+OL,10,       FSWE/DK/2024
+OL,11, 01:15  Gropiusstadt Supernova
+OL,12,        Drama D/2026
+OL,13,F02:25  Stockholm Bloodbath
+OL,14,       FSWE/DK/2024
+OL,15,       CDienstag, 29. Dezember
+OL,16, 23:00  James Bond 007 - Stirb an einem
+OL,17,        anderen Tag
+OL,18,        USA/2002
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iSmJPHfJoJQHF@|ITsJQHfj|iTuj@HfJwJA
-OL,26,AHfRwKBHfbzjQHF@zk@HfB
+OL,26,@}Ha|iSmJQHF@|ITqJQHfj|iTsj@HfJuJAHfRuKB
+OL,26,AHfbxjQHF@xk@HfB
 PN,74702
 SC,0002
 PS,8240
@@ -73,36 +71,40 @@ OL,15,       FFamilienserie D/2023
 OL,16, 20:15  Ein starkes Team - Der K|nig vom
 OL,17,        Prenzlauer Berg
 OL,18,        Krimireihe D/2026
+OL,19,F21:45  Erzgebirgskrimi - Wintermord
+OL,20,       FKrimi D/2025
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Haqi@mJPHfJpjPHfbsjQHFPsk@HF@qIAvjLHfR
-OL,26,AxJPHfJxkPHfb
+OL,26,AxJPHfJ{jPHfb{kQHfJ
 PN,74704
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/5
 OL,2,D]G Programm           Spielfilm
-OL,4,       CSamstag, 2. Januar
-OL,5, 21:45  Erzgebirgskrimi - Wintermord
-OL,6,        Krimi D/2025
-OL,7,       CSonntag, 3. Januar
-OL,8,F20:15  Rosamunde Pilcher: F}r immer
-OL,9,       Fverborgen in Merren Cove
-OL,10,       FNach der Kurzgeschichte "Ghosts
-OL,11,       Fof the Past"
-OL,12,       FLiebesfilm D/2026
-OL,13, 22:15  Inspector Barnaby
-OL,14,        Der Kuckuck ruft zum Tod
-OL,15,        Krimireihe GB/2025
-OL,16,       CMontag, 4. Januar
-OL,17,F20:15  Nord Nord Mord - Sievers und das
-OL,18,       Fperfekte Dinner
-OL,19,       FKrimireihe D/2027
+OL,4,       CSonntag, 3. Januar
+OL,5, 20:15  Rosamunde Pilcher: F}r immer
+OL,6,        verborgen in Merren Cove
+OL,7,        Nach der Kurzgeschichte "Ghosts
+OL,8,        of the Past"
+OL,9,        Liebesfilm D/2026
+OL,10,F22:15  Inspector Barnaby
+OL,11,       FDer Kuckuck ruft zum Tod
+OL,12,       FKrimireihe GB/2025
+OL,13,       CMontag, 4. Januar
+OL,14, 20:15  Nord Nord Mord - Sievers und das
+OL,15,        perfekte Dinner
+OL,16,        Krimireihe D/2027
+OL,17,F22:15  The Equalizer 3 - The Final
+OL,18,       FChapter
+OL,19,       FUSA/2023
+OL,20, 00:10  Sterne }ber uns
+OL,21,        Gesellschaftsdrama D/2020
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmjPHfbqiApJPHfJuJQHfJqIByJPHfJykP
-OL,26,AHfb
+OL,26,@}HaqiAmJPHfJrJQHfJqIBvJPHfJyJQHfJqiB|J@
+OL,26,AHFH|k@Hfb
 PN,74705
 SC,0005
 PS,8240
@@ -110,14 +112,9 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 4. Januar
-OL,5, 22:15  The Equalizer 3 - The Final
+OL,5, 01:45  The Equalizer 3 - The Final
 OL,6,        Chapter
 OL,7,        USA/2023
-OL,8,F00:10  Sterne }ber uns
-OL,9,       FGesellschaftsdrama D/2020
-OL,10, 01:45  The Equalizer 3 - The Final
-OL,11,        Chapter
-OL,12,        USA/2023
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIBmJQHfJqiBpJ@HFHrj@HfbrkAHfR
+OL,26,@}HaqiBmj@HfbmkAHfR

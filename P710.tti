@@ -4,11 +4,12 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  A]G       ZDFinfo
 OL,2,D]GZDFvision
+OL,3,
 OL,4,CJetzt in ZDFinfo
-OL,6, 17:15  Das Universum - Eine Reise durch
-OL,7,        Raum und Zeit
-OL,8, 18:00  Das Universum - Eine Reise durch
-OL,9,        Raum und Zeit
+OL,6, 23:15  Eine Reise durch das
+OL,7,        Sonnensystem
+OL,8, 00:00  Zwergplanet Pluto - Entdeckung
+OL,9,        einer fernen Welt
 OL,11,CProgramm
 OL,13, Heute .............................C711
 OL,15, Morgen ............................C713
@@ -16,5 +17,5 @@ OL,17, ]bermorgen ........................C714
 OL,19, Jetzt inCZDFneoG...................C715
 OL,21, 3-Tage-Vorschau ...................C716
 OL,23,D]G700 <-A             ]GWeiter -> 711
-OL,26,@}H`|iSnjKHfJpJLHF@pKLHfb
+OL,26,@}H`|iSnjQHfJ|ITpJ@HF@pK@Hfb
 FL,8FF,8FF,8FF,8FF,8FF,8FF

@@ -3,35 +3,7 @@ PN,74901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/10
-OL,2,D]G Programm          Untertitel
-OL,4,       CSonntag, 27. Dezember
-OL,5, 17:15  Die Rosenheim-Cops
-OL,6,        Vergiftetes Gl}ck
-OL,7,F18:00  Ein Fall f}r zwei
-OL,8,       FAdvokaten und M|rder
-OL,9, 18:55  Aktion Mensch - Gl}ckszahlen der
-OL,10,        Woche
-OL,11,F19:00  heute
-OL,12,       FWetter
-OL,13, 19:10  Backstage - Die Bergretter
-OL,14,        Film von Julia Disselmeyer
-OL,15,F19:30  Terra X
-OL,16,       FDie gro~en Fragen
-OL,17,       FGibt es wahre Wunder?
-OL,18, 20:15  Vulkanherzen
-OL,19,        Familienfilm D/2026
-OL,20,F21:45  heute journal
-OL,21,       FWetter
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iSmjKHfJoJLHF@qJLHfjsjLHF@ujLHFHwjL
-OL,26,AHFXzJPHfJ|jPHfb|KQHF@
-PN,74902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/9
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
 OL,5, 22:00  Inspector Barnaby
@@ -54,11 +26,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@qdJUOh}Ha|iSmJQHF@pjQHFX|ITsJ@HfJtJ@HFP
 OL,26,Awj@HfBzj@HFhzKAHfZ
-PN,74903
-SC,0003
+PN,74902
+SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/9
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 27. Dezember
 OL,5, 02:35  Terra X History
@@ -76,190 +48,205 @@ OL,16,       FLichter
 OL,17,       CMontag, 28. Dezember
 OL,18, 05:30  ARD-Morgenmagazin
 OL,19,F09:00  Tagesschau
+OL,20, 09:05  Volle Kanne - Service t{glich
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@qDN\Oh}Ha|ITmJAHfZpjAHFPsJBHfBuJBHFhzjB
-OL,26,AHFX{jDHF@{kDHfB
+OL,26,AHFX{jDHF@|jDHfB|KHHFX
+PN,74903
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/9
+OL,2,D]G Programm          Untertitel
+OL,4,       CMontag, 28. Dezember
+OL,5, 10:30  Notruf Hafenkante
+OL,6,        Wackeldackel
+OL,7,F11:15  ZDFsportstudio live
+OL,8,       FWintersport
+OL,9, 14:10  Am Limit - Skistars hautnah
+OL,10,        Unter Druck
+OL,11,F14:55  ZDFheute
+OL,12, 14:57  ZDFsportstudio live
+OL,13,        Wintersport
+OL,14,F16:55  ZDFheute
+OL,15, 17:00  Die besten Wintersport-Momente
+OL,16,        2026
+OL,17,        Film von Henrik Diekert
+OL,18,F17:29  ZDFsportstudio live
+OL,19,       FWintersport
+OL,20, 19:00  heute
+OL,21,F19:20  Wetter
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}Ha|ITmJHHFXojHHfJqjHHfJqKIHF@sJJHfjtjH
+OL,26,AHfJtkIHfIvJKHfjwjHHfJzjHHfJzKIHFc|jLHF@
+OL,26,B}jLHFP}kLHfR
 PN,74904
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/9
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 28. Dezember
-OL,5, 09:00  Tagesschau
-OL,6,F09:05  Volle Kanne - Service t{glich
-OL,7, 10:30  Notruf Hafenkante
-OL,8,        Wackeldackel
-OL,9,F11:15  ZDFsportstudio live
-OL,10,       FWintersport
-OL,11, 14:10  Am Limit - Skistars hautnah
-OL,12,        Unter Druck
-OL,13,F14:55  ZDFheute
-OL,14, 14:57  ZDFsportstudio live
-OL,15,        Wintersport
-OL,16,F16:55  ZDFheute
-OL,17, 17:00  Die besten Wintersport-Momente
-OL,18,        2026
-OL,19,        Film von Henrik Diekert
-OL,20,F17:29  ZDFsportstudio live
-OL,21,       FWintersport
+OL,5, 19:25  Megacitys - Wenn es Nacht wird
+OL,6,        in Nairobi
+OL,7,        Film von Susann von Lojewski
+OL,8,F20:15  Die falsche Tochter
+OL,9,       FFluchttier
+OL,10, 20:50  Die falsche Tochter
+OL,11,        Ein sicherer Ort
+OL,12,F21:40  Die falsche Tochter
+OL,13,       FNullrunde
+OL,14, 22:25  heute journal
+OL,15,        Wetter
+OL,16,F22:55  Stockholm Bloodbath
+OL,17,       FSWE/DK/2024
+OL,18, 01:15  Gropiusstadt Supernova
+OL,19,        Drama D/2026
+OL,20,F02:25  Stockholm Bloodbath
+OL,21,       FSWE/DK/2024
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmjDHF@njDHfBoJHHFXqjHHfJsjHHfJsKI
-OL,26,AHF@uJJHfjvjHHfJvkIHfIxJKHfjyjHHfJ|jHHfJ
-OL,26,B|KIHFc
+OL,26,@}Ha|ITmjLHfRpJPHfJrJPHFhtjPHF`vJQHfRxJQ
+OL,26,AHfj|iTzj@HfJ|JAHfR|KBHfb
 PN,74905
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/9
 OL,2,D]G Programm          Untertitel
 OL,4,       CMontag, 28. Dezember
-OL,5, 19:00  heute
-OL,6,F19:20  Wetter
-OL,7, 19:25  Megacitys - Wenn es Nacht wird
-OL,8,        in Nairobi
-OL,9,        Film von Susann von Lojewski
-OL,10,F20:15  Die falsche Tochter
-OL,11,       FFluchttier
-OL,12, 20:50  Die falsche Tochter
-OL,13,        Ein sicherer Ort
-OL,14,F21:40  Die falsche Tochter
-OL,15,       FNullrunde
-OL,16, 22:25  heute journal
-OL,17,        Wetter
-OL,18,F22:55  Stockholm Bloodbath
-OL,19,       FSWE/DK/2024
-OL,20, 01:15  Gropiusstadt Supernova
-OL,21,        Drama D/2026
+OL,5, 04:45  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,       CDienstag, 29. Dezember
+OL,10,F05:30  ARD-Morgenmagazin
+OL,11, 09:00  Tagesschau
+OL,12,F09:05  Volle Kanne - Service t{glich
+OL,13, 10:35  Notruf Hafenkante
+OL,14,        Entgleisung
+OL,15,F11:15  ZDFsportstudio live
+OL,16,       FWintersport
+OL,17, 14:10  ZDFheute
+OL,18,F15:00  ZDFheute
+OL,19, 15:05  Bares f}r Rares
+OL,20,        Die Tr|del-Show mit Horst
+OL,21,        Lichter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmjLHF@njLHFPojLHfRrJPHfJtJPHFhvjP
-OL,26,AHF`xJQHfRzJQHfj|iT|j@HfJ|KAHfR
+OL,26,@}Ha|iTmJBHfbrjBHFXsjDHF@tjDHfBuJHHfZwjH
+OL,26,AHfJyJJHFHzjJHF@{jJHfB{KKHF@
 PN,74906
 SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/9
 OL,2,D]G Programm          Untertitel
-OL,4,       CMontag, 28. Dezember
-OL,5, 02:25  Stockholm Bloodbath
-OL,6,        SWE/DK/2024
-OL,7,F04:45  Bares f}r Rares -
-OL,8,       FLieblingsst}cke
-OL,9,       FDie Tr|del-Show mit Horst
-OL,10,       FLichter
-OL,11,       CDienstag, 29. Dezember
-OL,12, 05:30  ARD-Morgenmagazin
-OL,13,F09:00  Tagesschau
-OL,14, 09:05  Volle Kanne - Service t{glich
-OL,15,F10:35  Notruf Hafenkante
-OL,16,       FEntgleisung
-OL,17, 11:15  ZDFsportstudio live
-OL,18,        Wintersport
-OL,19,F14:10  ZDFheute
-OL,20, 15:00  ZDFheute
+OL,4,       CDienstag, 29. Dezember
+OL,5, 16:00  ZDFsportstudio live
+OL,6,        Wintersport
+OL,7,F17:30  ZDFheute
+OL,8, 17:35  ZDFsportstudio live
+OL,9,        Wintersport
+OL,10,F19:00  heute
+OL,11, 19:20  Wetter
+OL,12,F19:25  Die Rosenheim-Cops
+OL,13,       FKayas Geheimnis
+OL,14, 20:15  Die falsche Tochter
+OL,15,        Showtime
+OL,16,F21:00  Die falsche Tochter
+OL,17,       FUm jeden Preis
+OL,18, 21:45  Die falsche Tochter
+OL,19,        Absprung
+OL,20,F22:30  heute journal
+OL,21,       FWetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iTmJAHfRoJBHfbtjBHFXujDHF@vjDHfBwJH
-OL,26,AHfZyjHHfJ{JJHFH|jJHF@|kJHfB
+OL,26,@}Ha|iTmJKHF@ojKHF`pJKHF@pkKHfRrjLHF@sjL
+OL,26,AHFPtjLHfRvJPHfJxjPHF@zjPHfb|JQHFX|kQHF@
+OL,26,B
 PN,74907
 SC,0007
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/9
 OL,2,D]G Programm          Untertitel
 OL,4,       CDienstag, 29. Dezember
-OL,5, 15:05  Bares f}r Rares
-OL,6,        Die Tr|del-Show mit Horst
-OL,7,        Lichter
-OL,8,F16:00  ZDFsportstudio live
-OL,9,       FWintersport
-OL,10, 17:30  ZDFheute
-OL,11,F17:35  ZDFsportstudio live
-OL,12,       FWintersport
-OL,13, 19:00  heute
-OL,14,F19:20  Wetter
-OL,15, 19:25  Die Rosenheim-Cops
-OL,16,        Kayas Geheimnis
-OL,17,F20:15  Die falsche Tochter
-OL,18,       FShowtime
-OL,19, 21:00  Die falsche Tochter
-OL,20,        Um jeden Preis
+OL,5, 23:00  James Bond 007 - Stirb an einem
+OL,6,        anderen Tag
+OL,7,        USA/2002
+OL,8,F01:05  Tatort White House Farm
+OL,9,       FDie Tat
+OL,10, 01:50  Tatort White House Farm
+OL,11,        Der Prozess
+OL,12,F02:35  Tatort White House Farm
+OL,13,       FDas Urteil
+OL,14, 03:20  Tatort White House Farm
+OL,15,        Zweifel
+OL,16,F04:05  Tatort White House Farm
+OL,17,       FDie Tat
+OL,18, 04:50  Bares f}r Rares -
+OL,19,        Lieblingsst}cke
+OL,20,        Die Tr|del-Show mit Horst
+OL,21,        Lichter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iTmjJHfBpJKHF@rjKHF`sJKHF@skKHfRujL
-OL,26,AHF@vjLHFPwjLHfRyJPHfJ{jPHF@{kPHfb
+OL,26,@}Ha|iTmjQHF@|IXpj@HfBrj@HFhtJAHfZvjAHFP
+OL,26,AxJBHfBzJBHFhzkBHFX
 PN,74908
 SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 8/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/9
 OL,2,D]G Programm          Untertitel
-OL,4,       CDienstag, 29. Dezember
-OL,5, 21:45  Die falsche Tochter
-OL,6,        Absprung
-OL,7,F22:30  heute journal
-OL,8,       FWetter
-OL,9, 23:00  James Bond 007 - Stirb an einem
-OL,10,        anderen Tag
-OL,11,        USA/2002
-OL,12,F01:05  Tatort White House Farm
-OL,13,       FDie Tat
-OL,14, 01:50  Tatort White House Farm
-OL,15,        Der Prozess
-OL,16,F02:35  Tatort White House Farm
-OL,17,       FDas Urteil
-OL,18, 03:20  Tatort White House Farm
-OL,19,        Zweifel
-OL,20,F04:05  Tatort White House Farm
-OL,21,       FDie Tat
+OL,4,       CMittwoch, 30. Dezember
+OL,5, 05:30  ARD-Morgenmagazin
+OL,6,F09:00  Tagesschau
+OL,7, 09:05  Volle Kanne - Service t{glich
+OL,8,F10:30  Notruf Hafenkante
+OL,9,       FAB negativ
+OL,10, 11:15  SOKO Wismar
+OL,11,        Frau im Schatten
+OL,12,F12:00  ZDF-Mittagsmagazin
+OL,13,       Fmit ZDFheute
+OL,14, 15:00  ZDFheute
+OL,15,F15:05  Bares f}r Rares
+OL,16,       FDie Tr|del-Show mit Horst
+OL,17,       FLichter
+OL,18, 16:00  heute - in Europa
+OL,19,F16:10  Die Rosenheim-Cops
+OL,20,       FSchn{ppchenjagd mit Leiche
+OL,21, 17:00  heute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iTmjPHfboJQHFXqjQHF@|IXtj@HfBvj@HFh
-OL,26,AxJAHfZzjAHFP|JBHfB|KBHFh
+OL,26,@}Ha|IXmjBHFXnjDHF@ojDHfBpJHHFXrjHHfJtJI
+OL,26,AHF@tKJHF@vjJHF@wjJHfBzJKHF@{JKHFH}jKHF@
+OL,26,B}kKHFH
 PN,74909
 SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/10
-OL,2,D]G Programm          Untertitel
-OL,4,       CDienstag, 29. Dezember
-OL,5, 04:50  Bares f}r Rares -
-OL,6,        Lieblingsst}cke
-OL,7,        Die Tr|del-Show mit Horst
-OL,8,        Lichter
-OL,9,       CMittwoch, 30. Dezember
-OL,10,F05:30  ARD-Morgenmagazin
-OL,11, 09:00  Tagesschau
-OL,12,F09:05  Volle Kanne - Service t{glich
-OL,13, 10:30  Notruf Hafenkante
-OL,14,        AB negativ
-OL,15,F11:15  SOKO Wismar
-OL,16,       FFrau im Schatten
-OL,17, 12:00  ZDF-Mittagsmagazin
-OL,18,        mit ZDFheute
-OL,19,F15:00  ZDFheute
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IXmJBHFhrjBHFXsjDHF@tjDHfBuJHHFXwjH
-OL,26,AHfJyJIHF@yKJHF@{jJHF@{kJHfB
-PN,74910
-SC,0010
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G10/10
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/9
 OL,2,D]G Programm          Untertitel
 OL,4,       CMittwoch, 30. Dezember
-OL,5, 15:05  Bares f}r Rares
-OL,6,        Die Tr|del-Show mit Horst
-OL,7,        Lichter
-OL,8,F16:00  heute - in Europa
-OL,9, 16:10  Die Rosenheim-Cops
-OL,10,        Schn{ppchenjagd mit Leiche
-OL,11,F17:00  heute
+OL,5, 17:10  Adieu - Menschen, die wir nicht
+OL,6,        vergessen
+OL,7,        Film von Stefan Scholl
+OL,8,F18:00  SOKO Wismar
+OL,9,       FDie Spur des Staubes
+OL,10, 19:00  heute
+OL,11,F19:20  Wetter
+OL,12, 19:25  besseresser: Die Tricks im DB-
+OL,13,        Bordrestaurant
+OL,14,        Sebastian Lege deckt auf
+OL,15,F20:15  Der Kommissar und der See -
+OL,16,       FSp{tlese
+OL,17,       FKrimi D/2026
+OL,18, 21:45  heute journal
+OL,19,        Wetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|IXmjJHfBpJKHF@qJKHFHqkKHF@
-OL,26,A
+OL,26,@}Ha|IXmjKHFHpJLHF@rjLHF@sjLHFPtjLHfRwJP
+OL,26,AHfJzjPHfbzKQHfJ

@@ -7,7 +7,7 @@ OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GPortugal - Primeira Liga
 OL,4,B16.Spieltag
 OL,6,BSonntag, 27.Dezember
-OL,7,GSanta Clara   -GAmadora      E0:0
+OL,7,GSanta Clara   -GAmadora      G4:0G(1:0)
 OL,8,BMontag, 28.Dezember
 OL,9,GM.Funchal     -GSp.Braga     B19:00 Uhr
 OL,10,GGil Vicente   -GFC Arouca    B19:45 Uhr
@@ -27,11 +27,11 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GPortugal - Primeira Liga
-OL,4,ELive-Tabelle
+OL,4,BStand: 27.Dezember
 OL,5,G 1.FC Porto      15 14  1  0  38:12  43
 OL,6,G 2.SL Benfica    15 13  1  1  46:14  40
 OL,7,B 3.Sp.Lissabon   15 10  3  2  34:16  33
-OL,8,G 4.Santa Clara   16  7  6  3  21:13  27
+OL,8,G 4.Santa Clara   16  8  5  3  25:13  29
 OL,9,B 5.Sp.Braga      15  7  3  5  22:19  24
 OL,10,G 6.Gil Vicente   15  7  3  5  15:14  24
 OL,11,G 7.FC Arouca     15  6  5  4  17:13  23
@@ -39,9 +39,9 @@ OL,12,G 8.Academico Vi. 15  6  3  6  20:22  21
 OL,13,G 9.FC Alverca    15  5  3  7  21:21  18
 OL,14,G10.FC Famalicao  15  4  5  6  23:25  17
 OL,15,G11.CD Nacional   15  5  2  8  15:25  17
-OL,16,G12.Amadora       16  3  7  6  22:27  16
-OL,17,G13.Moreirense    15  4  4  7  18:27  16
-OL,18,G14.Vit.Guimaraes 15  3  6  6  15:15  15
+OL,16,G12.Moreirense    15  4  4  7  18:27  16
+OL,17,G13.Vit.Guimaraes 15  3  6  6  15:15  15
+OL,18,G14.Amadora       16  3  6  7  22:31  15
 OL,19,G15.Rio Ave FC    15  3  3  9  15:32  12
 OL,20,B16.Casa Pia AC   15  2  5  8  10:25  11
 OL,21,G17.M.Funchal     14  2  3  9  14:29   9

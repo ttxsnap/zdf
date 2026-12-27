@@ -7,12 +7,16 @@ OL,1,D]G ZDFtext  B]D    Volleyball    D 1/2
 OL,2,D]G  Sport  D]G      1.Bundesliga
 OL,4,B10.Spielwoche
 OL,6,BSonntag, 27.Dezember
-OL,7,GD}ren         -GLudwigsburg  B17:00 Uhr
-OL,9,GVolley Goats  -GKarlsruhe    B17:30 Uhr
-OL,11,B11.Spielwoche
-OL,13,BMontag, 28.Dezember
-OL,14,GL}neburg      -GVolleys M}nc.B19:00 Uhr
-OL,16,GSV Warnem}nde -GOl.Berlin    B19:30 Uhr
+OL,7,GD}ren         -GLudwigsburg        G3:0
+OL,8,GVolley Goats  -GKarlsruhe          G2:3
+OL,10,B11.Spielwoche
+OL,12,BMontag, 28.Dezember
+OL,13,GL}neburg      -GVolleys M}nc.B19:00 Uhr
+OL,14,GSV Warnem}nde -GOl.Berlin    B19:30 Uhr
+OL,16,BDienstag, 29.Dezember
+OL,17,GL}neburg      -GOl.Berlin    B19:00 Uhr
+OL,18,GFriedrichshaf.-GRottenburg   B19:00 Uhr
+OL,19,GFT Freiburg   -GNetzhoppers  B20:00 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41102
 SC,0002
@@ -20,15 +24,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Volleyball    D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Tabelle
-OL,4,BStand: 23.Dezember
+OL,4,BStand: 27.Dezember
 OL,5,B 1.BR Volleys            13  37:7    35
-OL,6,B 2.L}neburg              12  33:7    32
-OL,7,B 3.D}ren                 13  35:10   32
+OL,6,B 2.D}ren                 14  38:10   35
+OL,7,B 3.L}neburg              12  33:7    32
 OL,8,B 4.Friedrichshafen       13  30:21   26
-OL,9,B 5.Ludwigsburg           12  28:19   22
+OL,9,B 5.Ludwigsburg           13  28:22   22
 OL,10,B 6.Giesen                12  25:20   21
-OL,11,B 7.Volley Goats          12  22:25   17
-OL,12,B 8.Karlsruhe             12  20:24   16
+OL,11,B 7.Karlsruhe             13  23:26   18
+OL,12,B 8.Volley Goats          13  24:28   18
 OL,13,G 9.Volleys M}nchen       12  20:25   16
 OL,14,G10.Netzhoppers           12  17:28   12
 OL,15,G11.FT Freiburg           11  15:26   11

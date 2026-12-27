@@ -15,14 +15,14 @@ OL,9,B26.12.
 OL,10,GIndianap.Colts-GCincin.Benga.    G23:41
 OL,11,GMinnesota Vik.-GWashington       G10:17
 OL,12,B27.12.
-OL,13,GBaltimore Ravs-GCleveland B.
-OL,14,GMiami Dolphins-GLA Chargers
-OL,15,GN.Orleans St. -GArizona Card.
-OL,16,GN.Y.Jets      -GN.England Pa.
-OL,17,GAtlanta Falco.-GTampa Bay Bu.
-OL,18,GPittsburgh St.-GCarolina Pan.
-OL,19,GLas Vegas Rai.-GTennessee Ti.
-OL,20,GKansas C.Chie.-GS.F.49ers
+OL,13,GBaltimore Ravs-GCleveland B.  BnVG23:20
+OL,14,GMiami Dolphins-GLA Chargers      G20:22
+OL,15,GN.Orleans St. -GArizona Card.    G41:16
+OL,16,GN.Y.Jets      -GN.England Pa.    G34:0
+OL,17,GAtlanta Falco.-GTampa Bay Bu.    G 9:26
+OL,18,GPittsburgh St.-GCarolina Pan.    G 6:16
+OL,19,GLas Vegas Rai.-GTennessee Ti.    E10:0
+OL,20,GKansas C.Chie.-GS.F.49ers        E 3:3
 OL,21,GDallas Cowboys-GJacksonville.
 OL,22,B28.12.
 OL,23,D]G420 <-                  Tabellen ->
@@ -36,15 +36,15 @@ OL,4,BStand: 27.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GBuffalo Bills    15  13  2  0   448:329
-OL,9,GN.England Pat.   14   8  6  0   314:306
-OL,10,GN.Y.Jets         14   5  9  0   301:328
-OL,11,GMiami Dolphins   14   1 13  0   209:371
+OL,9,GN.England Pat.   15   8  7  0   314:340
+OL,10,GN.Y.Jets         15   6  9  0   335:328
+OL,11,GMiami Dolphins   15   1 14  0   229:393
 OL,13,BAFC North
 OL,14,F                 Sp   S  N  U    Punkte
 OL,15,GCincin.Bengals   15  10  5  0   418:339
-OL,16,GPittsburgh St.   14   8  5  1   276:256
-OL,17,GCleveland B.     14   8  6  0   268:280
-OL,18,GBaltimore Ravs   14   4  9  1   310:366
+OL,16,GPittsburgh St.   15   8  6  1   282:272
+OL,17,GCleveland B.     15   8  7  0   288:303
+OL,18,GBaltimore Ravs   15   5  9  1   333:386
 OL,23,D]G420 <-                    weiter ->
 PN,42503
 SC,0003
@@ -58,13 +58,13 @@ OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GJacksonville J.  14  10  4  0   376:233
 OL,9,GHouston Texans   15   6  9  0   341:309
 OL,10,GIndianap.Colts   15   4 11  0   305:392
-OL,11,GTennessee Tit.   14   3 11  0   288:392
+OL,11,GTennessee Tit.   15   3 12  0   288:402
 OL,13,BAFC West
 OL,14,F                 Sp   S  N  U    Punkte
 OL,15,GDenver Broncos   15  11  4  0   357:323
-OL,16,GKansas C.Chiefs  14   9  5  0   338:239
-OL,17,GLas Vegas Raid.  14   5  9  0   339:412
-OL,18,GLA Chargers      14   2 12  0   252:370
+OL,16,GKansas C.Chiefs  15   9  5  1   341:242
+OL,17,GLas Vegas Raid.  15   6  9  0   349:412
+OL,18,GLA Chargers      15   3 12  0   274:390
 OL,23,D]G420 <-                    weiter ->
 PN,42504
 SC,0004
@@ -95,14 +95,14 @@ OL,2,D]G  Sport  D]G     NFL - Tabellen
 OL,4,BStand: 27.Dezember
 OL,6,BNFC South
 OL,7,F                 Sp   S  N  U    Punkte
-OL,8,GCarolina Panth.  14   8  6  0   406:374
-OL,9,GTampa Bay Buc.   14   5  9  0   316:323
-OL,10,GAtlanta Falcons  14   4 10  0   262:354
-OL,11,GN.Orleans St.    14   4 10  0   311:381
+OL,8,GCarolina Panth.  15   9  6  0   422:380
+OL,9,GTampa Bay Buc.   15   6  9  0   342:332
+OL,10,GN.Orleans St.    15   5 10  0   352:397
+OL,11,GAtlanta Falcons  15   4 11  0   271:380
 OL,13,BNFC West
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GS.F.49ers        14  13  1  0   427:279
+OL,15,GS.F.49ers        15  13  1  1   430:282
 OL,16,GSeattle Seah.    15  10  5  0   359:245
 OL,17,GLA Rams          15   8  7  0   339:287
-OL,18,GArizona Card.    14   4 10  0   261:423
+OL,18,GArizona Card.    15   4 11  0   277:464
 OL,23,D]G420 <-            Ergebnisse -> 426
