@@ -1,31 +1,65 @@
 DE,ZDF HD
-PN,35700
-SC,0000
+PN,35701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  09:03 - 09:30 Uhr          EXVPSX0903G
-OL,5,FF37`Leben
-OL,6,FFUnsere WG - unser FestCUT
-OL,7,
-OL,8, Weihnachten in einer WG in Berlin: Hier
-OL,9, leben zehn junge Menschen, manche ohne,
-OL,10, manche mit Beeintr{chtigung. Wie Jose-
-OL,11, phine, die nach einem Skiunfall hier
-OL,12, ein Zuhause fand.
-OL,13,
-OL,14,FDie Weihnachtszeit ist f}r alle Bewoh-
-OL,15,Fner etwas Besonderes, mit Pl{tzchenba-
-OL,16,Fcken, Weihnachtsmarkt, Stockbrot und
-OL,17,FFeuerschale. Zum Jahreswechsel ziehen
-OL,18,Fsie Bilanz: Was war sch|n? Was macht
-OL,19,FSorgen - wie die geplanten Einschr{n-
-OL,20,Fkungen bei der Pflege.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/3
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  11:15 - 19:00 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT AD 5.1
+OL,7,P00000FAlpiner Ski-Weltcup
+OL,8,      FAbfahrt M{nner
+OL,9,       ]bertragung aus
+OL,10,       Bormio/Italien
+OL,12,C12:50FAlpiner Ski-Weltcup
+OL,13,      FRiesenslalom Frauen, 2. Lauf
+OL,14,       ]bertragung aus
+OL,15,       Gosau/\sterreich
+OL,17,C15:00FVierschanzentournee (AD)
+OL,18,      FWeltcup Skispringen, Frauen 1.DG
+OL,19,       ]bertragung aus
+OL,20,       Oberstdorf
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/3
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  11:15 - 19:00 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT AD 5.1
+OL,7,C16:00FVierschanzentournee (AD)
+OL,8,      FWeltcup Skispringen, Frauen 2.DG
+OL,9,       ]bertragung aus
+OL,10,       Oberstdorf
+OL,12,C17:30FVierschanzentournee
+OL,13,      FWeltcup Skispringen, M{. Quali
+OL,14,       ]bertragung aus
+OL,15,       Oberstdorf
+OL,17, Alpiner Ski-Weltcup bei ZDFsportstu-
+OL,18, dio.de: Riesenslalom Frauen, 1. Lauf
+OL,19, aus Gosau/\sterreich mit Kommentator
+OL,20, Julius Hilfenhaus ab 10.00 Uhr im Live-
+OL,21, stream
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,35703
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 3/3
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  11:15 - 19:00 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT AD 5.1
+OL,7, Vierschanzentournee bei ZDFsportstu-
+OL,8, dio.de: Weltcup Skispringen, Qualifika-
+OL,9, tion Frauen aus Oberstdorf mit Kommen-
+OL,10, tatorin Eike Papsdorf und Co-Kommenta-
+OL,11, tor Severin Freund ab 13.30 Uhr im Li-
+OL,12, vestream
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

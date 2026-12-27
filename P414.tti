@@ -5,16 +5,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Tischtennis    D 1/2
 OL,2,D]G  Sport  D]G      1.Bundesliga
-OL,4,B11.Spieltag
-OL,6,BFreitag, 18.Dezember
-OL,7,GGrenzau       -GBad Homburg        G3:1
-OL,8,GSaarbr}cken   -GFulda-Maberz.      G3:1
-OL,9,BSamstag, 19.Dezember
-OL,10,GBad K|nigshof.-GDortmund TT        G2:3
-OL,11,GM}hlhausen    -GBremen             G0:3
-OL,12,BSonntag, 20.Dezember
-OL,13,GD}sseldorf    -GOchsenhausen       G3:0
-OL,14,GGr}nwettersba.-GBergneustadt       G3:2
+OL,4,B12.Spieltag
+OL,6,BDienstag, 5.Januar
+OL,7,GBad K|nigshof.-GM}hlhausen   B17:00 Uhr
+OL,8,GDortmund TT   -GBergneustadt B17:30 Uhr
+OL,9,GD}sseldorf    -GBad Homburg  B18:00 Uhr
+OL,10,BMittwoch, 6.Januar
+OL,11,GGrenzau       -GSaarbr}cken  B17:30 Uhr
+OL,12,GOchsenhausen  -GGr}nwettersb.B18:00 Uhr
+OL,13,BDonnerstag, 7.Januar
+OL,14,GFulda-Maberze.-GBremen       B17:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41402
 SC,0002

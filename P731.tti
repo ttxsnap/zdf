@@ -4,59 +4,70 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/3
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,4, 05:30 ARD-MorgenmagazinCUT
-OL,5,F09:00 TagesschauCUT
+OL,2,D]G Programm  Montag, 4. Januar
+OL,4, 05:30 ZDF-MorgenmagazinCUT
+OL,5,F09:00 ZDFheuteCUT
 OL,6, 09:05 Volle Kanne - Service t{glichCUT
 OL,7,F10:30 Notruf Hafenkante
-OL,8,      FWackeldackelCUT AD
-OL,9, 11:15 ZDFsportstudio liveCUT AD 5.1
-OL,10,F14:10 Am Limit - Skistars hautnah
-OL,11,      FUnter DruckCUT
-OL,12, 14:55 ZDFheuteCUT
-OL,13,F14:57 ZDFsportstudio liveCUT AD 5.1
-OL,14, 16:55 ZDFheuteCUT
-OL,15,F17:00 Die besten Wintersport-Momente
-OL,16,      F2026
-OL,17,      FFilm von Henrik DiekertCUT
-OL,23,D]G300 <-       A]Gab 17:29 Uhr -> 731/2
+OL,8,      FPick-Up-ArtistCUT AD
+OL,9, 11:15 SOKO Wismar
+OL,10,       Stadt, Land, TodCUT AD
+OL,11,F12:00 ARD-Mittagsmagazin
+OL,12,      Fmit TagesschauCUT
+OL,13, 14:00 heute - in Deutschland
+OL,14,F14:15 Die K}chenschlacht
+OL,15,      FCornelia Poletto sucht den
+OL,16,      FSpitzenkoch
+OL,17, 15:00 ZDFheuteCUT
+OL,18,F15:05 Bares f}r Rares
+OL,19,      FDie Tr|del-Show mit Horst Lichter
+OL,20,      CUT
+OL,23,D]G300 <-       A]Gab 16:00 Uhr -> 731/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73102
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/3
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,4, 17:29 ZDFsportstudio liveCUT AD 5.1
-OL,5,F19:00 heuteCUT
-OL,6, 19:20 WetterCUT
-OL,7,F19:25 Megacitys - Wenn es Nacht wird in
-OL,8,      FNairobi
-OL,9,      FFilm von Susann von LojewskiCUT
-OL,10, 20:15 Die falsche Tochter
-OL,11,       FluchttierCUT AD
-OL,12,F20:50 Die falsche Tochter
-OL,13,      FEin sicherer OrtCUT AD
-OL,14, 21:40 Die falsche Tochter
-OL,15,       NullrundeCUT AD
-OL,23,D]G300 <-       A]Gab 22:25 Uhr -> 731/3
+OL,2,D]G Programm  Montag, 4. Januar
+OL,4, 16:00 heute - in EuropaCUT
+OL,5,F16:10 Die Rosenheim-Cops
+OL,6,      FEin Abgang mit BlubbCUT AD
+OL,7, 17:00 heuteCUT
+OL,8,F17:10 hallo deutschlandCUT
+OL,9, 18:00 SOKO Potsdam
+OL,10,       Die letzte VorstellungCUT AD
+OL,11,F19:00 heuteCUT
+OL,12, 19:20 WetterCUT
+OL,13,F19:25 Die Welt in Geld: Miete, Leasing,
+OL,14,      FAbo - Ist Eigentum out?
+OL,15,      FFilm von Benjamin Arcioli und
+OL,16,      FAurel BantzerCUT
+OL,17, 20:15 Nord Nord Mord - Sievers und das
+OL,18,       perfekte Dinner
+OL,19,       Krimireihe D/2027CUT AD
+OL,20,F21:45 heute journal
+OL,21,      FWetterCUT
+OL,23,D]G300 <-       A]Gab 22:15 Uhr -> 731/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73103
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/3
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,4, 22:25 heute journal
-OL,5,       WetterCUT
-OL,6,F22:55 Stockholm Bloodbath
-OL,7,      FSWE/DK/2024CUT AD 5.1 2K
-OL,8, 01:15 Gropiusstadt Supernova
-OL,9,       Drama D/2026CUT AD
-OL,10,F02:25 Stockholm Bloodbath
-OL,11,      FSWE/DK/2024CUT AD 5.1 2K
-OL,12, 04:45 Bares f}r Rares - Lieblingsst}cke
-OL,13,       Die Tr|del-Show mit Horst Lichter
-OL,14,      CUT
+OL,2,D]G Programm  Montag, 4. Januar
+OL,4, 22:15 The Equalizer 3 - The Final
+OL,5,       Chapter
+OL,6,       USA/2023CUT AD 5.1 2K
+OL,7,F23:55 heute journal update
+OL,8, 00:10 Sterne }ber uns
+OL,9,       Gesellschaftsdrama D/2020CUT 5.1
+OL,10,F01:45 The Equalizer 3 - The Final
+OL,11,      FChapter
+OL,12,      FUSA/2023CUT AD 5.1 2K
+OL,13, 03:25 Auckland Detectives - T|dliche
+OL,14,       Bucht
+OL,15,       SpurlosCUT 5.1
+OL,16,F04:55 hallo deutschlandCUT
 OL,23,D]G300 <-       A]Gab 05:30 Uhr -> 752
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

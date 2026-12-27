@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,31700
-SC,0000
+PN,31701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Samstag, 26. Dezember
-OL,3,                       EX1D102X261226Xss
-OL,4,  19:15 - 20:15 Uhr          EXVPSX1915G
-OL,5,FFAlbum 2026 - Bilder eines Jahres
-OL,6,FFMit Anmerkungen von Gert AnhaltCUT
-OL,7,
-OL,8, 2026 - ein Jahr, das sicherlich noch
-OL,9, lange nachhallen wird - politisch, ge-
-OL,10, sellschaftlich, emotional. Der Jahres-
-OL,11, r}ckblick des ZDF ruft die pr{genden
-OL,12, Momenten und Bilder noch einmal auf.
-OL,13,
-OL,14,FZwei Kriege, zwei sportliche Weltfeste,
-OL,15,Ff}nf aufr}ttelnde Landtagswahlen, ein
-OL,16,FKanzler im Kreuzfeuer, ein trauriger
-OL,17,FWal, viele Erdbeben, ein Rekordsommer
-OL,18,Fund immer wieder Donald Trump - die
-OL,19,FMixtur f}r den ZDF-Jahresr}ckblick ist
-OL,20,Fbrisant und packend.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  18:00 - 18:55 Uhr          EXVPSX1800G
+OL,5,FFEin Fall f}r zwei
+OL,6,FFAdvokaten und M|rderCUT AD
+OL,8, Nach dem Prozess gegen Staranwalt Burk-
+OL,9, hard Westmann wird Karin Ritter ermor-
+OL,10, det. Ritter hatte ihrem ehemaligen Chef
+OL,11, vorgeworfen, sie vergewaltigt zu haben.
+OL,12, Vermutlich war dies kein Einzelfall.
+OL,14,FF}r den Mord wird nicht Westmann, son-
+OL,15,Fdern Matthias Zeiler verhaftet. Im Sor-
+OL,16,Fgerechtsstreit um die zwei Kinder hatte
+OL,17,FKarin Ritter Zeilers Ex-Frau Bianca
+OL,18,Fvertreten und drohte sogar mit dem Ent-
+OL,19,Fzug des Umgangsrechtes. Zeilers Tochter
+OL,20,Fbittet Benni, ihrem Vater zu helfen.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Sonntag, 27. Dezember
+OL,3,                       EX1D102X271226Xss
+OL,4,  18:00 - 18:55 Uhr          EXVPSX1800G
+OL,5,FFEin Fall f}r zwei
+OL,6,FFAdvokaten und M|rderCUT AD
+OL,8, Leo Oswald ........ Wanja Mues
+OL,9, Benjamin Hornberg . Antoine Monot, Jr.
+OL,10, Claudia Strauss ... Bettina Zimmermann
+OL,11, Matthias Zeiler ... Maximilian Grill
+OL,12, Burkhard Westmann . Michael von Au
+OL,13, Marietta Lorenz ... Romina K}per
+OL,15,FRegie: Bettina Braun
+OL,16,FBuch/Autor: Carolin Schr|ter
+OL,17,FKamera: Felix Be~ner
+OL,18,FSchnitt: Barbara Hiltmann
+OL,19,FMusik: Dirk Leupolz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

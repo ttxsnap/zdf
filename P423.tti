@@ -1,8 +1,7 @@
 DE,ZDF HD
-PN,42301
+PN,42300
 SC,0000
 PS,8240
-CT,8,T
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NHL - Ergebnisse
 OL,3,B26.12.
@@ -14,37 +13,9 @@ OL,8,GBuffalo Sabres-GN.J.Devils         G5:1
 OL,9,GCarolina Hurr.-GPittsburgh P.      G8:2
 OL,10,GMontreal Cana.-GToronto Leafs   BnVG3:2
 OL,11,GWashington Ca.-GColumbus B.J.      G6:4
-OL,12,GL.A.Kings     -GUtah               E1:1
-OL,13,GSan Jose Shar.-GVegas G.Knig.      E1:2
-OL,14,GCalgary Flames-GVancouver Ca.      E0:0
-OL,15,B27.12.
-OL,16,GChicago Black.-GPhiladelphia.
-OL,17,GSt.Louis Blues-GN.Y.Rangers
-OL,18,GColumbus B.J. -GEdmonton Oil.
-OL,19,GMontreal Cana.-GDallas Stars
-OL,20,GN.J.Devils    -GBoston Bruins
-OL,21,GN.Y.Islanders -GOttawa Senat.
-OL,23,D]G420 <-              Tabellen -> 424
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF
-PN,42302
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D       US-Sport
-OL,2,D]G  Sport  D]G    NHL - Ergebnisse
-OL,3,B26.12.
-OL,4,GFlorida Panth.-GTampa B.Ligh.      G4:1
-OL,5,GMinnesota Wi. -GWinnipeg Jets      G2:3
-OL,6,GNashville Pre.-GDetroit Red .      G3:1
-OL,7,GBoston Bruins -GN.Y.Islanders      G5:2
-OL,8,GBuffalo Sabres-GN.J.Devils         G5:1
-OL,9,GCarolina Hurr.-GPittsburgh P.      G8:2
-OL,10,GMontreal Cana.-GToronto Leafs   BnVG3:2
-OL,11,GWashington Ca.-GColumbus B.J.      G6:4
-OL,12,GL.A.Kings     -GUtah               E1:0
-OL,13,GSan Jose Shar.-GVegas G.Knig.      E1:2
-OL,14,GCalgary Flames-GVancouver Ca.      E0:0
+OL,12,GL.A.Kings     -GUtah               G4:0
+OL,13,GSan Jose Shar.-GVegas G.Knig.   BnPG4:3
+OL,14,GCalgary Flames-GVancouver Ca.      G2:1
 OL,15,B27.12.
 OL,16,GChicago Black.-GPhiladelphia.
 OL,17,GSt.Louis Blues-GN.Y.Rangers
@@ -54,5 +25,6 @@ OL,20,GN.J.Devils    -GBoston Bruins
 OL,21,GN.Y.Islanders -GOttawa Senat.
 OL,22,
 OL,23,D]G420 <-              Tabellen -> 424
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

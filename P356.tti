@@ -4,22 +4,23 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  07:15 - 09:03 Uhr          EXVPSX0715G
-OL,5,FFHeidi
-OL,6,FFFamilienfilm D/CH/FRA/2015CUT AD 5.1
-OL,8, Die elternlose Heidi wird von ihrer
-OL,9, Tante beim Gro~vater auf der Alm unter-
-OL,10, gebracht. Zun{chst will der alte Ein-
-OL,11, siedler nichts mit dem Kind zu tun ha-
-OL,12, ben. Doch das {ndert sich schnell.
-OL,14,FNachdem Heidi sich an das abgeschiedene
-OL,15,FLeben gew|hnt hat, taucht ihre Tante
-OL,16,Fwieder auf und nimmt das M{dchen gegen
-OL,17,Fseinen Willen mit nach Frankfurt. Doch
-OL,18,Fein Leben ohne den Opa, die Berge und
-OL,19,Fden Gei~enpeter macht Heidi krank.
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
+OL,5,FFNotruf Hafenkante
+OL,6,FFWackeldackelCUT AD
+OL,8, Melanie und Mattes sind auf der Suche
+OL,9, nach einem M{dchen, das anscheinend
+OL,10, grundlos die Heckscheibe eines Autos
+OL,11, zertr}mmert und den Fahrer mit einer
+OL,12, Eisenstange attackiert hat.
+OL,14,FDie Polizisten ermitteln und sto~en auf
+OL,15,Ftragische Familienverh{ltnisse. Die 15-
+OL,16,Fj{hrige Anna wird schlie~lich schwer
+OL,17,Fverletzt aufgefunden und ins EKH ge-
+OL,18,Fbracht. Doch Anna ist psychisch labil,
+OL,19,Fund sehr bald steht ein schrecklicher
+OL,20,FVerdacht im Raum.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,35602
@@ -27,21 +28,19 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  07:15 - 09:03 Uhr          EXVPSX0715G
-OL,5,FFHeidi
-OL,6,FFFamilienfilm D/CH/FRA/2015CUT AD 5.1
-OL,8, Heidi ............. Anuk Steffen
-OL,9, Alm|hi ............ Bruno Ganz
-OL,10, Peter ............. Quirin Agrippi
-OL,11, Klara ............. Isabelle Ottmann
-OL,12, F. Rottenmeier .... Katharina Sch}ttler
-OL,13, Gro~mama Sesemann . Hannelore Hoger
-OL,15,FRegie: Alain Gsponer
-OL,16,FBuch/Autor: Petra Volpe
-OL,17,FKamera: Matthias Fleischer
-OL,18,FSchnitt: Michael Schaerer
-OL,19,FMusik: Niki Reiser
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
+OL,5,FFNotruf Hafenkante
+OL,6,FFWackeldackelCUT AD
+OL,8, Melanie Hansen .... Sanna Englund
+OL,9, Mattes Seeler ..... Matthias Schloo
+OL,10, Franzi Jung ....... R. Harder-Vennewald
+OL,11, Hans Moor ......... Bruno F. Apitz
+OL,12, Wolf Haller ....... Hannes Hellmann
+OL,13, Wolle ............. Harald Maack
+OL,15,FRegie: Oliver Liliensiek
+OL,16,FBuch/Autor: Andreas Knaup, Johannes
+OL,17,FBetz
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

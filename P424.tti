@@ -54,24 +54,6 @@ OL,14,GUtah                    40 20 15  5  45
 OL,15,GChicago Black.          36 13 21  2  28
 OL,23,D]G420 <-                    weiter ->
 PN,42404
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     US-Sport     D 3/4
-OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 27.Dezember
-OL,6,BWestern Conference - Central Division
-OL,7,F                        Sp  S  N nV   P
-OL,8,GMinnesota Wi.           40 24  9  7  55
-OL,9,GColorado Avs            36 22  9  5  49
-OL,10,GNashville Preda         38 20 10  8  48
-OL,11,GDallas Stars            36 22 12  2  46
-OL,12,GSt.Louis Blues          39 21 14  4  46
-OL,13,GWinnipeg Jets           40 20 15  5  45
-OL,14,GUtah                    40 20 14  5  45
-OL,15,GChicago Black.          36 13 21  2  28
-OL,23,D]G420 <-                    weiter ->
-PN,42405
 SC,0004
 PS,8240
 CT,8,T
@@ -81,11 +63,11 @@ OL,4,BStand: 27.Dezember
 OL,6,BWestern Conference - Pacific Division
 OL,7,F                        Sp  S  N nV   P
 OL,8,GEdmonton Oilers         39 27  8  4  58
-OL,9,GVegas G.Knights         39 21  9  9  51
-OL,10,GSan Jose Sharks         41 19 19  3  41
+OL,9,GVegas G.Knights         39 20  9 10  50
+OL,10,GSan Jose Sharks         41 20 18  3  43
 OL,11,GAnaheim Ducks           39 18 18  3  39
 OL,12,GSeattle Kraken          36 15 14  7  37
-OL,13,GL.A.Kings               36 15 17  3  33
-OL,14,GCalgary Flames          39 14 20  4  32
-OL,15,GVancouver Can.          40  8 29  2  18
+OL,13,GL.A.Kings               36 16 17  3  35
+OL,14,GCalgary Flames          39 15 20  4  34
+OL,15,GVancouver Can.          40  8 30  2  18
 OL,23,D]G420 <-                   NFL -> 425

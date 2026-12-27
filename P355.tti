@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,35501
-SC,0001
+PN,35500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  05:35 - 07:15 Uhr          EXVPSX0535G
-OL,5,FFBibi & Tina - M{dchen gegen JungsCUT
-OL,6,CCAD 5.1
-OL,8, Wettbewerb im Sommerzeltlager: Alex und
-OL,9, seine Freunde wollen beim Geocaching
-OL,10, beweisen, dass die Jungs besser sind.
-OL,11, Bibi und Tina brennen vor Ehrgeiz, ih-
-OL,12, nen das Gegenteil zu beweisen.
-OL,14,FZun{chst nehmen Bibi und Tina Francois
-OL,15,Fin ihre Gruppe auf, der kein Problem
-OL,16,Fmit M{dchen hat, w{hrend Tinas Freund
-OL,17,Fnun lieber mit den Jungen zeltet. Sogar
-OL,18,FGraf Falko will den wilden Mann in sich
-OL,19,Fentdecken - solange sein Diener in der
-OL,20,FWildnis f}r den Komfort sorgt.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
+OL,5,FFVolle Kanne - Service t{glichCUT
+OL,6,
+OL,7,V(FGast: Susann von Lojewski
+OL,8,   Leiterin ZDF-Studio Nairobi
+OL,9,V(FSekt zu Silvester
+OL,10,   Tipps von Steffen Schindler
+OL,11,V(FChronisches Sodbrennen
+OL,12,   M|glichkeiten zur Behandlung
+OL,13,V(FNairobi bei Nacht
+OL,14,   Was Kenias Hauptstadt zu bieten hat
+OL,15,
+OL,16,FModeration: Nadine Kr}ger
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@vdQc{q{dEKOh
-PN,35502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  05:35 - 07:15 Uhr          EXVPSX0535G
-OL,5,FFBibi & Tina - M{dchen gegen JungsCUT
-OL,6,CCAD 5.1
-OL,8, Bibi Blocksberg ... Lina Larissa Strahl
-OL,9, Tina Martin ....... Lisa-Marie Koroll
-OL,10, F. v. Falkenstein . Michael Maertens
-OL,11, A. v. Falkenstein . Louis Held
-OL,12, Butler Dagobert ... Martin Seifert
-OL,13, Frau Martin ....... Winnie B|we
-OL,15,FRegie: Detlev Buck
-OL,16,FBuch/Autor: Bettina B|rgerding, Detlev
-OL,17,FBuck
-OL,18,FSchnitt: Dirk Grau
-OL,19,FMusik: Peter Plate, Ulf Leo Sommer
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

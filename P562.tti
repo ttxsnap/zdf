@@ -6,18 +6,18 @@ CT,8,T
 OL,1,D]G ZDFtextC  ]D     Gewinnzahlen D 1/8
 OL,2,D] GService              SKL
 OL,3,K
-OL,4, 27.12.2026, 04:10     CgesternG/ heute
+OL,4, 27.12.2026, 10:10     CgesternG/ heute
 OL,6,FEuro-Joker / 10.000 Euro st}ndlich
 OL,9,F01.00 G1.448.911    F13.00 C4.479.749
 OL,10,F02.00 G3.126.911    F14.00 C2.990.883
 OL,11,F03.00 G2.103.366    F15.00 C2.835.276
 OL,12,F04.00 G3.399.517    F16.00 C0.732.250
-OL,13,F05.00 C3.610.879    F17.00 C2.360.417
-OL,14,F06.00 C1.313.187    F18.00 C2.174.834
-OL,15,F07.00 C4.747.308    F19.00 C0.270.030
-OL,16,F08.00 C1.744.278    F20.00 C1.331.243
-OL,17,F09.00 C0.456.001    F21.00 C0.640.358
-OL,18,F10.00 C3.459.378    F22.00 C1.972.032
+OL,13,F05.00 G0.175.287    F17.00 C2.360.417
+OL,14,F06.00 G2.345.522    F18.00 C2.174.834
+OL,15,F07.00 G3.829.249    F19.00 C0.270.030
+OL,16,F08.00 G1.649.249    F20.00 C1.331.243
+OL,17,F09.00 G3.016.641    F21.00 C0.640.358
+OL,18,F10.00 G2.461.910    F22.00 C1.972.032
 OL,19,F11.00 C0.682.658    F23.00 C1.090.282
 OL,20,F12.00 C3.027.996    F24.00 C1.779.986
 OL,21,       G                 - ohne Gew{hr -
@@ -32,11 +32,11 @@ OL,2,D] GService              SKL
 OL,3,K
 OL,4,FSKL Euro Joker
 OL,5,FT{gliche Renten- und Geldgewinne
-OL,6,FFreitag, 25.12.2026
+OL,6,FSamstag, 26.12.2026
 OL,8,F10 Jahre monatl. Rente 1.000 Euro:
-OL,9, 3.010.507
+OL,9, 0.522.916
 OL,11,FLosnummer 50.000 Euro:
-OL,12, 0.100.805
+OL,12, 1.313.783
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -50,14 +50,14 @@ OL,3,K
 OL,4,F160.Lotterie / 1.Klasse
 OL,5,FDas Millionenspiel
 OL,6,FLosnummern je 1 Millionen Euro:
-OL,8,FDienstag, 22.12.2026
-OL,9, 3.570.984
-OL,11,FMittwoch, 23.12.2026
-OL,12, 1.208.740
-OL,14,FDonnerstag, 24.12.2026
-OL,15, 0.762.840
-OL,17,FFreitag, 25.12.2026
-OL,18, 2.120.984
+OL,8,FMittwoch, 23.12.2026
+OL,9, 1.208.740
+OL,11,FDonnerstag, 24.12.2026
+OL,12, 0.762.840
+OL,14,FFreitag, 25.12.2026
+OL,15, 2.120.984
+OL,17,FSonntag, 27.12.2026
+OL,18, 0.698.272
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
