@@ -1,36 +1,30 @@
 DE,ZDF HD
-PN,17801
-SC,0001
+PN,17800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GAm Mittwoch im S}den zun{chst
-OL,5,GAuflockerungen, s}dlich der Donau bis
-OL,6,Gzum Abend trocken. Sonst stark bew|lkt
-OL,7,Gmit Regen, im Nordwesten sp{ter in
-OL,8,GSchauer }bergehend, an der Nordsee
-OL,9,Gvereinzelt kurze Gewitter m|glich.
-OL,10,GErw{rmung auf 6 bis 12 Grad. M{~iger
-OL,11,Gbis frischer, b|ig auffrischender, im
-OL,12,GBergland und an der See teils
-OL,13,Gst}rmischer S}dwestwind, auf
-OL,14,Gexponierten Bergen mit schweren
-OL,15,GSturmb|en.  In der Nacht zum
-OL,16,GDonnerstag in der S}dh{lfte
-OL,17,Gregnerisch, in h|heren Lagen
-OL,18,GSchneefall.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,3,
+OL,4,GAm Donnerstag im S}dosten stark
+OL,5,Gbew|lkt, regnerisch, im h|heren
+OL,6,GBergland Schnee. Sonst wechselnd bis
+OL,7,Gstark bew|lkt, zeit- und gebietsweise
+OL,8,Gschauerartige Niederschl{ge, in
+OL,9,Gkr{ftigeren Schauern bis in mittlere
+OL,10,GLagen teils mit Schnee. Im
+OL,11,GNordseeumfeld geringes Gewitterrisiko.
+OL,12,GH|chsttemperaturen bei 4 bis 10 Grad.
+OL,13,GM{~iger, vor allem im Bergland und an
+OL,14,Gder See in B|en starker bis
+OL,15,Gst}rmischer S}dwestwind, exponiert
+OL,16,Gteils schwere Sturmb|en.  In der Nacht
+OL,17,Gzum Freitag wechselnde Bew|lkung und
+OL,18,Ggebietsweise schauerartige
+OL,19,GNiederschl{ge, im h|heren Bergland
+OL,20,GSchnee. Am Alpenrand langsam
+OL,21,Gabziehende Niederschl{ge. Tiefstwerte
+OL,22,Gzwischen +5 und -2 Grad.
 OL,23,D]G170 <-          ]DPollenflug -> 179
-PN,17802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GSonst wechselnd bew|lkt mit
-OL,5,Gvereinzelten, an der Nordsee
-OL,6,Gwiederholten Schauern, im {u~ersten
-OL,7,GNordwesten auch kurze Gewitter.
-OL,8,GAbk}hlung auf 6 bis 1 Grad, in den
-OL,9,GHochlagen leichter Frost.
-OL,23,D]G170 <-          ]DPollenflug -> 179
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

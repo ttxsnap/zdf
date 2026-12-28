@@ -21,9 +21,9 @@ OL,15,GN.Orleans St. -GArizona Card.    G41:16
 OL,16,GN.Y.Jets      -GN.England Pa.    G34:0
 OL,17,GAtlanta Falco.-GTampa Bay Bu.    G 9:26
 OL,18,GPittsburgh St.-GCarolina Pan.    G 6:16
-OL,19,GLas Vegas Rai.-GTennessee Ti.    E10:0
-OL,20,GKansas C.Chie.-GS.F.49ers        E 3:3
-OL,21,GDallas Cowboys-GJacksonville.
+OL,19,GLas Vegas Rai.-GTennessee Ti.    G16:10
+OL,20,GKansas C.Chie.-GS.F.49ers        G20:9
+OL,21,GDallas Cowboys-GJacksonville.    E24:27
 OL,22,B28.12.
 OL,23,D]G420 <-                  Tabellen ->
 PN,42502
@@ -55,15 +55,15 @@ OL,2,D]G  Sport  D]G     NFL - Tabellen
 OL,4,BStand: 27.Dezember
 OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
-OL,8,GJacksonville J.  14  10  4  0   376:233
+OL,8,GJacksonville J.  15  11  4  0   403:257
 OL,9,GHouston Texans   15   6  9  0   341:309
 OL,10,GIndianap.Colts   15   4 11  0   305:392
-OL,11,GTennessee Tit.   15   3 12  0   288:402
+OL,11,GTennessee Tit.   15   3 12  0   298:408
 OL,13,BAFC West
 OL,14,F                 Sp   S  N  U    Punkte
 OL,15,GDenver Broncos   15  11  4  0   357:323
-OL,16,GKansas C.Chiefs  15   9  5  1   341:242
-OL,17,GLas Vegas Raid.  15   6  9  0   349:412
+OL,16,GKansas C.Chiefs  15  10  5  0   358:248
+OL,17,GLas Vegas Raid.  15   6  9  0   355:422
 OL,18,GLA Chargers      15   3 12  0   274:390
 OL,23,D]G420 <-                    weiter ->
 PN,42504
@@ -77,7 +77,7 @@ OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       14   8  5  1   314:328
 OL,9,GWashington       15   7  7  1   325:338
-OL,10,GDallas Cowboys   14   5  9  0   408:417
+OL,10,GDallas Cowboys   15   5 10  0   432:444
 OL,11,GPhil.Eagles      15   4 11  0   274:383
 OL,13,BNFC North
 OL,14,F                 Sp   S  N  U    Punkte
@@ -101,7 +101,7 @@ OL,10,GN.Orleans St.    15   5 10  0   352:397
 OL,11,GAtlanta Falcons  15   4 11  0   271:380
 OL,13,BNFC West
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GS.F.49ers        15  13  1  1   430:282
+OL,15,GS.F.49ers        15  13  2  0   436:299
 OL,16,GSeattle Seah.    15  10  5  0   359:245
 OL,17,GLA Rams          15   8  7  0   339:287
 OL,18,GArizona Card.    15   4 11  0   277:464
