@@ -19,7 +19,7 @@ OL,15,GJena          -GOldenburg   BnVG 89:83
 OL,16,GBamberg       -GW}rzburg       G 81:96
 OL,18,B14.Spieltag
 OL,20,BMontag, 28.Dezember
-OL,21,GM}nchen       -GLudwigsburg  B20:00 Uhr
+OL,21,GM}nchen       -GLudwigsburg    G 96:90
 OL,23,D]G400 <-                    weiter ->
 PN,40802
 SC,0002
@@ -44,10 +44,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 3/3
 OL,2,D]G  Sport  D]G     BBL - Tabelle
-OL,4,BStand: 27.Dezember
-OL,5,G 1.M}nchen        13 11  2 1215:931  22
-OL,6,G 2.Ludwigsburg    13  9  4 1127:1085 18
-OL,7,G 3.Rostock        13  9  4 1178:1070 18
+OL,4,BStand: 28.Dezember
+OL,5,G 1.M}nchen        14 12  2 1311:1021 24
+OL,6,G 2.Rostock        13  9  4 1178:1070 18
+OL,7,G 3.Ludwigsburg    14  9  5 1217:1181 18
 OL,8,G 4.Trier          12  8  4 1127:1042 16
 OL,9,G 5.Bonn           13  8  5 1118:1050 16
 OL,10,G 6.ALBA Berlin    14  8  6 1239:1211 16

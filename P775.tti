@@ -1,30 +1,37 @@
 DE,ZDF HD
-PN,77500
-SC,0000
+PN,77501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D     Skispringen
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 1/2
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
-OL,3,
+OL,4,BVierschanzentournee
+OL,5,BGesamt
+OL,6,B
+OL,23,D]G770 <-                    weiter ->
+PN,77502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 2/2
+OL,2,D]G  Sport  D]G Vierschanzen - M{nner
 OL,4,BWeltcup - Oberstdorf/GER (28.12.)
 OL,5,BQuali Oberstdorf
-OL,6,
-OL,7,BStart um 17:45 Uhr
-OL,8,
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,6,BEndstand nach 1 Durchgang:
+OL,7,B                                   Pkt.
+OL,8,G 1.M.Lindvik    NOR               151,1
+OL,9,G 2.K.Tomasiak   POL               147,2
+OL,10,G 3.R.Nikaido    JPN               147,1
+OL,11,G 4.M.Ortner     AUT               146,4
+OL,12,G 5.D.Tschofenig AUT               142,9
+OL,13,G 6.J.Steinberg. AUT               140,4
+OL,14,G 7.T.Zajc       SLO               140,0
+OL,15,G 8.R.Kobayashi  JPN               138,7
+OL,16,G 9.N.Nakamura   JPN               136,8
+OL,17,G10.K.Sundal     NOR               133,9
+OL,18,G10.G.Deschwand. SUI               133,9
+OL,19,G  .
+OL,20,C13.K.Geiger     GER               131,2
+OL,21,C15.P.Raimund    GER               127,2
+OL,22,C30.P.Paschke    GER               118,7
 OL,23,D]G770 <-         Weltcupst{nde -> 776
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

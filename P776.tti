@@ -46,25 +46,25 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 3/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B28.12. 4S-Tournee/GER   Quali Oberstd.
-OL,5,G29.12. 4S-Tournee/GER   Oberstdorf
-OL,6,B31.12. 4S-Tournee/GER   Quali Garmisc.
-OL,7,G01.01. 4S-Tournee/GER   Garmisch-Part.
-OL,8,B02.01. 4S-Tournee/AUT   Quali Innsbru.
-OL,9,G03.01. 4S-Tournee/AUT   Innsbruck
-OL,10,B05.01. 4S-Tournee/AUT   Quali Bischof.
-OL,11,G06.01. 4S-Tournee/AUT   Bischofshofen
-OL,12,B16.01. Zakopane/POL     HS 140 Team
-OL,13,G17.01. Zakopane/POL     HS 140 Einzel
-OL,14,B23.01. Sapporo/JPN      HS 137 Einzel
-OL,15,G24.01. Sapporo/JPN      HS 137 Einzel
-OL,16,B30.01. Willingen/GER    HS 147 Einzel
-OL,17,G31.01. Willingen/GER    HS 147 Einzel
-OL,18,B06.02. Lake Placid/USA  HS 128 Einzel
-OL,19,G13.02. Lahti/FIN        HS 130 Team
-OL,20,B14.02. Lahti/FIN        HS 130 Einzel
-OL,21,G20.02. Vikersund/NOR    HS 240 Einzel
-OL,22,B21.02. Vikersund/NOR    HS 240 Einzel
+OL,4,B29.12. 4S-Tournee/GER   Oberstdorf
+OL,5,G31.12. 4S-Tournee/GER   Quali Garmisc.
+OL,6,B01.01. 4S-Tournee/GER   Garmisch-Part.
+OL,7,G02.01. 4S-Tournee/AUT   Quali Innsbru.
+OL,8,B03.01. 4S-Tournee/AUT   Innsbruck
+OL,9,G05.01. 4S-Tournee/AUT   Quali Bischof.
+OL,10,B06.01. 4S-Tournee/AUT   Bischofshofen
+OL,11,G16.01. Zakopane/POL     HS 140 Team
+OL,12,B17.01. Zakopane/POL     HS 140 Einzel
+OL,13,G23.01. Sapporo/JPN      HS 137 Einzel
+OL,14,B24.01. Sapporo/JPN      HS 137 Einzel
+OL,15,G30.01. Willingen/GER    HS 147 Einzel
+OL,16,B31.01. Willingen/GER    HS 147 Einzel
+OL,17,G06.02. Lake Placid/USA  HS 128 Einzel
+OL,18,B13.02. Lahti/FIN        HS 130 Team
+OL,19,G14.02. Lahti/FIN        HS 130 Einzel
+OL,20,B20.02. Vikersund/NOR    HS 240 Einzel
+OL,21,G21.02. Vikersund/NOR    HS 240 Einzel
+OL,22,B13.03. Oslo/NOR         HS 134 Einzel
 OL,23,D]G770 <- ]bersicht     Spenden -> 890
 PN,77604
 SC,0004
@@ -72,9 +72,8 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 4/4
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,G13.03. Oslo/NOR         HS 134 Einzel
-OL,5,B14.03. Oslo/NOR         HS 134 Einzel
-OL,6,G19.03. Planica/SLO      HS 240 Einzel
-OL,7,B20.03. Planica/SLO      HS 240 Team
-OL,8,G21.03. Planica/SLO      HS 240 Einzel
+OL,4,G14.03. Oslo/NOR         HS 134 Einzel
+OL,5,B19.03. Planica/SLO      HS 240 Einzel
+OL,6,G20.03. Planica/SLO      HS 240 Team
+OL,7,B21.03. Planica/SLO      HS 240 Einzel
 OL,23,D]G770 <- ]bersicht     Spenden -> 890
