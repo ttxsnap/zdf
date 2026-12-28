@@ -4,23 +4,27 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D      Ski Alpin
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,3,
 OL,4,BWeltcup - Gosau/AUT (28.12.)
 OL,5,BRiesenslalom
-OL,6,E1. Lauf (58 von 71)
+OL,6,BEndstand nach 2 Durchg{ngen:
 OL,7,B                              Zeit/Min.
-OL,8,G 1.Z.Ljutic          CRO        1:06,56
-OL,9,G 2.J.Scheib          AUT        1:06,95
-OL,10,G 3.N.O'Brien         USA        1:07,03
-OL,11,G 4.M.Shiffrin        USA        1:07,04
-OL,12,G 5.P.Vlhova          SVK        1:07,10
-OL,13,G 5.S.Goggia          ITA        1:07,10
-OL,14,G 7.V.Kasper          SUI        1:07,21
-OL,15,G 8.L.Della Mea       ITA        1:07,23
-OL,16,G 9.M.Holtmann        NOR        1:07,28
-OL,17,G10.A.Robinson        NZL        1:07,40
+OL,8,G 1.Z.Ljutic          CRO        2:14,31
+OL,9,G 2.A.Robinson        NZL          +0,23
+OL,10,G 3.V.Kasper          SUI          +0,43
+OL,11,G 4.A.Trocker         ITA          +0,54
+OL,12,G 5.C.Rast            SUI          +0,63
+OL,13,G 6.F.Gritsch         AUT          +0,66
+OL,14,G 7.B.Richardson      CAN          +0,67
+OL,15,G 8.J.Scheib          AUT          +0,81
+OL,16,G 8.M.Holtmann        NOR          +0,81
+OL,17,G10.T.Stjernesund     NOR          +0,93
 OL,18,G  .
-OL,19,C16.L.D}rr            GER        1:07,69
-OL,20,C18.E.Aicher          GER        1:07,79
-OL,21,C28.J.Fritz           GER        1:08,39
-OL,22,C33.F.Dorigo          GER        1:08,93
+OL,19,C14.L.D}rr            GER          +1,35
+OL,20,C22.J.Fritz           GER          +2,03
+OL,21,C29.E.Aicher          GER            DNF
+OL,22,
 OL,23,D]G770 <-         Weltcupst{nde -> 781
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

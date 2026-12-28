@@ -6,20 +6,21 @@ CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT 5.1
-OL,7,P00000FAlpiner Ski-Weltcup
-OL,8,      FSuper-G M{nner
-OL,9,       ]bertragung aus
-OL,10,       Bormio/Italien
-OL,12,C12:50FAlpiner Ski-Weltcup
-OL,13,      FSlalom Frauen, 1. Lauf
-OL,14,       Zusammenfassung aus
-OL,15,       Gosau/\sterreich
-OL,17,C13:00FAlpiner Ski-Weltcup
-OL,18,      FSlalom Frauen, 2. Lauf
-OL,19,       ]bertragung aus
-OL,20,       Gosau/\sterreich
+OL,4,  10:35 - 11:15 Uhr          EXVPSX1035G
+OL,5,FFNotruf Hafenkante
+OL,6,FFEntgleisungCUT AD
+OL,8, Eva wird am fr}hen Morgen auf Richard
+OL,9, Drewitz aufmerksam, der seine verletzte
+OL,10, Frau Annette ins EKH bringt. Richard
+OL,11, zufolge ist sie angegriffen und }ber-
+OL,12, fallen worden.
+OL,14,FDie Ermittlungen f}hren zu Hadi, einem
+OL,15,FMitarbeiter von Annette, dem sie am Tag
+OL,16,Fzuvor gek}ndigt hat. War der ]berfall
+OL,17,Fein Racheakt? Als Eva H{matome und {l-
+OL,18,Ftere Verletzungen bei der verwirrten
+OL,19,Fund latent aggressiven Patientin ent-
+OL,20,Fdeckt, hat sie einen anderen Verdacht.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,35602
@@ -29,11 +30,16 @@ CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
 OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT 5.1
-OL,7, Alpiner Ski-Weltcup bei ZDFsportstu-
-OL,8, dio.de: Slalom Frauen, 1. Lauf aus Go-
-OL,9, sau/\sterreich mit Kommentator Julius
-OL,10, Hilfenhaus ab 10.00 Uhr im Livestream
+OL,4,  10:35 - 11:15 Uhr          EXVPSX1035G
+OL,5,FFNotruf Hafenkante
+OL,6,FFEntgleisungCUT AD
+OL,8, Melanie Hansen .... Sanna Englund
+OL,9, Mattes Seeler ..... Matthias Schloo
+OL,10, Franzi Jung ....... R. Harder-Vennewald
+OL,11, Hans Moor ......... Bruno F. Apitz
+OL,12, Wolle ............. Harald Maack
+OL,13, Dr. Jasmin Jonas .. Gerit Kling
+OL,15,FRegie: Oliver Liliensiek
+OL,16,FBuch/Autor: Klaus Arriens, Thomas Wilke
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -6,11 +6,11 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 28. Dezember
-OL,5, 22:55  Stockholm Bloodbath
+OL,5, 23:05  Stockholm Bloodbath
 OL,6,        SWE/DK/2024
-OL,7,F01:15  Gropiusstadt Supernova
+OL,7,F01:25  Gropiusstadt Supernova
 OL,8,       FDrama D/2026
-OL,9, 02:25  Stockholm Bloodbath
+OL,9, 02:35  Stockholm Bloodbath
 OL,10,        SWE/DK/2024
 OL,11,       CDienstag, 29. Dezember
 OL,12,F23:00  James Bond 007 - Stirb an einem
@@ -22,7 +22,7 @@ OL,17,        Sp{tlese
 OL,18,        Krimi D/2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|ITmJQHfj|iToj@HfJqJAHfRqKBHfbtjQHF@
+OL,26,@}Ha|ITmJQHfj|iToj@HfJqJAHfRqKBHFhtjQHF@
 OL,26,Atk@HfB|IXxJPHfJxkPHfb
 PN,74702
 SC,0002
@@ -112,6 +112,16 @@ OL,4,       CMontag, 4. Januar
 OL,5, 01:45  The Equalizer 3 - The Final
 OL,6,        Chapter
 OL,7,        USA/2023
+OL,8,       CSamstag, 9. Januar
+OL,9,F12:15  Venus im vierten Haus
+OL,10,       FLiebeskom|die
+OL,11,       FLiebeskom|die D/2018
+OL,12, 13:40  Rosamunde Pilcher: Liebe ist
+OL,13,        unberechenbar
+OL,14,        Nach der Kurzgeschichte: "The
+OL,15,        Dashing White Sergeant"
+OL,16,        Liebesfilm D/2022
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiBmj@HfbmkAHfR
+OL,26,@}HaqiBmj@HfbmkAHfRqiDqJIHfJtjIHF`tkJHFH
+OL,26,A

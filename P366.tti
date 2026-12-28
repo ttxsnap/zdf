@@ -1,43 +1,31 @@
 DE,ZDF HD
-PN,36601
-SC,0001
+PN,36600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,1,D]G ZDFtextA  ]G        Morgen
 OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  23:00 - 01:05 Uhr          EXVPSX2300G
-OL,5,FFJames Bond 007 - Stirb an einem
-OL,6,FFanderen Tag
-OL,7,FFUSA/2002CUT AD 5.1 2K
-OL,9, In Nordkorea t|tet James Bond Oberst
-OL,10, Moon, der Waffen gegen afrikanische
-OL,11, Blutdiamanten tauscht, und verletzt
-OL,12, dessen Handlanger Zao schwer.
-OL,14,FKurz darauf ger{t Bond in Gefangen-
-OL,15,Fschaft und wird nach 14 Monaten gegen
-OL,16,Fden von den Briten festgenommenen Zao
-OL,17,Fausgetauscht.
+OL,4,  22:30 - 23:00 Uhr          EXVPSX2230G
+OL,5,FFheute journal
+OL,6,FFWetterCUT
+OL,7,
+OL,8, Informativ, hintergr}ndig, analytisch:
+OL,9, die Nachrichten des Tages aus Deutsch-
+OL,10, land und der Welt. Mit Berichten, Re-
+OL,11, portagen und Interviews aus Politik,
+OL,12, Gesellschaft und Kultur.
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  23:00 - 01:05 Uhr          EXVPSX2300G
-OL,5,FFJames Bond 007 - Stirb an einem
-OL,6,FFanderen Tag
-OL,7,FFUSA/2002CUT AD 5.1 2K
-OL,9, James Bond ........ Pierce Brosnan
-OL,10, Jinx .............. Halle Berry
-OL,11, Gustav Graves ..... Toby Stephens
-OL,12, Miranda Frost ..... Rosamund Pike
-OL,13, Zao ............... Rick Yune
-OL,14, M ................. Judi Dench
-OL,16,FRegie: Lee Tamahori
-OL,17,FBuch/Autor: Neal Purvis, Robert Wade
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

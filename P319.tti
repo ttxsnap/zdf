@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,31900
-SC,0000
+PN,31901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Montag, 28. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  04:45 - 05:30 Uhr          EXVPSX0445G
-OL,5,FFBares f}r Rares - Lieblingsst}cke
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Horst Lichter, seine Experten und H{nd-
-OL,9, ler pr{sentieren und kommentieren ihre
-OL,10, "Lieblingsst}cke" aus den vergangenen
-OL,11, Sendungen.
-OL,12,
-OL,13,FOb antikes Rollsiegel oder skurriler
-OL,14,FSperrm}llfund: Die drei Experten von
-OL,15,F"Bares f}r Rares" bewerten alle Objekte
-OL,16,Fmit Sachverstand und Liebe zum Detail.
-OL,17,FDie sch|nsten und skurrilsten Exponate
-OL,18,Fstellen sie jetzt noch einmal vor.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  02:35 - 05:00 Uhr          EEVPSE0225G
+OL,5,FFStockholm Bloodbath
+OL,6,FFSWE/DK/2024CUT AD 5.1 2K
+OL,8, Als im Jahr 1520 die Familie der schwe-
+OL,9, dischen Schwestern Anne und Freja von
+OL,10, d{nischen S|ldner ermordet wird, f}hrt
+OL,11, sie ihr Rachefeldzug bis zu dem tyran-
+OL,12, nischen D{nenk|nig Christian II.
+OL,14,FVor dem Hintergrund einer d}steren Int-
+OL,15,Frige von Christian II. und seinen An-
+OL,16,Fh{ngern im belagerten Stockholm entwi-
+OL,17,Fckelt sich die Rachemission der beiden
+OL,18,FSchwestern zum ]berlebens- und Frei-
+OL,19,Fheitskampf.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  02:35 - 05:00 Uhr          EEVPSE0225G
+OL,5,FFStockholm Bloodbath
+OL,6,FFSWE/DK/2024CUT AD 5.1 2K
+OL,8, Anne Eriksson ..... Sophie Cookson
+OL,9, Freija Eriksson ... Alba August
+OL,10, Kristian II. ...... Claes Bang
+OL,11, K. Gyllenstierna .. Emily Beecham
+OL,12, Gustave Trolle .... Jakob Oftebro
+OL,13, Didrik Slagheck ... Mikkel B. F|lsgaard
+OL,15,FRegie: Mikael Hafstr|m
+OL,16,FBuch/Autor: Erlend Loe, Nora Landsr|d
+OL,17,FKamera: P{r M. Ekberg
+OL,18,FSchnitt: Rickard Krantz
+OL,19,FMusik: Steffen Thum
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@uDP`o|wDHPzpxDRdo|

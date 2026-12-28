@@ -1,45 +1,31 @@
 DE,ZDF HD
-PN,35501
-SC,0001
+PN,35500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,1,D]G ZDFtextA  ]G        Morgen
 OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  10:35 - 11:15 Uhr          EXVPSX1035G
-OL,5,FFNotruf Hafenkante
-OL,6,FFEntgleisungCUT AD
-OL,8, Eva wird am fr}hen Morgen auf Richard
-OL,9, Drewitz aufmerksam, der seine verletzte
-OL,10, Frau Annette ins EKH bringt. Richard
-OL,11, zufolge ist sie angegriffen und }ber-
-OL,12, fallen worden.
-OL,14,FDie Ermittlungen f}hren zu Hadi, einem
-OL,15,FMitarbeiter von Annette, dem sie am Tag
-OL,16,Fzuvor gek}ndigt hat. War der ]berfall
-OL,17,Fein Racheakt? Als Eva H{matome und {l-
-OL,18,Ftere Verletzungen bei der verwirrten
-OL,19,Fund latent aggressiven Patientin ent-
-OL,20,Fdeckt, hat sie einen anderen Verdacht.
+OL,4,  09:05 - 10:35 Uhr          EXVPSX0905G
+OL,5,FFVolle Kanne - Service t{glichCUT
+OL,6,
+OL,7,V(FGast: Ingrid K}hne
+OL,8,   Kabarettistin
+OL,9,V(FKarpfen im Bierteig
+OL,10,   Rezeptvorschlag von Mario Kotaska
+OL,11,V(FVerbrennungen durch Feuerwerk
+OL,12,   Verletzungen bei Kindern behandeln
+OL,13,V(FBest of Streaming-Tipps
+OL,14,   Film- und Serien-Highlights 2026
+OL,15,
+OL,16,FModeration: Nadine Kr}ger
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  10:35 - 11:15 Uhr          EXVPSX1035G
-OL,5,FFNotruf Hafenkante
-OL,6,FFEntgleisungCUT AD
-OL,8, Melanie Hansen .... Sanna Englund
-OL,9, Mattes Seeler ..... Matthias Schloo
-OL,10, Franzi Jung ....... R. Harder-Vennewald
-OL,11, Hans Moor ......... Bruno F. Apitz
-OL,12, Wolle ............. Harald Maack
-OL,13, Dr. Jasmin Jonas .. Gerit Kling
-OL,15,FRegie: Oliver Liliensiek
-OL,16,FBuch/Autor: Klaus Arriens, Thomas Wilke
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,36 +1,30 @@
 DE,ZDF HD
-PN,17801
-SC,0001
+PN,17800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,1,D]G ZDFtext  ]D     Aussichten
 OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,3,
 OL,4,GAm Donnerstag (Silvester) im S}den
-OL,5,Gl{nger anhaltender Regen, im Bergland
-OL,6,Gteils bis in mittlere Lagen in Schnee
-OL,7,G}bergehend. Sonst wechselnd bis stark
-OL,8,Gbew|lkt und Regen-, Schneeregen- und
-OL,9,GGraupelschauer, im Bergland Schnee. Im
-OL,10,GNordwesten kurze Gewitter.
-OL,11,GH|chsttemperaturen 5 bis 11 Grad, in
-OL,12,GHochlagen um 3 Grad. M{~iger
-OL,13,GS}dwestwind, vor allem im S}den sowie
-OL,14,Gim Bergland und an der See starke bis
-OL,15,Gst}rmische B|en.  In der Nacht zum
-OL,16,GFreitag wechselnde Bew|lkung und
-OL,17,Ggebietsweise Regen- und
-OL,18,GSchneeregenschauer, im Bergland
-OL,19,GSchnee. An der Nordsee kurze
-OL,20,GGraupelgewitter.
+OL,5,Ganhaltender Regen, im h|heren Bergland
+OL,6,Gteils in Schnee }bergehend. Sonst
+OL,7,Gwechselnd bew|lkt und Regen-,
+OL,8,GSchneeregen- und Graupelschauer. An
+OL,9,Gder Nordsee kurze Gewitter. Temperatur
+OL,10,G5 bis 10 Grad, in Hochlagen um 3 Grad.
+OL,11,GM{~iger S}dwestwind, vor allem im
+OL,12,GS}den sowie im Bergland und an der See
+OL,13,Gstarke bis st}rmische B|en.  In der
+OL,14,GNacht zum Freitag Regen- und
+OL,15,GSchneeregenschauer, im Bergland
+OL,16,GSchnee, an den Alpen bis in Tallagen
+OL,17,GSchneef{lle. An der Nordsee kurze
+OL,18,GGewitter. Bei Tiefstwerten von +4 bis
+OL,19,G-1 Grad Gl{tte m|glich. Im Bergland
+OL,20,Gund an der See windig mit teils
+OL,21,Gst}rmischen B|en.
+OL,22,
 OL,23,D]G170 <-          ]DPollenflug -> 179
-PN,17802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GBei Tiefstwerten zwischen +5 und -2
-OL,5,GGrad streckenweise Gl{tte. Im Bergland
-OL,6,Gund an der See anhaltend windig mit
-OL,7,Gteils st}rmischen B|en.
-OL,23,D]G170 <-          ]DPollenflug -> 179
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

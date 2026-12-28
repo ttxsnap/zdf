@@ -57,6 +57,25 @@ PN,48904
 SC,0004
 PS,8240
 CT,8,T
+OL,1,D]G ZDFtext  B]D     Fu~ball      D 6/6
+OL,2,D]G  Sport  D]G Nat.League C - Frauen
+OL,4,BGruppe 6
+OL,6,BDienstag, 2.M{rz
+OL,7,GArmenien      -GKasachstan
+OL,8,GUngarn        -GKosovo
+OL,9,BSamstag, 6.M{rz
+OL,10,GMontenegro    -GArmenien
+OL,11,GT}rkei        -GKosovo
+OL,12,GUngarn        -GSlowenien
+OL,19,B 1.Kosovo         0  0  0  0   0:0    0
+OL,20,G 1.Armenien       0  0  0  0   0:0    0
+OL,21,G 1.Kasachstan     0  0  0  0   0:0    0
+OL,22,G 1.Montenegro     0  0  0  0   0:0    0
+OL,23,D]G470 <-              Gruppe E -> 491
+PN,48905
+SC,0004
+PS,8240
+CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 4/4
 OL,2,D]G  Sport  D]G Nat.League B - Frauen
 OL,4,BGruppe 4

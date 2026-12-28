@@ -11,18 +11,21 @@ OL,6, 09:05 Volle Kanne - Service t{glich
 OL,7,      CUTG..........................G306
 OL,8,F10:30 Notruf Hafenkante ...........F307
 OL,9,      FWackeldackelCUT AD
-OL,10,C11:15 ZDFsportstudio live .........C320
-OL,11,      CWintersport UT AD 5.1
+OL,10, 11:15 ZDFsportstudio live .........G320
+OL,11,       WintersportCUT AD 5.1
 OL,12,F14:10 Am Limit - Skistars hautnah  F308
 OL,13,      FUnter DruckCUT
 OL,14, 14:55 ZDFheuteCUT
-OL,15,
-OL,16,
+OL,15,F14:57 ZDFsportstudio live .........F320
+OL,16,      FWintersportCUT AD 5.1
 OL,17,
 OL,18,
 OL,19,
 OL,20,
-OL,23,D]G300 <-       A]Gab 14:57 Uhr -> 302G
+OL,21,
+OL,22,
+OL,23,D]G300 <-       A]Gab 19:00 Uhr -> 302G
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
