@@ -1,42 +1,31 @@
 DE,ZDF HD
-PN,35401
-SC,0001
+PN,35400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
-OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(F[nderungen an der Zapfs{ule
-OL,8,   Der Spritpreisdeckel kommt
-OL,9,V(FMOMA-Reporter: Illegale B|ller
-OL,10,   Silvesterfeuerwerk
-OL,11,V(FWirtschaftsausblick 2027
-OL,12,   Gespr{ch mit Catarina dos Santos, CDU
-OL,13,V(FDas Altersvorsorgedepot kommt
-OL,14,   Gespr{ch mit Matthias Wolf, ivwK|ln
-OL,15,V(FAktuelle Lage in der Ukraine
-OL,16,   Liveschalte mit Mariia Federova
-OL,17,V(FHandy und Computer sch}tzen
-OL,18,   Vom Chaos Communication Congress
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  09:05 - 10:35 Uhr          EXVPSX0905G
+OL,5,FFVolle Kanne - Service t{glichCUT
+OL,6,
+OL,7,V(FGast: Ingrid K}hne
+OL,8,   Kabarettistin
+OL,9,V(FKarpfen im Bierteig
+OL,10,   Rezeptvorschlag von Mario Kotaska
+OL,11,V(FVerbrennungen durch Feuerwerk
+OL,12,   Verletzungen bei Kindern behandeln
+OL,13,V(FBest of Streaming-Tipps
+OL,14,   Film- und Serien-Highlights 2026
+OL,15,
+OL,16,FModeration: Nadine Kr}ger
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
-OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(FMein Bild - mein Jahr
-OL,8,   Zuschaueraktion
-OL,9,V(FMorgensterne
-OL,10,   Die besten MOMA-Musikacts 2026
-OL,11,V(FModeration:
-OL,12,   Anna Planken und Sven Lorig
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@odFMOh
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,31 +1,47 @@
 DE,ZDF HD
-PN,31700
-SC,0000
+PN,31701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  18:55 - 19:00 Uhr          EXVPSX1855G
-OL,5,FFAktion Mensch - Gl}ckszahlen der Woche
-OL,6,CCUT
-OL,7,
-OL,8, Die Aktion Mensch hat sich auch in die-
-OL,9, sem Jahr f}r Kinder und Jugendliche mit
-OL,10, und ohne Behinderung eingesetzt - damit
-OL,11, alle die Chance haben, ihr Leben
-OL,12, selbstbestimmt zu gestalten.
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  01:15 - 02:25 Uhr          EXVPSX0115G
+OL,5,FFGropiusstadt Supernova
+OL,6,FFDrama D/2026CUT AD
+OL,8, Silvesternacht in der Berliner Gropius-
+OL,9, stadt: Drei junge Menschen stehen vor
+OL,10, Entscheidungen, die ihr Leben ver{ndern
+OL,11, k|nnten. Als ein Bruder verschwindet,
+OL,12, beginnt ein Wettlauf gegen die Zeit.
+OL,14,FTarik soll abgeschoben werden, Stella
+OL,15,Ferh{lt die Chance auf eine Schauspiel-
+OL,16,Fausbildung im Ausland. Luan versucht,
+OL,17,Fbeides zusammenzuhalten. Nach einem
+OL,18,Fmissgl}ckten ]berfall ger{t das Viertel
+OL,19,Fin Unruhe, und seine Angst w{chst.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdPaOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  01:15 - 02:25 Uhr          EXVPSX0115G
+OL,5,FFGropiusstadt Supernova
+OL,6,FFDrama D/2026CUT AD
+OL,8, Luan .............. Mo Issa
+OL,9, Stella ............ Berfin S|nmez
+OL,10, Tarik ............. Walid Al-Atiyat
+OL,11, Hamza ............. Asad Schwarz
+OL,12, Familienvater ..... Bryan Kaime Lomuria
+OL,13, und andere
+OL,15,FRegie: Ben Voit
+OL,16,FBuch/Autor: Ben Voit
+OL,17,FKamera: Konrad Waldmann
+OL,18,FSchnitt: Benedikt Strick
+OL,19,FMusik: No Bloom Now
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

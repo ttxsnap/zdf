@@ -3,22 +3,22 @@ PN,35900
 SC,0000
 PS,8240
 OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  17:00 - 17:29 Uhr          EEVPSE1115G
-OL,5,FFDie besten Wintersport-Momente 2026
-OL,6,FFFilm von Henrik DiekertCUT
-OL,7,
-OL,8, Triumphe und Niederlagen des Winters
-OL,9, 2026 - von Sportlerinnen und Sportlern
-OL,10, so pers|nlich erz{hlt wie selten zuvor.
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  16:00 - 19:00 Uhr          EXVPSX1600G
+OL,5,FFZDFsportstudio liveCUT AD 5.1
+OL,6,
+OL,7,C16:00FVierschanzentournee (AD)
+OL,8,      FWeltcup Skispringen, M{nner 1.DG
+OL,9,       ]bertragung aus
+OL,10,       Oberstdorf
 OL,11,
-OL,12,FIm zweiten Teil des gro~en ZDF-Sport-
-OL,13,FJahresr}ckblicks erleben sie noch ein-
-OL,14,Fmal, wie sich ihre Tr{ume bei den Olym-
-OL,15,Fpischen Winterspielen und bei den Pa-
-OL,16,Fralympics in Norditalien erf}llt haben
-OL,17,F- oder wie sie zerplatzt sind.
+OL,12,C17:35FVierschanzentournee (AD)
+OL,13,      FWeltcup Skispringen, M{nner 2.DG
+OL,14,       ]bertragung aus
+OL,15,       Oberstdorf
+OL,16,
+OL,17,
 OL,18,
 OL,19,
 OL,20,
@@ -27,5 +27,5 @@ OL,22,
 OL,23,D]G300 <-                           ->
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@yd@AOh
+OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -23,7 +23,7 @@ OL,17,GAtlanta Falco.-GTampa Bay Bu.    G 9:26
 OL,18,GPittsburgh St.-GCarolina Pan.    G 6:16
 OL,19,GLas Vegas Rai.-GTennessee Ti.    G16:10
 OL,20,GKansas C.Chie.-GS.F.49ers        G20:9
-OL,21,GDallas Cowboys-GJacksonville.    E24:27
+OL,21,GDallas Cowboys-GJacksonville.    G24:30
 OL,22,B28.12.
 OL,23,D]G420 <-                  Tabellen ->
 PN,42502
@@ -32,7 +32,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 27.Dezember
+OL,4,BStand: 28.Dezember
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GBuffalo Bills    15  13  2  0   448:329
@@ -52,10 +52,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 27.Dezember
+OL,4,BStand: 28.Dezember
 OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
-OL,8,GJacksonville J.  15  11  4  0   403:257
+OL,8,GJacksonville J.  15  11  4  0   406:257
 OL,9,GHouston Texans   15   6  9  0   341:309
 OL,10,GIndianap.Colts   15   4 11  0   305:392
 OL,11,GTennessee Tit.   15   3 12  0   298:408
@@ -72,12 +72,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 27.Dezember
+OL,4,BStand: 28.Dezember
 OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       14   8  5  1   314:328
 OL,9,GWashington       15   7  7  1   325:338
-OL,10,GDallas Cowboys   15   5 10  0   432:444
+OL,10,GDallas Cowboys   15   5 10  0   432:447
 OL,11,GPhil.Eagles      15   4 11  0   274:383
 OL,13,BNFC North
 OL,14,F                 Sp   S  N  U    Punkte
@@ -92,7 +92,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 27.Dezember
+OL,4,BStand: 28.Dezember
 OL,6,BNFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GCarolina Panth.  15   9  6  0   422:380

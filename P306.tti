@@ -1,47 +1,31 @@
 DE,ZDF HD
-PN,30601
-SC,0001
+PN,30600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  07:15 - 09:03 Uhr          EXVPSX0715G
-OL,5,FFHeidi
-OL,6,FFFamilienfilm D/CH/FRA/2015CUT AD 5.1
-OL,8, Die elternlose Heidi wird von ihrer
-OL,9, Tante beim Gro~vater auf der Alm unter-
-OL,10, gebracht. Zun{chst will der alte Ein-
-OL,11, siedler nichts mit dem Kind zu tun ha-
-OL,12, ben. Doch das {ndert sich schnell.
-OL,14,FNachdem Heidi sich an das abgeschiedene
-OL,15,FLeben gew|hnt hat, taucht ihre Tante
-OL,16,Fwieder auf und nimmt das M{dchen gegen
-OL,17,Fseinen Willen mit nach Frankfurt. Doch
-OL,18,Fein Leben ohne den Opa, die Berge und
-OL,19,Fden Gei~enpeter macht Heidi krank.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
+OL,5,FFVolle Kanne - Service t{glichCUT
+OL,6,
+OL,7,V(FGast: Susann von Lojewski
+OL,8,   Leiterin ZDF-Studio Nairobi
+OL,9,V(FSekt zu Silvester
+OL,10,   Tipps von Steffen Schindler
+OL,11,V(FChronisches Sodbrennen
+OL,12,   M|glichkeiten zur Behandlung
+OL,13,V(FNairobi bei Nacht
+OL,14,   Was Kenias Hauptstadt zu bieten hat
+OL,15,
+OL,16,FModeration: Nadine Kr}ger
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  07:15 - 09:03 Uhr          EXVPSX0715G
-OL,5,FFHeidi
-OL,6,FFFamilienfilm D/CH/FRA/2015CUT AD 5.1
-OL,8, Heidi ............. Anuk Steffen
-OL,9, Alm|hi ............ Bruno Ganz
-OL,10, Peter ............. Quirin Agrippi
-OL,11, Klara ............. Isabelle Ottmann
-OL,12, F. Rottenmeier .... Katharina Sch}ttler
-OL,13, Gro~mama Sesemann . Hannelore Hoger
-OL,15,FRegie: Alain Gsponer
-OL,16,FBuch/Autor: Petra Volpe
-OL,17,FKamera: Matthias Fleischer
-OL,18,FSchnitt: Michael Schaerer
-OL,19,FMusik: Niki Reiser
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

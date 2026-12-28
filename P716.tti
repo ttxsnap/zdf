@@ -1,46 +1,30 @@
 DE,ZDF HD
-PN,71601
-SC,0001
+PN,71600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 05:10  Hancock
-OL,5,        USA/2008C2K
-OL,6,C06:35  Liebe. Jetzt! Christmas Edition
-OL,7,       CWeihnachtszauber
-OL,8, 06:55  Liebe. Jetzt! Christmas Edition
-OL,9,        Es ist kompliziert
-OL,10,C07:15  Die Sch|ne und das Biest
-OL,11,       CFRA/D/2014 2K
-OL,12, 08:55  Momo
-OL,13,        Deutscher Spielfilm von 1985
-OL,14,        BRD/1985
-OL,15,C10:35  Jagdfieber
-OL,16,       CUSA/2006 2K
-OL,17, 11:55  Jagdfieber 2
-OL,18,        USA/2008C2K
-OL,23,D]G             A]Gab 13:00 Uhr -> 716/2
-PN,71602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 13:00  Jagdfieber 3
-OL,5,        USA/2010C2K
-OL,6,C14:10  Hugo Cabret
-OL,7,       CUSA/2011 5.1 2K
-OL,8, 16:10  Wickie und die starken M{nner
-OL,9,        D/2009
-OL,10,C17:25  Wolkig mit Aussicht auf
-OL,11,       CFleischb{llchen
-OL,12,       CUSA/2009
-OL,13, 18:50  Wolkig mit Aussicht auf
-OL,14,        Fleischb{llchen 2
-OL,15,        USA/2013C2K
-OL,16,C20:15  Die Bestimmung - Divergent
-OL,17,       CUSA/2014 UT AD
-OL,18, 22:20  Die Bestimmung - Insurgent
-OL,19,        USA/2015CUT AD
-OL,23,D]G             A]Gab 00:05 Uhr -> 717
+OL,1,D]G ZDFtext  A]G       zdf_neo
+OL,2,D]GZDFvision  Montag, 28. Dezember
+OL,3,
+OL,4, 05:05  Die Sch|ne und das Biest
+OL,5,        FRA/D/2014C2K
+OL,6,C06:50  Kuck mal wer da spricht!
+OL,7,       CUSA/1989
+OL,8, 08:15  Kuck mal, wer da spricht 2
+OL,9,        USA/1990
+OL,10,C09:30  Kuck mal, wer da jetzt spricht
+OL,11,       CUSA/1993
+OL,12, 11:00  Manhattan Love Story
+OL,13,        USA/2002CUT 2K
+OL,14,C12:40  Julie & Julia
+OL,15,       CUSA/2009 2K
+OL,16, 14:35  Die Bestimmung - Divergent
+OL,17,        USA/2014CUT AD
+OL,18,C16:45  Die Bestimmung - Insurgent
+OL,19,       CUSA/2015 UT AD
+OL,20, 18:30  Die Bestimmung - Allegiant
+OL,21,        USA/2016CUT AD
+OL,22,
+OL,23,D]G             A]Gab 20:15 Uhr -> 717
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31200
-SC,0000
+PN,31201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  15:30 - 16:15 Uhr          EXVPSX1530G
-OL,5,FFplan b: Ein Meer voller Zukunft
-OL,6,FFL|sungen f}r die Welt unter WasserCUT
-OL,7,
-OL,8, Klimawandel, ]berfischung, zubetonierte
-OL,9, K}sten - der Mensch setzt dem Meer zu.
-OL,10, Wie k|nnen wir den au~ergew|hnlichen
-OL,11, Lebensraum besser sch}tzen?
-OL,12,
-OL,13,FDie Weltmeere sind Klimahelden, sie
-OL,14,Fdienen als Nahrungsquelle und sind
-OL,15,Fwichtig f}r die Artenvielfalt - und sie
-OL,16,Fsind bedroht. Doch dank mariner Schutz-
-OL,17,Fgebiete, Korallenriffen aus dem 3D-Dru-
-OL,18,Fcker oder kleiner Fischhotels gibt es
-OL,19,FHoffnung.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  20:15 - 20:50 Uhr          EXVPSX2015G
+OL,5,FFDie falsche Tochter
+OL,6,FFFluchttierCUT AD
+OL,8, Inas Traum ist es, sich in der Welt des
+OL,9, Springreitens einen Namen zu machen.
+OL,10, Aber ihr Ziehvater Leerkamp l{sst sie
+OL,11, nicht an seiner Tochter Rebecca vorbei,
+OL,12, obwohl Ina die bessere Reiterin ist.
+OL,14,FAls der Konflikt auf einem Turnier es-
+OL,15,Fkaliert, erkennt Ina, dass sie auf dem
+OL,16,FLeerkamp-Hof keine Zukunft hat. Marco
+OL,17,Fwill sie nach Hohenfelden holen. Dort
+OL,18,Fversucht seine Mutter Cora, Besitzerin
+OL,19,Fdes Gest}ts, neue Kunden zu gewinnen.
+OL,20,FDenn Hohenfelden steht vor dem Aus.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  20:15 - 20:50 Uhr          EXVPSX2015G
+OL,5,FFDie falsche Tochter
+OL,6,FFFluchttierCUT AD
+OL,8, Ina Hansen ........ Lili Epply
+OL,9, Marco Brun ........ Joshua Hupfauer
+OL,10, Cora Brun ......... Karoline Eichhorn
+OL,11, Robert Leerkamp ... Heino Ferch
+OL,12, Ute Winterfeld .... Margarita Broich
+OL,13, Kurt Polkers ...... J|rg Sch}ttauf
+OL,15,FRegie: Christian Z}bert
+OL,16,FBuch/Autor: Juli Zeh, Lukas Becker
+OL,17,FKamera: Birgit Gudjonsdottir
+OL,18,FSchnitt: Ueli Christen, Mona Br{uer
+OL,19,FMusik: Christoph M. Kaiser, Julian Maas
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@yDIRoyTrwXrw

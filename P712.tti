@@ -4,65 +4,63 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 18:00  Das Universum - Eine Reise durch
-OL,5,        Raum und Zeit
-OL,6,        Fremde Welten
-OL,7,C18:45  Das Universum - Eine Reise durch
-OL,8,       CRaum und Zeit
-OL,9,       CErstkontakt
-OL,10, 19:30  Das Universum - Eine Reise durch
-OL,11,        Raum und Zeit
-OL,12,        Der Anfang
-OL,13,C20:15  Eine Reise durch das
-OL,14,       CSonnensystem UT
-OL,15,       CWundersame Welten
-OL,16, 21:00  Eine Reise durch das
-OL,17,        SonnensystemCUT
-OL,18,        Eisige Welten
-OL,23,D]G             A]Gab 21:45 Uhr -> 712/2
+OL,2,D]GZDFvision  Montag, 28. Dezember
+OL,4, 16:30  Retro Battles - Die Trends der
+OL,5,        90erCUT
+OL,6,        Tamagotchi, Grunge & Co.
+OL,7,C17:15  Retro Battles - Die Trends der
+OL,8,       C80er UT
+OL,9,       CPopper, Tennis & Co.
+OL,10, 18:00  Retro Battles - Die Trends der
+OL,11,        80erCUT
+OL,12,        Zauberw}rfel, Aerobic & Co.
+OL,13,C18:45  Vikings - Legend{re K|nige UT
+OL,14,       CDie Vereinigung D{nemarks
+OL,15, 19:30  Vikings - Legend{re K|nigeCUT
+OL,16,        Der Verrat
+OL,17,C20:15  Vikings - Legend{re K|nige UT
+OL,18,       CDer Griff nach England
+OL,23,D]G             A]Gab 21:00 Uhr -> 712/2
+OL,26,@lDKVOhoDKVOhrDKVOhuDHPOhwDHPOhyDHPOh
+OL,26,A
 PN,71202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 21:45  Eine Reise durch das
-OL,5,        SonnensystemCUT
-OL,6,        Sturmwelten
-OL,7,C22:30  Eine Reise durch das
-OL,8,       CSonnensystem UT
-OL,9,       CDunkle Welten
-OL,10, 23:15  Eine Reise durch das
-OL,11,        SonnensystemCUT
-OL,12,        Vulkanwelten
-OL,13,C00:00  Zwergplanet Pluto - Entdeckung
-OL,14,       Ceiner fernen Welt
-OL,15, 00:45  Gef{hrlicher Weltraumschrott
-OL,16,        Auf Kollisionskurs mit
-OL,17,        Satelliten
-OL,18,C01:25  Asteroiden - Gefahr aus dem All
-OL,19,       CUT
+OL,2,D]GZDFvision  Montag, 28. Dezember
+OL,4, 21:00  Vikings - Legend{re K|nigeCUT
+OL,5,        Die Eroberung
+OL,6,C21:40  Vikings - Legend{re K|nige UT
+OL,7,       CDas Nordseereich
+OL,8, 22:25  Vikings - Legend{re K|nigeCUT
+OL,9,        Der Bruderkampf
+OL,10,C23:10  Tatort Mittelalter
+OL,11,       CSchockierende Gewalt
+OL,12, 23:55  Tatort Mittelalter
+OL,13,        R{uber und Pl}nderer
+OL,14,C00:40  Terra X
+OL,15,       CEin Tag im Mittelalter UT
+OL,16, 01:25  Geschichte der LiebeCUT
+OL,17,        Steinzeit - Am Anfang war die
+OL,18,        Lust
 OL,23,D]G             A]Gab 02:10 Uhr -> 712/3
-OL,26,@zdISOh
+OL,26,@lDHPOhnDHPOhpDHPOh
 PN,71203
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
-OL,2,D]GZDFvision  Sonntag, 27. Dezember
-OL,4, 02:10  planet e.: Weltraumschrott -
-OL,5,        Gefahr aus dem AllCUT
-OL,6,C02:40  Infinity - Geheimnisse des
-OL,7,       CKosmos UT
-OL,8,       CIst das Universum unendlich?
-OL,9, 03:25  Infinity - Geheimnisse des
-OL,10,        KosmosCUT
-OL,11,        R{tselhafte Ph{nomene
-OL,12,C04:05  Infinity - Geheimnisse des
-OL,13,       CKosmos UT
-OL,14,       CWie entsteht das Universum?
-OL,15, 04:50  Mysterien des Weltalls
-OL,16,        Sind wir alle Aliens?
-OL,23,D]G             A]Gab 05:35 Uhr -> 713
-OL,26,@ldQcOhndHQOhqdHQOhtdHQOh
+OL,2,D]GZDFvision  Montag, 28. Dezember
+OL,4, 02:10  Geschichte der LiebeCUT
+OL,5,        Antike - Sex und Macht
+OL,6,C02:55  Geschichte der Liebe UT
+OL,7,       CMittelalter - Verbotene Begierde
+OL,8, 03:40  Geschichte der LiebeCUT
+OL,9,        Aufkl{rung - Die Macht der
+OL,10,        Gef}hle
+OL,11,C04:25  Geschichte der Liebe UT
+OL,12,       CModerne - Die Sexuelle Befreiung
+OL,13, 05:10  Geschichte des EssensCUT
+OL,14,        Von der Notwendigkeit zum Genuss
+OL,23,D]G             A]Gab 05:55 Uhr -> 713

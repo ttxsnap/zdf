@@ -1,30 +1,36 @@
 DE,ZDF HD
-PN,17800
-SC,0000
+PN,17801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,3,
-OL,4,GAm Donnerstag im S}dosten stark
-OL,5,Gbew|lkt, regnerisch, im h|heren
-OL,6,GBergland Schnee. Sonst wechselnd bis
-OL,7,Gstark bew|lkt, zeit- und gebietsweise
-OL,8,Gschauerartige Niederschl{ge, in
-OL,9,Gkr{ftigeren Schauern bis in mittlere
-OL,10,GLagen teils mit Schnee. Im
-OL,11,GNordseeumfeld geringes Gewitterrisiko.
-OL,12,GH|chsttemperaturen bei 4 bis 10 Grad.
-OL,13,GM{~iger, vor allem im Bergland und an
-OL,14,Gder See in B|en starker bis
-OL,15,Gst}rmischer S}dwestwind, exponiert
-OL,16,Gteils schwere Sturmb|en.  In der Nacht
-OL,17,Gzum Freitag wechselnde Bew|lkung und
-OL,18,Ggebietsweise schauerartige
-OL,19,GNiederschl{ge, im h|heren Bergland
-OL,20,GSchnee. Am Alpenrand langsam
-OL,21,Gabziehende Niederschl{ge. Tiefstwerte
-OL,22,Gzwischen +5 und -2 Grad.
+OL,4,GAm Donnerstag (Silvester) im S}den
+OL,5,Gl{nger anhaltender Regen, im Bergland
+OL,6,Gteils bis in mittlere Lagen in Schnee
+OL,7,G}bergehend. Sonst wechselnd bis stark
+OL,8,Gbew|lkt und Regen-, Schneeregen- und
+OL,9,GGraupelschauer, im Bergland Schnee. Im
+OL,10,GNordwesten kurze Gewitter.
+OL,11,GH|chsttemperaturen 5 bis 11 Grad, in
+OL,12,GHochlagen um 3 Grad. M{~iger
+OL,13,GS}dwestwind, vor allem im S}den sowie
+OL,14,Gim Bergland und an der See starke bis
+OL,15,Gst}rmische B|en.  In der Nacht zum
+OL,16,GFreitag wechselnde Bew|lkung und
+OL,17,Ggebietsweise Regen- und
+OL,18,GSchneeregenschauer, im Bergland
+OL,19,GSchnee. An der Nordsee kurze
+OL,20,GGraupelgewitter.
 OL,23,D]G170 <-          ]DPollenflug -> 179
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,4,GBei Tiefstwerten zwischen +5 und -2
+OL,5,GGrad streckenweise Gl{tte. Im Bergland
+OL,6,Gund an der See anhaltend windig mit
+OL,7,Gteils st}rmischen B|en.
+OL,23,D]G170 <-          ]DPollenflug -> 179

@@ -1,65 +1,31 @@
 DE,ZDF HD
-PN,35701
-SC,0001
+PN,35700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/3
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  11:15 - 19:00 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT AD 5.1
-OL,7,P00000FAlpiner Ski-Weltcup
-OL,8,      FAbfahrt M{nner
-OL,9,       ]bertragung aus
-OL,10,       Bormio/Italien
-OL,12,C12:50FAlpiner Ski-Weltcup
-OL,13,      FRiesenslalom Frauen, 2. Lauf
-OL,14,       ]bertragung aus
-OL,15,       Gosau/\sterreich
-OL,17,C15:00FVierschanzentournee (AD)
-OL,18,      FWeltcup Skispringen, Frauen 1.DG
-OL,19,       ]bertragung aus
-OL,20,       Oberstdorf
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  14:15 - 15:00 Uhr          EXVPSX1415G
+OL,5,FFDie K}chenschlacht - Lieblingsgerichte
+OL,6,
+OL,7, In der "K}chenschlacht"-Ausgabe "Lieb-
+OL,8, lingsgerichte" werden die leckersten
+OL,9, und au~ergew|hnlichsten Gerichte der
+OL,10, zur}ckliegenden Sendungen zusammenge-
+OL,11, stellt.
+OL,12,
+OL,13,FDiese werden von Juroren und Moderato-
+OL,14,Fren kommentiert. Dazu bringen sie je-
+OL,15,Fweils ihre pers|nliche Top drei mit und
+OL,16,Fschauen sich die Zubereitung und auch
+OL,17,Fdie Bewertung gemeinsam noch einmal an.
+OL,18,FSie geben Tipps und verraten den einen
+OL,19,Foder anderen Kochtrick.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/3
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  11:15 - 19:00 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT AD 5.1
-OL,7,C16:00FVierschanzentournee (AD)
-OL,8,      FWeltcup Skispringen, Frauen 2.DG
-OL,9,       ]bertragung aus
-OL,10,       Oberstdorf
-OL,12,C17:30FVierschanzentournee
-OL,13,      FWeltcup Skispringen, M{. Quali
-OL,14,       ]bertragung aus
-OL,15,       Oberstdorf
-OL,17, Alpiner Ski-Weltcup bei ZDFsportstu-
-OL,18, dio.de: Riesenslalom Frauen, 1. Lauf
-OL,19, aus Gosau/\sterreich mit Kommentator
-OL,20, Julius Hilfenhaus ab 10.00 Uhr im Live-
-OL,21, stream
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35703
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 3/3
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  11:15 - 19:00 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT AD 5.1
-OL,7, Vierschanzentournee bei ZDFsportstu-
-OL,8, dio.de: Weltcup Skispringen, Qualifika-
-OL,9, tion Frauen aus Oberstdorf mit Kommen-
-OL,10, tatorin Eike Papsdorf und Co-Kommenta-
-OL,11, tor Severin Freund ab 13.30 Uhr im Li-
-OL,12, vestream
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

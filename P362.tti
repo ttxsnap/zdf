@@ -4,23 +4,23 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  20:15 - 20:50 Uhr          EXVPSX2015G
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  20:15 - 21:00 Uhr          EXVPSX2015G
 OL,5,FFDie falsche Tochter
-OL,6,FFFluchttierCUT AD
-OL,8, Inas Traum ist es, sich in der Welt des
-OL,9, Springreitens einen Namen zu machen.
-OL,10, Aber ihr Ziehvater Leerkamp l{sst sie
-OL,11, nicht an seiner Tochter Rebecca vorbei,
-OL,12, obwohl Ina die bessere Reiterin ist.
-OL,14,FAls der Konflikt auf einem Turnier es-
-OL,15,Fkaliert, erkennt Ina, dass sie auf dem
-OL,16,FLeerkamp-Hof keine Zukunft hat. Marco
-OL,17,Fwill sie nach Hohenfelden holen. Dort
-OL,18,Fversucht seine Mutter Cora, Besitzerin
-OL,19,Fdes Gest}ts, neue Kunden zu gewinnen.
-OL,20,FDenn Hohenfelden steht vor dem Aus.
+OL,6,FFShowtimeCUT AD
+OL,8, Als die Investorengruppe EDEN auf-
+OL,9, taucht, sind f}r einen Moment die
+OL,10, Feindschaften auf Hohenfelden verges-
+OL,11, sen. Versuche, das Kapital zur Rettung
+OL,12, des Hofes aufzutreiben, scheitern.
+OL,14,FVerzweifelt schlie~t Ina einen Deal mit
+OL,15,FLeerkamp. Sein Millionenhengst Highlan-
+OL,16,Fder ist unreitbar. Leerkamp gibt Ina
+OL,17,Fdas ben|tigte Geld, wenn es ihr ge-
+OL,18,Flingt, den Hengst zu therapieren, damit
+OL,19,Fer ihn verkaufen kann. Doch Highlander
+OL,20,Fist ver{ngstigter als gedacht.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,36202
@@ -28,11 +28,11 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  20:15 - 20:50 Uhr          EXVPSX2015G
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  20:15 - 21:00 Uhr          EXVPSX2015G
 OL,5,FFDie falsche Tochter
-OL,6,FFFluchttierCUT AD
+OL,6,FFShowtimeCUT AD
 OL,8, Ina Hansen ........ Lili Epply
 OL,9, Marco Brun ........ Joshua Hupfauer
 OL,10, Cora Brun ......... Karoline Eichhorn
@@ -42,7 +42,7 @@ OL,13, Kurt Polkers ...... J|rg Sch}ttauf
 OL,15,FRegie: Christian Z}bert
 OL,16,FBuch/Autor: Juli Zeh, Lukas Becker
 OL,17,FKamera: Birgit Gudjonsdottir
-OL,18,FSchnitt: Ueli Christen, Mona Br{uer
+OL,18,FSchnitt: Mona Br{uer, Ueli Christen
 OL,19,FMusik: Christoph M. Kaiser, Julian Maas
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

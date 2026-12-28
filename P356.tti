@@ -4,23 +4,22 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
-OL,5,FFNotruf Hafenkante
-OL,6,FFWackeldackelCUT AD
-OL,8, Melanie und Mattes sind auf der Suche
-OL,9, nach einem M{dchen, das anscheinend
-OL,10, grundlos die Heckscheibe eines Autos
-OL,11, zertr}mmert und den Fahrer mit einer
-OL,12, Eisenstange attackiert hat.
-OL,14,FDie Polizisten ermitteln und sto~en auf
-OL,15,Ftragische Familienverh{ltnisse. Die 15-
-OL,16,Fj{hrige Anna wird schlie~lich schwer
-OL,17,Fverletzt aufgefunden und ins EKH ge-
-OL,18,Fbracht. Doch Anna ist psychisch labil,
-OL,19,Fund sehr bald steht ein schrecklicher
-OL,20,FVerdacht im Raum.
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT 5.1
+OL,7,P00000FAlpiner Ski-Weltcup
+OL,8,      FSuper-G M{nner
+OL,9,       ]bertragung aus
+OL,10,       Bormio/Italien
+OL,12,C12:50FAlpiner Ski-Weltcup
+OL,13,      FSlalom Frauen, 1. Lauf
+OL,14,       Zusammenfassung aus
+OL,15,       Gosau/\sterreich
+OL,17,C13:00FAlpiner Ski-Weltcup
+OL,18,      FSlalom Frauen, 2. Lauf
+OL,19,       ]bertragung aus
+OL,20,       Gosau/\sterreich
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,35602
@@ -28,19 +27,13 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
-OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
-OL,5,FFNotruf Hafenkante
-OL,6,FFWackeldackelCUT AD
-OL,8, Melanie Hansen .... Sanna Englund
-OL,9, Mattes Seeler ..... Matthias Schloo
-OL,10, Franzi Jung ....... R. Harder-Vennewald
-OL,11, Hans Moor ......... Bruno F. Apitz
-OL,12, Wolf Haller ....... Hannes Hellmann
-OL,13, Wolle ............. Harald Maack
-OL,15,FRegie: Oliver Liliensiek
-OL,16,FBuch/Autor: Andreas Knaup, Johannes
-OL,17,FBetz
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT 5.1
+OL,7, Alpiner Ski-Weltcup bei ZDFsportstu-
+OL,8, dio.de: Slalom Frauen, 1. Lauf aus Go-
+OL,9, sau/\sterreich mit Kommentator Julius
+OL,10, Hilfenhaus ab 10.00 Uhr im Livestream
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

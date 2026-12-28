@@ -5,21 +5,20 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GAm Mittwoch im S}den zun{chst
-OL,5,GAuflockerungen, s}dlich der Donau bis
-OL,6,Gzum Abend trocken. Sonst stark bew|lkt
-OL,7,Gmit Regen, im Nordwesten sp{ter in
-OL,8,GSchauer }bergehend, an der Nordsee
-OL,9,Gvereinzelt kurze Gewitter m|glich.
-OL,10,GErw{rmung auf 6 bis 12 Grad. M{~iger
-OL,11,Gbis frischer, b|ig auffrischender, im
-OL,12,GBergland und an der See teils
-OL,13,Gst}rmischer S}dwestwind, auf
-OL,14,Gexponierten Bergen mit schweren
-OL,15,GSturmb|en.  In der Nacht zum
-OL,16,GDonnerstag in der S}dh{lfte
-OL,17,Gregnerisch, in h|heren Lagen
-OL,18,GSchneefall.
+OL,4,GAm Mittwoch in der Nordwesth{lfte
+OL,5,Gbedeckt und regnerisch, im Nordwesten
+OL,6,Gnachmittags Schauer und vereinzelt
+OL,7,Gkurze Gewitter. S}d|stlich einer Linie
+OL,8,GBaden-Oberfranken meist noch trocken
+OL,9,Gmit ein paar Auflockerungen, s}dlich
+OL,10,Gder Donau teils heiter. Erw{rmung auf
+OL,11,G6 bis 12 Grad. Im S}den schwachwindig,
+OL,12,Gsonst m{~iger bis frischer S}dwestwind
+OL,13,Gmit st}rmischen B|en an der Nordsee
+OL,14,Gund im Bergland.  In der Nacht zum
+OL,15,GDonnerstag langsam s}dostw{rts
+OL,16,Gvorankommender Regen, in Hochlagen
+OL,17,Gteils in Schnee }bergehend.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
 PN,17702
 SC,0002
@@ -27,10 +26,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GSonst wechselnd bew|lkt mit
-OL,5,Gvereinzelten, an der Nordsee
-OL,6,Gwiederholten Schauern, im {u~ersten
-OL,7,GNordwesten auch kurze Gewitter.
-OL,8,GAbk}hlung auf 6 bis 1 Grad, in den
-OL,9,GHochlagen leichter Frost.
+OL,4,GNur im {u~ersten S}dosten noch trocken
+OL,5,Gmit Auflockerungen, im Norden und
+OL,6,GNordwesten bei wechselnder Bew|lkung
+OL,7,GSchauer und vereinzelt kurze Gewitter.
+OL,8,GAbk}hlung auf 6 bis 2 Grad, in den
+OL,9,GHochlagen leichter Frost und Gl{tte.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178

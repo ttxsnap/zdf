@@ -1,31 +1,46 @@
 DE,ZDF HD
-PN,30700
-SC,0000
+PN,30701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Sonntag, 27. Dezember
-OL,3,                       EX1D102X271226Xss
-OL,4,  09:03 - 09:30 Uhr          EXVPSX0903G
-OL,5,FF37`Leben
-OL,6,FFUnsere WG - unser FestCUT
-OL,7,
-OL,8, Weihnachten in einer WG in Berlin: Hier
-OL,9, leben zehn junge Menschen, manche ohne,
-OL,10, manche mit Beeintr{chtigung. Wie Jose-
-OL,11, phine, die nach einem Skiunfall hier
-OL,12, ein Zuhause fand.
-OL,13,
-OL,14,FDie Weihnachtszeit ist f}r alle Bewoh-
-OL,15,Fner etwas Besonderes, mit Pl{tzchenba-
-OL,16,Fcken, Weihnachtsmarkt, Stockbrot und
-OL,17,FFeuerschale. Zum Jahreswechsel ziehen
-OL,18,Fsie Bilanz: Was war sch|n? Was macht
-OL,19,FSorgen - wie die geplanten Einschr{n-
-OL,20,Fkungen bei der Pflege.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
+OL,5,FFNotruf Hafenkante
+OL,6,FFWackeldackelCUT AD
+OL,8, Melanie und Mattes sind auf der Suche
+OL,9, nach einem M{dchen, das anscheinend
+OL,10, grundlos die Heckscheibe eines Autos
+OL,11, zertr}mmert und den Fahrer mit einer
+OL,12, Eisenstange attackiert hat.
+OL,14,FDie Polizisten ermitteln und sto~en auf
+OL,15,Ftragische Familienverh{ltnisse. Die 15-
+OL,16,Fj{hrige Anna wird schlie~lich schwer
+OL,17,Fverletzt aufgefunden und ins EKH ge-
+OL,18,Fbracht. Doch Anna ist psychisch labil,
+OL,19,Fund sehr bald steht ein schrecklicher
+OL,20,FVerdacht im Raum.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Montag, 28. Dezember
+OL,3,                       EX1D102X281226Xss
+OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
+OL,5,FFNotruf Hafenkante
+OL,6,FFWackeldackelCUT AD
+OL,8, Melanie Hansen .... Sanna Englund
+OL,9, Mattes Seeler ..... Matthias Schloo
+OL,10, Franzi Jung ....... R. Harder-Vennewald
+OL,11, Hans Moor ......... Bruno F. Apitz
+OL,12, Wolf Haller ....... Hannes Hellmann
+OL,13, Wolle ............. Harald Maack
+OL,15,FRegie: Oliver Liliensiek
+OL,16,FBuch/Autor: Andreas Knaup, Johannes
+OL,17,FBetz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

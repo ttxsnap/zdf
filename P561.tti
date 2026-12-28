@@ -31,14 +31,12 @@ OL,3,K
 OL,4,F157.Lotterie / 3.Klasse
 OL,5,FT{gliche Ziehung
 OL,7,FLosnummern je 1 Million Euro:
-OL,9,FSamstag, 19.12.2026
-OL,10, 1.977.528
-OL,12,FMontag, 21.12.2026
-OL,13, 4.686.331
-OL,15,FMittwoch, 23.12.2026
-OL,16, 2.057.631
-OL,18,FSamstag, 26.12.2026
-OL,19, 3.206.632
+OL,9,FMittwoch, 23.12.2026
+OL,10, 2.057.631
+OL,12,FSamstag, 26.12.2026
+OL,13, 3.206.632
+OL,15,FMontag, 28.12.2026
+OL,16, 4.842.452
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -94,11 +92,11 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 5/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,F157.Lotterie / 3.Runde
-OL,5,FExtra-Joker, Sonntag, 27.12.2026
+OL,5,FExtra-Joker, Montag, 28.12.2026
 OL,7,FRente monatl. 1.000 Euro f}r 10 Jahre:
-OL,8, 4.269.321
+OL,8, 3.911.149
 OL,10,FBetrag in H|he von 20 Euro:
-OL,11, -.---.025
+OL,11, -.---.603
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->
@@ -110,17 +108,17 @@ OL,1,D]G ZDFtext  C]D     Gewinnzahlen D 6/6
 OL,2,D]G Service              NKL
 OL,3,K
 OL,4,FGl}cksjahre - Die NKL-Rentenlotterie
-OL,5,FSonntag, 27.12.2026
-OL,7,FRente }ber monatl. 3.000 Euro:
-OL,8, 0.786.800
+OL,5,FMontag, 28.12.2026
+OL,7,FRente }ber monatl. 1.000 Euro:
+OL,8, 2.696.495
 OL,10,FRente }ber monatl. 100 Euro:
-OL,11, 0.006.530 0.030.527 0.042.539
-OL,12, 0.527.070 0.535.743 0.581.246
-OL,13, 0.674.557 0.870.794 1.087.417
-OL,14, 1.245.433 1.416.626 1.954.882
-OL,15, 2.129.549 2.172.258 2.231.707
-OL,16, 2.385.453 2.414.905 2.572.157
-OL,17, 2.581.176 2.954.914
+OL,11, 0.318.219  0.394.124  0.462.921
+OL,12, 0.475.311  1.149.796  1.177.792
+OL,13, 1.200.826  1.212.859  1.264.851
+OL,14, 1.281.562  1.484.658  1.591.589
+OL,15, 1.646.481  1.745.838  2.081.597
+OL,16, 2.598.378  2.652.585  2.808.609
+OL,17, 2.926.004  2.931.980
 OL,21,                         - ohne Gew{hr -
 OL,22,K
 OL,23,D]G555 <-                     C   ]D->

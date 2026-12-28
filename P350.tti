@@ -3,28 +3,28 @@ PN,35000
 SC,0000
 PS,8240
 OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Montag, 28. Dezember
+OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,
-OL,4, 05:30 ARD-MorgenmagazinCUTG........G354
+OL,4, 05:30 ARD-MorgenmagazinCUT
 OL,5,F09:00 TagesschauCUT
 OL,6, 09:05 Volle Kanne - Service t{glich
-OL,7,      CUTG..........................G355
-OL,8,F10:30 Notruf Hafenkante ...........F356
-OL,9,      FWackeldackelCUT AD
-OL,10, 11:15 ZDFsportstudio liveCUT AD 5.1G357
-OL,11,F14:10 Am Limit - Skistars hautnah  F358
-OL,12,      FUnter DruckCUT
-OL,13, 14:55 ZDFheuteCUT
-OL,14,
-OL,15,
-OL,16,
-OL,17,
+OL,7,      CUTG..........................G354
+OL,8,F10:35 Notruf Hafenkante ...........F355
+OL,9,      FEntgleisungCUT AD
+OL,10, 11:15 ZDFsportstudio liveCUT 5.1G..G356
+OL,11,F14:10 ZDFheuteCUT
+OL,12, 14:15 Die K}chenschlacht -
+OL,13,       Lieblingsgerichte ...........G357
+OL,14,F15:00 ZDFheuteCUT
+OL,15, 15:05 Bares f}r Rares .............G358
+OL,16,       Die Tr|del-Show mit Horst Lichter
+OL,17,      CUT
 OL,18,
 OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,D]G300 <-       A]Gab 14:57 Uhr -> 351G
+OL,23,D]G300 <-       A]Gab 16:00 Uhr -> 351G
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
