@@ -1,35 +1,30 @@
 DE,ZDF HD
-PN,17701
-SC,0001
+PN,17700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GAm Mittwoch in der Nordwesth{lfte
-OL,5,Gbedeckt und regnerisch, im Nordwesten
-OL,6,Gnachmittags Schauer und vereinzelt
-OL,7,Gkurze Gewitter. S}d|stlich einer Linie
-OL,8,GBaden-Oberfranken meist noch trocken
-OL,9,Gmit ein paar Auflockerungen, s}dlich
-OL,10,Gder Donau teils heiter. Erw{rmung auf
-OL,11,G6 bis 12 Grad. Im S}den schwachwindig,
-OL,12,Gsonst m{~iger bis frischer S}dwestwind
-OL,13,Gmit st}rmischen B|en an der Nordsee
-OL,14,Gund im Bergland.  In der Nacht zum
-OL,15,GDonnerstag langsam s}dostw{rts
-OL,16,Gvorankommender Regen, in Hochlagen
-OL,17,Gteils in Schnee }bergehend.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,3,
+OL,4,GAm Donnerstag (Silvester) im S}den
+OL,5,Ganhaltender Regen, im h|heren Bergland
+OL,6,Gteils in Schnee }bergehend. Sonst
+OL,7,Gwechselnd bew|lkt und Regen-,
+OL,8,GSchneeregen- und Graupelschauer. An
+OL,9,Gder Nordsee kurze Gewitter. Temperatur
+OL,10,G5 bis 10 Grad, in Hochlagen um 3 Grad.
+OL,11,GM{~iger S}dwestwind, vor allem im
+OL,12,GS}den sowie im Bergland und an der See
+OL,13,Gstarke bis st}rmische B|en.  In der
+OL,14,GNacht zum Freitag Regen- und
+OL,15,GSchneeregenschauer, im Bergland
+OL,16,GSchnee, an den Alpen bis in Tallagen
+OL,17,GSchneef{lle. An der Nordsee kurze
+OL,18,GGewitter. Tiefstwerte +4 bis -1 Grad,
+OL,19,GGl{tte m|glich. Im Bergland und an der
+OL,20,GSee windig mit teils st}rmischen B|en.
+OL,21,
+OL,22,
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-PN,17702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GNur im {u~ersten S}dosten noch trocken
-OL,5,Gmit Auflockerungen, im Norden und
-OL,6,GNordwesten bei wechselnder Bew|lkung
-OL,7,GSchauer und vereinzelt kurze Gewitter.
-OL,8,GAbk}hlung auf 6 bis 2 Grad, in den
-OL,9,GHochlagen leichter Frost und Gl{tte.
-OL,23,D]G170 <-        ]DN{chster Tag -> 178
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

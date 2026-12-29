@@ -1,28 +1,7 @@
 DE,ZDF HD
-PN,17901
+PN,17900
 SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D       UV-Index
-OL,2,D]G Wetter       Mo 28.12.26 12 Uhr
-OL,4,FTagesh|chstwertGzur Mittagszeit bei
-OL,5, Sonnenschein. Unter Wolken oder bei
-OL,6, niedrigerem Sonnenstand am Morgen und
-OL,7, am sp{ten Nachmittag geringere Werte.
-OL,9,GHamburg              0  Fniedrig
-OL,10,
-OL,11,GBerlin               0  Fniedrig
-OL,13,GK|ln                 0  Fniedrig
-OL,15,GFrankfurt/Main       1  Fniedrig
-OL,17,GM}nchen              0  Fniedrig
-OL,19, 3-5FHautschutz n|tig
-OL,20, 6-7FSonnenschutz n|tig/Schatten suchen
-OL,21, 8  FBesonderer Schutz vor Sonne n|tig!
-OL,23,D]G170 <-        ]DEuropawetter -> 181
-PN,17902
-SC,0000
-PS,8240
-CT,8,T
 OL,1,D]G ZDFtext  ]D      Pollenflug
 OL,2,D]G Wetter       Mo 28.12.26 11 Uhr
 OL,3,
