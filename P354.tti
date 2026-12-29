@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,35400
-SC,0000
+PN,35401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
-OL,5,FFVolle Kanne - Service t{glichCUT
-OL,6,
-OL,7,V(FGast: Katja Weitzenb|ck
-OL,8,   Schauspielerin
-OL,9,V(F25 Jahre Euro
-OL,10,   Was wird aus dem digitalen Euro?
-OL,11,V(FDiagnose Erm}dungsbruch
-OL,12,   Symptome und Behandlung
-OL,13,V(FKerzenreste verwerten
-OL,14,   Tipps f}r den nachhaltigen Gebrauch
-OL,15,
-OL,16,FModeration: Nadine Kr}ger
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
+OL,5,FFARD-MorgenmagazinCUT
+OL,7,V(FHauseinsturz in Leverkusen
+OL,8,   Stand der Rettungsarbeiten
+OL,9,V(FUkraine - Vor der Waffenruhe
+OL,10,   Dazu Liveschalte in die Ukraine
+OL,11,V(FDer Politische Jahresr}ckblick
+OL,12,   Dazu Gespr{ch im Hauptstadtstudio
+OL,13,V(FGespr{chspartner Albrecht von Lucke
+OL,14,   Politikwissenschaftler
+OL,15,V(FDas Jahr an der B|rse
+OL,16,   Liveschalte mit Antje Erhard
+OL,17,V(FWie die Zeit vergeht
+OL,18,   Die unterschiedliche Zeitwahrnehmung
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@qdEKOh
+PN,35402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
+OL,5,FFARD-MorgenmagazinCUT
+OL,7,V(FDazu: Gespr{ch mit Uwe Becker
+OL,8,   Sozialethiker
+OL,9,V(FAbfindungen bei Entlassungen
+OL,10,   Dazu Gespr{ch mit Anwalt Jens Niehl
+OL,11,V(FService: Digitale Brieftasche kommt
+OL,12,   Gespr{ch mit Jan Mahn C't Magazin
+OL,13,V(FMOMA-Reporter: Crans-Montana
+OL,14,   Ein Jahr nach der Brandkatastrophe
+OL,15,V(FZuschaueraktion
+OL,16,   Mein Jahr - Mein Bild.
+OL,17,V(FModeration:
+OL,18,   Anna Planken und Sven Lorig
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

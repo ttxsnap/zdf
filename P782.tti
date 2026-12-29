@@ -7,7 +7,22 @@ OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Bormio/ITA (29.12.)
 OL,5,BSuper-G
-OL,7,BStart um 11:30 Uhr
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.R.Haaser          AUT        1:27,65
+OL,9,G 2.S.Rogentin        SUI          +0,33
+OL,10,G 3.L.H{chler         SUI          +0,35
+OL,11,G 3.M.Odermatt        SUI          +0,35
+OL,12,G 5.J.Read            CAN          +0,55
+OL,13,G 6.A.Monney          SUI          +0,84
+OL,14,G 7.S.Eichberger      AUT          +0,92
+OL,15,G 8.G.Franzoni        ITA          +0,96
+OL,16,G 9.F.M|ller          NOR          +1,07
+OL,17,G10.M.Casse           ITA          +1,13
+OL,18,G  .
+OL,19,C21.S.Jocher          GER          +1,72
+OL,20,C47.L.Vogt            GER            DNF
+OL,21,C47.F.R|sle           GER            DNF
 OL,23,D]G770 <-                    weiter ->
 PN,78202
 SC,0002

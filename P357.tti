@@ -1,31 +1,45 @@
 DE,ZDF HD
-PN,35700
-SC,0000
+PN,35701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
-OL,5,FFZDF-Mittagsmagazin
-OL,6,FFmit ZDFheuteCUT
-OL,7,
-OL,8, Das "ZDF-Mittagsmagazin" informiert
-OL,9, }ber das Wichtigste des Tages und lie-
-OL,10, fert Hintergr}nde aus Deutschland und
-OL,11, der ganzen Welt.
-OL,12,
-OL,13,FAktuelle Berichte, ber}hrende Geschich-
-OL,14,Ften und Live-Interviews mit prominenten
-OL,15,FG{sten aus Politik, Wirtschaft und Kul-
-OL,16,Ftur sind Teil der Sendung, genauso wie
-OL,17,FSport, Service und Wetter.
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  11:15 - 12:00 Uhr          EXVPSX1115G
+OL,5,FFSOKO Wismar
+OL,6,FFFrau im SchattenCUT AD
+OL,8, Margarete Fuchsolt kann sich wieder er-
+OL,9, innern: Der Unfall, der sie f}r Jahre
+OL,10, in den Rollstuhl gebracht hat, war kein
+OL,11, Unfall. Die SOKO beginnt, zu ermitteln
+OL,12, - und st|~t auf Unstimmigkeiten.
+OL,14,FFrau Fuchsolt behauptet, jemand habe
+OL,15,Fsie die Treppe hinuntergesto~en. Sie
+OL,16,Ferinnert sich an zwei Stimmen und einen
+OL,17,FNamen - Olaf. Dann finden die Ermittler
+OL,18,Fim Keller einen Safe mit interessantem
+OL,19,FInhalt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@td@AOhydCGOh
+PN,35702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  11:15 - 12:00 Uhr          EXVPSX1115G
+OL,5,FFSOKO Wismar
+OL,6,FFFrau im SchattenCUT AD
+OL,8, Jan Reuter ........ Udo Kroschwald
+OL,9, Nils Theede ....... Jonas Laux
+OL,10, Katrin B|rensen ... Claudia Schmutzler
+OL,11, Kai Timmermann .... Mathias Junge
+OL,12, Leena Virtanen .... Li Hagman
+OL,13, Dr. Helene Sturbeck Katharina Blaschke
+OL,15,FRegie: Hans-Christoph Blumenberg
+OL,16,FBuch/Autor: Hans-Christoph Blumenberg
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

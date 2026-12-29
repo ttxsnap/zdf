@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,36600
-SC,0000
+PN,36601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  21:45 - 22:15 Uhr          EXVPSX2145G
-OL,5,FFheute journal
-OL,6,FFWetterCUT
-OL,7,
-OL,8, Informativ, hintergr}ndig, analytisch:
-OL,9, die Nachrichten des Tages aus Deutsch-
-OL,10, land und der Welt. Mit Berichten, Re-
-OL,11, portagen und Interviews aus Politik,
-OL,12, Gesellschaft und Kultur.
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDer Kommissar und der See - Sp{tlese
+OL,6,FFKrimi D/2026CUT AD
+OL,8, Es ist die malerische Zeit der Weinfes-
+OL,9, te am Bodensee. Doch die Idylle tr}gt:
+OL,10, In den Weinbergen wird unter dramati-
+OL,11, schen Umst{nden eine junge Frau tot
+OL,12, aufgefunden.
+OL,14,FDie Eltern des Opfers verd{chtigen den
+OL,15,F"Gro~en Franz" - einen stadtbekannten
+OL,16,FLandstreicher. Doch der Verd{chtige
+OL,17,Fschweigt, m|chte nur mit einem spre-
+OL,18,Fchen: Robert Anders - den ehemaligen
+OL,19,FKommissar der Insel Gotland.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@wDHPOh
+PN,36602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDer Kommissar und der See - Sp{tlese
+OL,6,FFKrimi D/2026CUT AD
+OL,8, Robert Anders ..... Walter Sittler
+OL,9, Annika Wagner ..... Nurit Hirschfeld
+OL,10, Martin Keller ..... Dominik Maringer
+OL,11, Hannes Buck ....... Gerhard Wittmann
+OL,12, Dr. H. H{mmerle ... Murali Perumal
+OL,13, Regine Salzmann ... Nicole Marischka
+OL,15,FRegie: Bruno Grass
+OL,16,FBuch/Autor: Myriam Utz, Andreas Karl-
+OL,17,Fstr|m
+OL,18,FKamera: Tobias Schmidt
+OL,19,FSchnitt: Claudia Wolscht
+OL,20,FMusik: Fabian R|mer
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

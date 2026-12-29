@@ -1,45 +1,31 @@
 DE,ZDF HD
-PN,36001
-SC,0001
+PN,36000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,1,D]G ZDFtextA  ]G        Morgen
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFSchn{ppchenjagd mit LeicheCUT AD
-OL,8, Sekret{rin Stockl macht in der Umklei-
-OL,9, dekabine des Kaufhauses Herbst morgens
-OL,10, eine schreckliche Entdeckung: Frau
-OL,11, Herbst, die Tochter des Kaufhausbesit-
-OL,12, zers, wurde erschlagen.
-OL,14,FSofort verst{ndigt Stockl die Kollegen.
-OL,15,FDer Vater des Opfers, Alois Herbst,
-OL,16,Fzeigt sich entsetzt }ber das Verbre-
-OL,17,Fchen. Ein erster Verdacht f{llt zu-
-OL,18,Fn{chst auf Bernadette Schwaiger, Mode-
-OL,19,Feink{uferin des Kaufhauses und Kollegin
-OL,20,Fvon Frau Herbst.
+OL,4,  15:05 - 16:00 Uhr          EXVPSX1505G
+OL,5,FFBares f}r Rares
+OL,6,FFDie Tr|del-Show mit Horst LichterCUT
+OL,7,
+OL,8, Wertvoll oder wertlos? Ob alter Krims-
+OL,9, krams oder edle Rarit{t: In Horst Lich-
+OL,10, ters Tr|del-Show kann jeder seltene
+OL,11, Fundst}cke aus Keller oder Garage
+OL,12, sch{tzen lassen.
+OL,13,
+OL,14,FDie Geschichte der Kuriosit{ten, viele
+OL,15,FSch{tze und noch mehr Rarit{ten, ham-
+OL,16,Fmerhartes Verhandeln mit Lachen, Tr{nen
+OL,17,Fund manchen ]berraschungen - das alles
+OL,18,Fbietet Horst Lichter in "Bares f}r Ra-
+OL,19,Fres".
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
-OL,5,FFDie Rosenheim-Cops
-OL,6,FFSchn{ppchenjagd mit LeicheCUT AD
-OL,8, Sven Hansen ....... Igor Jeftic
-OL,9, Tobias Hartl ...... Michael A. Grimm
-OL,10, Michael Mohr ...... Max M}ller
-OL,11, Miriam Stockl ..... Marisa Burger
-OL,12, Marie Hofer ....... Karin Thaler
-OL,13, Patrizia Ortmann .. Diana Staehly
-OL,15,FRegie: J|rg Schneider
-OL,16,FBuch/Autor: Claudia Leins
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

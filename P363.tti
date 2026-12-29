@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,36300
-SC,0000
+PN,36301
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  19:00 - 19:20 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
-OL,6,
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, te ]berblick aus der Nachrichtenredak-
-OL,9, tion des ZDF mit Vertiefung und Einord-
-OL,10, nung zu den wichtigsten Ereignissen in
-OL,11, Deutschland und der Welt.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  18:00 - 18:54 Uhr          EXVPSX1800G
+OL,5,FFSOKO Wismar
+OL,6,FFDie Spur des StaubesCUT AD
+OL,8, Am Morgen wird Larry Westermann tot am
+OL,9, Strand der Insel Poel gefunden. Am Hin-
+OL,10, terkopf eine blutige Fraktur. Der Hau-
+OL,11, st}rverk{ufer f}r Saugroboter wurde
+OL,12, vermutlich mit einem Stein erschlagen.
+OL,14,FLarry stammt aus der Region, war jedoch
+OL,15,Fjahrzehntelang im Ausland unterwegs und
+OL,16,Fschlug sich mit Gelegenheitsjobs durch.
+OL,17,FOffiziell gemeldet war er die Jahre bei
+OL,18,Fseinem Bruder Rick. Warum lebte er nach
+OL,19,Fseiner R}ckkehr dann nicht bei ihm,
+OL,20,Fsondern in einer Pension auf Poel?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  18:00 - 18:54 Uhr          EXVPSX1800G
+OL,5,FFSOKO Wismar
+OL,6,FFDie Spur des StaubesCUT AD
+OL,8, Jan-Hinrich Reuter  Udo Kroschwald
+OL,9, Karoline Joost .... Nike Fuhrmann
+OL,10, Lars P|hlmann ..... Dominic Boeer
+OL,11, Paula Moorkamp .... Stella Hinrichs
+OL,12, Dr. Helene Sturbeck Katharina Blaschke
+OL,13, Theodor Petkov .... Yassen Atanassov
+OL,15,FRegie: Susanne Boeing
+OL,16,FBuch/Autor: Marek Helsner
+OL,17,FKamera: Raymond Kesting
+OL,18,FSchnitt: Carolyn Haag
+OL,19,FMusik: Dirk Leupolz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@uDCFrw

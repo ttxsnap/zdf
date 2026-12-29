@@ -1,31 +1,41 @@
 DE,ZDF HD
-PN,30800
-SC,0000
+PN,30801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  14:15 - 15:00 Uhr          EXVPSX1415G
-OL,5,FFDie K}chenschlacht - Lieblingsgerichte
-OL,6,
-OL,7, In der "K}chenschlacht"-Ausgabe "Lieb-
-OL,8, lingsgerichte" werden die leckersten
-OL,9, und au~ergew|hnlichsten Gerichte der
-OL,10, zur}ckliegenden Sendungen zusammenge-
-OL,11, stellt.
-OL,12,
-OL,13,FDiese werden von Juroren und Moderato-
-OL,14,Fren kommentiert. Dazu bringen sie je-
-OL,15,Fweils ihre pers|nliche Top drei mit und
-OL,16,Fschauen sich die Zubereitung und auch
-OL,17,Fdie Bewertung gemeinsam noch einmal an.
-OL,18,FSie geben Tipps und verraten den einen
-OL,19,Foder anderen Kochtrick.
-OL,20,
-OL,21,
-OL,22,
+OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio live
+OL,6,FFWintersportCUT 5.1
+OL,8,P00000FAlpiner Ski-Weltcup
+OL,9,      FSuper-G M{nner
+OL,10,       ]bertragung aus
+OL,11,       Bormio/Italien
+OL,13,C12:50FAlpiner Ski-Weltcup
+OL,14,      FSlalom Frauen, 1. Lauf
+OL,15,       Zusammenfassung aus
+OL,16,       Gosau/\sterreich
+OL,18,C13:00FAlpiner Ski-Weltcup
+OL,19,      FSlalom Frauen, 2. Lauf
+OL,20,       ]bertragung aus
+OL,21,       Gosau/\sterreich
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,30802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio live
+OL,6,FFWintersportCUT 5.1
+OL,8, Alpiner Ski-Weltcup bei ZDFsportstu-
+OL,9, dio.de: Slalom Frauen, 1. Lauf aus Go-
+OL,10, sau/\sterreich mit Kommentator Julius
+OL,11, Hilfenhaus ab 10.00 Uhr im Livestream
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,37 +1,27 @@
 DE,ZDF HD
-PN,77501
-SC,0001
+PN,77500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 1/2
+OL,1,D]G ZDFtext  B]D     Skispringen
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
-OL,4,BVierschanzentournee
-OL,5,BGesamt
-OL,6,B
+OL,4,BWeltcup - Oberstdorf/GER (29.12.)
+OL,5,BOberstdorf
+OL,6,E(34 von 50)
+OL,7,B                       1.DG  2.DG  Pkt.
+OL,8,G 1.D.Prevc      SLO   138,6       138,6
+OL,9,G 2.S.Embacher   AUT   133,0       133,0
+OL,10,G 3.G.Deschwand. SUI   127,0       127,0
+OL,11,G 4.J.Colby      USA   121,6       121,6
+OL,12,G 5.S.Hauswirth  SUI   118,0       118,0
+OL,13,G 6.N.Nakamura   JPN   116,8       116,8
+OL,14,G 7.R.Imhof      SUI   115,2       115,2
+OL,15,G 8.Y.Sato       JPN   114,2       114,2
+OL,16,G 9.K.Sundal     NOR   114,0       114,0
+OL,17,G10.C.Aigner     AUT   113,9       113,9
+OL,18,G  .
+OL,19,C12.A.Wellinger  GER   109,2       109,2
+OL,20,C12.K.Geiger     GER   109,2       109,2
+OL,21,C17.P.Raimund    GER   102,0       102,0
+OL,22,C19.L.Roth       GER   100,7       100,7
 OL,23,D]G770 <-                    weiter ->
-PN,77502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 2/2
-OL,2,D]G  Sport  D]G Vierschanzen - M{nner
-OL,4,BWeltcup - Oberstdorf/GER (28.12.)
-OL,5,BQuali Oberstdorf
-OL,6,BEndstand nach 1 Durchgang:
-OL,7,B                                   Pkt.
-OL,8,G 1.M.Lindvik    NOR               151,1
-OL,9,G 2.K.Tomasiak   POL               147,2
-OL,10,G 3.R.Nikaido    JPN               147,1
-OL,11,G 4.M.Ortner     AUT               146,4
-OL,12,G 5.D.Tschofenig AUT               142,9
-OL,13,G 6.J.Steinberg. AUT               140,4
-OL,14,G 7.T.Zajc       SLO               140,0
-OL,15,G 8.R.Kobayashi  JPN               138,7
-OL,16,G 9.N.Nakamura   JPN               136,8
-OL,17,G10.K.Sundal     NOR               133,9
-OL,18,G10.G.Deschwand. SUI               133,9
-OL,19,G  .
-OL,20,C13.K.Geiger     GER               131,2
-OL,21,C15.P.Raimund    GER               127,2
-OL,22,C30.P.Paschke    GER               118,7
-OL,23,D]G770 <-         Weltcupst{nde -> 776
+FL,8FF,8FF,8FF,8FF,8FF,8FF

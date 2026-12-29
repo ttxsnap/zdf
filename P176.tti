@@ -5,21 +5,21 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GAm Mittwoch in der Nordwesth{lfte
-OL,5,Gbedeckt und regnerisch, an der Nordsee
-OL,6,Gnachmittags Schauer und vereinzelt
-OL,7,Gkurze Gewitter. S}d|stlich einer Linie
-OL,8,GBaden-Oberfranken meist noch trocken
-OL,9,Gmit ein paar Auflockerungen, s}dlich
-OL,10,Gder Donau teils heiter. Erw{rmung auf
-OL,11,G6 bis 12 Grad. Im S}den schwachwindig,
-OL,12,Gsonst m{~iger bis frischer S}dwestwind
-OL,13,Gmit st}rmischen B|en an der Nordsee
-OL,14,Gund im Bergland, in Gipfellagen
-OL,15,GSturmb|en.  In der Nacht zum
-OL,16,GDonnerstag langsam s}dostw{rts
-OL,17,Gvorankommender Regen, in Hochlagen
-OL,18,Gteils in Schnee }bergehend.
+OL,4,GAm Mittwoch im S}den meist trocken mit
+OL,5,Gein paar Auflockerungen, s}dlich der
+OL,6,GDonau teils heiter. Sonst bedeckt und
+OL,7,Gregnerisch, an der Nordsee nachmittags
+OL,8,GSchauer und vereinzelt kurze Gewitter.
+OL,9,GErw{rmung auf 6 bis 12 Grad. Im S}den
+OL,10,Gschwachwindig, sonst m{~iger bis
+OL,11,Gfrischer S}dwestwind mit st}rmischen
+OL,12,GB|en an der Nordsee und im Bergland,
+OL,13,Gin Gipfellagen Sturmb|en.  In der
+OL,14,GNacht zum Donnerstag langsam
+OL,15,Gs}dostw{rts vorankommender Regen, in
+OL,16,GHochlagen teils in Schnee }bergehend.
+OL,17,GNur im {u~ersten S}dosten noch
+OL,18,Gniederschlagsfrei mit Auflockerungen.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
 PN,17602
 SC,0002
@@ -27,11 +27,9 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GNur im {u~ersten S}dosten noch
-OL,5,Gniederschlagsfrei mit Auflockerungen.
-OL,6,GIm Norden und Nordwesten bei
-OL,7,Gwechselnder Bew|lkung Schauer, an der
-OL,8,GNordsee vereinzelt kurze Gewitter.
-OL,9,GAbk}hlung auf 7 bis 1 Grad, in den
-OL,10,GHochlagen leichter Frost und Gl{tte.
+OL,4,GIm Norden und Nordwesten bei
+OL,5,Gwechselnder Bew|lkung Schauer, an der
+OL,6,GNordsee vereinzelt kurze Gewitter.
+OL,7,GAbk}hlung auf 7 bis 1 Grad, in den
+OL,8,GHochlagen leichter Frost und Gl{tte.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

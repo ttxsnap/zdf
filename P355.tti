@@ -1,45 +1,31 @@
 DE,ZDF HD
-PN,35501
-SC,0001
+PN,35500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,1,D]G ZDFtextA  ]G        Morgen
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
-OL,5,FFNotruf Hafenkante
-OL,6,FFAB negativCUT AD
-OL,8, Stefan Menzel wird im Beisein seiner
-OL,9, Familie von einem Auto angefahren und
-OL,10, schwer verletzt. Die Unfallspuren las-
-OL,11, sen Hans und Franzi vermuten, dass es
-OL,12, kein Unfall mit Fahrerflucht war.
-OL,14,FEin Hinweis f}hrt zu einem alten Schul-
-OL,15,Ffreund Menzels, dem er eine gr|~ere
-OL,16,FSumme Geld schuldet. Doch war Menzel
-OL,17,F}berhaupt Ziel des Anschlags, oder galt
-OL,18,Fdieser seiner Frau? Im EKH verfolgen
-OL,19,Fdie Polizisten eine Szene zwischen Mut-
-OL,20,Fter und Tochter, die Fragen aufwirft.
+OL,4,  09:05 - 10:30 Uhr          EXVPSX0905G
+OL,5,FFVolle Kanne - Service t{glichCUT
+OL,6,
+OL,7,V(FGast: Katja Weitzenb|ck
+OL,8,   Schauspielerin
+OL,9,V(F25 Jahre Euro
+OL,10,   Was wird aus dem digitalen Euro?
+OL,11,V(FDiagnose Erm}dungsbruch
+OL,12,   Symptome und Behandlung
+OL,13,V(FKerzenreste verwerten
+OL,14,   Tipps f}r den nachhaltigen Gebrauch
+OL,15,
+OL,16,FModeration: Nadine Kr}ger
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  10:30 - 11:15 Uhr          EXVPSX1030G
-OL,5,FFNotruf Hafenkante
-OL,6,FFAB negativCUT AD
-OL,8, Melanie Hansen .... Sanna Englund
-OL,9, Mattes Seeler ..... Matthias Schloo
-OL,10, Franzi Jung ....... R. Harder-Vennewald
-OL,11, Hans Moor ......... Bruno F. Apitz
-OL,12, Wolf Haller ....... Hannes Hellmann
-OL,13, Wolle ............. Harald Maack
-OL,15,FRegie: Oliver Liliensiek
-OL,16,FBuch/Autor: Daniel Douglas Wissmann
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

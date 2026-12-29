@@ -1,41 +1,31 @@
 DE,ZDF HD
-PN,32001
-SC,0001
+PN,32000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
+OL,4,  16:00 - 19:00 Uhr          EXVPSX1600G
 OL,5,FFZDFsportstudio live
-OL,6,FFWintersportCUT 5.1
-OL,8,P00000FAlpiner Ski-Weltcup
-OL,9,      FSuper-G M{nner
+OL,6,FFWintersportCUT AD 5.1
+OL,7,
+OL,8,C16:00FVierschanzentournee (AD)
+OL,9,      FWeltcup Skispringen, M{nner 1.DG
 OL,10,       ]bertragung aus
-OL,11,       Bormio/Italien
-OL,13,C12:50FAlpiner Ski-Weltcup
-OL,14,      FSlalom Frauen, 1. Lauf
-OL,15,       Zusammenfassung aus
-OL,16,       Gosau/\sterreich
-OL,18,C13:00FAlpiner Ski-Weltcup
-OL,19,      FSlalom Frauen, 2. Lauf
-OL,20,       ]bertragung aus
-OL,21,       Gosau/\sterreich
+OL,11,       Oberstdorf
+OL,12,
+OL,13,C17:35FVierschanzentournee (AD)
+OL,14,      FWeltcup Skispringen, M{nner 2.DG
+OL,15,       ]bertragung aus
+OL,16,       Oberstdorf
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio live
-OL,6,FFWintersportCUT 5.1
-OL,8, Alpiner Ski-Weltcup bei ZDFsportstu-
-OL,9, dio.de: Slalom Frauen, 1. Lauf aus Go-
-OL,10, sau/\sterreich mit Kommentator Julius
-OL,11, Hilfenhaus ab 10.00 Uhr im Livestream
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF
