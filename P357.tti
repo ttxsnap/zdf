@@ -1,39 +1,31 @@
 DE,ZDF HD
-PN,35701
-SC,0001
+PN,35700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT 5.1
-OL,7,P00000FAlpiner Ski-Weltcup
-OL,8,      FSuper-G M{nner
-OL,9,       ]bertragung aus
-OL,10,       Bormio/Italien
-OL,12,C12:50FAlpiner Ski-Weltcup
-OL,13,      FSlalom Frauen, 1. Lauf
-OL,14,       Zusammenfassung aus
-OL,15,       Gosau/\sterreich
-OL,17,C13:00FAlpiner Ski-Weltcup
-OL,18,      FSlalom Frauen, 2. Lauf
-OL,19,       ]bertragung aus
-OL,20,       Gosau/\sterreich
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
+OL,5,FFZDF-Mittagsmagazin
+OL,6,FFmit ZDFheuteCUT
+OL,7,
+OL,8, Das "ZDF-Mittagsmagazin" informiert
+OL,9, }ber das Wichtigste des Tages und lie-
+OL,10, fert Hintergr}nde aus Deutschland und
+OL,11, der ganzen Welt.
+OL,12,
+OL,13,FAktuelle Berichte, ber}hrende Geschich-
+OL,14,Ften und Live-Interviews mit prominenten
+OL,15,FG{sten aus Politik, Wirtschaft und Kul-
+OL,16,Ftur sind Teil der Sendung, genauso wie
+OL,17,FSport, Service und Wetter.
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio liveCUT 5.1
-OL,7, Alpiner Ski-Weltcup bei ZDFsportstu-
-OL,8, dio.de: Slalom Frauen, 1. Lauf aus Go-
-OL,9, sau/\sterreich mit Kommentator Julius
-OL,10, Hilfenhaus ab 10.00 Uhr im Livestream
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

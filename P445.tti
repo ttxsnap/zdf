@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,4,CTop 10 ZDF  G27.12.2026     CMio.  MA %
-OL,6,G 1 heute / Wetter     18:59  3,468 19,0
-OL,7,F 2 Vulkanherzen       20:15  3,381 13,8
-OL,8,G 3 heute journal      21:44  3,371 15,3
-OL,9,F 4 Terra X            19:30  2,575 12,5
-OL,10,G 5 Backstage - Die Be 19:10  2,534 13,6
-OL,11,F 6 Aktion Mensch      18:56  2,428 13,6
-OL,12,G 7 Ein Fall f}r zwei  17:57  2,293 14,0
-OL,13,F 8 Die Rosenheim-Cops 17:14  2,258 14,8
-OL,14,G 9 heute              16:59  1,878 12,8
-OL,15,F10 Die Rosenheim-Cops 16:14  1,800 13,5
+OL,4,CTop 10 ZDF  G28.12.2026     CMio.  MA %
+OL,6,G 1 heute              18:59  3,567 19,9
+OL,7,F 2 Die falsche Tochte 20:26  3,015 12,9
+OL,8,G 3 Die falsche Tochte 21:03  2,941 12,7
+OL,9,F 4 Die falsche Tochte 21:50  2,908 13,8
+OL,10,G 5 ZDF spezial        19:23  2,613 14,2
+OL,11,F 6 sportstudio live   17:43  2,382 15,9
+OL,12,G 7 ZDFheute           16:50  2,013 17,0
+OL,13,F 8 heute journal      22:35  1,997 11,5
+OL,14,G 9 Megacitys - Wenn e 19:40  1,988  9,2
+OL,15,F10 Die besten Winters 17:00  1,927 15,4
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]        A]GTop 5 ZDFneo & ZDFinfo ->
 PN,44502
@@ -24,16 +24,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CTop 5 ZDFneoG27.12.2026     CMio.  MA %
-OL,6,G1 Wickie und die ...  16:08  0,214  1,6
-OL,7,F2 Die Bestimmung - Di 20:15  0,205  0,9
-OL,8,G3 Hugo Cabret         14:12  0,202  1,8
-OL,9,F4 Die sch|ne und ...  07:13  0,183  5,4
-OL,10,G5 Die Bestimmung - In 22:22  0,178  1,2
-OL,12,CTop 5 ZDFinfoG27.12.2026
-OL,14,G1 Das Universum       14:19  0,313  2,7
-OL,15,F2 Eine Reise durch da 20:14  0,307  1,3
-OL,16,G3 Das Universum       18:01  0,302  1,9
-OL,17,F4 Terra X             09:53  0,298  4,5
-OL,18,G5 Terra X             12:05  0,296  3,3
+OL,4,CTop 5 ZDFneoG28.12.2026     CMio.  MA %
+OL,6,G1 Inspector Barnaby   20:15  1,575  6,7
+OL,7,F2 Inspector Barnaby   21:44  1,257  6,5
+OL,8,G3 Inspector Barnaby   23:14  0,891  8,7
+OL,9,F4 Inspector Barnaby   00:44  0,547 11,2
+OL,10,G5 DIE BESTIMMUNG - AL 18:29  0,328  1,8
+OL,12,CTop 5 ZDFinfoG28.12.2026
+OL,14,G1 Die 60er: 1961-1964 13:28  0,341  3,9
+OL,15,F2 Die 60er: 1968-1969 14:59  0,331  3,4
+OL,16,G3 Die 60er: 1965-1967 14:14  0,327  3,6
+OL,17,F4 Retro Battles: Kell 15:44  0,300  2,8
+OL,18,G5 Vikings - Legend{re 22:25  0,252  1,4
 OL,23,D]    A]GMarktanteile Vormittag -> 446

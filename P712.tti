@@ -4,63 +4,67 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
-OL,2,D]GZDFvision  Montag, 28. Dezember
-OL,4, 16:30  Retro Battles - Die Trends der
-OL,5,        90erCUT
-OL,6,        Tamagotchi, Grunge & Co.
-OL,7,C17:15  Retro Battles - Die Trends der
-OL,8,       C80er UT
-OL,9,       CPopper, Tennis & Co.
-OL,10, 18:00  Retro Battles - Die Trends der
-OL,11,        80erCUT
-OL,12,        Zauberw}rfel, Aerobic & Co.
-OL,13,C18:45  Vikings - Legend{re K|nige UT
-OL,14,       CDie Vereinigung D{nemarks
-OL,15, 19:30  Vikings - Legend{re K|nigeCUT
-OL,16,        Der Verrat
-OL,17,C20:15  Vikings - Legend{re K|nige UT
-OL,18,       CDer Griff nach England
-OL,23,D]G             A]Gab 21:00 Uhr -> 712/2
-OL,26,@lDKVOhoDKVOhrDKVOhuDHPOhwDHPOhyDHPOh
-OL,26,A
+OL,2,D]GZDFvision  Dienstag, 29. Dezember
+OL,4, 19:30  Verbrechen, die Geschichte
+OL,5,        machten
+OL,6,        Von Sarajevo bis zum Hitler-
+OL,7,        Attentat
+OL,8,C20:15  Verbrechen, die Geschichte
+OL,9,       Cmachten
+OL,10,       CVon Escobar bis Columbine
+OL,11, 21:00  Terra X History
+OL,12,        Cold Cases. Ungel|ste
+OL,13,        Kriminalf{lle der GeschichteCUT
+OL,14,C21:45  XY history UT
+OL,15,       CDer erste Mordkommissar - Ernst
+OL,16,       CGennat
+OL,17, 22:25  XY historyCUT
+OL,18,        T|dliche Verf}hrung - Verliebt
+OL,19,        in einen M|rder
+OL,23,D]G             A]Gab 23:10 Uhr -> 712/2
+OL,26,@zDN\Oh
 PN,71202
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
-OL,2,D]GZDFvision  Montag, 28. Dezember
-OL,4, 21:00  Vikings - Legend{re K|nigeCUT
-OL,5,        Die Eroberung
-OL,6,C21:40  Vikings - Legend{re K|nige UT
-OL,7,       CDas Nordseereich
-OL,8, 22:25  Vikings - Legend{re K|nigeCUT
-OL,9,        Der Bruderkampf
-OL,10,C23:10  Tatort Mittelalter
-OL,11,       CSchockierende Gewalt
-OL,12, 23:55  Tatort Mittelalter
-OL,13,        R{uber und Pl}nderer
-OL,14,C00:40  Terra X
-OL,15,       CEin Tag im Mittelalter UT
-OL,16, 01:25  Geschichte der LiebeCUT
-OL,17,        Steinzeit - Am Anfang war die
-OL,18,        Lust
-OL,23,D]G             A]Gab 02:10 Uhr -> 712/3
-OL,26,@lDHPOhnDHPOhpDHPOh
+OL,2,D]GZDFvision  Dienstag, 29. Dezember
+OL,4, 23:10  XY historyCUT
+OL,5,        T|dliche Entscheidung - Der
+OL,6,        Bank}berfall von M}nchen 1971
+OL,7,C23:55  XY history UT
+OL,8,       CKaum zu fassen - die Gladow-
+OL,9,       CBande
+OL,10, 00:40  ZDF-History
+OL,11,        Die gro~en Kriminalf{lle der
+OL,12,        Geschichte
+OL,13,C01:20  Die 70er - Jahrzehnt der
+OL,14,       CGegens{tze UT
+OL,15,       C1970-1971 - Hippie-Style und
+OL,16,       CHitparade
+OL,17, 02:05  Die 70er - Jahrzehnt der
+OL,18,        Gegens{tzeCUT
+OL,19,        1972-1973 - Fahrverbot und
+OL,20,        Frauenpower
+OL,23,D]G             A]Gab 02:50 Uhr -> 712/3
+OL,26,@mDO^Oh
 PN,71203
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
-OL,2,D]GZDFvision  Montag, 28. Dezember
-OL,4, 02:10  Geschichte der LiebeCUT
-OL,5,        Antike - Sex und Macht
-OL,6,C02:55  Geschichte der Liebe UT
-OL,7,       CMittelalter - Verbotene Begierde
-OL,8, 03:40  Geschichte der LiebeCUT
-OL,9,        Aufkl{rung - Die Macht der
-OL,10,        Gef}hle
-OL,11,C04:25  Geschichte der Liebe UT
-OL,12,       CModerne - Die Sexuelle Befreiung
-OL,13, 05:10  Geschichte des EssensCUT
-OL,14,        Von der Notwendigkeit zum Genuss
-OL,23,D]G             A]Gab 05:55 Uhr -> 713
+OL,2,D]GZDFvision  Dienstag, 29. Dezember
+OL,4, 02:50  Die 70er - Jahrzehnt der
+OL,5,        Gegens{tzeCUT
+OL,6,        1974-1976 - Weltmeister und
+OL,7,        Discofieber
+OL,8,C03:35  Die 70er - Jahrzehnt der
+OL,9,       CGegens{tze UT
+OL,10,       C1977-1979 - Deutscher Herbst und
+OL,11,       Ckalter Winter
+OL,12, 04:20  Das war dann mal wegCUT
+OL,13,        Radioaktive Zahnpasta, Bananen-
+OL,14,        Kur & Co.
+OL,15,C05:05  Das war dann mal weg UT
+OL,16,       CSeidenstr}mpfe, Siegelring & Co.
+OL,23,D]G             A]Gab 05:50 Uhr -> 713

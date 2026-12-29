@@ -6,26 +6,24 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/11
 OL,2,D]G Programm
 OL,4,       CDienstag, 29. Dezember
-OL,5, 10:35  Notruf Hafenkante
-OL,6,        Entgleisung
-OL,7,F16:00  ZDFsportstudio live
+OL,5, 16:00  ZDFsportstudio live
+OL,6,        Wintersport
+OL,7,F17:35  ZDFsportstudio live
 OL,8,       FWintersport
-OL,9, 17:35  ZDFsportstudio live
-OL,10,        Wintersport
-OL,11,F19:25  Die Rosenheim-Cops
-OL,12,       FKayas Geheimnis
-OL,13, 20:15  Die falsche Tochter
-OL,14,        Showtime
-OL,15,F21:00  Die falsche Tochter
-OL,16,       FUm jeden Preis
-OL,17, 21:45  Die falsche Tochter
-OL,18,        Absprung
-OL,19,F23:00  James Bond 007 - Stirb an einem
-OL,20,       Fanderen Tag
-OL,21,       FUSA/2002
+OL,9, 19:25  Die Rosenheim-Cops
+OL,10,        Kayas Geheimnis
+OL,11,F20:15  Die falsche Tochter
+OL,12,       FShowtime
+OL,13, 21:00  Die falsche Tochter
+OL,14,        Um jeden Preis
+OL,15,F21:45  Die falsche Tochter
+OL,16,       FAbsprung
+OL,17, 23:00  James Bond 007 - Stirb an einem
+OL,18,        anderen Tag
+OL,19,        USA/2002
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iTmJHHfZmkHHfJoJKHF@qJKHF@qkKHfRsjL
-OL,26,AHfRuJPHfJwjPHF@yjPHfb{jQHF@{k@HfB
+OL,26,@}Ha|iTmJKHF@oJKHF@okKHfRqjLHfRsJPHfJujP
+OL,26,AHF@wjPHfbyjQHF@yk@HfB
 PN,74802
 SC,0002
 PS,8240
@@ -91,16 +89,18 @@ OL,9,       FMauritius
 OL,10,       FLiebesfilm D/2014
 OL,11, 17:25  Die Rosenheim-Cops
 OL,12,        Ein eiskalter Mord
-OL,13,       CFreitag, 1. Januar
-OL,14,F07:15  Pippi in Taka-Tuka-Land
-OL,15, 08:45  Michel muss mehr M{nnchen machen
-OL,16,F15:45  Die Helene Fischer-Show
-OL,17, 19:15  Terra X
-OL,18,        Beethoven
-OL,19,        Mit Louis Philippson
+OL,13,F05:15  Ronja, die R{ubertochter
+OL,14,       CFreitag, 1. Januar
+OL,15, 07:15  Pippi in Taka-Tuka-Land
+OL,16,F08:45  Michel muss mehr M{nnchen machen
+OL,17, 15:45  Die Helene Fischer-Show
+OL,18,F19:15  Terra X
+OL,19,       FBeethoven
+OL,20,       FMit Louis Philippson
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Ha|iXmJIHFhpJJHfRpKKHF@sjKHfRqi@vjCHfJ
-OL,26,AwJDHfbwKHHFHxjJHfbyjLHfJyKPHfJ
+OL,26,@}Ha|iXmJIHFhpJJHfRpKKHF@sjKHfRqi@ujBHfJ
+OL,26,AwjCHfJxJDHfbxKHHFHyjJHfbzjLHfJzKPHfJ
+OL,26,B
 PN,74805
 SC,0005
 PS,8240
@@ -250,6 +250,9 @@ OL,13, 22:15  37`
 OL,14,        M{nner unter sich: Alte Wunden
 OL,15,        Film von Vera Weber und Benjamin
 OL,16,        Kahlmeyer
+OL,17,       CMittwoch, 6. Januar
+OL,18,F10:30  Notruf Hafenkante
+OL,19,       FImmer am Limit
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
 OL,26,@}HaqiBmjHHfJmkHHFloJLHF@qjLHfRsJPHfJuJQ
 OL,26,AHfJuKQHfb

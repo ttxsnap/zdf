@@ -4,90 +4,91 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 1/4
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,4, 05:30 ARD-MorgenmagazinCUT
-OL,5,F09:00 TagesschauCUT
+OL,2,D]G Programm  Mittwoch, 6. Januar
+OL,4, 05:30 ZDF-MorgenmagazinCUT
+OL,5,F09:00 ZDFheuteCUT
 OL,6, 09:05 Volle Kanne - Service t{glichCUT
 OL,7,F10:30 Notruf Hafenkante
-OL,8,      FAB negativCUT AD
+OL,8,      FImmer am LimitCUT AD
 OL,9, 11:15 SOKO Wismar
-OL,10,       Frau im SchattenCUT AD
-OL,11,F12:00 ZDF-Mittagsmagazin
-OL,12,      Fmit ZDFheuteCUT
-OL,13, 14:00 heute - in Deutschland
-OL,14,F14:15 Die K}chenschlacht -
-OL,15,      FLieblingsgerichte
-OL,16, 15:00 ZDFheuteCUT
-OL,17,F15:05 Bares f}r Rares
-OL,18,      FDie Tr|del-Show mit Horst Lichter
-OL,19,      CUT
-OL,23,D]G300 <-       A]Gab 16:00 Uhr -> 733/2
+OL,10,       Beste FreundeCUT AD
+OL,11,F12:00 ARD-Mittagsmagazin
+OL,12,      Fmit TagesschauCUT
+OL,13, 14:00 Lesch sieht Schwartz
+OL,14,       Abschied: Was kommt, was bleibt?
+OL,15,      CUT
+OL,16,F14:15 Die K}chenschlacht
+OL,17,      FCornelia Poletto sucht den
+OL,18,      FSpitzenkoch
+OL,19, 15:00 ZDFheuteCUT
+OL,23,D]G300 <-       A]Gab 15:05 Uhr -> 733/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73302
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 2/4
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,4, 16:00 heute - in EuropaCUT
-OL,5,F16:10 Die Rosenheim-Cops
-OL,6,      FSchn{ppchenjagd mit LeicheCUT AD
-OL,7, 17:00 heuteCUT
-OL,8,F17:10 Adieu - Menschen, die wir nicht
-OL,9,      Fvergessen
-OL,10,      FFilm von Stefan SchollCUT
-OL,11, 18:00 SOKO Wismar
-OL,12,       Die Spur des StaubesCUT AD
-OL,13,F18:54 Lotto am Mittwoch - Die
-OL,14,      FGewinnzahlen
-OL,15, 19:00 heuteCUT
-OL,16,F19:20 WetterCUT
-OL,17, 19:25 besseresser: Die Tricks im DB-
-OL,18,       Bordrestaurant
-OL,19,       Sebastian Lege deckt aufCUT
-OL,23,D]G300 <-       A]Gab 20:15 Uhr -> 733/3
+OL,2,D]G Programm  Mittwoch, 6. Januar
+OL,4, 15:05 Bares f}r Rares
+OL,5,       Die Tr|del-Show mit Horst Lichter
+OL,6,      CUT
+OL,7,F16:00 heute - in EuropaCUT
+OL,8, 16:10 ZDFsportstudio liveCUT AD 5.1
+OL,9,F17:30 ZDFheuteCUT
+OL,10, 17:35 ZDFsportstudio liveCUT AD 5.1
+OL,11,F18:54 Lotto am Mittwoch - Die
+OL,12,      FGewinnzahlen
+OL,13, 19:00 heuteCUT
+OL,14,F19:20 WetterCUT
+OL,15, 19:25 Duell der GartenprofisCUT
+OL,16,F20:15 Die Rosenheim-Cops
+OL,17,      FVier Cops und ein TodesfallCUT AD
+OL,18, 21:45 heute journal
+OL,19,       WetterCUT
+OL,23,D]G300 <-       A]Gab 22:15 Uhr -> 733/3
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,73303
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 3/4
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,4, 20:15 Der Kommissar und der See -
-OL,5,       Sp{tlese
-OL,6,       Krimi D/2026CUT AD
-OL,7,F21:45 heute journal
-OL,8,      FWetterCUT
-OL,9, 22:15 Festkonzert aus der Semperoper
-OL,10,       mit Igor Levit und Emily D'Angelo
-OL,11,      CUT
-OL,12,F23:45 heute journal update
-OL,13, 00:00 heute-show spezial - Das war 2026
-OL,14,      CUT
-OL,15,F00:45 Toll! Der satirische
-OL,16,      FJahresr}ckblick
-OL,17,      Fvon Werner Doye und Andreas
-OL,18,      FWiemersCUT
-OL,23,D]G300 <-       A]Gab 01:15 Uhr -> 733/4
+OL,2,D]G Programm  Mittwoch, 6. Januar
+OL,4, 22:15 Megacitys - Wenn es Nacht wird in
+OL,5,       Budapest
+OL,6,       Film von Michael BewerungeCUT
+OL,7,F23:00 Markus LanzCUT
+OL,8, 00:15 heute journal update
+OL,9,F00:30 Die 80er - Das explosive
+OL,10,      FJahrzehnt
+OL,11,      F1980-83: Kalter Krieg und hei~er
+OL,12,      FRockCUT
+OL,13, 01:15 Die 80er - Das explosive
+OL,14,       Jahrzehnt
+OL,15,       1984-86: Superstars und Supergau
+OL,16,      CUT
+OL,17,F02:00 Die 80er - Das explosive
+OL,18,      FJahrzehnt
+OL,19,      F1987-89: Endzeitangst und
+OL,20,      FMauerfallCUT
+OL,23,D]G300 <-       A]Gab 02:45 Uhr -> 733/4
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdPao\ydJUrr
 PN,73304
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G       Vorschau   G 4/4
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,4, 01:15 Album 2026 - Bilder eines Jahres
-OL,5,       Mit Anmerkungen von Gert Anhalt
-OL,6,      CUT
-OL,7,F02:15 Adieu - Menschen, die wir nicht
-OL,8,      Fvergessen
-OL,9,      FFilm von Stefan SchollCUT
-OL,10, 03:05 Welke & Pastewka - Wiedersehen
-OL,11,       macht Freude!CUT
-OL,12,F04:05 Bares f}r Rares - Lieblingsst}cke
-OL,13,      FDie Tr|del-Show mit Horst Lichter
-OL,14,      CUT
-OL,15, 04:50 Benjamin BatCUT
-OL,23,D]G300 <-       A]Gab 06:00 Uhr -> 754
+OL,2,D]G Programm  Mittwoch, 6. Januar
+OL,4, 02:45 Die 90er - Jahrzehnt der Chancen
+OL,5,       1990-1992 - Einheitsrausch und
+OL,6,       Eierw}rfeCUT
+OL,7,F03:30 Die 90er - Jahrzehnt der Chancen
+OL,8,      F1993-1996 - Loveparade und
+OL,9,      FB|rsenfieberCUT
+OL,10, 04:15 Die 90er - Jahrzehnt der Chancen
+OL,11,       1997-1999 - Bimbeskanzler und
+OL,12,       ArschgeweihCUT
+OL,13,F05:00 Bares f}r Rares - Lieblingsst}cke
+OL,14,      FDie Tr|del-Show mit Horst Lichter
+OL,15,      CUT
+OL,23,D]G300 <-       A]Gab 05:30 Uhr -> 754
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

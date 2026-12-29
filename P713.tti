@@ -3,147 +3,131 @@ PN,71301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/6
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 05:10  Geschichte des EssensCUT
-OL,5,        Von der Notwendigkeit zum Genuss
-OL,6,C05:55  Geschichte des Essens UT
-OL,7,       CVom Luxus zur Massenware
-OL,8, 06:40  Poker, Blackjack & Co. -
-OL,9,        Faszination KartenspielCUT
-OL,10,C07:25  Tatort Mittelalter
-OL,11,       CIntrigen und Verrat
-OL,12, 08:10  Tatort Mittelalter
-OL,13,        Schockierende Gewalt
-OL,14,C08:55  Tatort Mittelalter
-OL,15,       CRache und dunkle Rituale
-OL,16, 09:40  Maria Tudor
-OL,17,        Englands erste K|nigin
-OL,18,C10:25  Maria Stuart
-OL,19,       CSchottlands tragische K|nigin
-OL,23,D]G             A]Gab 11:10 Uhr -> 713/2
-OL,26,@}H`|iTljBHFHnjBHfjpJCHF`rjCHfRtJDHFHvJD
-OL,26,AHfjxjDHF`zJHHfRzkHHFH
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/5
+OL,2,D]GZDFvision  Mittwoch, 30. Dezember
+OL,4, 05:05  Das war dann mal wegCUT
+OL,5,        Seidenstr}mpfe, Siegelring & Co.
+OL,6,C05:50  Das war dann mal weg UT
+OL,7,       CTelefonbuch, Fax & Co.
+OL,8, 06:35  Das war dann mal wegCUT
+OL,9,        Auf Achse
+OL,10,C07:20  ZDF-History
+OL,11,       CRoms Rache - Die Schlacht im
+OL,12,       CHarz
+OL,13, 07:45  ZDF-History
+OL,14,        Krieg der Zeichner
+OL,15,C08:15  Terra X History
+OL,16,       CSS - Macht und Mythos UT
+OL,17, 09:00  Terra X History
+OL,18,        D-Day 1944 - Die Schlacht um
+OL,19,        Europas FreiheitCUT
+OL,23,D]G             A]Gab 09:45 Uhr -> 713/2
+OL,26,@xdEKOhzdISOh}H`|IXljBHfBnjBHFhpJCHfZrjC
+OL,26,AHFPujCHfbwJDHfJyjDHF@ykDHfb
 PN,71302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/6
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 11:10  Charles I. - Machtkampf in
-OL,5,        EnglandCUT
-OL,6,        Der B}rgerkrieg
-OL,7,C11:55  Charles I. - Machtkampf in
-OL,8,       CEngland UT
-OL,9,       CDer Aufstieg Cromwells
-OL,10, 12:40  Terra X History
-OL,11,        Die Prinzen von Wales - Kampf um
-OL,12,        die KroneCUT
-OL,13,C13:25  Terra X History
-OL,14,       CWeltber}hmt und depressiv UT
-OL,15,       CVon Sisi bis Adenauer
-OL,16, 14:10  Terra X History
-OL,17,        Ber}hmte KrankeCUT
-OL,18,C14:55  Terra X History
-OL,19,       CGeheimes Venedig. R{tselhafte
-OL,20,       COrte der Geschichte UT
-OL,23,D]G             A]Gab 15:40 Uhr -> 713/3
-OL,26,@ldISOhodISOh}H`|iTljHHFHojHHfjrJIHF`ujI
-OL,26,AHfRxJJHFHzJJHfjzkJHF`
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/5
+OL,2,D]GZDFvision  Mittwoch, 30. Dezember
+OL,4, 09:45  Terra X History
+OL,5,        Mord und Totschlag. Kriminalit{t
+OL,6,        unterm HakenkreuzCUT
+OL,7,C10:30  Terra X History
+OL,8,       CM|rderische Stars UT
+OL,9,       CReich, ber}hmt und kriminell
+OL,10, 11:15  Terra X History
+OL,11,        Fernsehlegenden - Deutschlands
+OL,12,        gro~e ShowmasterCUT
+OL,13,C12:00  Terra X History
+OL,14,       CRomy und Magda Schneider:
+OL,15,       CMutter, Tochter, Rivalinnen?CUT
+OL,16, 12:45  Terra X
+OL,17,        Die gro~en FragenCUT
+OL,18,        Gibt es Gott?
+OL,19,C13:30  Terra X
+OL,20,       CDie gro~en Fragen UT AD
+OL,21,       CHaben wir eine Seele?
+OL,23,D]G             A]Gab 14:15 Uhr -> 713/3
+OL,26,@}H`|IXljDHfboJHHFXrjHHfJuJIHF@xJIHfb{jI
+OL,26,AHFX{KJHfJ
 PN,71303
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/6
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 15:40  Terra X History
-OL,5,        Geheimes New York. R{tselhafte
-OL,6,        Orte der GeschichteCUT
-OL,7,C16:25  Terra X History
-OL,8,       CEin Tag in der DDR: Der
-OL,9,       CPolitb}ro-Skandal UT
-OL,10, 17:15  Ein Tag in der DDR: Die Flucht
-OL,11,        mit der RaupeCUT
-OL,12,C18:00  Terra X History
-OL,13,       CEin Tag in der DDR: Der Trabi-
-OL,14,       CKrimi UT
-OL,15, 18:45  Verbrechen, die Geschichte
-OL,16,        machten
-OL,17,        Von Jack the Ripper bis zur
-OL,18,        Dreyfus-Aff{re
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/5
+OL,2,D]GZDFvision  Mittwoch, 30. Dezember
+OL,4, 14:15  Terra X
+OL,5,        Die gro~en FragenCUT
+OL,6,        Was ist der Sinn des Lebens?
+OL,7,C15:00  Geschichte der Liebe UT
+OL,8,       CSteinzeit - Am Anfang war die
+OL,9,       CLust
+OL,10, 15:45  Geschichte der LiebeCUT
+OL,11,        Antike - Sex und Macht
+OL,12,C16:30  Geschichte der Liebe UT
+OL,13,       CMittelalter - Verbotene Begierde
+OL,14, 17:15  Geschichte der LiebeCUT
+OL,15,        Aufkl{rung - Die Macht der
+OL,16,        Gef}hle
+OL,17,C18:00  Geschichte der Liebe UT
+OL,18,       CModerne - Die Sexuelle Befreiung
+OL,19, 18:45  Terra X
+OL,20,        R{tselhafte Ph{nomeneCUT
+OL,21,        Powerschnecken und haariges Eis
 OL,23,D]G             A]Gab 19:30 Uhr -> 713/4
-OL,26,@}H`|iTljJHF`oJKHfRrjKHfJtJLHF@wJLHfbwkL
-OL,26,AHFX
+OL,26,@}H`|IXlJJHfJojJHF@rjJHfbtJKHFXvjKHfJyJL
+OL,26,AHF@{JLHfb{kLHFX
 PN,71304
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/6
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 19:30  Verbrechen, die Geschichte
-OL,5,        machten
-OL,6,        Von Sarajevo bis zum Hitler-
-OL,7,        Attentat
-OL,8,C20:15  Verbrechen, die Geschichte
-OL,9,       Cmachten
-OL,10,       CVon Escobar bis Columbine
-OL,11, 21:00  Terra X History
-OL,12,        Cold Cases. Ungel|ste
-OL,13,        Kriminalf{lle der GeschichteCUT
-OL,14,C21:45  XY history UT
-OL,15,       CDer erste Mordkommissar - Ernst
-OL,16,       CGennat
-OL,17, 22:25  XY historyCUT
-OL,18,        T|dliche Verf}hrung - Verliebt
-OL,19,        in einen M|rder
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/5
+OL,2,D]GZDFvision  Mittwoch, 30. Dezember
+OL,4, 19:30  Terra X
+OL,5,        R{tselhafte Ph{nomeneCUT
+OL,6,        Diamantenfieber und sprechende
+OL,7,        Pflanzen
+OL,8,C20:15  Terra X
+OL,9,       CR{tselhafte Ph{nomene UT
+OL,10,       CSternengold und der Hauch des
+OL,11,       CTodes
+OL,12, 21:00  Terra X
+OL,13,        R{tselhafte Ph{nomeneCUT AD
+OL,14,        Springfluten und Polspr}nge
+OL,15,C21:40  Terra X
+OL,16,       CR{tselhafte Ph{nomene UT
+OL,17,       CMonsterwellen und Fluggiganten
+OL,18, 22:25  Terra X
+OL,19,        R{tselhafte Ph{nomeneCUT
+OL,20,        Verschwundene Inseln und
+OL,21,        wandernde Steine
 OL,23,D]G             A]Gab 23:10 Uhr -> 713/5
-OL,26,@zDN\Oh}H`|iTljLHFXpJPHfJsjPHF@vjPHfbyJQ
-OL,26,AHfRykQHFH
+OL,26,@}H`|IXljLHFXpJPHfJtjPHF@wjPHF`zJQHfRzkQ
+OL,26,AHFH
 PN,71305
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 5/6
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 23:10  XY historyCUT
-OL,5,        T|dliche Entscheidung - Der
-OL,6,        Bank}berfall von M}nchen 1971
-OL,7,C23:55  XY history UT
-OL,8,       CKaum zu fassen - die Gladow-
-OL,9,       CBande
-OL,10, 00:40  ZDF-History
-OL,11,        Die gro~en Kriminalf{lle der
-OL,12,        Geschichte
-OL,13,C01:20  Die 70er - Jahrzehnt der
-OL,14,       CGegens{tze UT
-OL,15,       C1970-1971 - Hippie-Style und
-OL,16,       CHitparade
-OL,17, 02:05  Die 70er - Jahrzehnt der
-OL,18,        Gegens{tzeCUT
-OL,19,        1972-1973 - Fahrverbot und
-OL,20,        Frauenpower
-OL,23,D]G             A]Gab 02:50 Uhr -> 713/6
-OL,26,@mDO^Oh}H`|iTljQHFHojQHfj|IXrJ@HF`uj@HFP
-OL,26,AyJAHfByKAHFh
-PN,71306
-SC,0006
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 6/6
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 02:50  Die 70er - Jahrzehnt der
-OL,5,        Gegens{tzeCUT
-OL,6,        1974-1976 - Weltmeister und
-OL,7,        Discofieber
-OL,8,C03:35  Die 70er - Jahrzehnt der
-OL,9,       CGegens{tze UT
-OL,10,       C1977-1979 - Deutscher Herbst und
-OL,11,       Ckalter Winter
-OL,12, 04:20  Das war dann mal wegCUT
-OL,13,        Radioaktive Zahnpasta, Bananen-
-OL,14,        Kur & Co.
-OL,15,C05:05  Das war dann mal weg UT
-OL,16,       CSeidenstr}mpfe, Siegelring & Co.
-OL,23,D]G             A]Gab 05:50 Uhr -> 714
-OL,26,@}H`|IXlJAHFhpjAHfZtJBHFPwjBHfBwkBHF`
-OL,26,A
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 5/5
+OL,2,D]GZDFvision  Mittwoch, 30. Dezember
+OL,4, 23:10  Terra X
+OL,5,        R{tselhafte Ph{nomeneCUT
+OL,6,        Erdl|cher und blaue Wunder
+OL,7,C23:55  Terra X
+OL,8,       CR{tselhafte Ph{nomene UT AD
+OL,9,       CVulkane und Geisterb{ume
+OL,10, 00:40  The True Story of Timothee
+OL,11,        ChalametCUT
+OL,12,C01:20  The True Story of Will SmithCUT
+OL,13, 02:05  The True Story of Eddie Murphy
+OL,14,       CUT
+OL,15,C02:50  The True Story of Adele UT
+OL,16, 03:30  The True Story of Dolly Parton
+OL,17,C04:15  The True Story of Elton JohnCUT
+OL,18, 04:55  The True Story of Alec Baldwin
+OL,19,       CUT
+OL,23,D]G             A]Gab 05:40 Uhr -> 714
+OL,26,@rDP`rr}H`|IXljQHFHojQHfj|iXrJ@HF`tj@HFP
+OL,26,AuJAHfBwJAHFhxjAHFXyJBHfJzJBHfjzkBHF`
+OL,26,B

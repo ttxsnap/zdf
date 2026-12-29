@@ -1,47 +1,31 @@
 DE,ZDF HD
-PN,31801
-SC,0001
+PN,31800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  01:25 - 02:35 Uhr          EEVPSE0115G
-OL,5,FFGropiusstadt Supernova
-OL,6,FFDrama D/2026CUT AD
-OL,8, Silvesternacht in der Berliner Gropius-
-OL,9, stadt: Drei junge Menschen stehen vor
-OL,10, Entscheidungen, die ihr Leben ver{ndern
-OL,11, k|nnten. Als ein Bruder verschwindet,
-OL,12, beginnt ein Wettlauf gegen die Zeit.
-OL,14,FTarik soll abgeschoben werden, Stella
-OL,15,Ferh{lt die Chance auf eine Schauspiel-
-OL,16,Fausbildung im Ausland. Luan versucht,
-OL,17,Fbeides zusammenzuhalten. Nach einem
-OL,18,Fmissgl}ckten ]berfall ger{t das Viertel
-OL,19,Fin Unruhe, und seine Angst w{chst.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  01:05 - 01:50 Uhr          EXVPSX0105G
+OL,5,FFTatort White House Farm
+OL,6,FFDie TatCUT
+OL,7,
+OL,8, Essex 1985: In der Nacht vom 6. auf den
+OL,9, 7. August finden drei Generationen ei-
+OL,10, ner Familie den Tod: das Ehepaar Nevill
+OL,11, und June Bamber, ihre Adoptivtochter
+OL,12, Sheila und deren kleine Zwillingss|hne.
+OL,13,
+OL,14,FGegen 3.30 Uhr geht auf der Polizei-
+OL,15,Fdienststelle in Witham ein Notruf von
+OL,16,FJeremy Bamber ein. Der Adoptivsohn des
+OL,17,FEhepaares Bamber gibt an, sein Vater
+OL,18,Fhabe ihn verzweifelt angerufen und be-
+OL,19,Frichtet, seine Schwester Sheila habe
+OL,20,Fein Gewehr und laufe zu Hause Amok.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  01:25 - 02:35 Uhr          EEVPSE0115G
-OL,5,FFGropiusstadt Supernova
-OL,6,FFDrama D/2026CUT AD
-OL,8, Luan .............. Mo Issa
-OL,9, Stella ............ Berfin S|nmez
-OL,10, Tarik ............. Walid Al-Atiyat
-OL,11, Hamza ............. Asad Schwarz
-OL,12, Familienvater ..... Bryan Kaime Lomuria
-OL,13, und andere
-OL,15,FRegie: Ben Voit
-OL,16,FBuch/Autor: Ben Voit
-OL,17,FKamera: Konrad Waldmann
-OL,18,FSchnitt: Benedikt Strick
-OL,19,FMusik: No Bloom Now
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

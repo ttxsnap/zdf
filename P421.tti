@@ -4,11 +4,13 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NBA - Ergebnisse
+OL,3,
 OL,4,B28.12.
 OL,5,GToronto Rapt. -GN.Orleans P.   G108:95
 OL,6,GBoston Celt.  -GCleveland C.   G134:120
-OL,7,GPhoenix Suns  -GG.S.Warriors   E107:103
-OL,8,GDenver Nuggets-GMinn.Timberw.  E 26:42
+OL,7,GPhoenix Suns  -GG.S.Warriors   G110:107
+OL,8,GDenver Nuggets-GMinn.Timberw.  G101:113
+OL,9,
 OL,10,B29.12.
 OL,11,GAtlanta Hawks -GChicago Bulls
 OL,12,GIndiana Pac.  -GL.A.Clippers
@@ -19,6 +21,10 @@ OL,16,GOklahoma Th.  -GMilwauk.Bucks
 OL,17,GPortl.Blazers -GBrooklyn Nets
 OL,18,GSacramento K. -GPhilad.76ers
 OL,19,GL.A.Lakers    -GHouston Rock.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G420 <-              Tabellen -> 422
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

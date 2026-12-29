@@ -3,40 +3,62 @@ PN,30501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/3
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
 OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
 OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(F[nderungen an der Zapfs{ule
-OL,8,   Der Spritpreisdeckel kommt
-OL,9,V(FMOMA-Reporter: Illegale B|ller
-OL,10,   Silvesterfeuerwerk
-OL,11,V(FWirtschaftsausblick 2027
-OL,12,   Gespr{ch mit Catarina dos Santos, CDU
-OL,13,V(FDas Altersvorsorgedepot kommt
-OL,14,   Gespr{ch mit Matthias Wolf, ivwK|ln
-OL,15,V(FAktuelle Lage in der Ukraine
-OL,16,   Liveschalte mit Mariia Federova
-OL,17,V(FHandy und Computer sch}tzen
-OL,18,   Vom Chaos Communication Congress
+OL,7,V(FHauseinsturz in Leverkusen
+OL,8,   Was bisher bekannt ist
+OL,9,V(FUSA greifen Kuba an
+OL,10,   Was passiert jetzt?
+OL,11,V(FDazu: Liveschalte
+OL,12,   Washington und Mexiko
+OL,13,V(FDazu: Gespr{ch mit J}rgen Hardt, CDU
+OL,14,   Berlin
+OL,15,V(FRentenreform der Bundesregierung
+OL,16,   Streit um Beitr{ge und Rentenniveau
+OL,17,V(FLiveschalte mit Alex. Schweitzer, SPD
+OL,18,   Bundesminister Arbeit und Soziales
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,30502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Montag, 28. Dezember
-OL,3,                       EX1D102X281226Xss
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/3
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
 OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
 OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(FMein Bild - mein Jahr
-OL,8,   Zuschaueraktion
+OL,7,V(FDer Jahreswechsel steht bevor
+OL,8,   Start Feuerwerkverkauf
+OL,9,V(FDazu: Liveschalte mit Nils Braun|ler
+OL,10,   Bremerhaven
+OL,11,V(FEinsparungen ab 2027
+OL,12,   Was sich f}r Facharztpraxen {ndert
+OL,13,V(FDazu: Gespr{ch mit C. Alex-Schrammen
+OL,14,   Frauen{rztin
+OL,15,V(FService: Stromkosten sparen
+OL,16,   Dazu: Gespr{ch Hermann-Josef Tenhagen
+OL,17,V(FJahresr}ckblick
+OL,18,   MOMA-Reporter im Einsatz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+PN,30503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 3/3
+OL,2,D]G Programm  Dienstag, 29. Dezember
+OL,3,                       EX1D102X291226Xss
+OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
+OL,5,FFARD-MorgenmagazinCUT
+OL,7,V(FZuschaueraktion
+OL,8,   Mein Jahr - Mein Bild
 OL,9,V(FMorgensterne
 OL,10,   Die besten MOMA-Musikacts 2026
 OL,11,V(FModeration:
 OL,12,   Anna Planken und Sven Lorig
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@odFMOh

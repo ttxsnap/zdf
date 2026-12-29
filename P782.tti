@@ -1,10 +1,20 @@
 DE,ZDF HD
-PN,78200
-SC,0000
+PN,78201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D      Ski Alpin
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,3,
+OL,4,BWeltcup - Bormio/ITA (29.12.)
+OL,5,BSuper-G
+OL,7,BStart um 11:30 Uhr
+OL,23,D]G770 <-                    weiter ->
+PN,78202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Bormio/ITA (28.12.)
 OL,5,BAbfahrt
 OL,6,BEndstand:
@@ -23,8 +33,4 @@ OL,18,G  .
 OL,19,C11.S.Jocher          GER          +1,64
 OL,20,C28.L.Vogt            GER          +2,87
 OL,21,C45.F.R|sle           GER          +4,32
-OL,22,
 OL,23,D]G770 <-         Weltcupst{nde -> 783
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF

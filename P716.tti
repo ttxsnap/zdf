@@ -1,30 +1,71 @@
 DE,ZDF HD
-PN,71600
-SC,0000
+PN,71601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  A]G       zdf_neo
-OL,2,D]GZDFvision  Montag, 28. Dezember
-OL,3,
-OL,4, 05:05  Die Sch|ne und das Biest
-OL,5,        FRA/D/2014C2K
-OL,6,C06:50  Kuck mal wer da spricht!
-OL,7,       CUSA/1989
-OL,8, 08:15  Kuck mal, wer da spricht 2
-OL,9,        USA/1990
-OL,10,C09:30  Kuck mal, wer da jetzt spricht
-OL,11,       CUSA/1993
-OL,12, 11:00  Manhattan Love Story
-OL,13,        USA/2002CUT 2K
-OL,14,C12:40  Julie & Julia
-OL,15,       CUSA/2009 2K
-OL,16, 14:35  Die Bestimmung - Divergent
-OL,17,        USA/2014CUT AD
-OL,18,C16:45  Die Bestimmung - Insurgent
-OL,19,       CUSA/2015 UT AD
-OL,20, 18:30  Die Bestimmung - Allegiant
-OL,21,        USA/2016CUT AD
-OL,22,
-OL,23,D]G             A]Gab 20:15 Uhr -> 717
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
+OL,2,D]GZDFvision  Dienstag, 29. Dezember
+OL,4, 04:10  Die Frau in Schwarz
+OL,5,        GB/2012C2K
+OL,6,C05:40  Liebe. Jetzt! Christmas Edition
+OL,7,       CUngelegte Eier
+OL,8, 06:00  Liebe. Jetzt! Christmas Edition
+OL,9,        Die SMS
+OL,10,C06:20  Dinge Erkl{rt - Kurzgesagt
+OL,11,       CTiefsee
+OL,12, 06:30  Wickie und die starken M{nner
+OL,13,        D/2009
+OL,14,C07:50  Die Geheimnisse der Spiderwicks
+OL,15,       CUSA/2008 2K
+OL,16, 09:15  Year One - Aller Anfang ist
+OL,17,        schwer
+OL,18,        USA/2009
+OL,19,C10:45  Sketch History
+OL,20,       CNeues von gestern UT
+OL,23,D]G             A]Gab 11:10 Uhr -> 716/2
+PN,71602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
+OL,2,D]GZDFvision  Dienstag, 29. Dezember
+OL,4, 11:10  Sketch History
+OL,5,        Neues von gesternCUT
+OL,6,C11:35  Sketch History
+OL,7,       CNeues von gestern UT
+OL,8, 12:00  Sketch History
+OL,9,        Neues von gesternCUT
+OL,10,C12:20  Sketch History
+OL,11,       CNeues von gestern UT
+OL,12, 12:45  Sketch History
+OL,13,        Neues von gesternCUT
+OL,14,C13:10  Sketch History
+OL,15,       CNeues von gestern UT
+OL,16, 13:30  Sketch History
+OL,17,        Neues von gestern
+OL,18,C13:55  Sketch History
+OL,19,       CNeues von gestern UT
+OL,23,D]G             A]Gab 14:20 Uhr -> 716/3
+PN,71603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
+OL,2,D]GZDFvision  Dienstag, 29. Dezember
+OL,4, 14:20  Sketch History
+OL,5,        Neues von gesternCUT
+OL,6,C14:45  Sketch History
+OL,7,       CNeues von gestern UT
+OL,8, 15:10  Sketch History
+OL,9,        Neues von gesternCUT
+OL,10,C15:35  Sketch History
+OL,11,       CNeues von gestern UT
+OL,12, 16:00  Sketch History
+OL,13,        Neues von gesternCUT
+OL,14,C16:25  Sketch History
+OL,15,       CHandwerkerrechnungen? Alles
+OL,16,       Crelativ! UT
+OL,17, 16:45  Sketch History
+OL,18,        Ne' neue Ladung L|wen in der
+OL,19,        MittagspauseCUT
+OL,23,D]G             A]Gab 17:10 Uhr -> 717

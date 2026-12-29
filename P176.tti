@@ -6,7 +6,7 @@ CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
 OL,4,GAm Mittwoch in der Nordwesth{lfte
-OL,5,Gbedeckt und regnerisch, im Nordwesten
+OL,5,Gbedeckt und regnerisch, an der Nordsee
 OL,6,Gnachmittags Schauer und vereinzelt
 OL,7,Gkurze Gewitter. S}d|stlich einer Linie
 OL,8,GBaden-Oberfranken meist noch trocken
@@ -15,7 +15,11 @@ OL,10,Gder Donau teils heiter. Erw{rmung auf
 OL,11,G6 bis 12 Grad. Im S}den schwachwindig,
 OL,12,Gsonst m{~iger bis frischer S}dwestwind
 OL,13,Gmit st}rmischen B|en an der Nordsee
-OL,14,Gund im Bergland.
+OL,14,Gund im Bergland, in Gipfellagen
+OL,15,GSturmb|en.  In der Nacht zum
+OL,16,GDonnerstag langsam s}dostw{rts
+OL,17,Gvorankommender Regen, in Hochlagen
+OL,18,Gteils in Schnee }bergehend.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
 PN,17602
 SC,0002
@@ -23,14 +27,11 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GIn der Nacht zum Donnerstag langsam
-OL,5,Gs}dostw{rts vorankommender Regen, in
-OL,6,GHochlagen teils in Schnee }bergehend.
-OL,7,GNur im {u~ersten S}dosten noch trocken
-OL,8,Gmit Auflockerungen, im Norden und
-OL,9,GNordwesten bei wechselnder Bew|lkung
-OL,10,GSchauer, an der Nordsee vereinzelt
-OL,11,Gkurze Gewitter. Abk}hlung auf 6 bis 2
-OL,12,GGrad, in den Hochlagen leichter Frost
-OL,13,Gund Gl{tte.
+OL,4,GNur im {u~ersten S}dosten noch
+OL,5,Gniederschlagsfrei mit Auflockerungen.
+OL,6,GIm Norden und Nordwesten bei
+OL,7,Gwechselnder Bew|lkung Schauer, an der
+OL,8,GNordsee vereinzelt kurze Gewitter.
+OL,9,GAbk}hlung auf 7 bis 1 Grad, in den
+OL,10,GHochlagen leichter Frost und Gl{tte.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

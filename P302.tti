@@ -3,19 +3,19 @@ PN,30200
 SC,0000
 PS,8240
 OL,1,D] GZDFtext  A]G        Heute
-OL,2,D]G Programm  Montag, 28. Dezember
+OL,2,D]G Programm  Dienstag, 29. Dezember
 OL,3,
-OL,4, 16:55 ZDFheuteCUT
-OL,5,F17:00 Die besten Wintersport-Momente
-OL,6,      F2026 ........................F309
-OL,7,      FFilm von Henrik DiekertCUT
-OL,8, 17:29 ZDFsportstudio live .........G320
-OL,9,       WintersportCUT AD 5.1
-OL,10,F19:00 heuteCUTF....................F310
-OL,11, 19:19 WetterCUT
-OL,12,F19:20 ZDF spezial
-OL,13,      FUS-Angriff auf Kuba - Was will
-OL,14,      FTrump erreichen?CUTF.........F311
+OL,4, 16:00 ZDFsportstudio live .........G311
+OL,5,       WintersportCUT AD 5.1
+OL,6,F17:30 ZDFheuteCUT
+OL,7, 17:35 ZDFsportstudio live .........G311
+OL,8,       WintersportCUT AD 5.1
+OL,9,F19:00 heuteCUTF....................F310
+OL,10, 19:20 WetterCUT
+OL,11,F19:25 Die Rosenheim-Cops ..........F312
+OL,12,      FKayas GeheimnisCUT AD
+OL,13, 20:15 Die falsche Tochter .........G313
+OL,14,       ShowtimeCUT AD
 OL,15,
 OL,16,
 OL,17,
@@ -24,7 +24,7 @@ OL,19,
 OL,20,
 OL,21,
 OL,22,
-OL,23,D]G300 <-       A]Gab 19:35 Uhr -> 303G
+OL,23,D]G300 <-       A]Gab 21:00 Uhr -> 303G
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

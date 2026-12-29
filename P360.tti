@@ -1,31 +1,45 @@
 DE,ZDF HD
-PN,36000
-SC,0000
+PN,36001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  16:00 - 19:00 Uhr          EXVPSX1600G
-OL,5,FFZDFsportstudio liveCUT AD 5.1
-OL,6,
-OL,7,C16:00FVierschanzentournee (AD)
-OL,8,      FWeltcup Skispringen, M{nner 1.DG
-OL,9,       ]bertragung aus
-OL,10,       Oberstdorf
-OL,11,
-OL,12,C17:35FVierschanzentournee (AD)
-OL,13,      FWeltcup Skispringen, M{nner 2.DG
-OL,14,       ]bertragung aus
-OL,15,       Oberstdorf
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFSchn{ppchenjagd mit LeicheCUT AD
+OL,8, Sekret{rin Stockl macht in der Umklei-
+OL,9, dekabine des Kaufhauses Herbst morgens
+OL,10, eine schreckliche Entdeckung: Frau
+OL,11, Herbst, die Tochter des Kaufhausbesit-
+OL,12, zers, wurde erschlagen.
+OL,14,FSofort verst{ndigt Stockl die Kollegen.
+OL,15,FDer Vater des Opfers, Alois Herbst,
+OL,16,Fzeigt sich entsetzt }ber das Verbre-
+OL,17,Fchen. Ein erster Verdacht f{llt zu-
+OL,18,Fn{chst auf Bernadette Schwaiger, Mode-
+OL,19,Feink{uferin des Kaufhauses und Kollegin
+OL,20,Fvon Frau Herbst.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  16:10 - 17:00 Uhr          EXVPSX1610G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFSchn{ppchenjagd mit LeicheCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Tobias Hartl ...... Michael A. Grimm
+OL,10, Michael Mohr ...... Max M}ller
+OL,11, Miriam Stockl ..... Marisa Burger
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Patrizia Ortmann .. Diana Staehly
+OL,15,FRegie: J|rg Schneider
+OL,16,FBuch/Autor: Claudia Leins
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
