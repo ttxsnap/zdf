@@ -10,9 +10,9 @@ OL,6,BMontag, 28.Dezember
 OL,7,GTK Hannover   -GHalle          G 58:82
 OL,9,GOsnabr}ck     -GMarburg        G 83:80
 OL,11,BDienstag, 29.Dezember
-OL,12,GN|rdlingen    -GSaarlouis    B18:30 Uhr
-OL,13,GKeltern       -GHerne        B18:30 Uhr
-OL,14,GALBA          -GFreiburg     B18:30 Uhr
+OL,12,GN|rdlingen    -GSaarlouis      G 39:90
+OL,13,GKeltern       -GHerne          G 79:57
+OL,14,GALBA          -GFreiburg       G 78:65
 OL,23,D]G400 <-                   Tabelle ->
 PN,41002
 SC,0002
@@ -20,15 +20,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 2/2
 OL,2,D]G  Sport  D]G  Bundesliga - Frauen
-OL,4,BStand: 28.Dezember
-OL,5,B 1.Keltern         10   769:562   20:0
+OL,4,BStand: 29.Dezember
+OL,5,B 1.Keltern         11   848:619   22:0
 OL,6,B 2.Marburg         11   829:744   16:6
-OL,7,B 3.ALBA            10   680:624   14:6
+OL,7,B 3.ALBA            11   758:689   16:6
 OL,8,B 4.Osnabr}ck       11   788:752   12:10
-OL,9,B 5.Halle           11   779:761   12:10
-OL,10,B 6.Saarlouis       10   685:690   10:10
-OL,11,B 7.Freiburg        10   672:732    8:12
-OL,12,B 8.Herne           10   624:774    6:14
-OL,13,G 9.N|rdlingen      10   688:774    4:16
+OL,9,B 5.Saarlouis       11   775:729   12:10
+OL,10,B 6.Halle           11   779:761   12:10
+OL,11,B 7.Freiburg        11   737:810    8:14
+OL,12,B 8.Herne           11   681:853    6:16
+OL,13,G 9.N|rdlingen      11   727:864    4:18
 OL,14,G10.TK Hannover     11   757:858    2:20
 OL,23,D]G400 <-            Volleyball -> 411

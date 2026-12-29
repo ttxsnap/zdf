@@ -50,24 +50,24 @@ SC,0003
 PS,8240
 CT,8,T
 OL,1,D] GZDFtext  G]D    Spendenkonten D 3/5
-OL,2,D] G Info              Ukraine
-OL,4,FHelp - Hilfe zur Selbsthilfe
-OL,5, IBAN DE47 3708 0040 0240 0030 00
-OL,6, BIC DRESDEFF370
-OL,7, Stichwort: Nothilfe Ukraine
-OL,9,FHumedica e.V.
-OL,10, IBANGDE35 7345 0000 0000 0047 47
-OL,11, BIC BYLADEM1KFB
-OL,12, Stichwort: Ukraine
-OL,14,FMalteser Hilfsdienst e.V.
-OL,15, IBANGDE10 3706 0120 1201 2000 12
-OL,16, BIC GENODED1PA7
-OL,17, Stichwort: Ukraine-Hilfe
-OL,19,Fmedico international e.V.
-OL,20, IBAN DE69 4306 0967 1018 8350 02
-OL,21, BIC: GENODEM1GLS
-OL,22, Stichwort: Ukraine
-OL,23,D]G890 <-                         ]D->
+OL,2,D] G Info       Hilfe f}r Fl}chtlinge
+OL,4,FDiakonie Katastrophenhilfe
+OL,5, IBAN DE68 5206 0410 0000 5025 02
+OL,6,GBIC GENODEF1EK1
+OL,7, Stichwort: Fl}chtlinge in Not
+OL,9,FDie Heilsarmee in Deutschland Kd|R
+OL,10, IBAN DE98 3702 0500 0004 0777 03
+OL,11, BIC BFSWDE33XXX
+OL,12, Stichwort: Fl}chtlingshilfe
+OL,14,FHelpAge Deutschland e.V.
+OL,15, IBAN DE95 2655 0105 0000 0555 17
+OL,16, BIC NOLADE22
+OL,17, Stichwort: Fl}chtlingshilfe
+OL,19,FHelp - Hilfe zur Selbsthilfe
+OL,20, IBAN DE47 3708 0040 0240 0030 00
+OL,21, BIC DRESDEFF370
+OL,22, Stichwort: Fl}chtlinge unterst}tzen
+OL,23,D]G890 <-                        G]D->
 PN,89704
 SC,0004
 PS,8240

@@ -1,35 +1,30 @@
 DE,ZDF HD
-PN,17601
-SC,0001
+PN,17600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,1,D]G ZDFtext  ]D     Aussichten
 OL,2,D]G Wetter      Vorhersage Mittwoch
+OL,3,
 OL,4,GAm Mittwoch im S}den meist trocken mit
 OL,5,Gein paar Auflockerungen, s}dlich der
 OL,6,GDonau teils heiter. Sonst bedeckt und
 OL,7,Gregnerisch, an der Nordsee nachmittags
-OL,8,GSchauer und vereinzelt kurze Gewitter.
-OL,9,GErw{rmung auf 6 bis 12 Grad. Im S}den
-OL,10,Gschwachwindig, sonst m{~iger bis
-OL,11,Gfrischer S}dwestwind mit st}rmischen
-OL,12,GB|en an der Nordsee und im Bergland,
-OL,13,Gin Gipfellagen Sturmb|en.  In der
-OL,14,GNacht zum Donnerstag langsam
-OL,15,Gs}dostw{rts vorankommender Regen, in
-OL,16,GHochlagen teils in Schnee }bergehend.
-OL,17,GNur im {u~ersten S}dosten noch
-OL,18,Gniederschlagsfrei mit Auflockerungen.
+OL,8,GSchauer. Erw{rmung auf 6 bis 12 Grad.
+OL,9,GIm S}den schwachwindig, sonst m{~iger
+OL,10,Gbis frischer S}dwestwind mit
+OL,11,Gst}rmischen B|en an der Nordsee und im
+OL,12,GBergland, in Gipfellagen Sturmb|en.
+OL,13,GIn der Nacht zum Donnerstag langsam
+OL,14,Gs}dostw{rts vorankommender Regen, in
+OL,15,GHochlagen teils in Schnee }bergehend.
+OL,16,GNur im {u~ersten S}dosten noch
+OL,17,Gniederschlagsfrei mit Auflockerungen.
+OL,18,GIm Norden und Nordwesten bei
+OL,19,Gwechselnder Bew|lkung Schauer, an der
+OL,20,GNordsee vereinzelt kurze Gewitter.
+OL,21,GAbk}hlung auf 7 bis 1 Grad, in den
+OL,22,GHochlagen leichter Frost und Gl{tte.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-PN,17602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Mittwoch
-OL,4,GIm Norden und Nordwesten bei
-OL,5,Gwechselnder Bew|lkung Schauer, an der
-OL,6,GNordsee vereinzelt kurze Gewitter.
-OL,7,GAbk}hlung auf 7 bis 1 Grad, in den
-OL,8,GHochlagen leichter Frost und Gl{tte.
-OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

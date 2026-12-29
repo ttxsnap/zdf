@@ -7,11 +7,11 @@ OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
 OL,2,D]G  Sport  D]G       EuroLeague
 OL,4,B20.Spieltag
 OL,6,BDienstag, 29.Dezember
-OL,7,GFenerbahce    -GPanathinaikosB18:45 Uhr
-OL,8,GHapoel Tel Av.-GMaccabi TA   B20:00 Uhr
-OL,9,GBaskonia      -GValencia     B20:30 Uhr
-OL,10,GPartizan      -GZalgiris Kau.B20:45 Uhr
-OL,11,GReal Madrid   -GDubai        B21:00 Uhr
+OL,7,GFenerbahce    -GPanathinaikos  G 76:72
+OL,8,GHapoel Tel Av.-GMaccabi TA     G 91:89
+OL,9,GBaskonia      -GValencia       G 93:105
+OL,10,GPartizan      -GZalgiris Kau.  G 88:76
+OL,11,GReal Madrid   -GDubai          G 88:102
 OL,13,BMittwoch, 30.Dezember
 OL,14,GAnadolu Efes  -GFC Barcelona B18:30 Uhr
 OL,15,GASVEL Lyon    -GOlympiakos   B20:00 Uhr
@@ -25,24 +25,24 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 2/2
 OL,2,D]G  Sport  D]G  EuroLeague - Tabelle
-OL,3,BStand: 23.Dezember
+OL,3,BStand: 29.Dezember
 OL,4,G 1.Olympiakos      19  1644:1480  30:8
-OL,5,G 2.Fenerbahce      19  1607:1467  28:10
-OL,6,G 3.Panathinaikos   19  1601:1485  26:12
-OL,7,G 4.Valencia        19  1778:1671  26:12
-OL,8,G 5.Dubai           19  1646:1596  26:12
+OL,5,G 2.Fenerbahce      20  1683:1539  30:10
+OL,6,G 3.Valencia        20  1883:1764  28:12
+OL,7,G 4.Dubai           20  1748:1684  28:12
+OL,8,G 5.Panathinaikos   20  1673:1561  26:14
 OL,9,G 6.Cr.Zvezda       19  1655:1565  24:14
-OL,10,B 7.Real Madrid     19  1810:1716  20:18
+OL,10,B 7.Partizan        20  1586:1577  22:18
 OL,11,B 8.Virtus Bologna  19  1724:1714  20:18
-OL,12,B 9.Partizan        19  1498:1501  20:18
-OL,13,B10.Zalgiris Kaunas 19  1683:1700  20:18
-OL,14,G11.Paris Basket    19  1664:1702  20:18
-OL,15,G12.Hapoel Tel Aviv 19  1713:1681  18:20
+OL,12,B 9.Paris Basket    19  1664:1702  20:18
+OL,13,B10.Real Madrid     20  1898:1818  20:20
+OL,14,G11.Hapoel Tel Aviv 20  1804:1770  20:20
+OL,15,G12.Zalgiris Kaunas 20  1759:1788  20:20
 OL,16,G13.FC Barcelona    19  1641:1646  18:20
 OL,17,G14.Olimpia Milano  19  1586:1603  18:20
 OL,18,G15.Anadolu Efes    19  1620:1630  14:24
-OL,19,G16.Baskonia        19  1575:1671  12:26
-OL,20,G17.Besiktas        19  1583:1718  12:26
-OL,21,G18.Maccabi TA      19  1586:1728  10:28
-OL,22,G19.M}nchen         19  1619:1762  10:28
+OL,19,G16.Besiktas        19  1583:1718  12:26
+OL,20,G17.Baskonia        20  1668:1776  12:28
+OL,21,G18.M}nchen         19  1619:1762  10:28
+OL,22,G19.Maccabi TA      20  1675:1819  10:30
 OL,23,G20.ASVEL Lyon      19  1642:1839   8:30
