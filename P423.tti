@@ -13,10 +13,11 @@ OL,8,GPittsburgh Pe.-GCarolina Hur.      G4:7
 OL,9,GTampa B.Light.-GNashville Pr.   BnPG4:5
 OL,10,GCalgary Flames-GSan Jose Sha.      G5:1
 OL,11,GChicago Black.-GVegas G.Knig.      G2:5
-OL,12,GColorado Avs  -GSt.Louis Blu.      E3:2
-OL,13,GUtah          -GN.J.Devils         E1:2
-OL,14,GSeattle Kraken-GPhiladelphia.      E2:0
-OL,15,GAnaheim Ducks -GToronto Leafs      E1:2
+OL,12,GColorado Avs  -GSt.Louis Blu.      G5:3
+OL,13,GUtah          -GN.J.Devils         G5:2
+OL,14,GSeattle Kraken-GPhiladelphia.      G3:1
+OL,15,GAnaheim Ducks -GToronto Leafs      G2:5
+OL,16,
 OL,17,B30.12.
 OL,18,GN.Y.Islanders -GWashington C.
 OL,19,GFlorida Panth.-GBuffalo Sabr.
@@ -24,5 +25,6 @@ OL,20,GBoston Bruins -GEdmonton Oil.
 OL,21,GVancouver Can.-GSeattle Krak.
 OL,22,GL.A.Kings     -GToronto Leafs
 OL,23,D]G420 <-              Tabellen -> 424
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

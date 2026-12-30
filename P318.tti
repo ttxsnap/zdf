@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31800
-SC,0000
+PN,31801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Dienstag, 29. Dezember
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  01:50 - 02:35 Uhr          EXVPSX0150G
-OL,5,FFTatort White House Farm
-OL,6,FFDer ProzessCUT
-OL,7,
-OL,8, Der Mammutprozess gegen Jeremy Bamber
-OL,9, spaltet die \ffentlichkeit. Alles weist
-OL,10, darauf hin, dass seine Schwester die
-OL,11, Morde begangen hat, doch die Aussage
-OL,12, seiner Ex-Freundin belastet ihn schwer.
-OL,13,
-OL,14,FDer Prozess beginnt am 14. Oktober 1986
-OL,15,Fam Strafgerichtshof in Chelmsford.
-OL,16,FZahlreiche Zeugen werden vernommen.
-OL,17,FBambers Ex-Freundin ist eine der wich-
-OL,18,Ftigsten. Sie behauptet, er habe mit dem
-OL,19,Fperfekten Mord geprahlt und Details
-OL,20,F}ber sein Vorgehen verraten.
-OL,21,
-OL,22,
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDer Kommissar und der See - Sp{tlese
+OL,6,FFKrimi D/2026CUT AD
+OL,8, Es ist die malerische Zeit der Weinfes-
+OL,9, te am Bodensee. Doch die Idylle tr}gt:
+OL,10, In den Weinbergen wird unter dramati-
+OL,11, schen Umst{nden eine junge Frau tot
+OL,12, aufgefunden.
+OL,14,FDie Eltern des Opfers verd{chtigen den
+OL,15,F"Gro~en Franz" - einen stadtbekannten
+OL,16,FLandstreicher. Doch der Verd{chtige
+OL,17,Fschweigt, m|chte nur mit einem spre-
+OL,18,Fchen: Robert Anders - den ehemaligen
+OL,19,FKommissar der Insel Gotland.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@wDHPOh
+PN,31802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
+OL,5,FFDer Kommissar und der See - Sp{tlese
+OL,6,FFKrimi D/2026CUT AD
+OL,8, Robert Anders ..... Walter Sittler
+OL,9, Annika Wagner ..... Nurit Hirschfeld
+OL,10, Martin Keller ..... Dominik Maringer
+OL,11, Hannes Buck ....... Gerhard Wittmann
+OL,12, Dr. H. H{mmerle ... Murali Perumal
+OL,13, Regine Salzmann ... Nicole Marischka
+OL,15,FRegie: Bruno Grass
+OL,16,FBuch/Autor: Myriam Utz, Andreas Karl-
+OL,17,Fstr|m
+OL,18,FKamera: Tobias Schmidt
+OL,19,FSchnitt: Claudia Wolscht
+OL,20,FMusik: Fabian R|mer
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

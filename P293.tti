@@ -5,20 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G   Regionalliga West
-OL,4,B20.Spieltag
-OL,6,BFreitag, 11.Dezember
-OL,7,GSiegen        -GSchalke II   G2:1G(0:0)
-OL,8,GB.Dortmund II -GBerg.Gladb.  G1:0G(1:0)
-OL,9,GSpfr.Lotte    -GBonner SC    G0:1G(0:0)
-OL,11,BSamstag, 12.Dezember
-OL,12,GFC G}tersloh  -G1.FC K|ln II BAbgesagt
-OL,13,GWiedenbr}ck   -GWestf.RhynernBAbgesagt
-OL,14,G1.FC Bocholt  -GM'gladbach IIG0:1G(0:1)
-OL,15,GWattenscheid  -GVfB 03 HildenG2:2G(1:1)
-OL,17,BSonntag, 13.Dezember
-OL,18,GPaderborn II  -GR|dinghausen G3:1G(1:1)
-OL,20,BFreitag, 5.Februar
-OL,21,GRW Oberhausen -GBochum II    B19:30 Uhr
+OL,4,B21.Spieltag
+OL,6,BSamstag, 13.Februar
+OL,7,G1.FC K|ln II  -GRW Oberhausen
+OL,8,GBonner SC     -GPaderborn II
+OL,9,GM'gladbach II -GSiegen
+OL,10,GSchalke II    -GWattenscheid
+OL,11,GBerg.Gladb.   -GFC G}tersloh
+OL,12,GR|dinghausen  -G1.FC Bocholt
+OL,13,GVfB 03 Hilden -GWiedenbr}ck
+OL,14,GBochum II     -GSpfr.Lotte
+OL,15,GWestf.Rhynern -GB.Dortmund II
 OL,23,D]G290 <-                   Tabelle ->
 PN,29302
 SC,0002

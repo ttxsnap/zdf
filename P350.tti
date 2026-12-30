@@ -3,28 +3,28 @@ PN,35000
 SC,0000
 PS,8240
 OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,2,D]G Programm  Donnerstag, 31. Dezember
 OL,3,
-OL,4, 05:30 ARD-MorgenmagazinCUTG........G354
-OL,5,F09:00 TagesschauCUT
-OL,6, 09:05 Volle Kanne - Service t{glich
-OL,7,      CUTG..........................G355
-OL,8,F10:30 Notruf Hafenkante ...........F356
-OL,9,      FAB negativCUT AD
-OL,10, 11:15 SOKO Wismar .................G357
-OL,11,       Frau im SchattenCUT AD
-OL,12,F12:00 ZDF-Mittagsmagazin ..........F358
-OL,13,      Fmit ZDFheuteCUT
-OL,14, 14:00 heute - in Deutschland
-OL,15,F14:15 Die K}chenschlacht -
-OL,16,      FLieblingsgerichte ...........F359
-OL,17, 15:00 ZDFheuteCUT
-OL,18,F15:05 Bares f}r Rares .............F360
-OL,19,      FDie Tr|del-Show mit Horst Lichter
-OL,20,      CUT
+OL,4, 04:50 Benjamin BatCUTG.............G354
+OL,5,F06:00 Tafiti - Ab durch die W}steCUT AD
+OL,6,      C5.1F.........................F355
+OL,7, 07:15 Alles f}r die Katz - Neun Leben
+OL,8,       sind nicht genugCUT AD 5.1G..G356
+OL,9,F08:40 Der Teufel mit den drei goldenen
+OL,10,      FHaarenCUT ADF................F357
+OL,11, 09:55 Dornr|schenCUT ADG...........G358
+OL,12,F11:15 ZDFheuteCUT
+OL,13, 11:20 Rosamunde Pilcher: Vollkommen
+OL,14,       unerwartet ..................G359
+OL,15,       Nach der Kurzgeschichte "The
+OL,16,       light"
+OL,17,       Liebesfilm D/2015CUT AD
+OL,18,
+OL,19,
+OL,20,
 OL,21,
 OL,22,
-OL,23,D]G300 <-       A]Gab 16:00 Uhr -> 351G
+OL,23,D]G300 <-       A]Gab 12:50 Uhr -> 351G
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@

@@ -4,38 +4,42 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio live
-OL,6,FFWintersportCUT 5.1
-OL,8,P00000FAlpiner Ski-Weltcup
-OL,9,      FSuper-G M{nner
-OL,10,       ]bertragung aus
-OL,11,       Bormio/Italien
-OL,13,C12:50FAlpiner Ski-Weltcup
-OL,14,      FSlalom Frauen, 1. Lauf
-OL,15,       Zusammenfassung aus
-OL,16,       Gosau/\sterreich
-OL,18,C13:00FAlpiner Ski-Weltcup
-OL,19,      FSlalom Frauen, 2. Lauf
-OL,20,       ]bertragung aus
-OL,21,       Gosau/\sterreich
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  11:15 - 12:00 Uhr          EXVPSX1115G
+OL,5,FFSOKO Wismar
+OL,6,FFFrau im SchattenCUT AD
+OL,8, Margarete Fuchsolt kann sich wieder er-
+OL,9, innern: Der Unfall, der sie f}r Jahre
+OL,10, in den Rollstuhl gebracht hat, war kein
+OL,11, Unfall. Die SOKO beginnt, zu ermitteln
+OL,12, - und st|~t auf Unstimmigkeiten.
+OL,14,FFrau Fuchsolt behauptet, jemand habe
+OL,15,Fsie die Treppe hinuntergesto~en. Sie
+OL,16,Ferinnert sich an zwei Stimmen und einen
+OL,17,FNamen - Olaf. Dann finden die Ermittler
+OL,18,Fim Keller einen Safe mit interessantem
+OL,19,FInhalt.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@td@AOhydCGOh
 PN,30802
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  11:15 - 14:10 Uhr          EXVPSX1115G
-OL,5,FFZDFsportstudio live
-OL,6,FFWintersportCUT 5.1
-OL,8, Alpiner Ski-Weltcup bei ZDFsportstu-
-OL,9, dio.de: Slalom Frauen, 1. Lauf aus Go-
-OL,10, sau/\sterreich mit Kommentator Julius
-OL,11, Hilfenhaus ab 10.00 Uhr im Livestream
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  11:15 - 12:00 Uhr          EXVPSX1115G
+OL,5,FFSOKO Wismar
+OL,6,FFFrau im SchattenCUT AD
+OL,8, Jan Reuter ........ Udo Kroschwald
+OL,9, Nils Theede ....... Jonas Laux
+OL,10, Katrin B|rensen ... Claudia Schmutzler
+OL,11, Kai Timmermann .... Mathias Junge
+OL,12, Leena Virtanen .... Li Hagman
+OL,13, Dr. Helene Sturbeck Katharina Blaschke
+OL,15,FRegie: Hans-Christoph Blumenberg
+OL,16,FBuch/Autor: Hans-Christoph Blumenberg
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -1,40 +1,31 @@
 DE,ZDF HD
-PN,36501
-SC,0001
+PN,36500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFbesseresser: Die Tricks im DB-
-OL,6,FFBordrestaurant
-OL,7,FFSebastian Lege deckt aufCUT
-OL,9, Von Tomatensuppe }ber Currywurst bis
-OL,10, hin zum veganen Falafel-Wrap: Die Deut-
-OL,11, sche Bahn wirbt mit "Genuss auf ganzer
-OL,12, Strecke". Welche Tricks die Bordgastro-
-OL,13, nomie anwendet, zeigt Sebastian Lege.
-OL,15,FDie Bahn hat sich zum Ziel gesetzt,
-OL,16,FDeutschlands bester Gastgeber zu sein.
-OL,17,FDazu soll auch das Bordrestaurant bei-
-OL,18,Ftragen - mit Getr{nken, Snacks und auf-
-OL,19,Fgew{rmten Speisen aus der Mikrowelle.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  19:15 - 19:25 Uhr          EXVPSX1915G
+OL,5,FFNeujahrsansprache des Bundeskanzlers
+OL,6,CCUT
+OL,7,
+OL,8, Traditionell am Silvesterabend wendet
+OL,9, sich der Bundeskanzler mit seiner ers-
+OL,10, ten Neujahrsansprache an die Menschen
+OL,11, in Deutschland.
+OL,12,
+OL,13,FFriedrich Merz von der CDU ist am 6.
+OL,14,FMai 2025 gew{hlt worden. Er folgte nach
+OL,15,Fvier Jahren auf Olaf Scholz (SPD).
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zDDHOh
-PN,36502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFbesseresser: Die Tricks im DB-
-OL,6,FFBordrestaurant
-OL,7,FFSebastian Lege deckt aufCUT
-OL,9,FKamera: Markus M}ller, Eric Po~, Stefan
-OL,10,FJungmann
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,31 +1,45 @@
 DE,ZDF HD
-PN,35800
-SC,0000
+PN,35801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  12:00 - 14:00 Uhr          EXVPSX1200G
-OL,5,FFZDF-Mittagsmagazin
-OL,6,FFmit ZDFheuteCUT
-OL,7,
-OL,8,V(FTankrabatt ade
-OL,9,   Schnell nochmal volltanken
-OL,10,V(FDie Reiseziele der Deutschen
-OL,11,   Bilanz und Ausblick im Tourismus
-OL,12,V(FPirouetten bei der Generalprobe
-OL,13,   Holiday on Ice als Live-Erlebnis
-OL,14,V(FMit oder ohne Alkohol
-OL,15,   Die besten Silvesterdrinks
-OL,16,
-OL,17,FModeration: Mirjam Meinhardt
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  09:55 - 11:15 Uhr          EXVPSX0955G
+OL,5,FFDornr|schenCUT AD
+OL,7, Es war einmal ein liebevolles K|nigs-
+OL,8, paar, das sich von ganzem Herzen ein
+OL,9, Kind w}nschte. Wie ist die Freude gro~,
+OL,10, als Rosa auf die Welt kommt. "Ein M{d-
+OL,11, chen!", jubeln der Hof und das Volk.
+OL,13,FW{hrend der Taufe passiert jedoch Ver-
+OL,14,Fh{ngnisvolles: Weil ein goldener Teller
+OL,15,Ffehlt, wird eine von 13 guten Feen zur
+OL,16,Fb|sen Fee - sie verw}nscht die junge
+OL,17,FPrinzessin. An Dornr|schens 15. Ge-
+OL,18,Fburtstag wird die Prophezeiung wahr.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  09:55 - 11:15 Uhr          EXVPSX0955G
+OL,5,FFDornr|schenCUT AD
+OL,7, Rosa (Dornr|schen)  Anna Hausburg
+OL,8, Frederik .......... Moritz Schulze
+OL,9, K|nig Arthur ...... Dirk Bach
+OL,10, K|nigin Ute ....... ChrisTine Urspruch
+OL,11, Pr{torius ......... Franz-Joseph Dieken
+OL,12, K|nigin Margarete . Bettina Kupfer
+OL,14,FRegie: Arend Agthe
+OL,15,FBuch/Autor: Arend Agthe
+OL,16,FKamera: Stephan Motzek
+OL,17,FSchnitt: Barbara Hennings
+OL,18,FMusik: Matthias Raue
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

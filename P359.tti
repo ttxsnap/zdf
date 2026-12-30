@@ -1,31 +1,53 @@
 DE,ZDF HD
-PN,35900
-SC,0000
+PN,35901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  14:15 - 15:00 Uhr          EXVPSX1415G
-OL,5,FFDie K}chenschlacht - Lieblingsgerichte
-OL,6,
-OL,7, In der "K}chenschlacht"-Ausgabe "Lieb-
-OL,8, lingsgerichte" werden die leckersten
-OL,9, und au~ergew|hnlichsten Gerichte der
-OL,10, zur}ckliegenden Sendungen zusammenge-
-OL,11, stellt.
-OL,12,
-OL,13,FDiese werden von Juroren und Moderato-
-OL,14,Fren kommentiert. Dazu bringen sie je-
-OL,15,Fweils ihre pers|nliche Top drei mit und
-OL,16,Fschauen sich die Zubereitung und auch
-OL,17,Fdie Bewertung gemeinsam noch einmal an.
-OL,18,FSie geben Tipps und verraten den einen
-OL,19,Foder anderen Kochtrick.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  11:20 - 12:50 Uhr          EXVPSX1120G
+OL,5,FFRosamunde Pilcher: Vollkommen
+OL,6,FFunerwartet
+OL,7,FFNach der Kurzgeschichte "The light"
+OL,8,FFLiebesfilm D/2015CUT AD
+OL,10, Eric, alleinerziehender Vater zweier
+OL,11, T|chter, verliebt sich bei seiner R}ck-
+OL,12, kehr nach Cornwall in die Polizistin
+OL,13, Hannah, die ihn wegen zu schnellen Fah-
+OL,14, rens stoppt. Doch sie ist vergeben.
+OL,16,FHannah ist die neue Freundin seines
+OL,17,FBruders Tony. Entt{uscht muss Eric mit
+OL,18,Fansehen, wie dieser die Zukunft mit
+OL,19,FHannah plant. Zeitgleich sollen die
+OL,20,FBr}der die familieneigene Werft als Ge-
+OL,21,Fsch{ftsf}hrer }bernehmen. Sehr zum
+OL,22,FMissfallen des Werkstattleiters Todd.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  11:20 - 12:50 Uhr          EXVPSX1120G
+OL,5,FFRosamunde Pilcher: Vollkommen
+OL,6,FFunerwartet
+OL,7,FFNach der Kurzgeschichte "The light"
+OL,8,FFLiebesfilm D/2015CUT AD
+OL,10, Eric Miller ....... Herbert Ulrich
+OL,11, Hannah Canning .... Natalia Avelon
+OL,12, Anthony Miller .... Roman Knizka
+OL,13, Margret Miller .... Uschi Glas
+OL,14, Mila Miller ....... Leonie K. Tepe
+OL,15, Emma Miller ....... Ava Montgomery
+OL,17,FRegie: Marco Serafini
+OL,18,FBuch/Autor: Martin Wilke, Jochen S.
+OL,19,FFranken
+OL,20,FKamera: Marc Prill
+OL,21,FSchnitt: Ilana Goldschmidt
+OL,22,FMusik: Patrick M. Schmitz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

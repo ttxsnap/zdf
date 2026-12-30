@@ -3,62 +3,46 @@ PN,30501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/3
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
 OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
 OL,5,FFARD-MorgenmagazinCUT
 OL,7,V(FHauseinsturz in Leverkusen
-OL,8,   Was bisher bekannt ist
-OL,9,V(FUSA greifen Kuba an
-OL,10,   Was passiert jetzt?
-OL,11,V(FDazu: Liveschalte
-OL,12,   Washington und Mexiko
-OL,13,V(FDazu: Gespr{ch mit J}rgen Hardt, CDU
-OL,14,   Berlin
-OL,15,V(FRentenreform der Bundesregierung
-OL,16,   Streit um Beitr{ge und Rentenniveau
-OL,17,V(FLiveschalte mit Alex. Schweitzer, SPD
-OL,18,   Bundesminister Arbeit und Soziales
+OL,8,   Stand der Rettungsarbeiten
+OL,9,V(FUkraine - Vor der Waffenruhe
+OL,10,   Dazu Liveschalte in die Ukraine
+OL,11,V(FDer Politische Jahresr}ckblick
+OL,12,   Dazu Gespr{ch im Hauptstadtstudio
+OL,13,V(FGespr{chspartner Albrecht von Lucke
+OL,14,   Politikwissenschaftler
+OL,15,V(FDas Jahr an der B|rse
+OL,16,   Liveschalte mit Antje Erhard
+OL,17,V(FWie die Zeit vergeht
+OL,18,   Die unterschiedliche Zeitwahrnehmung
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdEKOh
 PN,30502
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/3
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
 OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
 OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(FDer Jahreswechsel steht bevor
-OL,8,   Start Feuerwerkverkauf
-OL,9,V(FDazu: Liveschalte mit Nils Braun|ler
-OL,10,   Bremerhaven
-OL,11,V(FEinsparungen ab 2027
-OL,12,   Was sich f}r Facharztpraxen {ndert
-OL,13,V(FDazu: Gespr{ch mit C. Alex-Schrammen
-OL,14,   Frauen{rztin
-OL,15,V(FService: Stromkosten sparen
-OL,16,   Dazu: Gespr{ch Hermann-Josef Tenhagen
-OL,17,V(FJahresr}ckblick
-OL,18,   MOMA-Reporter im Einsatz
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30503
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 3/3
-OL,2,D]G Programm  Dienstag, 29. Dezember
-OL,3,                       EX1D102X291226Xss
-OL,4,  05:30 - 09:00 Uhr          EXVPSX0530G
-OL,5,FFARD-MorgenmagazinCUT
-OL,7,V(FZuschaueraktion
-OL,8,   Mein Jahr - Mein Bild
-OL,9,V(FMorgensterne
-OL,10,   Die besten MOMA-Musikacts 2026
-OL,11,V(FModeration:
-OL,12,   Anna Planken und Sven Lorig
+OL,7,V(FDazu: Gespr{ch mit Uwe Becker
+OL,8,   Sozialethiker
+OL,9,V(FAbfindungen bei Entlassungen
+OL,10,   Dazu Gespr{ch mit Anwalt Jens Niehl
+OL,11,V(FService: Digitale Brieftasche kommt
+OL,12,   Gespr{ch mit Jan Mahn C't Magazin
+OL,13,V(FMOMA-Reporter: Crans-Montana
+OL,14,   Ein Jahr nach der Brandkatastrophe
+OL,15,V(FZuschaueraktion
+OL,16,   Mein Jahr - Mein Bild.
+OL,17,V(FModeration:
+OL,18,   Anna Planken und Sven Lorig
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -5,18 +5,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Belgien - Pro League
-OL,4,B16.Spieltag
-OL,6,BSamstag, 26.Dezember
-OL,7,GFC Br}gge     -GCharleroi SC G2:2G(1:0)
-OL,8,GKortrijk      -GCercle       G0:1G(0:0)
-OL,9,GOud-Heverlee  -GKVC Westerlo G0:0
-OL,10,GLa Louviere   -GSK Beveren   G0:1G(0:0)
-OL,11,GStand.L}ttich -GSt.Gilloise  G0:3G(0:0)
-OL,13,BSonntag, 27.Dezember
-OL,14,GAnderlecht    -GSt.Truiden   G2:2G(2:1)
-OL,15,GKRC Genk      -GLommel       G0:1G(0:0)
-OL,16,GKAA Gent      -GAntwerpen    G3:0G(1:0)
-OL,17,GMechelen      -GZulte WaregemG2:1G(0:0)
+OL,4,B17.Spieltag
+OL,6,BFreitag, 15.Januar
+OL,7,GSK Beveren    -GFC Br}gge    B20:45 Uhr
+OL,9,BSamstag, 16.Januar
+OL,10,GLommel        -GAnderlecht   B16:00 Uhr
+OL,11,GSt.Gilloise   -GLa Louviere  B18:15 Uhr
+OL,12,GKVC Westerlo  -GKortrijk     B20:45 Uhr
+OL,13,GAntwerpen     -GMechelen     B20:45 Uhr
+OL,15,BSonntag, 17.Januar
+OL,16,GSt.Truiden    -GStand.L}ttichB13:30 Uhr
+OL,17,GCercle        -GKRC Genk     B16:00 Uhr
+OL,18,GCharleroi SC  -GKAA Gent     B18:30 Uhr
+OL,19,GZulte Waregem -GOud-Heverlee B19:15 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,46102
 SC,0002

@@ -5,18 +5,18 @@ PS,8240
 OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
-OL,4,CVormittag   G28.12.2026     CMio.  MA %
+OL,4,CVormittag   G29.12.2026     CMio.  MA %
 OL,5,
-OL,6,G03:00 Terra X History        0,255  9,2
-OL,7,F03:21 Terra X History        0,194  8,3
-OL,8,G04:06 Terra X History        0,181  8,7
-OL,9,F04:52 Bares f}r Rares - Lieb 0,132  6,9
-OL,10,G05:30 MoMa ZDF+ARD           0,563 19,6
-OL,11,F09:06 Volle Kanne - Service  0,585 12,5
-OL,12,G10:33 Notruf Hafenkante      0,906 16,6
-OL,13,F11:18 sportstudio live       1,411 13,6
-OL,14,G11:29 sportstudio live       0,840 12,2
-OL,15,F13:01 sportstudio live       1,061 12,7
+OL,6,G03:00 Stockholm Bloodbath    0,045  2,0
+OL,7,F05:00 Bares f}r Rares - Lieb 0,066  3,2
+OL,8,G05:30 MoMa ZDF+ARD           0,558 20,4
+OL,9,F09:04 Volle Kanne - Service  0,560 11,3
+OL,10,G10:34 Notruf Hafenkante      0,905 16,3
+OL,11,F11:18 sportstudio live       0,868 12,1
+OL,12,G11:28 sportstudio live       0,955 14,4
+OL,13,F12:59 sportstudio live       0,785 10,2
+OL,14,
+OL,15,
 OL,16,
 OL,17,
 OL,18,

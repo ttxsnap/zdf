@@ -5,16 +5,16 @@ PS,8240
 OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
-OL,4,CNachmittag  G28.12.2026     CMio.  MA %
+OL,4,CNachmittag  G29.12.2026     CMio.  MA %
 OL,5,
-OL,6,G14:08 Am Limit - Skistars ha 0,947 10,5
-OL,7,F14:56 ZDFheute               0,965 10,6
-OL,8,G15:14 sportstudio live       1,781 17,1
-OL,9,F16:50 ZDFheute               2,013 17,0
-OL,10,G17:00 Die besten Wintersport 1,927 15,4
-OL,11,F17:43 sportstudio live       2,382 15,9
-OL,12,G18:59 heute                  3,567 19,9
-OL,13,
+OL,6,G14:10 ZDFheute               0,788  9,8
+OL,7,F14:16 Die K}chenschlacht - L 1,048 12,2
+OL,8,G14:59 ZDFheute               1,394 15,2
+OL,9,F15:05 Bares f}r Rares        1,984 19,3
+OL,10,G15:59 sportstudio live       2,290 17,8
+OL,11,F16:29 sportstudio live       3,143 21,5
+OL,12,G17:36 ZDFheute               3,003 21,0
+OL,13,F18:59 heute                  3,983 21,2
 OL,14,
 OL,15,
 OL,16,

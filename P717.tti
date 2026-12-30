@@ -1,45 +1,30 @@
 DE,ZDF HD
-PN,71701
-SC,0001
+PN,71700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 17:10  Sketch History
-OL,5,        Ein Herz aus GeldCUT
-OL,6,C17:35  Sketch History
-OL,7,       CImagine all the Groupies UT
-OL,8, 17:55  Sketch History
-OL,9,        Wilder Westen, Wilder OstenCUT
-OL,10,C18:20  Sketch History
-OL,11,       CBlood and Murder and More UT
-OL,12, 18:40  Sketch History
-OL,13,        Liebesdrama in der FactoryCUT
-OL,14,C19:05  Sketch History
-OL,15,       CAbba, was war denn jetzt schon
-OL,16,       Cwieder falsch? UT
-OL,17, 19:30  Sketch History
-OL,18,        Gute Fridas, schlechte FridasCUT
-OL,23,D]G             A]Gab 19:50 Uhr -> 717/2
-PN,71702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
-OL,2,D]GZDFvision  Dienstag, 29. Dezember
-OL,4, 19:50  Sketch History
-OL,5,        Ein Strau~, ein Kohl und viele
-OL,6,        Aff{renCUT
-OL,7,C20:15  Auf die st}rmische Art
-OL,8,       CUSA/1999
-OL,9, 21:50  Das Netz
-OL,10,        USA/1995CUT 5.1
-OL,11,C23:40  Basic Instinct 2
-OL,12,       CUSA/2005 5.1
-OL,13, 01:25  Auf die st}rmische Art
-OL,14,        USA/1999
-OL,15,C03:05  3 Engel f}r Charlie
-OL,16,       CUSA/2000 UT 2K
-OL,17, 04:35  Jagdfieber 2
-OL,18,        USA/2008C2K
-OL,23,D]G             A]Gab 05:45 Uhr -> 718
+OL,1,D]G ZDFtext  A]G       zdf_neo
+OL,2,D]GZDFvision  Mittwoch, 30. Dezember
+OL,3,
+OL,4, 21:35  Neues vom Wixxer
+OL,5,        D/2007CUT
+OL,6,C23:10  Edgar Wallace: Der Frosch mit
+OL,7,       Cder Maske
+OL,8,       CD/DK/1959 s/w 4:3
+OL,9, 00:35  Edgar Wallace: Im Banne des
+OL,10,        Unheimlichen
+OL,11,        D/1968
+OL,12,C02:00  Edgar Wallace: Der M|nch mit der
+OL,13,       CPeitsche
+OL,14,       CD/1967
+OL,15, 03:25  Edgar Wallace: Der Zinker
+OL,16,        Krimi BRD/1963Cs/w
+OL,17,C04:55  Absolute Giganten
+OL,18,       CD/1999
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]G             A]Gab 06:05 Uhr -> 718
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

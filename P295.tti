@@ -5,19 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Regionalliga Bayern
-OL,4,B22.Spieltag
-OL,6,BFreitag, 4.Dezember
-OL,7,GSC Eltersdorf -GUnterhaching G1:2G(0:1)
-OL,9,BSamstag, 5.Dezember
-OL,10,GTSV Buchbach  -GN}rnberg II  BAbgesagt
-OL,11,GW.Burghausen  -GTSV Aubstadt BAbgesagt
-OL,12,GVfB Eichst{tt -GSchw.AugsburgBAbgesagt
-OL,13,GGr.F}rth II   -GVilzing      BAbgesagt
-OL,14,GFC Memmingen  -GBayreuth     BAbgesagt
-OL,15,GIllertissen   -GTSV LandsbergG3:3G(2:1)
-OL,16,GSchweinfurt   -GB.M}nchen II G2:2G(1:1)
-OL,18,BDienstag, 16.Februar
-OL,19,GAugsburg II   -G1860 M}nchen
+OL,4,B23.Spieltag
+OL,6,BSamstag, 20.Februar
+OL,7,GBayreuth      -GSchweinfurt
+OL,8,GTSV Aubstadt  -GTSV Buchbach
+OL,9,GAnsbach       -GVfB Eichst{tt
+OL,10,GVilzing       -GAugsburg II
+OL,11,G1860 M}nchen  -GFC Memmingen
+OL,12,GUnterhaching  -GIllertissen
+OL,13,GTSV Landsberg -GGr.F}rth II
+OL,14,GSchw.Augsburg -GW.Burghausen
+OL,15,GN}rnberg II   -GSC Eltersdorf
 OL,23,D]G290 <-                   Tabelle ->
 PN,29502
 SC,0002

@@ -5,18 +5,18 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Bundesliga - Frauen
-OL,4,B13.Spieltag
-OL,6,BFreitag, 18.Dezember
-OL,7,GE.Frankfurt   -GSC Freiburg  G3:0G(3:0)
-OL,9,BSamstag, 19.Dezember
-OL,10,G1.FC K|ln     -GVfB StuttgartG2:0G(2:0)
-OL,11,GN}rnberg      -GWerder BremenG2:1G(1:0)
-OL,13,BSonntag, 20.Dezember
-OL,14,GRB Leipzig    -GHoffenheim   G1:0G(1:0)
-OL,15,GHamburg       -GFC Bayern    G1:3G(0:2)
-OL,16,GMainz 05      -GB.Leverkusen G2:1G(0:1)
-OL,18,BMontag, 21.Dezember
-OL,19,GVfL Wolfsburg -GUnion Berlin G4:1G(1:0)
+OL,4,B14.Spieltag
+OL,6,BFreitag, 15.Januar
+OL,7,GB.Leverkusen  -GRB Leipzig   B18:30 Uhr
+OL,9,BSamstag, 16.Januar
+OL,10,GVfL Wolfsburg -GN}rnberg     B12:00 Uhr
+OL,11,GWerder Bremen -GMainz 05     B14:00 Uhr
+OL,13,BSonntag, 17.Januar
+OL,14,GSC Freiburg   -GHamburg      B14:00 Uhr
+OL,15,GFC Bayern     -GUnion Berlin B16:00 Uhr
+OL,16,G1.FC K|ln     -GE.Frankfurt  B18:30 Uhr
+OL,18,BMontag, 18.Januar
+OL,19,GVfB Stuttgart -GHoffenheim   B18:00 Uhr
 OL,23,D]G230 <-                   Tabelle ->
 PN,24502
 SC,0002

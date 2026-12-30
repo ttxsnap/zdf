@@ -5,24 +5,20 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Samstag
-OL,4,GAm Samstag meist bedeckt und besonders
-OL,5,Gim Osten und S}den weitere Regen- bzw.
-OL,6,GSchneef{lle, zum Nachmittag auch im
-OL,7,GUmfeld der Oder abklingend.
-OL,8,GNachfolgend dichte Bew|lkung mit
-OL,9,Gkurzen Auflockerungen und einzelnen
-OL,10,GSchnee-, Schneeregen-, Graupel- und
-OL,11,GRegenschauer. Im S}den b|iger
-OL,12,GS}dwestwind, im Bergland Sturmb|en. Im
-OL,13,GNorden schwacher bis m{~iger Wind aus
-OL,14,GS}dwest, }ber der Deutschen Bucht b|ig
-OL,15,Gaus Nordwest. H|chstwerte 1 bis 6
-OL,16,GGrad, im Bergland leichter Frost.  In
-OL,17,Gder Nacht zum Sonntag bedeckt mit
-OL,18,Gweiteren Niederschl{gen, im Tiefland
-OL,19,Gmeist als Regen, ab mittleren
-OL,20,GBerglagen als Schnee. Im Nordwesten
-OL,21,Ggr|~ere Auflockerungen.
+OL,4,GAm Samstag im Osten bedeckt und im
+OL,5,GVormittagsverlauf weitgehend
+OL,6,Gnordostw{rts abziehende Regen- oder
+OL,7,GSchneef{lle. Nachfolgend wie auch im
+OL,8,Ggro~en Rest des Landes wechselnd bis
+OL,9,Gstark bew|lkt und einzelne Schnee-,
+OL,10,GSchneeregen-, Graupel- oder
+OL,11,GRegenschauer. Am Alpenrand anhaltender
+OL,12,GSchneefall. Im S}dosten anfangs noch
+OL,13,Gsteife bis st}rmische B|en, im
+OL,14,GBergland Sturmb|en, rasch nachlassend.
+OL,15,GSonst schwacher bis m{~iger S}dwest-
+OL,16,Gbis Westwind. H|chstwerte 1 bis 6
+OL,17,GGrad, in Hochlagen leichter Frost.
 OL,23,D]G170 <-          ]DPollenflug -> 179
 PN,17802
 SC,0002
@@ -30,6 +26,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Samstag
-OL,4,GTiefstwerte +1 bis -5 Grad. Besonders
-OL,5,Gim Bergland Gl{tte.
+OL,4,GIn der Nacht zum Sonntag stark bew|lkt
+OL,5,Gbis bedeckt und gebietsweise
+OL,6,GNiederschl{ge, im Tiefland meist als
+OL,7,GRegen, ab mittleren Berglagen als
+OL,8,GSchnee. Tiefstwerte +1 bis -5 Grad.
+OL,9,GGl{ttegefahr.
 OL,23,D]G170 <-          ]DPollenflug -> 179

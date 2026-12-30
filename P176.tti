@@ -1,30 +1,38 @@
 DE,ZDF HD
-PN,17600
-SC,0000
+PN,17601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,3,
 OL,4,GAm Donnerstag (Silvester) im S}dosten
-OL,5,Gteils anhaltender Regen, im h|heren
-OL,6,GBergland teils in Schnee }bergehend.
-OL,7,GSonst wechselnd bew|lkt und Regen-,
-OL,8,GSchneeregen- und Graupelschauer, im
-OL,9,GNordwesten kurze Gewitter. H|chstwerte
-OL,10,G5 bis 10 Grad, in Hochlagen um 3 Grad.
-OL,11,GM{~iger bis frischer S}dwestwind, vor
-OL,12,Gallem im S}dwesten und Westen sowie an
-OL,13,Gder Nordsee und im Bergland steife bis
-OL,14,Gst}rmische B|en, in Gipfellagen
-OL,15,GSturmb|en.  In der Nacht zum Freitag
-OL,16,GRegen- und Schneeregenschauer, im
-OL,17,GBergland und an den Alpen Schnee. An
-OL,18,Gder See kurze Gewitter. Tiefstwerte +4
-OL,19,Gbis -2 Grad, Gl{tte m|glich.
-OL,20,GGebietsweise weiterhin windig, im
-OL,21,GBergland und an der See mit teils
-OL,22,Gst}rmischen B|en.
+OL,5,Gteils anhaltender Regen,
+OL,6,GSchneefallgrenze bis zum Abend auf 600
+OL,7,Gbis 800 m sinkend. Sonst wechselnd
+OL,8,Gbew|lkt und Regen-, Schneeregen- und
+OL,9,GGraupelschauer, oberhalb 400 bis 600 m
+OL,10,GSchneeschauer. Im Nordseeumfeld kurze
+OL,11,GGewitter. H|chstwerte 6 bis 10 Grad,
+OL,12,Gin Hochlagen um 4 Grad. M{~iger bis
+OL,13,Gfrischer S}dwestwind, vor allem im
+OL,14,GS}dwesten und Westen sowie an der
+OL,15,GNordsee und im Bergland steife bis
+OL,16,Gst}rmische B|en, in Gipfellagen
+OL,17,GSturmb|en.  In der Nacht zum Freitag
+OL,18,Gwechselnd bew|lkt mit Regen- und
+OL,19,GSchneeregenschauern, im Bergland und
+OL,20,Gan den Alpen Schnee.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Donnerstag
+OL,4,GAn der Nordsee kurze Gewitter.
+OL,5,GTiefstwerte +4 bis -2 Grad,
+OL,6,Gstreckenweise Gl{tte. Weiterhin
+OL,7,Glebhafter S}dwestwind, im Bergland und
+OL,8,Gan den K}sten mit teils st}rmischen
+OL,9,GB|en.
+OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

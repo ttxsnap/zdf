@@ -5,16 +5,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GGriechenland - Super Le.
-OL,4,B15.Spieltag
-OL,6,BSamstag, 19.Dezember
-OL,7,GVolos NFC     -GLevadiakos   G2:2G(2:2)
-OL,8,GAsteras       -GPAOK         G1:2G(0:1)
-OL,9,GAE Kifisias   -GAtromitos    G2:1G(0:1)
-OL,11,BSonntag, 20.Dezember
-OL,12,GOlymp.Pir{us  -GPanetolikos  G4:0G(1:0)
-OL,13,GPanathinaikos -GIraklis      G3:1G(0:0)
-OL,14,GOFI Kreta     -GKalamata     G1:0G(0:0)
-OL,15,GAris Saloniki -GAEK Athen    G0:0
+OL,4,B16.Spieltag
+OL,6,BSamstag, 9.Januar
+OL,7,GLevadiakos    -GOFI Kreta    B16:00 Uhr
+OL,9,GAEK Athen     -GAtromitos    B18:00 Uhr
+OL,11,GKalamata      -GOlymp.Pir{us B18:30 Uhr
+OL,13,GIraklis       -GVolos NFC    B19:00 Uhr
+OL,15,BSonntag, 10.Januar
+OL,16,GAsteras       -GPanathinaikosB16:00 Uhr
+OL,18,GAris Saloniki -GPAOK         B18:30 Uhr
+OL,19,GPanetolikos   -GAE Kifisias  B18:30 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,46202
 SC,0002
