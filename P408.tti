@@ -7,19 +7,19 @@ OL,1,D]G ZDFtext  B]D    Basketball    D 1/4
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B13.Spieltag
 OL,6,BSamstag, 26.Dezember
-OL,7,GRostock       -GBraunschweig   G106:109
-OL,8,GHagen         -GM}nchen        G 93:91
-OL,9,GUlm           -GTrier          G 90:85
-OL,10,GLudwigsburg   -GFrankfurt      G 81:78
-OL,11,GMitteld.BC    -GChemnitz       G 74:87
-OL,12,GVechta        -GBonn           G 83:78
-OL,13,BSonntag, 27.Dezember
-OL,14,GHamburg       -GALBA Berlin    G 95:91
-OL,15,GJena          -GOldenburg   BnVG 89:83
-OL,16,GBamberg       -GW}rzburg       G 81:96
-OL,18,B14.Spieltag
-OL,20,BMontag, 28.Dezember
-OL,21,GM}nchen       -GLudwigsburg    G 96:90
+OL,7,GLudwigsburg   -GFrankfurt      G 81:78
+OL,8,GMitteld.BC    -GChemnitz       G 74:87
+OL,9,GVechta        -GBonn           G 83:78
+OL,10,BSonntag, 27.Dezember
+OL,11,GHamburg       -GALBA Berlin    G 95:91
+OL,12,GJena          -GOldenburg   BnVG 89:83
+OL,13,GBamberg       -GW}rzburg       G 81:96
+OL,15,B14.Spieltag
+OL,17,BMontag, 28.Dezember
+OL,18,GM}nchen       -GLudwigsburg    G 96:90
+OL,19,BDienstag, 29.Dezember
+OL,20,GTrier         -GMitteld.BC     G106:84
+OL,21,GW}rzburg      -GJena           G 83:85
 OL,23,D]G400 <-                    weiter ->
 PN,40802
 SC,0002
@@ -28,21 +28,20 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 2/4
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B14.Spieltag
-OL,6,BDienstag, 29.Dezember
-OL,7,GTrier         -GMitteld.BC     G106:84
-OL,8,GW}rzburg      -GJena           G 83:85
-OL,9,BMittwoch, 30.Dezember
-OL,10,GBraunschweig  -GHamburg      B18:30 Uhr
-OL,11,GBonn          -GHagen        B20:00 Uhr
-OL,12,GVechta        -GOldenburg    B20:00 Uhr
-OL,13,BDonnerstag, 31.Dezember
-OL,14,GALBA Berlin   -GRostock      B14:00 Uhr
-OL,16,B15.Spieltag
-OL,18,BSamstag, 2.Januar
-OL,19,GM}nchen       -GUlm          B15:00 Uhr
-OL,20,GW}rzburg      -GTrier        B18:30 Uhr
-OL,21,GRostock       -GBonn         B18:30 Uhr
-OL,22,GHamburg       -GBamberg      B18:30 Uhr
+OL,6,BMittwoch, 30.Dezember
+OL,7,GBraunschweig  -GHamburg      B18:30 Uhr
+OL,8,GBonn          -GHagen        B20:00 Uhr
+OL,9,GVechta        -GOldenburg    B20:00 Uhr
+OL,10,BDonnerstag, 31.Dezember
+OL,11,GALBA Berlin   -GRostock      B14:00 Uhr
+OL,13,B15.Spieltag
+OL,15,BSamstag, 2.Januar
+OL,16,GM}nchen       -GUlm          B15:00 Uhr
+OL,17,GW}rzburg      -GTrier        B18:30 Uhr
+OL,18,GRostock       -GBonn         B18:30 Uhr
+OL,19,GHamburg       -GBamberg      B18:30 Uhr
+OL,20,GLudwigsburg   -GVechta       B20:00 Uhr
+OL,21,GChemnitz      -GFrankfurt    B20:00 Uhr
 OL,23,D]G400 <-                    weiter ->
 PN,40803
 SC,0003
@@ -51,9 +50,9 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 3/4
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B15.Spieltag
-OL,6,BSamstag, 2.Januar
-OL,7,GLudwigsburg   -GVechta       B20:00 Uhr
-OL,8,GChemnitz      -GFrankfurt    B20:00 Uhr
+OL,6,BSonntag, 3.Januar
+OL,7,GMitteld.BC    -GHagen        B15:00 Uhr
+OL,8,GOldenburg     -GBraunschweig B16:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,40804
 SC,0004

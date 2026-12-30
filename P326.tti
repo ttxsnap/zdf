@@ -1,45 +1,31 @@
 DE,ZDF HD
-PN,32601
-SC,0001
+PN,32600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X311226Xss
-OL,4,  04:50 - 06:00 Uhr          EXVPSX0450G
-OL,5,FFBenjamin BatCUT
-OL,7, Benjamin, die Fledermaus, hat Angst im
-OL,8, Dunkeln. Deshalb fliegt er tags}ber
-OL,9, los, um sich Futter zu suchen. Dabei
-OL,10, trifft er auf das freche Vogelm{dchen
-OL,11, Sherida. Der Beginn eines Abenteuers.
-OL,13,FSeit Benjamins Mutter Opfer eines Raub-
-OL,14,Fvogels wurde, sind f}r seine Familie
-OL,15,Falle V|gel Feinde. Und Singen ist tabu.
-OL,16,FAber Benjamin will den Kontakt zu She-
-OL,17,Frida nicht abbrechen. Er f}hlt sich zu
-OL,18,Fihr hingezogen und er will mit ihr un-
-OL,19,Fbedingt den Gesangswettbewerb gewinnen.
+OL,4,  03:05 - 04:05 Uhr          EXVPSX0305G
+OL,5,FFWelke & Pastewka - Wiedersehen macht
+OL,6,FFFreude!CUT
+OL,7,
+OL,8, Oliver Welke und Bastian Pastewka be-
+OL,9, gr}~en in "Wiedersehen macht Freude!"
+OL,10, Moderator G}nther Jauch.
+OL,11,
+OL,12,FNeben ]berraschungen der Redaktion
+OL,13,Fbringen Olli, Bastian und G}nther Jauch
+OL,14,FHighlights ihrer Fernsehhistorie mit.
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,32602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  04:50 - 06:00 Uhr          EXVPSX0450G
-OL,5,FFBenjamin BatCUT
-OL,7, Mit den S. von: ... mit der Stimme von
-OL,8, Benjamin Bat ...... Robert Knorr
-OL,9, Sherida ........... Malin Steffen
-OL,10, Papa Fledermaus ... Tetje Mierendorf
-OL,11, Rico .............. Oliver B|ttcher
-OL,12, Oela .............. Joey Cordevin
-OL,14,FRegie: Sarah Sutter, Patrick Raats
-OL,15,FBuch/Autor: Karin van Holst Pellekaan,
-OL,16,FErrol Nayci
-OL,17,FMusik: Laurens Goedhart, Fons Merkies
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -7,20 +7,21 @@ OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
 OL,2,D]G Wetter      Vorhersage Freitag
 OL,4,GAm Freitag (Neujahr) bei zun{chst
 OL,5,Gwechselnder Bew|lkung einzelne Regen-
-OL,6,Goder Schneeregenschauer. Im
-OL,7,GVormittagsverlauf von Westen
-OL,8,Gaufziehende starke Bew|lkung und
-OL,9,Gnachfolgend im Westen, S}dwesten und
-OL,10,Gin der Mitte aufkommende Regen-, im
-OL,11,GBergland teils kr{ftige Schneef{lle.
-OL,12,GH|chstwerte 3 bis 9 Grad.
+OL,6,Goder Schneeregenschauer, im Bergland
+OL,7,GSchneeschauer. Im Vormittagsverlauf
+OL,8,Gvon Westen aufziehende starke
+OL,9,GBew|lkung und nachfolgend im Westen,
+OL,10,GS}dwesten und in der Mitte aufkommende
+OL,11,GRegen-, im Bergland teils kr{ftige
+OL,12,GSchneef{lle. H|chstwerte 3 bis 9 Grad.
 OL,13,GAuffrischender Wind aus s}dlichen
 OL,14,GRichtungen, in der S}dh{lfte und an
-OL,15,Gden K}sten steife bis st}rmische B|en.
-OL,16,GIm Bergland und an den K}sten
-OL,17,GSturmb|en, in Hochlagen schwere
-OL,18,GSturmb|en, auf den Gipfeln
-OL,19,Gorkanartigen B|en m|glich.
+OL,15,Gden K}sten B|en bis Sturmst{rke, im
+OL,16,GBergland schwerer Sturmb|en, in
+OL,17,GHochlagen teils Orkanb|en.  In der
+OL,18,GNacht zum Samstag verbreitet teils
+OL,19,Gkr{ftige Niederschl{ge, in der
+OL,20,GNordh{lfte und im Bergland Schnee.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
 PN,17702
 SC,0002
@@ -28,10 +29,8 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GIn der Nacht zum Samstag verbreitet
-OL,5,GNiederschl{ge, in der Nordh{lfte und
-OL,6,Gim Bergland Schnee. In der S}dh{lfte
-OL,7,Gst}rmisch, im Bergland schwerer Sturm.
-OL,8,GTiefstwerte +4 bis -2, in Hochlagen
-OL,9,Gbis -5 Grad. Gl{ttegefahr!
+OL,4,GIn der S}dh{lfte st}rmisch, im
+OL,5,GBergland schwerer Sturm. Tiefstwerte
+OL,6,G+4 bis -2, in Hochlagen bis -5 Grad.
+OL,7,GGl{ttegefahr!
 OL,23,D]G170 <-        ]DN{chster Tag -> 178

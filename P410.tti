@@ -5,14 +5,13 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 1/2
 OL,2,D]G  Sport  D]G  Bundesliga - Frauen
-OL,4,B11.Spieltag
-OL,6,BMontag, 28.Dezember
-OL,7,GTK Hannover   -GHalle          G 58:82
-OL,9,GOsnabr}ck     -GMarburg        G 83:80
-OL,11,BDienstag, 29.Dezember
-OL,12,GN|rdlingen    -GSaarlouis      G 39:90
-OL,13,GKeltern       -GHerne          G 79:57
-OL,14,GALBA          -GFreiburg       G 78:65
+OL,4,B12.Spieltag
+OL,6,BSonntag, 3.Januar
+OL,7,GOsnabr}ck     -GN|rdlingen   B15:30 Uhr
+OL,9,GFreiburg      -GMarburg      B16:00 Uhr
+OL,11,GTK Hannover   -GHerne        B16:30 Uhr
+OL,13,GSaarlouis     -GKeltern      B17:00 Uhr
+OL,15,GHalle         -GALBA         B18:30 Uhr
 OL,23,D]G400 <-                   Tabelle ->
 PN,41002
 SC,0002

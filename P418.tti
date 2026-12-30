@@ -5,11 +5,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Badminton     D 1/2
 OL,2,D]G  Sport  D]G      1.Bundesliga
-OL,4,B8.Spieltag
-OL,6,BSonntag, 20.Dezember
-OL,7,GBW Wittorf    -G1.BV M}lheim       G6:1
-OL,9,GDortelweil    -GBischmisheim       G3:4
-OL,10,GL}dinghausen  -GWipperfeld         G1:6
+OL,4,B9.Spieltag
+OL,6,BSonntag, 17.Januar
+OL,7,G1.BV M}lheim  -GTV Refrath   B11:00 Uhr
+OL,9,GL}dinghausen  -GDortelweil   B15:00 Uhr
+OL,11,BSonntag, 24.Januar
+OL,12,GWipperfeld    -GBischmisheim B14:00 Uhr
 OL,23,D]G400 <-                 Badminton ->
 PN,41802
 SC,0002
