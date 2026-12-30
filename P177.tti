@@ -1,30 +1,36 @@
 DE,ZDF HD
-PN,17700
-SC,0000
+PN,17701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,3,
-OL,4,GAm Donnerstag (Silvester) im S}dosten
-OL,5,Ganhaltender Regen, im h|heren Bergland
-OL,6,Gteils in Schnee }bergehend. Sonst
-OL,7,Gwechselnd bew|lkt und Regen-,
-OL,8,GSchneeregen- und Graupelschauer, im
-OL,9,GNordwesten kurze Gewitter. H|chstwerte
-OL,10,G5 bis 10 Grad, in Hochlagen um 3 Grad.
-OL,11,GM{~iger bis frischer S}dwestwind, vor
-OL,12,Gallem im S}dwesten und Westen sowie an
-OL,13,Gder Nordsee und im Bergland starke bis
-OL,14,Gst}rmische B|en, in Gipfellagen
-OL,15,GSturmb|en.  In der Nacht zum Freitag
-OL,16,GRegen- und Schneeregenschauer, im
-OL,17,GBergland und an den Alpen Schnee. An
-OL,18,Gder See kurze Gewitter. Tiefstwerte +4
-OL,19,Gbis -2 Grad, Gl{tte m|glich.
-OL,20,GGebietsweise weiterhin windig, im
-OL,21,GBergland und an der See mit teils
-OL,22,Gst}rmischen B|en.
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,2,D]G Wetter      Vorhersage Freitag
+OL,4,GAm Freitag (Neujahr) bei zun{chst
+OL,5,Gwechselnder Bew|lkung einzelne Regen-
+OL,6,Goder Schneeregenschauer. Im
+OL,7,GTagesverlauf von Westen aufziehende
+OL,8,Gstarke Bew|lkung und im Westen,
+OL,9,GS}dwesten und in der Mitte aufkommende
+OL,10,GRegen-, im Bergland teils kr{ftige
+OL,11,GSchneef{lle. H|chstwerte 3 bis 10
+OL,12,GGrad. Auffrischender und auf S}dost
+OL,13,Gbis S}d drehender Wind, von der Mitte
+OL,14,Gbis in den S}den steife bis st}rmische
+OL,15,GB|en. Im Bergland und an den K}sten
+OL,16,GSturmb|en, in Hochlagen schwere
+OL,17,GSturmb|en, auf den Gipfeln
+OL,18,Gorkanartigen B|en m|glich.  In der
+OL,19,GNacht zum Samstag verbreitet
+OL,20,GNiederschl{ge, im Norden und im
+OL,21,GBergland Schnee.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Freitag
+OL,4,GVor allem im S}den st}rmisch, im
+OL,5,GBergland Sturm. Tiefstwerte +4 bis -3,
+OL,6,Gim Bergland bis -5 Grad. Gl{ttegefahr!
+OL,23,D]G170 <-        ]DN{chster Tag -> 178

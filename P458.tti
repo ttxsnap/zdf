@@ -14,7 +14,7 @@ OL,10,GGil Vicente   -GFC Arouca    G1:1G(1:1)
 OL,11,GFC Porto      -GCD Nacional  G3:1G(2:1)
 OL,12,BDienstag, 29.Dezember
 OL,13,GCasa Pia AC   -GFC Famalicao G2:2G(1:1)
-OL,14,GSL Benfica    -GSp.Lissabon  E2:1G(2:1)
+OL,14,GSL Benfica    -GSp.Lissabon  G3:1G(2:1)
 OL,15,BMittwoch, 30.Dezember
 OL,16,GEstoril       -GFC Alverca   B21:15 Uhr
 OL,17,BSonntag, 3.Januar
@@ -27,10 +27,10 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GPortugal - Primeira Liga
-OL,4,ELive-Tabelle
+OL,4,BStand: 29.Dezember
 OL,5,G 1.FC Porto      16 15  1  0  41:13  46
-OL,6,G 2.SL Benfica    16 14  1  1  48:15  43
-OL,7,B 3.Sp.Lissabon   16 10  3  3  35:18  33
+OL,6,G 2.SL Benfica    16 14  1  1  49:15  43
+OL,7,B 3.Sp.Lissabon   16 10  3  3  35:19  33
 OL,8,G 4.Santa Clara   16  8  5  3  25:13  29
 OL,9,B 5.Sp.Braga      16  8  3  5  24:19  27
 OL,10,G 6.Gil Vicente   16  7  4  5  16:15  25

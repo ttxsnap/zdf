@@ -1,30 +1,35 @@
 DE,ZDF HD
-PN,17800
-SC,0000
+PN,17801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Freitag
-OL,3,
-OL,4,GAm Freitag (Neujahr) bei zun{chst
-OL,5,Gwechselnder Bew|lkung gebietsweise
-OL,6,GSchneeregenschauer. Im Tagesverlauf
-OL,7,Gvon Westen aufziehende starke
-OL,8,GBew|lkung und im Westen, S}dwesten und
-OL,9,Gin der Mitte aufkommende Regen-, im
-OL,10,GBergland teils kr{ftige Schneef{lle.
-OL,11,GH|chstwerte 3 bis 10 Grad.
-OL,12,GAuffrischender und auf S}dost bis S}d
-OL,13,Gdrehender Wind. Im Bergland, an den
-OL,14,GK}sten und im S}dwesten st}rmische
-OL,15,GB|en oder Sturmb|en m|glich.  In der
-OL,16,GNacht zum Samstag verbreitet
-OL,17,GNiederschl{ge, im Norden und im
-OL,18,GBergland Schnee. Vor allem im S}den
-OL,19,Gst}rmisch, im Bergland Sturm.
-OL,20,GTiefstwerte +4 bis -3, im Bergland bis
-OL,21,G-5 Grad. Gl{ttegefahr!
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,2,D]G Wetter      Vorhersage Samstag
+OL,4,GAm Samstag meist bedeckt und besonders
+OL,5,Gim Osten und S}den weitere Regen- bzw.
+OL,6,GSchneef{lle, zum Nachmittag auch im
+OL,7,GUmfeld der Oder abklingend.
+OL,8,GNachfolgend dichte Bew|lkung mit
+OL,9,Gkurzen Auflockerungen und einzelnen
+OL,10,GSchnee-, Schneeregen-, Graupel- und
+OL,11,GRegenschauer. Im S}den b|iger
+OL,12,GS}dwestwind, im Bergland Sturmb|en. Im
+OL,13,GNorden schwacher bis m{~iger Wind aus
+OL,14,GS}dwest, }ber der Deutschen Bucht b|ig
+OL,15,Gaus Nordwest. H|chstwerte 1 bis 6
+OL,16,GGrad, im Bergland leichter Frost.  In
+OL,17,Gder Nacht zum Sonntag bedeckt mit
+OL,18,Gweiteren Niederschl{gen, im Tiefland
+OL,19,Gmeist als Regen, ab mittleren
+OL,20,GBerglagen als Schnee. Im Nordwesten
+OL,21,Ggr|~ere Auflockerungen.
 OL,23,D]G170 <-          ]DPollenflug -> 179
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Samstag
+OL,4,GTiefstwerte +1 bis -5 Grad. Besonders
+OL,5,Gim Bergland Gl{tte.
+OL,23,D]G170 <-          ]DPollenflug -> 179

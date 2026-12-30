@@ -4,27 +4,25 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NHL - Ergebnisse
-OL,3,B28.12.
-OL,4,GMinnesota Wi. -GVegas G.Knig.   BnVG4:3
-OL,5,GBuffalo Sabres-GDetroit Red .      G2:6
-OL,6,GCarolina Hurr.-GTampa B.Ligh.      G6:2
-OL,7,GFlorida Panth.-GNashville Pr.   BnVG3:2
-OL,8,GWashington Ca.-GEdmonton Oil.      G4:2
-OL,9,GWinnipeg Jets -GSan Jose Sha.      G0:5
-OL,10,GVancouver Can.-GL.A.Kings          G2:3
-OL,11,B29.12.
-OL,12,GMontreal Cana.-GColumbus B.J.
-OL,13,GN.Y.Rangers   -GDetroit Red .
-OL,14,GOttawa Senato.-GDallas Stars
-OL,15,GPittsburgh Pe.-GCarolina Hur.
-OL,16,GTampa B.Light.-GNashville Pr.
-OL,17,GCalgary Flames-GSan Jose Sha.
-OL,18,GChicago Black.-GVegas G.Knig.
-OL,19,GColorado Avs  -GSt.Louis Blu.
-OL,20,GUtah          -GN.J.Devils
-OL,21,GSeattle Kraken-GPhiladelphia.
-OL,22,
+OL,3,
+OL,4,B29.12.
+OL,5,GMontreal Cana.-GColumbus B.J.      G3:4
+OL,6,GN.Y.Rangers   -GDetroit Red .      G5:4
+OL,7,GOttawa Senato.-GDallas Stars       G5:2
+OL,8,GPittsburgh Pe.-GCarolina Hur.      G4:7
+OL,9,GTampa B.Light.-GNashville Pr.   BnPG4:5
+OL,10,GCalgary Flames-GSan Jose Sha.      G5:1
+OL,11,GChicago Black.-GVegas G.Knig.      G2:5
+OL,12,GColorado Avs  -GSt.Louis Blu.      E3:2
+OL,13,GUtah          -GN.J.Devils         E1:2
+OL,14,GSeattle Kraken-GPhiladelphia.      E2:0
+OL,15,GAnaheim Ducks -GToronto Leafs      E1:2
+OL,17,B30.12.
+OL,18,GN.Y.Islanders -GWashington C.
+OL,19,GFlorida Panth.-GBuffalo Sabr.
+OL,20,GBoston Bruins -GEdmonton Oil.
+OL,21,GVancouver Can.-GSeattle Krak.
+OL,22,GL.A.Kings     -GToronto Leafs
 OL,23,D]G420 <-              Tabellen -> 424
-OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

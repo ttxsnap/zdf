@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 1/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 30.Dezember
 OL,6,BEastern Conference - Metropolitan Divi.
 OL,7,F                        Sp  S  N nV   P
-OL,8,GCarolina Hurric         38 29  6  3  61
-OL,9,GN.J.Devils              40 27 13  0  54
+OL,8,GCarolina Hurric         39 30  6  3  63
+OL,9,GN.J.Devils              41 28 13  0  56
 OL,10,GN.Y.Islanders           39 19 13  7  45
-OL,11,GN.Y.Rangers             39 20 16  3  43
+OL,11,GN.Y.Rangers             40 21 16  3  45
 OL,12,GWashington Caps         36 21 15  0  42
-OL,13,GColumbus B.J.           38 18 18  2  38
-OL,14,GPhiladelphia Fl         40 15 18  7  37
-OL,15,GPittsburgh Pens         38 15 20  3  33
+OL,13,GColumbus B.J.           39 19 18  2  40
+OL,14,GPhiladelphia Fl         41 15 19  7  37
+OL,15,GPittsburgh Pens         39 15 21  3  33
 OL,23,D]G420 <-                    weiter ->
 PN,42402
 SC,0002
@@ -23,17 +23,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 30.Dezember
 OL,6,BEastern Conference - Atlantic Division
 OL,7,F                        Sp  S  N nV   P
-OL,8,GOttawa Senators         39 23 11  5  51
+OL,8,GOttawa Senators         40 24 11  5  53
 OL,9,GFlorida Panth.          39 23 11  5  51
-OL,10,GMontreal Canad.         40 20 12  8  48
-OL,11,GTampa B.Light.          39 20 14  5  45
+OL,10,GMontreal Canad.         41 20 13  8  48
+OL,11,GTampa B.Light.          40 20 14  6  46
 OL,12,GBuffalo Sabres          39 20 14  5  45
 OL,13,GBoston Bruins           39 21 17  1  43
-OL,14,GDetroit Red W.          39 15 19  5  35
-OL,15,GToronto Leafs           40 12 21  7  31
+OL,14,GDetroit Red W.          40 15 20  5  35
+OL,15,GToronto Leafs           41 13 21  7  33
 OL,23,D]G420 <-                    weiter ->
 PN,42403
 SC,0003
@@ -41,17 +41,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 30.Dezember
 OL,6,BWestern Conference - Central Division
 OL,7,F                        Sp  S  N nV   P
 OL,8,GMinnesota Wi.           41 25  9  7  57
-OL,9,GColorado Avs            37 22 10  5  49
-OL,10,GNashville Preda         39 20 10  9  49
-OL,11,GDallas Stars            37 22 12  3  47
-OL,12,GSt.Louis Blues          40 21 15  4  46
-OL,13,GUtah                    40 20 15  5  45
-OL,14,GWinnipeg Jets           41 20 16  5  45
-OL,15,GChicago Black.          37 14 21  2  30
+OL,9,GColorado Avs            38 23 10  5  51
+OL,10,GNashville Preda         40 21 10  9  51
+OL,11,GDallas Stars            38 22 13  3  47
+OL,12,GSt.Louis Blues          41 21 16  4  46
+OL,13,GWinnipeg Jets           41 20 16  5  45
+OL,14,GUtah                    41 20 16  5  45
+OL,15,GChicago Black.          38 14 22  2  30
 OL,23,D]G420 <-                    weiter ->
 PN,42404
 SC,0004
@@ -59,15 +59,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/4
 OL,2,D]G  Sport  D]G     NHL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 30.Dezember
 OL,6,BWestern Conference - Pacific Division
 OL,7,F                        Sp  S  N nV   P
 OL,8,GEdmonton Oilers         41 28  9  4  60
-OL,9,GVegas G.Knights         40 20  9 11  51
-OL,10,GSan Jose Sharks         42 21 18  3  45
-OL,11,GAnaheim Ducks           40 19 18  3  41
-OL,12,GSeattle Kraken          36 15 14  7  37
+OL,9,GVegas G.Knights         41 21  9 11  53
+OL,10,GSan Jose Sharks         43 21 19  3  45
+OL,11,GAnaheim Ducks           41 19 19  3  41
+OL,12,GSeattle Kraken          37 16 14  7  39
 OL,13,GL.A.Kings               37 17 17  3  37
-OL,14,GCalgary Flames          39 15 20  4  34
+OL,14,GCalgary Flames          40 16 20  4  36
 OL,15,GVancouver Can.          41  8 31  2  18
 OL,23,D]G420 <-                   NFL -> 425
