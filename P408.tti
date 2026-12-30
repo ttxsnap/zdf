@@ -3,80 +3,69 @@ PN,40801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Basketball    D 1/4
+OL,1,D]G ZDFtext  B]D    Basketball    D 1/3
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B13.Spieltag
-OL,6,BSamstag, 26.Dezember
-OL,7,GLudwigsburg   -GFrankfurt      G 81:78
-OL,8,GMitteld.BC    -GChemnitz       G 74:87
-OL,9,GVechta        -GBonn           G 83:78
-OL,10,BSonntag, 27.Dezember
-OL,11,GHamburg       -GALBA Berlin    G 95:91
-OL,12,GJena          -GOldenburg   BnVG 89:83
-OL,13,GBamberg       -GW}rzburg       G 81:96
-OL,15,B14.Spieltag
-OL,17,BMontag, 28.Dezember
-OL,18,GM}nchen       -GLudwigsburg    G 96:90
-OL,19,BDienstag, 29.Dezember
-OL,20,GTrier         -GMitteld.BC     G106:84
-OL,21,GW}rzburg      -GJena           G 83:85
+OL,6,BSonntag, 27.Dezember
+OL,7,GHamburg       -GALBA Berlin    G 95:91
+OL,8,GJena          -GOldenburg   BnVG 89:83
+OL,9,GBamberg       -GW}rzburg       G 81:96
+OL,11,B14.Spieltag
+OL,13,BMontag, 28.Dezember
+OL,14,GM}nchen       -GLudwigsburg    G 96:90
+OL,15,BDienstag, 29.Dezember
+OL,16,GTrier         -GMitteld.BC     G106:84
+OL,17,GW}rzburg      -GJena           G 83:85
+OL,18,BMittwoch, 30.Dezember
+OL,19,GBraunschweig  -GHamburg        G 74:91
+OL,20,GBonn          -GHagen          G 90:74
+OL,21,GVechta        -GOldenburg      G105:86
 OL,23,D]G400 <-                    weiter ->
 PN,40802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Basketball    D 2/4
+OL,1,D]G ZDFtext  B]D    Basketball    D 2/3
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B14.Spieltag
-OL,6,BMittwoch, 30.Dezember
-OL,7,GBraunschweig  -GHamburg      B18:30 Uhr
-OL,8,GBonn          -GHagen        B20:00 Uhr
-OL,9,GVechta        -GOldenburg    B20:00 Uhr
-OL,10,BDonnerstag, 31.Dezember
-OL,11,GALBA Berlin   -GRostock      B14:00 Uhr
-OL,13,B15.Spieltag
-OL,15,BSamstag, 2.Januar
-OL,16,GM}nchen       -GUlm          B15:00 Uhr
-OL,17,GW}rzburg      -GTrier        B18:30 Uhr
-OL,18,GRostock       -GBonn         B18:30 Uhr
-OL,19,GHamburg       -GBamberg      B18:30 Uhr
-OL,20,GLudwigsburg   -GVechta       B20:00 Uhr
-OL,21,GChemnitz      -GFrankfurt    B20:00 Uhr
-OL,23,D]G400 <-                    weiter ->
+OL,6,BDonnerstag, 31.Dezember
+OL,7,GALBA Berlin   -GRostock      B14:00 Uhr
+OL,9,B15.Spieltag
+OL,11,BSamstag, 2.Januar
+OL,12,GM}nchen       -GUlm          B15:00 Uhr
+OL,13,GW}rzburg      -GTrier        B18:30 Uhr
+OL,14,GRostock       -GBonn         B18:30 Uhr
+OL,15,GHamburg       -GBamberg      B18:30 Uhr
+OL,16,GLudwigsburg   -GVechta       B20:00 Uhr
+OL,17,GChemnitz      -GFrankfurt    B20:00 Uhr
+OL,18,BSonntag, 3.Januar
+OL,19,GMitteld.BC    -GHagen        B15:00 Uhr
+OL,20,GOldenburg     -GBraunschweig B16:30 Uhr
+OL,21,GJena          -GALBA Berlin  B18:00 Uhr
+OL,23,D]G400 <-                   Tabelle ->
 PN,40803
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Basketball    D 3/4
-OL,2,D]G  Sport  D]G          BBL
-OL,4,B15.Spieltag
-OL,6,BSonntag, 3.Januar
-OL,7,GMitteld.BC    -GHagen        B15:00 Uhr
-OL,8,GOldenburg     -GBraunschweig B16:30 Uhr
-OL,23,D]G400 <-                   Tabelle ->
-PN,40804
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D    Basketball    D 4/4
+OL,1,D]G ZDFtext  B]D    Basketball    D 3/3
 OL,2,D]G  Sport  D]G     BBL - Tabelle
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 30.Dezember
 OL,5,G 1.M}nchen        14 12  2 1311:1021 24
 OL,6,G 2.Rostock        13  9  4 1178:1070 18
 OL,7,G 3.Trier          13  9  4 1233:1126 18
 OL,8,G 4.Ludwigsburg    14  9  5 1217:1181 18
-OL,9,G 5.Bonn           13  8  5 1118:1050 16
+OL,9,G 5.Bonn           14  9  5 1208:1124 18
 OL,10,G 6.ALBA Berlin    14  8  6 1239:1211 16
 OL,11,B 7.Frankfurt      12  7  5 1049:1015 14
 OL,12,B 8.Bamberg        13  7  6 1132:1110 14
-OL,13,B 9.Mitteld.BC     14  7  7 1168:1195 14
-OL,14,B10.Vechta         13  6  7 1143:1185 12
-OL,15,G11.Ulm            13  6  7 1083:1112 12
-OL,16,G12.Chemnitz       13  6  7 1167:1114 12
-OL,17,G13.Hamburg        13  5  8 1116:1199 10
+OL,13,B 9.Vechta         14  7  7 1248:1271 14
+OL,14,B10.Mitteld.BC     14  7  7 1168:1195 14
+OL,15,G11.Chemnitz       13  6  7 1167:1114 12
+OL,16,G12.Ulm            13  6  7 1083:1112 12
+OL,17,G13.Hamburg        14  6  8 1207:1273 12
 OL,18,G14.W}rzburg       14  5  9 1184:1205 10
-OL,19,G15.Hagen          13  4  9 1098:1188  8
-OL,20,G16.Oldenburg      13  4  9  979:1119  8
-OL,21,B17.Jena           14  4 10 1081:1231  8
-OL,22,B18.Braunschweig   14  4 10 1190:1354  8
+OL,19,G15.Hagen          14  4 10 1172:1278  8
+OL,20,G16.Jena           14  4 10 1081:1231  8
+OL,21,B17.Oldenburg      14  4 10 1065:1224  8
+OL,22,B18.Braunschweig   15  4 11 1264:1445  8
 OL,23,D]G400 <-            EuroLeague -> 409

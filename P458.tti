@@ -16,7 +16,7 @@ OL,12,BDienstag, 29.Dezember
 OL,13,GCasa Pia AC   -GFC Famalicao G2:2G(1:1)
 OL,14,GSL Benfica    -GSp.Lissabon  G3:1G(2:1)
 OL,15,BMittwoch, 30.Dezember
-OL,16,GEstoril       -GFC Alverca   B21:15 Uhr
+OL,16,GEstoril       -GFC Alverca   G1:1G(1:0)
 OL,17,BSonntag, 3.Januar
 OL,18,GMoreirense    -GAcademico Vi.B16:30 Uhr
 OL,19,GVit.Guimaraes -GRio Ave FC   B21:30 Uhr
@@ -36,7 +36,7 @@ OL,9,B 5.Sp.Braga      16  8  3  5  24:19  27
 OL,10,G 6.Gil Vicente   16  7  4  5  16:15  25
 OL,11,G 7.FC Arouca     16  6  6  4  18:14  24
 OL,12,G 8.Academico Vi. 15  6  3  6  20:22  21
-OL,13,G 9.FC Alverca    15  5  3  7  21:21  18
+OL,13,G 9.FC Alverca    16  5  4  7  22:22  19
 OL,14,G10.FC Famalicao  16  4  6  6  25:27  18
 OL,15,G11.CD Nacional   16  5  2  9  16:28  17
 OL,16,G12.Moreirense    15  4  4  7  18:27  16
@@ -45,5 +45,5 @@ OL,18,G14.Amadora       16  3  6  7  22:31  15
 OL,19,G15.Casa Pia AC   16  2  6  8  12:27  12
 OL,20,B16.Rio Ave FC    15  3  3  9  15:32  12
 OL,21,G17.M.Funchal     15  2  3 10  14:31   9
-OL,22,G18.Estoril       14  1  3 10   9:26   6
+OL,22,G18.Estoril       15  1  4 10  10:27   7
 OL,23,D]G450 <-           Niederlande -> 459

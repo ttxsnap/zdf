@@ -1,31 +1,49 @@
 DE,ZDF HD
-PN,31700
-SC,0000
+PN,31701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  17:10 - 18:05 Uhr          EXVPSX1710G
-OL,5,FFAdieu - Menschen, die wir nicht
-OL,6,FFvergessen
-OL,7,FFFilm von Stefan SchollCUT
-OL,8,
-OL,9, Mit "Adieu - Menschen, die wir nicht
-OL,10, vergessen" blickt das ZDF auch 2026
-OL,11, wieder auf das Jahr zur}ck und erinnert
-OL,12, an verstorbene Pers|nlichkeiten, die
-OL,13, oft eine ganze Generation pr{gten.
-OL,14,
-OL,15,FUnter anderen an Mario Adorf, Rita
-OL,16,FS}ssmuth, Angelika Mann, Erich von D{-
-OL,17,Fniken, Gunther von Hagens, K|nig Harald
-OL,18,FV. und Bonnie Tyler. Zeitzeugen und
-OL,19,Fprominente Wegbegleiter berichten von
-OL,20,Fihren pers|nlichen Begegnungen.
-OL,21,
-OL,22,
+OL,4,  18:05 - 18:54 Uhr          EEVPSE1800G
+OL,5,FFSOKO Wismar
+OL,6,FFDie Spur des StaubesCUT AD
+OL,8, Am Morgen wird Larry Westermann tot am
+OL,9, Strand der Insel Poel gefunden. Am Hin-
+OL,10, terkopf eine blutige Fraktur. Der Hau-
+OL,11, st}rverk{ufer f}r Saugroboter wurde
+OL,12, vermutlich mit einem Stein erschlagen.
+OL,14,FLarry stammt aus der Region, war jedoch
+OL,15,Fjahrzehntelang im Ausland unterwegs und
+OL,16,Fschlug sich mit Gelegenheitsjobs durch.
+OL,17,FOffiziell gemeldet war er die Jahre bei
+OL,18,Fseinem Bruder Rick. Warum lebte er nach
+OL,19,Fseiner R}ckkehr dann nicht bei ihm,
+OL,20,Fsondern in einer Pension auf Poel?
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDFLOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Mittwoch, 30. Dezember
+OL,3,                       EX1D102X301226Xss
+OL,4,  18:05 - 18:54 Uhr          EEVPSE1800G
+OL,5,FFSOKO Wismar
+OL,6,FFDie Spur des StaubesCUT AD
+OL,8, Jan-Hinrich Reuter  Udo Kroschwald
+OL,9, Karoline Joost .... Nike Fuhrmann
+OL,10, Lars P|hlmann ..... Dominic Boeer
+OL,11, Paula Moorkamp .... Stella Hinrichs
+OL,12, Dr. Helene Sturbeck Katharina Blaschke
+OL,13, Theodor Petkov .... Yassen Atanassov
+OL,15,FRegie: Susanne Boeing
+OL,16,FBuch/Autor: Marek Helsner
+OL,17,FKamera: Raymond Kesting
+OL,18,FSchnitt: Carolyn Haag
+OL,19,FMusik: Dirk Leupolz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@uDCFrw

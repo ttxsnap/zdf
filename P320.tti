@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,32001
-SC,0001
+PN,32000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Mittwoch, 30. Dezember
 OL,3,                       EX1D102X301226Xss
-OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
-OL,5,FFDer Kommissar und der See - Sp{tlese
-OL,6,FFKrimi D/2026CUT AD
-OL,8, Es ist die malerische Zeit der Weinfes-
-OL,9, te am Bodensee. Doch die Idylle tr}gt:
-OL,10, In den Weinbergen wird unter dramati-
-OL,11, schen Umst{nden eine junge Frau tot
-OL,12, aufgefunden.
-OL,14,FDie Eltern des Opfers verd{chtigen den
-OL,15,F"Gro~en Franz" - einen stadtbekannten
-OL,16,FLandstreicher. Doch der Verd{chtige
-OL,17,Fschweigt, m|chte nur mit einem spre-
-OL,18,Fchen: Robert Anders - den ehemaligen
-OL,19,FKommissar der Insel Gotland.
+OL,4,  22:15 - 23:45 Uhr          EXVPSX2215G
+OL,5,FFFestkonzert aus der Semperoper
+OL,6,FFmit Igor Levit und Emily D'AngeloCUT
+OL,7,CC5.1
+OL,8,
+OL,9, Mit Virtuosit{t und }berraschenden
+OL,10, Klangfarben verabschiedet die S{chsi-
+OL,11, sche Staatskapelle das Jahr 2026. Igor
+OL,12, Levit und Emily D'Angelo sind die Gast-
+OL,13, stars des Events aus der Semperoper.
+OL,14,
+OL,15,FOper, Chanson, Filmmusik: Mit Werken
+OL,16,Fvon Mozart bis Michel Legrand gestaltet
+OL,17,Fdie Staatskapelle Dresden einen au~er-
+OL,18,Fgew|hnlichen Abend in der Semperoper,
+OL,19,Fder musikalische Welten verbindet. Am
+OL,20,FPult des Orchesters steht die franz|si-
+OL,21,Fsche Dirigentin Marie Jacquot.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@wDHPOh
-PN,32002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
-OL,5,FFDer Kommissar und der See - Sp{tlese
-OL,6,FFKrimi D/2026CUT AD
-OL,8, Robert Anders ..... Walter Sittler
-OL,9, Annika Wagner ..... Nurit Hirschfeld
-OL,10, Martin Keller ..... Dominik Maringer
-OL,11, Hannes Buck ....... Gerhard Wittmann
-OL,12, Dr. H. H{mmerle ... Murali Perumal
-OL,13, Regine Salzmann ... Nicole Marischka
-OL,15,FRegie: Bruno Grass
-OL,16,FBuch/Autor: Myriam Utz, Andreas Karl-
-OL,17,Fstr|m
-OL,18,FKamera: Tobias Schmidt
-OL,19,FSchnitt: Claudia Wolscht
-OL,20,FMusik: Fabian R|mer
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@nDN\o\
+FL,4FF,4FF,4FF,4FF,4FF,4FF

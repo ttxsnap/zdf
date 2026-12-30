@@ -7,13 +7,13 @@ OL,1,D]G ZDFtext  B]D    Eishockey     D 1/2
 OL,2,D]G  Sport  D]G          DEL2
 OL,4,B31.Spieltag
 OL,6,BMittwoch, 30.Dezember
-OL,7,GDresden   -GKassel   G-:-G(-:- -:- -:-)
-OL,8,GRosenheim -GRavensbu.G-:-G(-:- -:- -:-)
-OL,9,GWei~wasser-GLandshut G-:-G(-:- -:- -:-)
-OL,10,GD}sseldorf-GCrimmit. G-:-G(-:- -:- -:-)
-OL,11,GFreiburg  -GBad Nauh.G-:-G(-:- -:- -:-)
-OL,13,GRegensburg-GBietighe.G-:-G(-:- -:- -:-)
-OL,14,GWeiden    -GMemmingenG-:-G(-:- -:- -:-)
+OL,7,GDresden   -GKassel   G2:1G(0:0 2:1 0:0)
+OL,8,GRosenheim -GRaven.BnVG3:4G(1:1 1:2 1:0)
+OL,9,GWei~wasser-GLandshut G2:5G(0:2 1:3 1:0)
+OL,10,GD}sseldorf-GCrimmit. G3:2G(2:1 1:1 0:0)
+OL,11,GFreiburg  -GBad Nauh.G2:1G(1:0 0:0 1:1)
+OL,13,GRegensburg-GBietighe.G2:1G(1:0 0:0 1:1)
+OL,14,GWeiden    -GMemmingenG3:5G(1:3 1:0 1:2)
 OL,23,D]G400 <-                   Tabelle ->
 PN,40302
 SC,0002
@@ -21,19 +21,19 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Eishockey     D 2/2
 OL,2,D]G  Sport  D]G     DEL2 - Tabelle
-OL,4,BStand: 28.Dezember
-OL,5,B 1.D}sseldorf 30 16  4  3  7 109:79  59
-OL,6,B 2.Landshut   30 15  3  3  9  93:85  54
-OL,7,B 3.Rosenheim  31 16  2  0 13  97:78  52
-OL,8,B 4.Bietigheim 30 15  1  3 11 100:92  50
-OL,9,B 5.Dresden    31 14  3  2 12 101:100 50
-OL,10,B 6.Regensburg 30 12  3  7  8 101:90  49
-OL,11,G 7.Wei~wasser 30 11  5  4 10  89:81  47
-OL,12,G 8.Freiburg   30 12  3  4 11  86:88  46
-OL,13,G 9.Ravensburg 30 10  5  4 11 101:101 44
-OL,14,G10.Kassel     30  8  8  4 10  79:79  44
-OL,15,B11.Crimmit.   30 12  2  3 13  86:87  43
-OL,16,B12.Bad Nauhe. 30  9  5  2 14  95:85  39
-OL,17,B13.Memmingen  30  9  1  4 16  88:116 33
-OL,18,B14.Weiden     30  7  0  2 21  69:133 23
+OL,4,BStand: 30.Dezember
+OL,5,B 1.D}sseldorf 31 17  4  3  7 112:81  62
+OL,6,B 2.Landshut   31 16  3  3  9  98:87  57
+OL,7,B 3.Rosenheim  32 16  2  1 13 100:82  53
+OL,8,B 4.Dresden    32 15  3  2 12 103:101 53
+OL,9,B 5.Regensburg 31 13  3  7  8 103:91  52
+OL,10,B 6.Bietigheim 31 15  1  3 12 101:94  50
+OL,11,G 7.Freiburg   31 13  3  4 11  88:89  49
+OL,12,G 8.Wei~wasser 31 11  5  4 11  91:86  47
+OL,13,G 9.Ravensburg 31 10  6  4 11 105:104 46
+OL,14,G10.Kassel     31  8  8  4 11  80:81  44
+OL,15,B11.Crimmit.   31 12  2  3 14  88:90  43
+OL,16,B12.Bad Nauhe. 31  9  5  2 15  96:87  39
+OL,17,B13.Memmingen  31 10  1  4 16  93:119 36
+OL,18,B14.Weiden     31  7  0  2 22  72:138 23
 OL,23,D]G400 <-                   HBL -> 404

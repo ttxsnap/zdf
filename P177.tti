@@ -18,10 +18,7 @@ OL,13,GAuffrischender Wind aus s}dlichen
 OL,14,GRichtungen, in der S}dh{lfte und an
 OL,15,Gden K}sten B|en bis Sturmst{rke, im
 OL,16,GBergland schwerer Sturmb|en, in
-OL,17,GHochlagen teils Orkanb|en.  In der
-OL,18,GNacht zum Samstag verbreitet teils
-OL,19,Gkr{ftige Niederschl{ge, in der
-OL,20,GNordh{lfte und im Bergland Schnee.
+OL,17,GHochlagen teils Orkanb|en.
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
 PN,17702
 SC,0002
@@ -29,8 +26,11 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GIn der S}dh{lfte st}rmisch, im
-OL,5,GBergland schwerer Sturm. Tiefstwerte
-OL,6,G+4 bis -2, in Hochlagen bis -5 Grad.
-OL,7,GGl{ttegefahr!
+OL,4,GIn der Nacht zum Samstag verbreitet
+OL,5,Gteils kr{ftige Niederschl{ge, in der
+OL,6,GNordh{lfte und im Bergland Schnee. In
+OL,7,Gder S}dh{lfte schwere Sturmb|en mit
+OL,8,GOrkanb|en auf den Bergen. Tiefstwerte
+OL,9,G+4 bis -2, in Hochlagen bis -5 Grad.
+OL,10,GGl{ttegefahr!
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
