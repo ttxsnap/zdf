@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,31400
-SC,0000
+PN,31401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
 OL,2,D]G Programm  Donnerstag, 31. Dezember
 OL,3,                       EX1D102X311226Xss
-OL,4,  16:05 - 17:25 Uhr          EXVPSX1605G
-OL,5,FFBares f}r Rares - Lieblingsst}cke
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Horst Lichter, seine Experten und H{nd-
-OL,9, ler pr{sentieren und kommentieren ihre
-OL,10, "Lieblingsst}cke" aus den vergangenen
-OL,11, Sendungen.
-OL,12,
-OL,13,FOb antikes Rollsiegel oder skurriler
-OL,14,FSperrm}llfund: Die drei Experten von
-OL,15,F"Bares f}r Rares" bewerten alle Objekte
-OL,16,Fmit Sachverstand und Liebe zum Detail.
-OL,17,FDie sch|nsten und skurrilsten Exponate
-OL,18,Fstellen sie jetzt noch einmal vor.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  17:25 - 19:00 Uhr          EXVPSX1725G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEin eiskalter MordCUT AD
+OL,8, In Rosenheim sorgt ein mehrt{giges Cur-
+OL,9, lingturnier f}r Schlagzeilen: Die Rei-
+OL,10, chen und Sch|nen spielen f}r den guten
+OL,11, Zweck. Doch dann }berschattet eine
+OL,12, grausige Tat das Ereignis.
+OL,14,FAls der P{chter der Curlinghalle am
+OL,15,FMorgen nach dem Er|ffnungstag die
+OL,16,FSpielfl{che bearbeitet, findet er auf
+OL,17,Fdem Eis einen Toten. Es handelt sich um
+OL,18,FThomas Hellwig, der das Turnier als
+OL,19,Fgro~z}giger Sponsor ins Leben gerufen
+OL,20,Fhatte.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  17:25 - 19:00 Uhr          EXVPSX1725G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFEin eiskalter MordCUT AD
+OL,8, Anton Stadler ..... Dieter Fischer
+OL,9, Sven Hansen ....... Igor Jeftic
+OL,10, Miriam Stockl ..... Marisa Burger
+OL,11, Michael Mohr ...... Max M}ller
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Gert Achtziger .... Alexander Duda
+OL,15,FRegie: Herwig Fischer
+OL,16,FBuch/Autor: Kerstin Oesterlin, Jessica
+OL,17,FSchellack
+OL,18,FKamera: Simon Zeller
+OL,19,FSchnitt: Mailin Mergner
+OL,20,FMusik: J. J. Gerndt
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qdO_rq

@@ -1,26 +1,79 @@
 DE,ZDF HD
-PN,77500
-SC,0000
+PN,77501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D     Skispringen
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 1/3
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
 OL,4,BWeltcup - Garmisch-Parten./GER (31.12.)
 OL,5,BQuali Garmisch-Partenkirchen
-OL,6,E(32 von 61)
+OL,6,BEndstand nach 1 Durchgang:
 OL,7,B                                   Pkt.
-OL,8,G 1.V.Zografski  BUL               136,8
-OL,9,G 2.R.Masle      SLO               135,8
-OL,10,C 3.K.Geiger     GER               135,3
-OL,11,G 4.T.Zajc       SLO               134,7
-OL,12,G 5.T.Frantz     USA               132,1
-OL,13,G 6.K.Bickner    USA               129,2
-OL,14,G 8.H.Kapustik   SVK               126,0
-OL,15,G 8.R.Oblak      SLO               125,9
-OL,16,G 9.K.Vagul      EST               125,2
-OL,17,G10.H.Loher      USA               124,3
+OL,8,G 1.D.Prevc      SLO               157,0
+OL,9,G 2.D.Tschofenig AUT               155,9
+OL,10,G 3.S.Embacher   AUT               154,6
+OL,11,G 4.M.Lindvik    NOR               152,4
+OL,12,G 5.R.Nikaido    JPN               146,6
+OL,13,G 6.K.Tomasiak   POL               146,1
+OL,14,G 7.R.Kobayashi  JPN               141,5
+OL,15,G 8.M.Ortner     AUT               140,9
+OL,16,G 9.J.Colby      USA               139,6
+OL,17,G10.P.Wasek      POL               138,6
 OL,18,G  .
-OL,19,C12.L.Deimel     GER               123,8
-OL,20,C12.L.Roth       GER               123,5
-OL,21,C15.J.Fai~t      GER               122,0
-OL,22,C19.F.Hoffmann   GER               115,8
+OL,19,C20.K.Geiger     GER               135,3
+OL,20,C28.P.Paschke    GER               126,6
+OL,21,C29.A.Wellinger  GER               126,1
+OL,22,C32.P.Raimund    GER               125,8
 OL,23,D]G770 <-                    weiter ->
+PN,77502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 2/3
+OL,2,D]G  Sport  D]G Vierschanzen - M{nner
+OL,4,BWeltcup - Oberstdorf/GER (29.12.)
+OL,5,BOberstdorf
+OL,6,BEndstand nach 2 Durchg{ngen:
+OL,7,B                       1.DG  2.DG  Pkt.
+OL,8,G 1.M.Lindvik    NOR   139,7 168,7 308,4
+OL,9,G 2.D.Prevc      SLO   138,6 155,9 294,5
+OL,10,G 3.S.Embacher   AUT   133,0 147,0 280,0
+OL,11,G 4.G.Deschwand. SUI   127,0 150,9 277,9
+OL,12,G 5.R.Kobayashi  JPN   136,3 141,2 277,5
+OL,13,G 6.K.Tomasiak   POL   133,9 141,5 275,4
+OL,14,G 7.D.Tschofenig AUT   127,7 147,1 274,8
+OL,15,G 8.R.Nikaido    JPN   127,2 144,2 271,4
+OL,16,G 9.J.Steinberg. AUT   124,7 141,9 266,6
+OL,17,G10.S.Hauswirth  SUI   118,0 145,3 263,3
+OL,18,G  .
+OL,19,C16.K.Geiger     GER   109,2 138,8 248,0
+OL,20,C21.A.Wellinger  GER   109,2 133,5 242,7
+OL,21,C26.P.Raimund    GER   102,0 133,2 235,2
+OL,22,C32.L.Roth       GER   100,7     - 100,7
+OL,23,D]G770 <-                    weiter ->
+PN,77503
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 3/3
+OL,2,D]G  Sport  D]G Vierschanzen - M{nner
+OL,4,BVierschanzentournee
+OL,5,BGesamt nach 1.Springen (29.12.)
+OL,6,B
+OL,7,G 1.M.Lindvik    NOR               308,4
+OL,8,G 2.D.Prevc      SLO               294,5
+OL,9,G 3.S.Embacher   AUT               280,0
+OL,10,G 4.G.Deschwand. SUI               277,9
+OL,11,G 5.R.Kobayashi  JPN               277,5
+OL,12,G 6.K.Tomasiak   POL               275,4
+OL,13,G 7.D.Tschofenig AUT               274,8
+OL,14,G 8.R.Nikaido    JPN               271,4
+OL,15,G 9.J.Steinberg. AUT               266,6
+OL,16,G10.S.Hauswirth  SUI               263,3
+OL,17,G  .
+OL,18,C16.K.Geiger     GER               248,0
+OL,19,C21.A.Wellinger  GER               242,7
+OL,20,C26.P.Raimund    GER               235,2
+OL,21,C32.L.Roth       GER               100,7
+OL,22,C44.P.Paschke    GER                91,0
+OL,23,D]G770 <-         Weltcupst{nde -> 776

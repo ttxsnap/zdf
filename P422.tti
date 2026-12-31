@@ -16,10 +16,10 @@ OL,12,GBrooklyn Nets         33  12  21   .364
 OL,14,BEastern Conference - Central Division
 OL,15,F                      Sp   S   N    PCT
 OL,16,GDetroit Pist.         33  20  13   .606
-OL,17,GCleveland C.          33  15  18   .455
-OL,18,GIndiana Pac.          33  15  18   .455
+OL,17,GCleveland C.          34  16  18   .471
+OL,18,GIndiana Pac.          34  15  19   .441
 OL,19,GChicago Bulls         33  13  20   .394
-OL,20,GMilwauk.Bucks         34   5  29   .147
+OL,20,GMilwauk.Bucks         35   5  30   .143
 OL,23,D]G420 <-                    weiter ->
 PN,42202
 SC,0002
@@ -31,14 +31,14 @@ OL,4,BStand: 31.Dezember
 OL,6,BEastern Conference - Southeast Division
 OL,7,F                      Sp   S   N    PCT
 OL,8,GMiami Heat            33  20  13   .606
-OL,9,GAtlanta Hawks         32  19  13   .594
-OL,10,GOrlando Magic         32  17  15   .531
-OL,11,GCharl.Hornets         32  14  18   .438
+OL,9,GAtlanta Hawks         33  20  13   .606
+OL,10,GOrlando Magic         33  18  15   .545
+OL,11,GCharl.Hornets         33  14  19   .424
 OL,12,GWashington W.         34  12  22   .353
 OL,14,BWestern Conference - Northwest Division
 OL,15,F                      Sp   S   N    PCT
-OL,16,GMinn.Timberw.         34  22  12   .647
-OL,17,GDenver Nuggets        31  18  13   .581
+OL,16,GMinn.Timberw.         35  22  12   .643
+OL,17,GDenver Nuggets        32  18  13   .578
 OL,18,GOklahoma Th.          33  19  14   .576
 OL,19,GPortl.Blazers         33  18  15   .545
 OL,20,GUtah Jazz             34   9  25   .265
@@ -55,11 +55,11 @@ OL,7,F                      Sp   S   N    PCT
 OL,8,GL.A.Lakers            33  25   8   .758
 OL,9,GPhoenix Suns          33  17  16   .515
 OL,10,GG.S.Warriors          34  17  17   .500
-OL,11,GL.A.Clippers          32   6  26   .188
+OL,11,GL.A.Clippers          33   6  27   .182
 OL,12,GSacramento K.         31   4  27   .129
 OL,14,BWestern Conference - Southwest Division
 OL,15,F                      Sp   S   N    PCT
-OL,16,GS.Antonio Sp.         35  29   6   .829
+OL,16,GS.Antonio Sp.         36  30   6   .833
 OL,17,GHouston Rock.         33  22  11   .667
 OL,18,GDallas Mavs           31  20  11   .645
 OL,19,GMemphis Griz.         35  22  13   .629
