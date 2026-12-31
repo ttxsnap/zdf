@@ -3,57 +3,34 @@ PN,74701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/5
 OL,2,D]G Programm           Spielfilm
-OL,4,       CDonnerstag, 31. Dezember
-OL,5, 11:20  Rosamunde Pilcher: Vollkommen
-OL,6,        unerwartet
-OL,7,        Nach der Kurzgeschichte "The
-OL,8,        light"
-OL,9,        Liebesfilm D/2015
-OL,10,F12:50  Das Traumschiff
-OL,11,       FBali
-OL,12,       FD/2012
-OL,13, 14:25  Das Traumschiff
-OL,14,        Mauritius
-OL,15,        Liebesfilm D/2014
-OL,16,       CFreitag, 1. Januar
-OL,17,F20:15  Das Traumschiff
-OL,18,       FVietnam: Phu Quoc
-OL,19,       FLiebesfilm D/2026
+OL,4,       CFreitag, 1. Januar
+OL,5, 20:15  Das Traumschiff
+OL,6,        Vietnam: Phu Quoc
+OL,7,        Liebesfilm D/2026
+OL,8,F21:45  Kreuzfahrt ins Gl}ck
+OL,9,       FHochzeitsreise nach Norwegen
+OL,10,       FLiebesfilm D/2018
+OL,11, 23:20  Holland
+OL,12,        USA/2025
+OL,13,       CSamstag, 2. Januar
+OL,14,F19:25  Lena Lorenz - L}genbaby (2)
+OL,15,       FFamilienserie D/2023
+OL,16, 20:15  Ein starkes Team - Der K|nig vom
+OL,17,        Prenzlauer Berg
+OL,18,        Krimireihe D/2026
+OL,19,F21:45  Erzgebirgskrimi - Wintermord
+OL,20,       FKrimi D/2025
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmjHHFPrJIHFhuJJHfRuKKHF@qi@yJPHfJ
-OL,26,AykPHfb
+OL,26,@}Haqi@mJPHfJpjPHfbsjQHFPsk@HF@qIAvjLHfR
+OL,26,AxJPHfJ{jPHfb{kQHfJ
 PN,74702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/6
-OL,2,D]G Programm           Spielfilm
-OL,4,       CFreitag, 1. Januar
-OL,5, 21:45  Kreuzfahrt ins Gl}ck
-OL,6,        Hochzeitsreise nach Norwegen
-OL,7,        Liebesfilm D/2018
-OL,8,F23:20  Holland
-OL,9,       FUSA/2025
-OL,10,       CSamstag, 2. Januar
-OL,11, 19:25  Lena Lorenz - L}genbaby (2)
-OL,12,        Familienserie D/2023
-OL,13,F20:15  Ein starkes Team - Der K|nig vom
-OL,14,       FPrenzlauer Berg
-OL,15,       FKrimireihe D/2026
-OL,16, 21:45  Erzgebirgskrimi - Wintermord
-OL,17,        Krimi D/2025
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mjPHfbpjQHFPpk@HF@qIAsjLHfRuJPHfJ
-OL,26,AxjPHfbxkQHfJ
-PN,74703
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSonntag, 3. Januar
 OL,5, 20:15  Rosamunde Pilcher: F}r immer
@@ -77,11 +54,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqiAmJPHfJrJQHfJqIBvJPHfJyJQHfJqiB|J@
 OL,26,AHFH|k@Hfb
-PN,74704
-SC,0004
+PN,74703
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 4. Januar
 OL,5, 01:45  The Equalizer 3 - The Final
@@ -103,11 +80,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqiBmj@HfbmkAHfRqiDqJIHfJtjIHF`tkJHFH
 OL,26,AyjLHfRyKPHfJ
-PN,74705
-SC,0005
+PN,74704
+SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 9. Januar
 OL,5, 20:15  Ein starkes Team - Gute Menschen
@@ -130,11 +107,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqiDmJPHfJqIHqJPHfJtJQHfJqiHxJPHfJ{JQ
 OL,26,AHfJ{kQHfb
-PN,74706
-SC,0006
+PN,74705
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/6
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/5
 OL,2,D]G Programm           Spielfilm
 OL,4,       CMontag, 11. Januar
 OL,5, 01:15  James Bond 007 - Leben und

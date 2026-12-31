@@ -12,8 +12,15 @@ OL,8,GRosenheim -GRaven.BnVG3:4G(1:1 1:2 1:0)
 OL,9,GWei~wasser-GLandshut G2:5G(0:2 1:3 1:0)
 OL,10,GD}sseldorf-GCrimmit. G3:2G(2:1 1:1 0:0)
 OL,11,GFreiburg  -GBad Nauh.G2:1G(1:0 0:0 1:1)
-OL,13,GRegensburg-GBietighe.G2:1G(1:0 0:0 1:1)
-OL,14,GWeiden    -GMemmingenG3:5G(1:3 1:0 1:2)
+OL,12,GRegensburg-GBietighe.G2:1G(1:0 0:0 1:1)
+OL,13,GWeiden    -GMemmingenG3:5G(1:3 1:0 1:2)
+OL,15,B32.Spieltag
+OL,17,BSonntag, 3.Januar
+OL,18,GDresden   -GLandshut G-:-G(-:- -:- -:-)
+OL,19,GKassel    -GBietighe.G-:-G(-:- -:- -:-)
+OL,20,GD}sseldorf-GWeiden   G-:-G(-:- -:- -:-)
+OL,21,GWei~wasser-GCrimmit. G-:-G(-:- -:- -:-)
+OL,22,GRosenheim -GBad Nauh.G-:-G(-:- -:- -:-)
 OL,23,D]G400 <-                   Tabelle ->
 PN,40302
 SC,0002
