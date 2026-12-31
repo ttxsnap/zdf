@@ -3,26 +3,26 @@ PN,17800
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Samstag
+OL,2,D]G Wetter      Vorhersage Sonntag
 OL,3,
-OL,4,GAm Samstag im Osten bedeckt und im
-OL,5,GVormittagsverlauf nordostw{rts
-OL,6,Gabziehende Regen- oder Schneef{lle.
-OL,7,GSonst wechselnd bis stark bew|lkt und
-OL,8,Geinzelne Schnee-, Graupel- oder
-OL,9,GRegenschauer. Am Alpenrand anhaltender
-OL,10,GSchneefall. Im S}dosten anfangs noch
-OL,11,Gsteife bis st}rmische B|en, im
-OL,12,GBergland Sturmb|en, rasch nachlassend.
-OL,13,GSonst schwacher bis m{~iger S}dwest-
-OL,14,Gbis Westwind. H|chstwerte 1 bis 6
-OL,15,GGrad, in Hochlagen leichter Frost.  In
-OL,16,Gder Nacht zum Sonntag stark bew|lkt
-OL,17,Gbis bedeckt und gebietsweise
-OL,18,GNiederschl{ge, im Tiefland meist als
-OL,19,GRegen, ab mittleren Berglagen als
-OL,20,GSchnee. Tiefstwerte +1 bis -5 Grad.
-OL,21,GGl{ttegefahr.
+OL,4,GAm Sonntag wechselnd bis stark bew|lkt
+OL,5,Gmit |rtlichen Schnee- oder
+OL,6,GRegenschauern. H|chsttemperatur
+OL,7,Gzwischen 1 und 5 Grad, in den
+OL,8,GMittelgebirgen auch um -1 Grad.
+OL,9,GSchwacher bis m{~iger Wind aus West,
+OL,10,Gan der Nordseek}ste steife B|en aus
+OL,11,GNordwest.  In der Nacht zum Montag
+OL,12,Gstark bew|lkt und im S}den
+OL,13,Ggebietsweise etwas Schneefall, sonst
+OL,14,Gnur vereinzelt Schneeschauer, an der
+OL,15,GSee auch kurze Gewitter.
+OL,16,GTiefsttemperatur zwischen 0 und -5
+OL,17,GGrad.
+OL,18,
+OL,19,
+OL,20,
+OL,21,
 OL,22,
 OL,23,D]G170 <-          ]DPollenflug -> 179
 OL,24,

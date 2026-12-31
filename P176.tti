@@ -4,35 +4,38 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GAm Donnerstag (Silvester) im S}dosten
-OL,5,Gteils anhaltender Regen,
-OL,6,GSchneefallgrenze bis zum Abend auf 600
-OL,7,Gbis 800 m sinkend. Sonst wechselnd
-OL,8,Gbew|lkt mit Regen- und
-OL,9,GGraupelschauern, oberhalb 400 bis 600
-OL,10,Gm zunehmend Schneeschauer. Im
-OL,11,GNordwesten kurze Gewitter. H|chstwerte
-OL,12,G6 bis 10 Grad, in Hochlagen um 4 Grad.
-OL,13,GM{~iger bis frischer S}dwestwind, vor
-OL,14,Gallem im S}dwesten und Westen sowie an
-OL,15,Gder Nordsee und im Bergland steife bis
-OL,16,Gst}rmische B|en, in Gipfellagen
-OL,17,GSturmb|en.  In der Nacht zum Freitag
-OL,18,Gwechselnd bew|lkt mit |rtlichen Regen-
-OL,19,Gund Schneeregenschauern, im Bergland
-OL,20,Gund an den Alpen Schnee.
+OL,2,D]G Wetter      Vorhersage Freitag
+OL,4,GAm Freitag (Neujahr) bei zun{chst
+OL,5,Gwechselnder Bew|lkung einzelne Regen-
+OL,6,Goder Schneeregenschauer, im Bergland
+OL,7,GSchneeschauer. Im Vormittagsverlauf
+OL,8,Gvon Westen aufziehende starke
+OL,9,GBew|lkung und nachfolgend im Westen,
+OL,10,GS}dwesten und in der Mitte aufkommende
+OL,11,GRegen-, im Bergland teils kr{ftige
+OL,12,GSchneef{lle, vor allem in Staulagen
+OL,13,Gteils unwetterartige Mengen binnen
+OL,14,Gk}rzerer Zeit. H|chstwerte 3 bis 9
+OL,15,GGrad. Auffrischender Wind aus
+OL,16,Gs}dlichen Richtungen, in der S}dh{lfte
+OL,17,Gund an den K}sten verbreitet B|en bis
+OL,18,GSturmst{rke, im S}den teils auch
+OL,19,Gschwere Sturmb|en. Im Bergland
+OL,20,Gebenfalls schwerer Sturm, im
+OL,21,GSchwarzwald Unwetter durch orkanartige
+OL,22,Gbzw.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
 PN,17602
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Donnerstag
-OL,4,GAn der Nordsee kurze Gewitter.
-OL,5,GTiefstwerte +4 bis -2 Grad,
-OL,6,Gstreckenweise Gl{tte. Weiterhin
-OL,7,Glebhafter S}dwestwind, im Bergland und
-OL,8,Gan den K}sten mit teils st}rmischen
-OL,9,GB|en.
+OL,2,D]G Wetter      Vorhersage Freitag
+OL,4,GOrkanb|en.  In der Nacht zum Samstag
+OL,5,Gverbreitet teils kr{ftige
+OL,6,GNiederschl{ge, in der Nordh{lfte und
+OL,7,Gim Bergland Schnee. In der S}dh{lfte
+OL,8,Gschwere Sturmb|en mit Orkanb|en auf
+OL,9,Gden Bergen. Tiefstwerte +4 bis -2, in
+OL,10,GHochlagen bis -5 Grad. Gl{ttegefahr!
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

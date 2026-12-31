@@ -1,36 +1,30 @@
 DE,ZDF HD
-PN,17701
-SC,0001
+PN,17700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GAm Freitag (Neujahr) bei zun{chst
-OL,5,Gwechselnder Bew|lkung einzelne Regen-
-OL,6,Goder Schneeregenschauer, im Bergland
-OL,7,GSchneeschauer. Im Vormittagsverlauf
-OL,8,Gvon Westen aufziehende starke
-OL,9,GBew|lkung und nachfolgend im Westen,
-OL,10,GS}dwesten und in der Mitte aufkommende
-OL,11,GRegen-, im Bergland teils kr{ftige
-OL,12,GSchneef{lle. H|chstwerte 3 bis 9 Grad.
-OL,13,GAuffrischender Wind aus s}dlichen
-OL,14,GRichtungen, in der S}dh{lfte und an
-OL,15,Gden K}sten B|en bis Sturmst{rke, im
-OL,16,GBergland schwerer Sturmb|en, in
-OL,17,GHochlagen teils Orkanb|en.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Samstag
+OL,3,
+OL,4,GAm Samstag im Osten bedeckt und im
+OL,5,GVormittagsverlauf nordostw{rts
+OL,6,Gabziehende Regen- oder Schneef{lle.
+OL,7,GSonst wechselnd bis stark bew|lkt und
+OL,8,Geinzelne Schnee-, Graupel- oder
+OL,9,GRegenschauer. Am Alpenrand anhaltender
+OL,10,GSchneefall. Im S}dosten anfangs noch
+OL,11,Gsteife bis st}rmische B|en, im
+OL,12,GBergland Sturmb|en, rasch nachlassend.
+OL,13,GSonst schwacher bis m{~iger S}dwest-
+OL,14,Gbis Westwind. H|chstwerte 1 bis 6
+OL,15,GGrad, in Hochlagen leichter Frost.  In
+OL,16,Gder Nacht zum Sonntag stark bew|lkt
+OL,17,Gbis bedeckt und gebietsweise
+OL,18,GNiederschl{ge, im Tiefland meist als
+OL,19,GRegen, ab mittleren Berglagen als
+OL,20,GSchnee. Tiefstwerte +1 bis -5 Grad.
+OL,21,GGl{ttegefahr.
+OL,22,
 OL,23,D]G170 <-        ]DN{chster Tag -> 178
-PN,17702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GIn der Nacht zum Samstag verbreitet
-OL,5,Gteils kr{ftige Niederschl{ge, in der
-OL,6,GNordh{lfte und im Bergland Schnee. In
-OL,7,Gder S}dh{lfte schwere Sturmb|en mit
-OL,8,GOrkanb|en auf den Bergen. Tiefstwerte
-OL,9,G+4 bis -2, in Hochlagen bis -5 Grad.
-OL,10,GGl{ttegefahr!
-OL,23,D]G170 <-        ]DN{chster Tag -> 178
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
