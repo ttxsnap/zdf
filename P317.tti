@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,31701
-SC,0001
+PN,31700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  18:05 - 18:54 Uhr          EEVPSE1800G
-OL,5,FFSOKO Wismar
-OL,6,FFDie Spur des StaubesCUT AD
-OL,8, Am Morgen wird Larry Westermann tot am
-OL,9, Strand der Insel Poel gefunden. Am Hin-
-OL,10, terkopf eine blutige Fraktur. Der Hau-
-OL,11, st}rverk{ufer f}r Saugroboter wurde
-OL,12, vermutlich mit einem Stein erschlagen.
-OL,14,FLarry stammt aus der Region, war jedoch
-OL,15,Fjahrzehntelang im Ausland unterwegs und
-OL,16,Fschlug sich mit Gelegenheitsjobs durch.
-OL,17,FOffiziell gemeldet war er die Jahre bei
-OL,18,Fseinem Bruder Rick. Warum lebte er nach
-OL,19,Fseiner R}ckkehr dann nicht bei ihm,
-OL,20,Fsondern in einer Pension auf Poel?
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
+OL,5,FFheute-show spezial - Das war 2026CUT
+OL,6,
+OL,7, Fabian K|ster und Lutz van der Horst
+OL,8, pr{sentieren ihre st{rksten Satire-Re-
+OL,9, portagen aus allen Folgen der "heute-
+OL,10, show" und vier Folgen "heute-show spe-
+OL,11, zial" des Jahres 2026.
+OL,12,
+OL,13,FAls Satireshow begleitet und kommen-
+OL,14,Ftiert die "heute-show" jede Woche das
+OL,15,Fpolitische Geschehen und die sich dar-
+OL,16,Faus ergebenden Absurdit{ten. Besonders
+OL,17,Fnahe kommen den politischen und gesell-
+OL,18,Fschaftlichen Entscheidern dabei die Re-
+OL,19,Fporter der "heute-show".
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  18:05 - 18:54 Uhr          EEVPSE1800G
-OL,5,FFSOKO Wismar
-OL,6,FFDie Spur des StaubesCUT AD
-OL,8, Jan-Hinrich Reuter  Udo Kroschwald
-OL,9, Karoline Joost .... Nike Fuhrmann
-OL,10, Lars P|hlmann ..... Dominic Boeer
-OL,11, Paula Moorkamp .... Stella Hinrichs
-OL,12, Dr. Helene Sturbeck Katharina Blaschke
-OL,13, Theodor Petkov .... Yassen Atanassov
-OL,15,FRegie: Susanne Boeing
-OL,16,FBuch/Autor: Marek Helsner
-OL,17,FKamera: Raymond Kesting
-OL,18,FSchnitt: Carolyn Haag
-OL,19,FMusik: Dirk Leupolz
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@uDCFrw
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

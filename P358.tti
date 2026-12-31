@@ -4,21 +4,23 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  09:55 - 11:15 Uhr          EXVPSX0955G
-OL,5,FFDornr|schenCUT AD
-OL,7, Es war einmal ein liebevolles K|nigs-
-OL,8, paar, das sich von ganzem Herzen ein
-OL,9, Kind w}nschte. Wie ist die Freude gro~,
-OL,10, als Rosa auf die Welt kommt. "Ein M{d-
-OL,11, chen!", jubeln der Hof und das Volk.
-OL,13,FW{hrend der Taufe passiert jedoch Ver-
-OL,14,Fh{ngnisvolles: Weil ein goldener Teller
-OL,15,Ffehlt, wird eine von 13 guten Feen zur
-OL,16,Fb|sen Fee - sie verw}nscht die junge
-OL,17,FPrinzessin. An Dornr|schens 15. Ge-
-OL,18,Fburtstag wird die Prophezeiung wahr.
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  11:15 - 13:45 Uhr          EXVPSX1115G
+OL,5,FFNeujahrskonzert der Wiener
+OL,6,FFPhilharmoniker 2027
+OL,7,FFLive aus WienCUT 5.1
+OL,9, Das Neujahrskonzert der Wiener Philhar-
+OL,10, moniker ist das gr|~te klassische Musi-
+OL,11, kereignis der Welt. Das ZDF }bertr{gt
+OL,12, das Highlight live aus dem Goldenen
+OL,13, Saal des Wiener Musikvereins.
+OL,15,FDie Wiener Philharmoniker verstehen
+OL,16,Fsich seit vielen Jahrzehnten als musi-
+OL,17,Fkalischer Botschafter \sterreichs und
+OL,18,Fm|chten allen Menschen einen Gru~ im
+OL,19,FGeiste von Hoffnung, Freundschaft und
+OL,20,FFrieden }bermitteln.
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 PN,35802
@@ -26,20 +28,12 @@ SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  09:55 - 11:15 Uhr          EXVPSX0955G
-OL,5,FFDornr|schenCUT AD
-OL,7, Rosa (Dornr|schen)  Anna Hausburg
-OL,8, Frederik .......... Moritz Schulze
-OL,9, K|nig Arthur ...... Dirk Bach
-OL,10, K|nigin Ute ....... ChrisTine Urspruch
-OL,11, Pr{torius ......... Franz-Joseph Dieken
-OL,12, K|nigin Margarete . Bettina Kupfer
-OL,14,FRegie: Arend Agthe
-OL,15,FBuch/Autor: Arend Agthe
-OL,16,FKamera: Stephan Motzek
-OL,17,FSchnitt: Barbara Hennings
-OL,18,FMusik: Matthias Raue
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  11:15 - 13:45 Uhr          EXVPSX1115G
+OL,5,FFNeujahrskonzert der Wiener
+OL,6,FFPhilharmoniker 2027
+OL,7,FFLive aus WienCUT 5.1
+OL,9,FRegie: Michael Beyer
 OL,23,D]G300 <-                           ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

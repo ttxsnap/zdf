@@ -1,40 +1,31 @@
 DE,ZDF HD
-PN,31801
-SC,0001
+PN,31800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFbesseresser: Die Tricks im DB-
-OL,6,FFBordrestaurant
-OL,7,FFSebastian Lege deckt aufCUT
-OL,9, Von Tomatensuppe }ber Currywurst bis
-OL,10, hin zum veganen Falafel-Wrap: Die Deut-
-OL,11, sche Bahn wirbt mit "Genuss auf ganzer
-OL,12, Strecke". Welche Tricks die Bordgastro-
-OL,13, nomie anwendet, zeigt Sebastian Lege.
-OL,15,FDie Bahn hat sich zum Ziel gesetzt,
-OL,16,FDeutschlands bester Gastgeber zu sein.
-OL,17,FDazu soll auch das Bordrestaurant bei-
-OL,18,Ftragen - mit Getr{nken, Snacks und auf-
-OL,19,Fgew{rmten Speisen aus der Mikrowelle.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  20:15 - 23:50 Uhr          EXVPSX2015G
+OL,5,FFDer Quiz-Champion - Das Silvester-
+OL,6,FFSpecial
+OL,7,FFDas h{rteste Quiz Deutschlands mit
+OL,8,FFJohannes B. KernerCUT
+OL,9,
+OL,10, Im "Silvester-Special" bietet Johannes
+OL,11, B. Kerner Kandidaten eine zweite Chan-
+OL,12, ce, die in fr}heren Shows knapp ge-
+OL,13, scheitert sind: Wer wird "Quiz-Champi-
+OL,14, on" und gewinnt 100 000 Euro?
+OL,15,
+OL,16,FDie Kandidaten beweisen sich zuerst in
+OL,17,Fder Schnellwissensrunde. Haben sie das
+OL,18,Fgeschafft, geht es in die Duelle gegen
+OL,19,FProminente in f}nf Wissenskategorien.
+OL,20,FGespielt wird fast bis ins neue Jahr.
+OL,21,FKurz vorm Silvesterfeuerwerk gibt es
+OL,22,Fdas gro~e Finale beim "Quiz-Champion".
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@zDDHOh
-PN,31802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  19:25 - 20:15 Uhr          EXVPSX1925G
-OL,5,FFbesseresser: Die Tricks im DB-
-OL,6,FFBordrestaurant
-OL,7,FFSebastian Lege deckt aufCUT
-OL,9,FKamera: Markus M}ller, Eric Po~, Stefan
-OL,10,FJungmann
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -3,48 +3,59 @@ PN,71201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/2
-OL,2,D]GZDFvision  Mittwoch, 30. Dezember
-OL,4, 19:30  Terra X
-OL,5,        R{tselhafte Ph{nomeneCUT
-OL,6,        Diamantenfieber und sprechende
-OL,7,        Pflanzen
-OL,8,C20:15  Terra X
-OL,9,       CR{tselhafte Ph{nomene UT
-OL,10,       CSternengold und der Hauch des
-OL,11,       CTodes
-OL,12, 21:00  Terra X
-OL,13,        R{tselhafte Ph{nomeneCUT AD
-OL,14,        Springfluten und Polspr}nge
-OL,15,C21:40  Terra X
-OL,16,       CR{tselhafte Ph{nomene UT
-OL,17,       CMonsterwellen und Fluggiganten
-OL,18, 22:25  Terra X
-OL,19,        R{tselhafte Ph{nomeneCUT
-OL,20,        Verschwundene Inseln und
-OL,21,        wandernde Steine
-OL,23,D]G             A]Gab 23:10 Uhr -> 712/2
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/3
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 18:45  Terra X History
+OL,5,        Wilde Zeiten. Das letzte Jahr
+OL,6,        der DDRCUT
+OL,7,C19:30  Terra X History
+OL,8,       CErfolgsakte Ost - Was die DDR
+OL,9,       C}berlebte UT
+OL,10, 20:15  DDR genialCUT
+OL,11,        Polyplay, Superfest-Glas & Co.
+OL,12,C21:00  DDR genial UT
+OL,13,       CSandm{nnchen, Malimo & Co.
+OL,14, 21:45  DDR genialCUT
+OL,15,        Lipsi, Plattenbau & Co.
+OL,16,C22:30  DDR mobil - Trabi, Wartburg und
+OL,17,       COstrennwagen
+OL,18, 23:15  DDR mobil - Trecker, Laster und
+OL,19,        Multicar
+OL,20,C00:00  DDR mobil - Hoch hinaus mit
+OL,21,       CInterflug
+OL,23,D]G             A]Gab 00:45 Uhr -> 712/2
+OL,26,@pDLXOh
 PN,71202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/2
-OL,2,D]GZDFvision  Mittwoch, 30. Dezember
-OL,4, 23:10  Terra X
-OL,5,        R{tselhafte Ph{nomeneCUT
-OL,6,        Erdl|cher und blaue Wunder
-OL,7,C23:55  Terra X
-OL,8,       CR{tselhafte Ph{nomene UT AD
-OL,9,       CVulkane und Geisterb{ume
-OL,10, 00:40  The True Story of Timothee
-OL,11,        ChalametCUT
-OL,12,C01:20  The True Story of Will SmithCUT
-OL,13, 02:05  The True Story of Eddie Murphy
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/3
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 00:45  Terra X History
+OL,5,        Blauhemd und Breakdance - Jugend
+OL,6,        in Ost und WestCUT
+OL,7,C01:30  Terra X History
+OL,8,       CMythos Disco - Nachtleben in Ost
+OL,9,       Cund West UT
+OL,10, 02:15  ZDF-HistoryCUT
+OL,11,        Osthits - Die DDR in 10 Scheiben
+OL,12,C03:00  Terra X History
+OL,13,       CSpeis und Trank in Ost und West
 OL,14,       CUT
-OL,15,C02:50  The True Story of Adele UT
-OL,16, 03:30  The True Story of Dolly Parton
-OL,17,C04:15  The True Story of Elton JohnCUT
-OL,18, 04:55  The True Story of Alec Baldwin
-OL,19,       CUT
-OL,23,D]G             A]Gab 05:40 Uhr -> 713
-OL,26,@rDP`rr
+OL,15, 03:45  Terra X History
+OL,16,        Krawatte war gestern. Mode in
+OL,17,        Ost und WestCUT
+OL,18,C04:30  Das war die DDR UT
+OL,19,       CAufbruchstimmung und
+OL,20,       CEntt{uschung (1949 -1961)
+OL,23,D]G             A]Gab 05:15 Uhr -> 712/3
+PN,71203
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/3
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 05:15  Das war die DDRCUT
+OL,5,        Abschottung und Entspannung
+OL,6,        (1961 - 1973)
+OL,23,D]G             A]Gab 06:00 Uhr -> 713

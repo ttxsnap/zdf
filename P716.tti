@@ -3,45 +3,69 @@ PN,71601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
-OL,2,D]GZDFvision  Mittwoch, 30. Dezember
-OL,4, 04:35  Jagdfieber 2
-OL,5,        USA/2008C2K
-OL,6,C05:45  Wolkig mit Aussicht auf
-OL,7,       CFleischb{llchen
-OL,8,       CUSA/2009
-OL,9, 07:05  Die letzte Rechnung zahlst du
-OL,10,        selbst
-OL,11,        D/ITA/1968
-OL,12,C08:35  Edgar Wallace: Der Frosch mit
-OL,13,       Cder Maske
-OL,14,       CD/DK/1959 s/w 4:3
-OL,15, 10:00  Edgar Wallace: Das indische Tuch
-OL,16,        D/1963Cs/w
-OL,17,C11:25  Edgar Wallace: Der Zinker
-OL,18,       CKrimi BRD/1963 s/w
-OL,19, 12:50  Edgar Wallace: Im Banne des
-OL,20,        Unheimlichen
-OL,21,        D/1968
-OL,23,D]G             A]Gab 14:20 Uhr -> 716/2
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 04:55  Absolute Giganten
+OL,5,        D/1999
+OL,6,C06:05  Dick und Jane
+OL,7,       CUSA/2005 2K
+OL,8, 07:25  Super s}~ und super sexy
+OL,9,        USA/2002
+OL,10,C08:50  Die Trauzeugen AG
+OL,11,       CUSA/2015 2K
+OL,12, 10:20  This Time Next Year
+OL,13,        GB/2024CAD 5.1
+OL,14,C12:10  Norbit
+OL,15,       CUSA/2007 2K
+OL,16, 13:45  Austin Powers
+OL,17,        USA/1997
+OL,18,C15:10  Jackass Presents: Bad Grandpa
+OL,19,       CUSA/2013 2K
+OL,23,D]G             A]Gab 16:30 Uhr -> 716/2
 PN,71602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
-OL,2,D]GZDFvision  Mittwoch, 30. Dezember
-OL,4, 14:20  Edgar Wallace: Der Mann mit dem
-OL,5,        Glasauge
-OL,6,        D/1969
-OL,7,C15:40  Edgar Wallace: Der M|nch mit der
-OL,8,       CPeitsche
-OL,9,       CD/1967
-OL,10, 17:10  Edgar Wallace: Die toten Augen
-OL,11,        von London
-OL,12,        D/1961Cs/w
-OL,13,C18:45  Edgar Wallace: Der gr}ne
-OL,14,       CBogensch}tze
-OL,15,       CD/1961 s/w
-OL,16, 20:15  Der Wixxer
-OL,17,        D/2004CUT
-OL,23,D]G             A]Gab 21:35 Uhr -> 717
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 16:30  Er ist wieder da
+OL,5,        D/2015CUT AD
+OL,6,C18:20  Nicht nachmachen!
+OL,7,       Cmit Mai Thi Nguyen-Kim, Lutz van
+OL,8,       Cder Horst und Fabian K|sterCUT
+OL,9, 18:45  Nicht nachmachen!
+OL,10,        mit Mai Thi Nguyen-Kim, Lutz van
+OL,11,        der Horst und Fabian K|sterCUT
+OL,12,C19:15  Nicht nachmachen!
+OL,13,       Cmit Mai Thi Nguyen-Kim, Lutz van
+OL,14,       Cder Horst und Fabian K|sterCUT
+OL,15, 19:45  Nicht nachmachen!
+OL,16,        mit Mai Thi Nguyen-Kim, Lutz van
+OL,17,        der Horst und Fabian K|sterCUT
+OL,18,C20:15  Nicht nachmachen!
+OL,19,       Cmit Mai Thi Nguyen-Kim, Lutz van
+OL,20,       Cder Horst und Fabian K|sterCUT
+OL,23,D]G             A]Gab 20:45 Uhr -> 716/3
+PN,71603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 20:45  Nicht nachmachen!
+OL,5,        mit Mai Thi Nguyen-Kim, Lutz van
+OL,6,        der Horst und Fabian K|sterCUT
+OL,7,C21:15  Nicht nachmachen!
+OL,8,       Cmit Bernhard Hoecker und Wigald
+OL,9,       CBoning
+OL,10, 22:00  Nicht nachmachen!
+OL,11,        mit Bernhard Hoecker und Wigald
+OL,12,        Boning
+OL,13,C22:40  Nicht nachmachen!
+OL,14,       Cmit Bernhard Hoecker und Wigald
+OL,15,       CBoning
+OL,16, 23:25  Nicht nachmachen!
+OL,17,        mit Bernhard Hoecker und Wigald
+OL,18,        Boning
+OL,23,D]G             A]Gab 00:10 Uhr -> 717
+OL,26,@pdKWxrsdKWxrvdKWxrydKWxr

@@ -1,31 +1,47 @@
 DE,ZDF HD
-PN,36500
-SC,0000
+PN,36501
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  19:15 - 19:25 Uhr          EXVPSX1915G
-OL,5,FFNeujahrsansprache des Bundeskanzlers
-OL,6,CCUT
-OL,7,
-OL,8, Traditionell am Silvesterabend wendet
-OL,9, sich der Bundeskanzler mit seiner ers-
-OL,10, ten Neujahrsansprache an die Menschen
-OL,11, in Deutschland.
-OL,12,
-OL,13,FFriedrich Merz von der CDU ist am 6.
-OL,14,FMai 2025 gew{hlt worden. Er folgte nach
-OL,15,Fvier Jahren auf Olaf Scholz (SPD).
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  23:20 - 01:00 Uhr          EXVPSX2320G
+OL,5,FFHolland
+OL,6,FFUSA/2025CUT AD 5.1 2K
+OL,8, In der malerischen Kleinstadt Holland
+OL,9, geht Nancy mit der Hilfe ihres Kollegen
+OL,10, Dave einer m|glichen Aff{re ihres Man-
+OL,11, nes Fred nach. Dabei kommen sich Nancy
+OL,12, und Dave n{her.
+OL,14,FBei ihrer Untersuchung der m|glichen
+OL,15,FUntreue von Fred machen Nancy und Dave
+OL,16,Feine schockierende Entdeckung. Als Fred
+OL,17,Ferkennt, dass sein Geheimnis gel}ftet
+OL,18,Fwurde, eskaliert die Situation auf ge-
+OL,19,Ff{hrliche Weise.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  23:20 - 01:00 Uhr          EXVPSX2320G
+OL,5,FFHolland
+OL,6,FFUSA/2025CUT AD 5.1 2K
+OL,8, Nancy Vandergroot . Nicole Kidman
+OL,9, Dave Delgado ...... Gael Garcia Bernal
+OL,10, Fred Vandergroot .. Matthew Macfadyen
+OL,11, Harry Vandergroot . Jude Hill
+OL,12, Candy Deboer ...... Rachel Sennott
+OL,14,FRegie: Mimi Cave
+OL,15,FBuch/Autor: Andrew Sodroski
+OL,16,FKamera: Pawel Pogorzelski
+OL,17,FSchnitt: Martin Pensa
+OL,18,FMusik: Alex Somers
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@qDO^rt

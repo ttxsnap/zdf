@@ -1,30 +1,45 @@
 DE,ZDF HD
-PN,71700
-SC,0000
+PN,71701
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  A]G       zdf_neo
-OL,2,D]GZDFvision  Mittwoch, 30. Dezember
-OL,3,
-OL,4, 21:35  Neues vom Wixxer
-OL,5,        D/2007CUT
-OL,6,C23:10  Edgar Wallace: Der Frosch mit
-OL,7,       Cder Maske
-OL,8,       CD/DK/1959 s/w 4:3
-OL,9, 00:35  Edgar Wallace: Im Banne des
-OL,10,        Unheimlichen
-OL,11,        D/1968
-OL,12,C02:00  Edgar Wallace: Der M|nch mit der
-OL,13,       CPeitsche
-OL,14,       CD/1967
-OL,15, 03:25  Edgar Wallace: Der Zinker
-OL,16,        Krimi BRD/1963Cs/w
-OL,17,C04:55  Absolute Giganten
-OL,18,       CD/1999
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,D]G             A]Gab 06:05 Uhr -> 718
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 00:10  Nicht nachmachen
+OL,5,        mit Mai Thi Nguyen-Kim, Lutz van
+OL,6,        der Horst und Fabian K|ster
+OL,7,C00:15  Nicht nachmachen!
+OL,8,       Cmit Bernhard Hoecker und Wigald
+OL,9,       CBoning
+OL,10, 00:55  Nicht nachmachen!
+OL,11,        mit Bernhard Hoecker und Wigald
+OL,12,        Boning
+OL,13,C01:40  Nicht nachmachen!
+OL,14,       Cmit Bernhard Hoecker und Wigald
+OL,15,       CBoning
+OL,16, 02:25  Nicht nachmachen!
+OL,17,        mit Bernhard Hoecker und Wigald
+OL,18,        Boning
+OL,19,C03:10  Nicht nachmachen!
+OL,20,       Cmit Mai Thi Nguyen-Kim, Lutz van
+OL,21,       Cder Horst und Fabian K|sterCUT
+OL,23,D]G             A]Gab 03:40 Uhr -> 717/2
+OL,26,@pdKWxrsdKWxrvdKWxrydKWxr
+PN,71702
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
+OL,2,D]GZDFvision  Donnerstag, 31. Dezember
+OL,4, 03:40  Nicht nachmachen!
+OL,5,        mit Mai Thi Nguyen-Kim, Lutz van
+OL,6,        der Horst und Fabian K|sterCUT
+OL,7,C04:10  Nicht nachmachen!
+OL,8,       Cmit Mai Thi Nguyen-Kim, Lutz van
+OL,9,       Cder Horst und Fabian K|sterCUT
+OL,10, 04:35  Nicht nachmachen!
+OL,11,        mit Mai Thi Nguyen-Kim, Lutz van
+OL,12,        der Horst und Fabian K|sterCUT
+OL,13,C05:05  Jackass Presents: Bad Grandpa
+OL,14,       CUSA/2013 2K
+OL,23,D]G             A]Gab 06:30 Uhr -> 718

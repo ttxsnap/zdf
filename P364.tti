@@ -1,31 +1,47 @@
 DE,ZDF HD
-PN,36400
-SC,0000
+PN,36401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  19:00 - 19:14 Uhr          EXVPSX1900G
-OL,5,FFheuteCUT
-OL,6,
-OL,7, Die Nachrichten des Tages. Der relevan-
-OL,8, te ]berblick aus der Nachrichtenredak-
-OL,9, tion des ZDF mit Vertiefung und Einord-
-OL,10, nung zu den wichtigsten Ereignissen in
-OL,11, Deutschland und der Welt.
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
+OL,5,FFKreuzfahrt ins Gl}ck
+OL,6,FFHochzeitsreise nach Norwegen
+OL,7,FFLiebesfilm D/2018CUT
+OL,9, Die sch|nste Reise des Lebens f}hrt die
+OL,10, beiden Hochzeitspaare, begleitet von
+OL,11, den Hochzeitsplanern Laura und Tom,
+OL,12, diesmal nach Norwegen.
+OL,14,FStefanie von Erlen entstammt dem
+OL,15,FHochadel und hat sich eigentlich mit
+OL,16,Fihrer Familie }berworfen. Trotzdem will
+OL,17,Fsie ihrer Mutter beweisen, dass auch
+OL,18,Fsie es verdient, "geheiratet zu wer-
+OL,19,Fden".
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
+OL,5,FFKreuzfahrt ins Gl}ck
+OL,6,FFHochzeitsreise nach Norwegen
+OL,7,FFLiebesfilm D/2018CUT
+OL,9, Laura Russo ....... Amy Mu~ul
+OL,10, Tom ............... Jan Hartmann
+OL,11, Kapit{n V. Burger . Sascha Hehn
+OL,12, Dr. Sander ........ Nick Wilder
+OL,13, Marlene Reiter .... Christine Schorn
+OL,14, Stefanie von Erlen  Hilde Dalik
+OL,16,FRegie: Stefan B}hling
+OL,17,FBuch/Autor: Barbara Engelke
+OL,18,FKamera: Holger Grei~
+OL,19,FMusik: Hans G}nter Wagener
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

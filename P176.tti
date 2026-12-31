@@ -12,18 +12,12 @@ OL,7,GSchneeschauer. Im Vormittagsverlauf
 OL,8,Gvon Westen aufziehende starke
 OL,9,GBew|lkung und nachfolgend im Westen,
 OL,10,GS}dwesten und in der Mitte aufkommende
-OL,11,GRegen-, im Bergland teils kr{ftige
-OL,12,GSchneef{lle, vor allem in Staulagen
-OL,13,Gteils unwetterartige Mengen binnen
-OL,14,Gk}rzerer Zeit. H|chstwerte 3 bis 9
-OL,15,GGrad. Auffrischender Wind aus
-OL,16,Gs}dlichen Richtungen, in der S}dh{lfte
-OL,17,Gund an den K}sten verbreitet B|en bis
-OL,18,GSturmst{rke, im S}den teils auch
-OL,19,Gschwere Sturmb|en. Im Bergland
-OL,20,Gebenfalls schwerer Sturm, im
-OL,21,GSchwarzwald Unwetter durch orkanartige
-OL,22,Gbzw.
+OL,11,GNiederschl{ge, teils Schnee, teils
+OL,12,GRegen, im Bergland mitunter kr{ftige
+OL,13,GSchneef{lle, vor allem in Staulagen
+OL,14,Gteils unwetterartige Mengen binnen
+OL,15,Gk}rzerer Zeit. H|chstwerte 3 bis 9
+OL,16,GGrad.
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
 PN,17602
 SC,0002
@@ -31,11 +25,15 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
 OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GOrkanb|en.  In der Nacht zum Samstag
-OL,5,Gverbreitet teils kr{ftige
-OL,6,GNiederschl{ge, in der Nordh{lfte und
-OL,7,Gim Bergland Schnee. In der S}dh{lfte
-OL,8,Gschwere Sturmb|en mit Orkanb|en auf
-OL,9,Gden Bergen. Tiefstwerte +4 bis -2, in
-OL,10,GHochlagen bis -5 Grad. Gl{ttegefahr!
+OL,4,GAuffrischender Wind aus S}dost bis
+OL,5,GS}d, in der S}dh{lfte am Abend Sturm,
+OL,6,Gim Bergland schwerer Sturm, im
+OL,7,GHochschwarzwald Orkan.  In der Nacht
+OL,8,Gzum Samstag verbreitet teils kr{ftige
+OL,9,GNiederschl{ge, in der Nordh{lfte und
+OL,10,Gim Bergland Schnee, im S}den
+OL,11,Gvor}bergehend bis ins h|here Bergland
+OL,12,GRegen. In der S}dh{lfte Sturm, auf den
+OL,13,GBergen Orkan. Tiefstwerte +4 bis -3
+OL,14,GGrad. Gl{ttegefahr!
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177

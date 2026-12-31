@@ -1,31 +1,51 @@
 DE,ZDF HD
-PN,31200
-SC,0000
+PN,31201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X301226Xss
-OL,4,  14:15 - 15:00 Uhr          EXVPSX1415G
-OL,5,FFDie K}chenschlacht - Lieblingsgerichte
-OL,6,
-OL,7, In der "K}chenschlacht"-Ausgabe "Lieb-
-OL,8, lingsgerichte" werden die leckersten
-OL,9, und au~ergew|hnlichsten Gerichte der
-OL,10, zur}ckliegenden Sendungen zusammenge-
-OL,11, stellt.
-OL,12,
-OL,13,FDiese werden von Juroren und Moderato-
-OL,14,Fren kommentiert. Dazu bringen sie je-
-OL,15,Fweils ihre pers|nliche Top drei mit und
-OL,16,Fschauen sich die Zubereitung und auch
-OL,17,Fdie Bewertung gemeinsam noch einmal an.
-OL,18,FSie geben Tipps und verraten den einen
-OL,19,Foder anderen Kochtrick.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  12:50 - 14:25 Uhr          EXVPSX1250G
+OL,5,FFDas Traumschiff
+OL,6,FFBali
+OL,7,FFD/2012CUT AD
+OL,9, Kapit{n Paulsen und seine Crew nehmen
+OL,10, Kurs auf die indonesische Trauminsel
+OL,11, Bali. Mit an Bord ist auch der neue
+OL,12, zweite Offizier Sven Blankenhagen. Ka-
+OL,13, pit{n Paulsen reagiert irritiert.
+OL,15,FVor vielen Jahren hatte er eine Bezie-
+OL,16,Fhung mit einer Julia Blankenhagen, die
+OL,17,Faus demselben Ort stammte wie sein neu-
+OL,18,Fes Besatzungsmitglied. Der Kapit{n be-
+OL,19,Fginnt unauff{llig zu recherchieren und
+OL,20,Fger{t in einen gro~en Gewissenskon-
+OL,21,Fflikt.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,31202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X311226Xss
+OL,4,  12:50 - 14:25 Uhr          EXVPSX1250G
+OL,5,FFDas Traumschiff
+OL,6,FFBali
+OL,7,FFD/2012CUT AD
+OL,9, Kapit{n Paulsen ... Siegfried Rauch
+OL,10, Beatrice .......... Heide Keller
+OL,11, Dr. Sander ........ Nick Wilder
+OL,12, Oskar Schifferle .. Harald Schmidt
+OL,13, Inka .............. Inka Bause
+OL,14, Bernd Thielen ..... Gerd Anthoff
+OL,16,FRegie: Karola Meeder, Thomas Hezel
+OL,17,FBuch/Autor: Katrin Ammon, Barbara En-
+OL,18,Fgelke, Martin Wilke, Jochen S. Franken
+OL,19,FKamera: Holger Grei~
+OL,20,FSchnitt: Manuela Kempf
+OL,21,FMusik: Hans G}nter Wagener
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

@@ -3,115 +3,87 @@ PN,74901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 1/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 1/14
 OL,2,D]G Programm          Untertitel
-OL,4,       CMittwoch, 30. Dezember
-OL,5, 04:50  Benjamin Bat
-OL,6,        Animationsfilm
-OL,7,       CDonnerstag, 31. Dezember
-OL,8,F06:00  Tafiti - Ab durch die W}ste
-OL,9,       FNach der Kinderbuchreihe
-OL,10,       F"Tafiti" von Julia Boehme und
-OL,11, 07:15  Alles f}r die Katz - Neun Leben
-OL,12,        sind nicht genug
-OL,13,        Animationsfilm
-OL,14,F08:40  Der Teufel mit den drei goldenen
-OL,15,       FHaaren
-OL,16,       FFrei nach dem M{rchen der Br}der
-OL,17,       FGrimm
-OL,18, 09:55  Dornr|schen
-OL,19,        Frei nach dem M{rchen der Br}der
-OL,20,        Grimm
-OL,21,F11:15  ZDFheute
+OL,4,       CDonnerstag, 31. Dezember
+OL,5, 09:55  Dornr|schen
+OL,6,        Frei nach dem M{rchen der Br}der
+OL,7,        Grimm
+OL,8,F11:15  ZDFheute
+OL,9, 11:20  Rosamunde Pilcher: Vollkommen
+OL,10,        unerwartet
+OL,11,        Nach der Kurzgeschichte "The
+OL,12,        light"
+OL,13,        Liebesfilm D/2015
+OL,14,F12:50  Das Traumschiff
+OL,15,       FBali
+OL,16,       FD/2012
+OL,17, 14:25  Das Traumschiff
+OL,18,        Mauritius
+OL,19,        Liebesfilm D/2014
+OL,20,F16:00  ZDFheute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmJBHFhpJCHF@sjCHfJvJDHF`zjDHfj}jH
-OL,26,AHfJ}kHHFP
+OL,26,@}Ha|iXmjDHfjpjHHfJqjHHFPvJIHFhyJJHfR|JK
+OL,26,AHF@|KKHfB
 PN,74902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 2/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 2/14
 OL,2,D]G Programm          Untertitel
 OL,4,       CDonnerstag, 31. Dezember
-OL,5, 11:20  Rosamunde Pilcher: Vollkommen
-OL,6,        unerwartet
-OL,7,        Nach der Kurzgeschichte "The
-OL,8,        light"
-OL,9,        Liebesfilm D/2015
-OL,10,F12:50  Das Traumschiff
-OL,11,       FBali
-OL,12,       FD/2012
-OL,13, 14:25  Das Traumschiff
-OL,14,        Mauritius
-OL,15,        Liebesfilm D/2014
-OL,16,F16:00  ZDFheute
-OL,17, 16:05  Bares f}r Rares -
-OL,18,        Lieblingsst}cke
-OL,19,        Die Tr|del-Show mit Horst
-OL,20,        Lichter
+OL,5, 16:05  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,F17:25  Die Rosenheim-Cops
+OL,10,       FEin eiskalter Mord
+OL,11, 19:00  heute
+OL,12,F19:14  Wetter
+OL,13, 19:15  Neujahrsansprache des
+OL,14,        Bundeskanzlers
+OL,15,F19:25  heute-show spezial - Das war
+OL,16,       F2026
+OL,17, 20:15  Der Quiz-Champion - Das
+OL,18,        Silvester-Special
+OL,19,        Das h{rteste Quiz Deutschlands
+OL,20,        mit Johannes B. Kerner
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmjHHFPrJIHFhuJJHfRxJKHF@yJKHfBykK
-OL,26,AHfR
+OL,26,@}Ha|iXmJKHfBqjKHfRsjLHF@tjLHFJujLHfJwjL
+OL,26,AHfRyJPHfJykQHFh
 PN,74903
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 3/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 3/14
 OL,2,D]G Programm          Untertitel
 OL,4,       CDonnerstag, 31. Dezember
-OL,5, 17:25  Die Rosenheim-Cops
-OL,6,        Ein eiskalter Mord
-OL,7,F19:00  heute
-OL,8, 19:14  Wetter
-OL,9,F19:15  Neujahrsansprache des
-OL,10,       FBundeskanzlers
-OL,11, 19:25  heute-show spezial - Das war
-OL,12,        2026
-OL,13,F20:15  Der Quiz-Champion - Das
-OL,14,       FSilvester-Special
-OL,15,       FDas h{rteste Quiz Deutschlands
-OL,16,       Fmit Johannes B. Kerner
-OL,17, 23:50  Countdown 2027
-OL,18,        Live aus Berlin
-OL,19,F00:15  ZDFheute
+OL,5, 23:50  Countdown 2027
+OL,6,        Live aus Berlin
+OL,7,F00:15  ZDFheute
+OL,8, 04:20  Bares f}r Rares -
+OL,9,        Lieblingsst}cke
+OL,10,        Die Tr|del-Show mit Horst
+OL,11,        Lichter
+OL,12,F05:15  Ronja, die R{ubertochter
+OL,13,       CFreitag, 1. Januar
+OL,14, 07:15  Pippi in Taka-Tuka-Land
+OL,15,F08:45  Michel muss mehr M{nnchen machen
+OL,16, 10:10  ZDFheute
+OL,17,F10:15  Festlicher Neujahrsgottesdienst
+OL,18,       FF}rchte dich nicht, denn ich bin
+OL,19,       Fmit dir
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Ha|iXmjKHfRojLHF@pjLHFJqjLHfJsjLHfRuJP
-OL,26,AHfJyjQHFhqi@{J@HfJ{K@HFP
+OL,26,@}Ha|iXmjQHFhqi@oJ@HfJoK@HFPpJBHFPtjBHfJ
+OL,26,AvjCHfJwJDHfbxJHHFHyJHHfJykHHfJ
 PN,74904
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 4/12
-OL,2,D]G Programm          Untertitel
-OL,4,       CDonnerstag, 31. Dezember
-OL,5, 04:20  Bares f}r Rares -
-OL,6,        Lieblingsst}cke
-OL,7,        Die Tr|del-Show mit Horst
-OL,8,        Lichter
-OL,9,F05:15  Ronja, die R{ubertochter
-OL,10,       CFreitag, 1. Januar
-OL,11, 07:15  Pippi in Taka-Tuka-Land
-OL,12,F08:45  Michel muss mehr M{nnchen machen
-OL,13, 10:10  ZDFheute
-OL,14,F10:15  Festlicher Neujahrsgottesdienst
-OL,15,       FF}rchte dich nicht, denn ich bin
-OL,16,       Fmit dir
-OL,17, 11:15  Neujahrskonzert der Wiener
-OL,18,        Philharmoniker 2027
-OL,19,        Live aus Wien
-OL,20,F13:45  ZDFheute
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mJBHFPqjBHfJsjCHfJtJDHfbuJHHFHvJH
-OL,26,AHfJyjHHfJ|jIHfb|kIHFh
-PN,74905
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 4/13
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 1. Januar
 OL,5, 13:50  Bares f}r Rares -
@@ -135,11 +107,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Haqi@mjIHFhqjJHF`rjJHfbsjLHF@ujLHfJxJP
 OL,26,AHfJ{jPHfb{kQHfJ
-PN,74906
-SC,0006
+PN,74905
+SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 6/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 5/13
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 1. Januar
 OL,5, 23:15  ZDFheute
@@ -163,11 +135,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}Haqi@mjQHfJnjQHFPqIApj@HF@tj@HfbxJAHFX
 OL,26,A{jAHfJ{KBHF@
-PN,74907
-SC,0007
+PN,74906
+SC,0006
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 7/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 6/13
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 1. Januar
 OL,5, 04:00  Terra X
@@ -184,43 +156,43 @@ OL,15,F05:55  Malory Towers
 OL,16,       FDas Ballkleid
 OL,17, 06:20  Petronella Apfelmus
 OL,18,        Der Oberhexenbesen
-OL,19,F06:30  Petronella Apfelmus
-OL,20,       FPapa ist geschrumpft
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmJBHF@pJBHfbujBHFXwjBHfjyJCHFP{JC
-OL,26,AHFX{KCHF`
+OL,26,@}HaqIAmJBHF@pJBHfbujBHFXwjBHfjyJCHFPyKC
+OL,26,AHFX
+PN,74907
+SC,0007
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G 7/13
+OL,2,D]G Programm          Untertitel
+OL,4,       CSamstag, 2. Januar
+OL,5, 06:30  Petronella Apfelmus
+OL,6,        Papa ist geschrumpft
+OL,7,F06:40  Meine Freundin Conni
+OL,8,       FConni lernt Rad fahren
+OL,9, 06:50  Meine Freundin Conni
+OL,10,        Conni bekommt eine Katze
+OL,11,F07:05  Die Biene Maja
+OL,12,       FGespenst in Not
+OL,13, 07:20  Die Biene Maja
+OL,14,        Der Zauberbirnensaft
+OL,15,F07:30  Bibi Blocksberg
+OL,16,       FDie Runzelwurzel-Schweinchen
+OL,17, 07:55  Bibi Blocksberg
+OL,18,        Das Schabernaxel
+OL,19,F08:20  Robin Hood - Schlitzohr von
+OL,20,       FSherwood
+OL,21,       FPrinzessin in Gefahr
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}HaqIAmJCHFXoJCHF`qJCHFhsjCHfBujCHFPwjC
+OL,26,AHFXyjCHfj{JDHFP{KDHfZ
 PN,74908
 SC,0008
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 8/12
-OL,2,D]G Programm          Untertitel
-OL,4,       CSamstag, 2. Januar
-OL,5, 06:40  Meine Freundin Conni
-OL,6,        Conni lernt Rad fahren
-OL,7,F06:50  Meine Freundin Conni
-OL,8,       FConni bekommt eine Katze
-OL,9, 07:05  Die Biene Maja
-OL,10,        Gespenst in Not
-OL,11,F07:20  Die Biene Maja
-OL,12,       FDer Zauberbirnensaft
-OL,13, 07:30  Bibi Blocksberg
-OL,14,        Die Runzelwurzel-Schweinchen
-OL,15,F07:55  Bibi Blocksberg
-OL,16,       FDas Schabernaxel
-OL,17, 08:20  Robin Hood - Schlitzohr von
-OL,18,        Sherwood
-OL,19,        Prinzessin in Gefahr
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmJCHF`oJCHFhqjCHfBsjCHFPujCHFXwjC
-OL,26,AHfjyJDHFPyKDHfZ
-PN,74909
-SC,0009
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 9/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 8/13
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
 OL,5, 08:35  Robin Hood - Schlitzohr von
@@ -242,11 +214,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqIAmJDHfZpJDHFhsjDHF@ujDHfRwjDHFhyJI
 OL,26,AHFhzjDHFhzKIHFT
-PN,74910
-SC,0010
+PN,74909
+SC,0009
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G10/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G 9/13
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
 OL,5, 15:30  Bares f}r Rares -
@@ -269,11 +241,11 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqIAmjJHFXqJKHFHsjKHF@tjKHfBvjKHfZyJL
 OL,26,AHfB{jLHF@|jLHFP|kLHfR
-PN,74911
-SC,0011
+PN,74910
+SC,0010
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G11/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G10/13
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
 OL,5, 19:25  Lena Lorenz - L}genbaby (2)
@@ -296,22 +268,93 @@ OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@}HaqIAmjLHfRoJPHfJrjPHfbtjQHfJvjQHFXqiA
 OL,26,Ayj@HF@{j@Hfb{KAHFX
+PN,74911
+SC,0011
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G11/14
+OL,2,D]G Programm          Untertitel
+OL,4,       CSamstag, 2. Januar
+OL,5, 01:45  North Shore - Tod in Sydney
+OL,6,        Drummond Down Under
+OL,7,F02:30  North Shore - Tod in Sydney
+OL,8,       FStanleygate
+OL,9, 03:15  North Shore - Tod in Sydney
+OL,10,        Sophies Laptop
+OL,11,F04:00  North Shore - Tod in Sydney
+OL,12,       FTermingesch{fte
+OL,13, 04:40  SOKO Linz
+OL,14,        Die Unsichtbaren
+OL,15,F05:25  einfach Mensch
+OL,16,       FJakob Dorn und Theresa Baumgart:
+OL,17,       FMein Zuhause, meine Wahl
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}HaqiAmj@HfboJAHFXqjAHfJsJBHF@uJBHF`wjB
+OL,26,AHfRwkBHF`
 PN,74912
 SC,0012
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G12/12
+OL,1,D]G ZDFtext A ]G       Vorschau   G12/14
 OL,2,D]G Programm          Untertitel
-OL,4,       CSamstag, 2. Januar
-OL,5, 02:30  North Shore - Tod in Sydney
-OL,6,        Stanleygate
-OL,7,F03:15  North Shore - Tod in Sydney
-OL,8,       FSophies Laptop
-OL,9, 04:00  North Shore - Tod in Sydney
-OL,10,        Termingesch{fte
-OL,11,F04:40  SOKO Linz
-OL,12,       FDie Unsichtbaren
+OL,4,       CSonntag, 3. Januar
+OL,5, 05:40  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,F06:00  Pip und Posy
+OL,10,       FDas Geschenk
+OL,11, 06:10  Pip und Posy
+OL,12,        Psst!
+OL,13,F06:15  Zogg
+OL,14,       FDie gro~en Spiele
+OL,15, 06:25  Zogg
+OL,16,        Die spa~ige [rztin
+OL,17,F06:40  Pettersson und Findus
+OL,18,       FWie Findus zu Pettersson kam
+OL,19, 06:55  Magic Pranks
+OL,20,        Der crazy Fu~balldreh
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmJAHFXojAHfJqJBHF@sJBHF`skBHfR
-OL,26,A
+OL,26,@}HaqiAmjBHF`qJCHF@sJCHFHuJCHfJwJCHfRyJC
+OL,26,AHF`{JCHfj{kCHFP
+PN,74913
+SC,0013
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G13/14
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 3. Januar
+OL,5, 07:20  Bibi Blocksberg
+OL,6,        Der Eiswagen
+OL,7,F07:45  Bibi und Tina
+OL,8,       FWirbel um die Pferdegala
+OL,9, 08:10  L|wenzahn
+OL,10,        M}ll - Kampf der vollen Tonne
+OL,11,F08:35  1, 2 oder 3
+OL,12,       FEcken und Zacken
+OL,13, 09:03  37`Leben
+OL,14,        Blasmusik und Tracht: Zwischen
+OL,15,        Tuba und TikTok
+OL,16,F09:30  Katholischer Gottesdienst
+OL,17,       FStern, der Licht und Segen
+OL,18,       Fschenkt
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}HaqiAmjCHFPojCHfbqJDHFHsJDHfZujDHfAxjD
+OL,26,AHFXxKHHfJ
+PN,74914
+SC,0014
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext A ]G       Vorschau   G14/14
+OL,2,D]G Programm          Untertitel
+OL,4,       CSonntag, 3. Januar
+OL,5, 10:15  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,23,D]G775 <-                 A]GWeiter ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@}HaqiAmJHHfJmkHHFH

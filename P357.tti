@@ -1,49 +1,31 @@
 DE,ZDF HD
-PN,35701
-SC,0001
+PN,35700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  08:40 - 09:55 Uhr          EXVPSX0840G
-OL,5,FFDer Teufel mit den drei goldenen
-OL,6,FFHaarenCUT AD
-OL,8, Um die Prinzessin heiraten zu k|nnen,
-OL,9, muss der M}llerbursche Hans den Weg zur
-OL,10, H|lle finden. Wenn es ihm nicht ge-
-OL,11, lingt, dem Teufel drei goldene Haare zu
-OL,12, stehlen, ist alles verloren.
-OL,14,FDann wird der Landesherr seine Tochter
-OL,15,Fkeinem Hungerleider, wie es Hans nun
-OL,16,Feinmal ist, zur Frau geben. Doch Hans
-OL,17,Fist ein Gl}ckskind - schon seine Geburt
-OL,18,Fstand unter einem guten Stern. Kein
-OL,19,FWunder also, dass er in der H|lle eine
-OL,20,F}berraschende Verb}ndete findet.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  10:15 - 11:15 Uhr          EXVPSX1015G
+OL,5,FFFestlicher Neujahrsgottesdienst
+OL,6,FFF}rchte dich nicht, denn ich bin mit
+OL,7,FFdirCUT
+OL,8,
+OL,9, Mit einem festlichen Gottesdienst aus
+OL,10, der international bekannten Dresdner
+OL,11, Frauenkirche wird das neue Jahr 2027
+OL,12, er|ffnet. Der Gottesdienst will ein
+OL,13, Zeichen setzen f}r das neue Jahr.
+OL,14,
+OL,15,FDie gro~en M|glichkeiten f}r Frieden
+OL,16,Fund Gerechtigkeit und Bewahrung der
+OL,17,FSch|pfung sollen mutig ergriffen und
+OL,18,Fumgesetzt werden. Christinnen und
+OL,19,FChristen lassen sich nicht davon ab-
+OL,20,Fbringen, positiv in die Zukunft zu bli-
+OL,21,Fcken.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  08:40 - 09:55 Uhr          EXVPSX0840G
-OL,5,FFDer Teufel mit den drei goldenen
-OL,6,FFHaarenCUT AD
-OL,8, Hans .............. Bela Baptiste
-OL,9, K|nig ............. Leonard Lansink
-OL,10, K|nigin ........... Beate Furcht
-OL,11, Prinzessin Isabella Ina Alice Kopp
-OL,12, Teufel ............ Fritz Karl
-OL,13, Teufels Gro~mutter  Rita Russek
-OL,15,FRegie: Hans-G}nther B}cking
-OL,16,FBuch/Autor: Bettina Janis
-OL,17,FKamera: Hans-G}nther B}cking
-OL,18,FSchnitt: Zaz Montana
-OL,19,FMusik: Hannes M. Schalle
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@pDLXqp
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

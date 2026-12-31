@@ -1,50 +1,31 @@
 DE,ZDF HD
-PN,36101
-SC,0001
+PN,36100
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  14:25 - 16:00 Uhr          EXVPSX1425G
-OL,5,FFDas Traumschiff
-OL,6,FFMauritius
-OL,7,FFLiebesfilm D/2014CUT AD
-OL,9, Das "Traumschiff" nimmt Kurs auf Mauri-
-OL,10, tius. Kapit{n Burger verbindet mit die-
-OL,11, ser Inselgruppe einen ganz dramatischen
-OL,12, Teil seines Lebens.
-OL,14,FAls Kapit{n eines Frachtschiffs wurden
-OL,15,Fer und seine Crew vor Jahren von Pira-
-OL,16,Ften }berfallen. Als Sonja Preiss, Ziel-
-OL,17,Ffahnderin des BKA, an Bord des "Traum-
-OL,18,Fschiffs" auftaucht, ahnt Kapit{n Bur-
-OL,19,Fger, dass ihn die Vergangenheit ein-
-OL,20,Fholt.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  19:00 - 19:15 Uhr          EXVPSX1900G
+OL,5,FFheute
+OL,6,FFWetterCUT
+OL,7,
+OL,8, Die Nachrichten des Tages. Der relevan-
+OL,9, te ]berblick aus der Nachrichtenredak-
+OL,10, tion des ZDF mit Vertiefung und Einord-
+OL,11, nung zu den wichtigsten Ereignissen in
+OL,12, Deutschland und der Welt.
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36102
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  14:25 - 16:00 Uhr          EXVPSX1425G
-OL,5,FFDas Traumschiff
-OL,6,FFMauritius
-OL,7,FFLiebesfilm D/2014CUT AD
-OL,9, Kapit{n V. Burger . Sascha Hehn
-OL,10, Beatrice .......... Heide Keller
-OL,11, Dr. Sander ........ Nick Wilder
-OL,12, Vera Mitteregger .. Ann-Kathrin Kramer
-OL,13, Klaus Mitteregger . Harald Krassnitzer
-OL,14, Lucie Spielmann ... Katrin He~
-OL,16,FRegie: Hans-J}rgen T|gel
-OL,17,FBuch/Autor: J}rgen Werner, Barbara En-
-OL,18,Fgelke, Antje B{hr, Wolfgang Kammerer
-OL,19,FKamera: Holger Grei~
-OL,20,FSchnitt: Britta H. Thomas
-OL,21,FMusik: Hans G}nter Wagener
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

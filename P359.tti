@@ -1,53 +1,31 @@
 DE,ZDF HD
-PN,35901
-SC,0001
+PN,35900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  11:20 - 12:50 Uhr          EXVPSX1120G
-OL,5,FFRosamunde Pilcher: Vollkommen
-OL,6,FFunerwartet
-OL,7,FFNach der Kurzgeschichte "The light"
-OL,8,FFLiebesfilm D/2015CUT AD
-OL,10, Eric, alleinerziehender Vater zweier
-OL,11, T|chter, verliebt sich bei seiner R}ck-
-OL,12, kehr nach Cornwall in die Polizistin
-OL,13, Hannah, die ihn wegen zu schnellen Fah-
-OL,14, rens stoppt. Doch sie ist vergeben.
-OL,16,FHannah ist die neue Freundin seines
-OL,17,FBruders Tony. Entt{uscht muss Eric mit
-OL,18,Fansehen, wie dieser die Zukunft mit
-OL,19,FHannah plant. Zeitgleich sollen die
-OL,20,FBr}der die familieneigene Werft als Ge-
-OL,21,Fsch{ftsf}hrer }bernehmen. Sehr zum
-OL,22,FMissfallen des Werkstattleiters Todd.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Freitag, 1. Januar
+OL,3,                       EX1D102X010127Xss
+OL,4,  13:50 - 15:40 Uhr          EXVPSX1350G
+OL,5,FFBares f}r Rares - Lieblingsst}cke
+OL,6,FFDie Tr|del-Show mit Horst LichterCUT
+OL,7,
+OL,8, Horst Lichter, seine Experten und H{nd-
+OL,9, ler pr{sentieren und kommentieren ihre
+OL,10, "Lieblingsst}cke" aus den vergangenen
+OL,11, Sendungen.
+OL,12,
+OL,13,FOb antikes Rollsiegel oder skurriler
+OL,14,FSperrm}llfund: Die drei Experten von
+OL,15,F"Bares f}r Rares" bewerten alle Objekte
+OL,16,Fmit Sachverstand und Liebe zum Detail.
+OL,17,FDie sch|nsten und skurrilsten Exponate
+OL,18,Fstellen sie jetzt noch einmal vor.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Donnerstag, 31. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  11:20 - 12:50 Uhr          EXVPSX1120G
-OL,5,FFRosamunde Pilcher: Vollkommen
-OL,6,FFunerwartet
-OL,7,FFNach der Kurzgeschichte "The light"
-OL,8,FFLiebesfilm D/2015CUT AD
-OL,10, Eric Miller ....... Herbert Ulrich
-OL,11, Hannah Canning .... Natalia Avelon
-OL,12, Anthony Miller .... Roman Knizka
-OL,13, Margret Miller .... Uschi Glas
-OL,14, Mila Miller ....... Leonie K. Tepe
-OL,15, Emma Miller ....... Ava Montgomery
-OL,17,FRegie: Marco Serafini
-OL,18,FBuch/Autor: Martin Wilke, Jochen S.
-OL,19,FFranken
-OL,20,FKamera: Marc Prill
-OL,21,FSchnitt: Ilana Goldschmidt
-OL,22,FMusik: Patrick M. Schmitz
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

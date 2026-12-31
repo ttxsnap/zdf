@@ -1,31 +1,42 @@
 DE,ZDF HD
-PN,32200
-SC,0000
+PN,32201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Mittwoch, 30. Dezember
-OL,3,                       EX1D102X311226Xss
-OL,4,  00:00 - 00:45 Uhr          EXVPSX0000G
-OL,5,FFheute-show spezial - Das war 2026CUT
-OL,6,
-OL,7, Fabian K|ster und Lutz van der Horst
-OL,8, pr{sentieren ihre st{rksten Satire-Re-
-OL,9, portagen aus allen Folgen der "heute-
-OL,10, show" und vier Folgen "heute-show spe-
-OL,11, zial" des Jahres 2026.
-OL,12,
-OL,13,FAls Satireshow begleitet und kommen-
-OL,14,Ftiert die "heute-show" jede Woche das
-OL,15,Fpolitische Geschehen und die sich dar-
-OL,16,Faus ergebenden Absurdit{ten. Besonders
-OL,17,Fnahe kommen den politischen und gesell-
-OL,18,Fschaftlichen Entscheidern dabei die Re-
-OL,19,Fporter der "heute-show".
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X010127Xss
+OL,4,  05:15 - 07:15 Uhr          EXVPSX0515G
+OL,5,FFRonja, die R{ubertochterCUT AD
+OL,7, Ronja und Birk, zwei Kinder aus ver-
+OL,8, feindeten R{uberfamilien, verlassen ihr
+OL,9, Zuhause, weil ihre Eltern ihnen die
+OL,10, Freundschaft verbieten. Gemeinsam zie-
+OL,11, hen sie durch die W{lder.
+OL,13,FDort m}ssen sie viele Abenteuer beste-
+OL,14,Fhen - mitten in einer bedrohlichen,
+OL,15,Fmitunter von geheimnisvollen Gewalten
+OL,16,Fbeherrschten Natur. Ronja und Birk set-
+OL,17,Fzen alles daran, ihre verfeindeten Fa-
+OL,18,Fmilien zu vers|hnen.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+OL,26,@vdBEOh
+PN,32202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Donnerstag, 31. Dezember
+OL,3,                       EX1D102X010127Xss
+OL,4,  05:15 - 07:15 Uhr          EXVPSX0515G
+OL,5,FFRonja, die R{ubertochterCUT AD
+OL,7, Ronja ............. Hanna Zetterberg
+OL,8, Birk .............. Dan Hafstr|m
+OL,9, Mattis ............ B|rje Ahlstedt
+OL,10, Lovis ............. Lena Nyman
+OL,11, Borka ............. Per Oscarsson
+OL,12, Unsid ............. Med Reventberg
+OL,14,FRegie: Tage Danielsson
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

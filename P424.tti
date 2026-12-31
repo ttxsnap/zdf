@@ -33,7 +33,7 @@ OL,11,GTampa B.Light.          40 20 14  6  46
 OL,12,GBuffalo Sabres          40 20 14  6  46
 OL,13,GBoston Bruins           40 21 18  1  43
 OL,14,GDetroit Red W.          40 15 20  5  35
-OL,15,GToronto Leafs           42 14 21  7  35
+OL,15,GToronto Leafs           42 13 22  7  33
 OL,23,D]G420 <-                    weiter ->
 PN,42403
 SC,0003
@@ -66,8 +66,8 @@ OL,8,GEdmonton Oilers         42 29  9  4  62
 OL,9,GVegas G.Knights         41 21  9 11  53
 OL,10,GSan Jose Sharks         43 21 19  3  45
 OL,11,GAnaheim Ducks           41 19 19  3  41
-OL,12,GSeattle Kraken          38 16 15  7  39
-OL,13,GL.A.Kings               38 17 18  3  37
+OL,12,GL.A.Kings               38 18 17  3  39
+OL,13,GSeattle Kraken          38 16 15  7  39
 OL,14,GCalgary Flames          40 16 20  4  36
 OL,15,GVancouver Can.          42  9 31  2  20
 OL,23,D]G420 <-                   NFL -> 425

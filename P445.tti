@@ -5,17 +5,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 1/2
 OL,2,D]G Programm
-OL,4,CTop 10 ZDF  G29.12.2026     CMio.  MA %
-OL,6,G 1 heute              18:59  3,983 21,2
-OL,7,F 2 Die Rosenheim-Cops 19:28  3,481 16,6
-OL,8,G 3 sportstudio live   16:29  3,143 21,5
-OL,9,F 4 ZDFheute           17:36  3,003 21,0
-OL,10,G 5 Die falsche Tochte 20:15  2,960 12,9
-OL,11,F 6 Die falsche Tochte 21:40  2,900 14,1
-OL,12,G 7 Die falsche Tochte 20:59  2,879 12,5
-OL,13,F 8 sportstudio live   15:59  2,290 17,8
-OL,14,G 9 Bares f}r Rares    15:05  1,984 19,3
-OL,15,F10 heute journal      22:27  1,894 11,2
+OL,4,CTop 10 ZDF  G30.12.2026     CMio.  MA %
+OL,6,G 1 Der Kommissar und  20:15  5,189 22,3
+OL,7,F 2 SOKO Wismar        18:08  3,692 22,6
+OL,8,G 3 heute              18:59  3,610 19,8
+OL,9,F 4 heute journal      21:44  3,213 14,9
+OL,10,G 5 Adieu - Menschen,  17:13  2,695 19,9
+OL,11,F 6 Die Rosenheim-Cops 16:12  2,461 20,7
+OL,12,G 7 heute - in Europa  15:58  2,417 21,4
+OL,13,F 8 Bares f}r Rares    15:05  2,064 19,9
+OL,14,G 9 heute              16:59  1,982 16,4
+OL,15,F10 besseresser: Die T 19:28  1,793  8,8
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
 OL,23,D]        A]GTop 5 ZDFneo & ZDFinfo ->
 PN,44502
@@ -24,16 +24,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CTop 5 ZDFneoG29.12.2026     CMio.  MA %
-OL,6,G1 Sketch History      19:06  0,333  1,8
-OL,7,F2 Sketch History      19:29  0,330  1,6
-OL,8,G3 Sketch History      19:51  0,321  1,5
-OL,9,F4 Sketch History      18:19  0,307  1,8
-OL,10,G5 Sketch History      18:42  0,295  1,6
-OL,12,CTop 5 ZDFinfoG29.12.2026
-OL,14,G1 XY history: T|dlich 22:26  0,358  2,2
-OL,15,F2 XY history: Der ers 21:43  0,314  1,5
-OL,16,G3 XY history: T|dlich 23:10  0,294  2,4
-OL,17,F4 Terra X History     14:57  0,276  2,8
-OL,18,G5 Terra X History     16:27  0,275  2,2
+OL,4,CTop 5 ZDFneoG30.12.2026     CMio.  MA %
+OL,6,G1 Edgar Wallace: ...  18:45  0,582  3,0
+OL,7,F2 Edgar Wallace: ...  12:52  0,562  7,5
+OL,8,G3 Der WiXXer          20:14  0,519  2,2
+OL,9,F4 Edgar Wallace: ...  14:18  0,485  5,1
+OL,10,G5 Neues vom Wixxer    21:36  0,458  2,3
+OL,12,CTop 5 ZDFinfoG30.12.2026
+OL,14,G1 Terra X             22:25  0,379  2,1
+OL,15,F2 Terra X             23:09  0,357  2,5
+OL,16,G3 Terra X             21:41  0,357  1,7
+OL,17,F4 Terra X             23:53  0,327  3,5
+OL,18,G5 Terra X             20:57  0,317  1,4
 OL,23,D]    A]GMarktanteile Vormittag -> 446

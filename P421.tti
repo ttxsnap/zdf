@@ -9,9 +9,10 @@ OL,4,B30.12.
 OL,5,GDetroit Pist. -GN.Orleans P.   G115:97
 OL,6,GToronto Rapt. -GWashington W.  G113:100
 OL,7,GChicago Bulls -GBoston Celt.   G100:115
-OL,8,GPhoenix Suns  -GPhilad.76ers   E110:101
-OL,9,GUtah Jazz     -GN.Y.Knicks     E 89:87
-OL,10,GG.S.Warriors  -GHouston Rock.  E 57:54
+OL,8,GPhoenix Suns  -GPhilad.76ers   G123:117
+OL,9,GUtah Jazz     -GN.Y.Knicks     G111:115
+OL,10,GG.S.Warriors  -GHouston Rock.  G106:105
+OL,11,
 OL,12,B31.12.
 OL,13,GCharl.Hornets -GS.Antonio Sp.
 OL,14,GCleveland C.  -GL.A.Clippers
@@ -22,6 +23,8 @@ OL,18,GSacramento K. -GBrooklyn Nets
 OL,19,GN.Orleans P.  -GL.A.Lakers
 OL,20,GOklahoma Th.  -GMiami Heat
 OL,21,GPhoenix Suns  -GN.Y.Knicks
+OL,22,
 OL,23,D]G420 <-              Tabellen -> 422
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF
