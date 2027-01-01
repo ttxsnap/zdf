@@ -1,30 +1,50 @@
 DE,ZDF HD
-PN,78800
-SC,0000
+PN,78801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D     Ski Langlauf
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,3,
 OL,4,BWeltcup - Premanon/FRA (01.01.)
 OL,5,BSprint
-OL,6,E(6 von 6)
+OL,6,BEndstand:
 OL,7,B                              Zeit/Min.
-OL,8,G 1.B.Ogden           USA        3:26,52
-OL,9,G 2.E.Valnes          NOR          +0,62
-OL,10,G 3.V.Ahonen          FIN          +1,59
-OL,11,G 4.E.Anger           SWE          +4,91
-OL,12,G 5.T.Schely          FRA         +17,59
-OL,13,G 6.L.Chanavat        FRA         +18,26
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,8,G 1.J.H.Kl{bo         NOR        3:39,48
+OL,9,G 2.E.Valnes          NOR          +1,83
+OL,10,G 3.J.Chappaz         FRA          +2,44
+OL,11,G 4.L.Heggen          NOR          +4,31
+OL,12,G 5.E.Barp            ITA          +4,36
+OL,13,G 6.B.Ogden           USA         +12,23
+OL,14,G 7.A.Grahn           SWE        3:31,99
+OL,15,G 8.M.Stenshagen      NOR        3:32,71
+OL,16,G 9.D.Graz            ITA        3:32,21
+OL,17,G10.V.Grond           SUI        3:36,64
+OL,18,G  .
+OL,19,C19.J.St|lben         GER        3:32,65
 OL,23,D]G770 <-                    weiter ->
-OL,24,
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,78802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BTour de Ski
+OL,5,BGesamt nach 1 Rennen (01.01.)
+OL,6,B
+OL,7,G 1.J.H.Kl{bo         NOR        2:17,00
+OL,8,G 2.E.Valnes          NOR          +8,00
+OL,9,G 3.J.Chappaz         FRA         +16,00
+OL,10,G 4.E.Barp            ITA         +17,00
+OL,11,G 5.L.Heggen          NOR         +18,00
+OL,12,G 6.B.Ogden           USA         +21,00
+OL,13,G 7.M.Stenshagen      NOR         +33,00
+OL,14,G 8.A.Grahn           SWE         +34,00
+OL,15,G 9.D.Graz            ITA         +34,00
+OL,16,G10.V.Grond           SUI         +38,00
+OL,17,G  .
+OL,18,C19.J.St|lben         GER         +58,00
+OL,19,C38.A.Sossau-Dauber   GER       +1:09,00
+OL,20,C42.S.Jung            GER       +1:09,00
+OL,21,C64.F.Moch            GER       +1:12,00
+OL,22,C65.J.Brugger         GER       +1:13,00
+OL,23,D]G770 <-         Weltcupst{nde -> 789

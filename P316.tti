@@ -1,47 +1,31 @@
 DE,ZDF HD
-PN,31601
-SC,0001
+PN,31600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,1,D]G ZDFtextA  ]G        Heute
 OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  23:20 - 01:00 Uhr          EXVPSX2320G
-OL,5,FFHolland
-OL,6,FFUSA/2025CUT AD 5.1 2K
-OL,8, In der malerischen Kleinstadt Holland
-OL,9, geht Nancy mit der Hilfe ihres Kollegen
-OL,10, Dave einer m|glichen Aff{re ihres Man-
-OL,11, nes Fred nach. Dabei kommen sich Nancy
-OL,12, und Dave n{her.
-OL,14,FBei ihrer Untersuchung der m|glichen
-OL,15,FUntreue von Fred machen Nancy und Dave
-OL,16,Feine schockierende Entdeckung. Als Fred
-OL,17,Ferkennt, dass sein Geheimnis gel}ftet
-OL,18,Fwurde, eskaliert die Situation auf ge-
-OL,19,Ff{hrliche Weise.
+OL,3,                       EX1D102X020127Xss
+OL,4,  01:00 - 01:45 Uhr          EXVPSX0100G
+OL,5,FFTerra X
+OL,6,FFMythos Nordsee
+OL,7,FFWilde K}sten, G|tter und segelnde
+OL,8,FFDrachenCUT
+OL,9,
+OL,10, "Terra X" erz{hlt die Geschichte des
+OL,11, Nordseeraums, von seiner Entstehung am
+OL,12, Ende der letzten Eiszeit bis in die Ge-
+OL,13, genwart.
+OL,14,
+OL,15,FDie Doku zeigt V|lker und Nationen, de-
+OL,16,Fren Schicksal mit der Nordsee verwoben
+OL,17,Fist, und sp}rt den Mythen nach, die
+OL,18,Fsich um das Meer ranken. Vom legend{ren
+OL,19,FAvalon }ber untergegangene St{dte bis
+OL,20,Fzum Seemannsgarn von Totenschiffen,
+OL,21,FMeeresg|ttinnen und Riesenkraken.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  23:20 - 01:00 Uhr          EXVPSX2320G
-OL,5,FFHolland
-OL,6,FFUSA/2025CUT AD 5.1 2K
-OL,8, Nancy Vandergroot . Nicole Kidman
-OL,9, Dave Delgado ...... Gael Garcia Bernal
-OL,10, Fred Vandergroot .. Matthew Macfadyen
-OL,11, Harry Vandergroot . Jude Hill
-OL,12, Candy Deboer ...... Rachel Sennott
-OL,14,FRegie: Mimi Cave
-OL,15,FBuch/Autor: Andrew Sodroski
-OL,16,FKamera: Pawel Pogorzelski
-OL,17,FSchnitt: Martin Pensa
-OL,18,FMusik: Alex Somers
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDO^rt
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -35,17 +35,18 @@ OL,4,BKalender 2027
 OL,5,G25.04.        Liege-Bastogne-Liege  BEL
 OL,6,B27.04.-02.05. Tour de Romandie      SUI
 OL,7,G01.05.        Eschborn-Frankfurt    GER
-OL,8,B06.06.-13.06. Tour Auvergne-Rhone-. FRA
-OL,9,G13.06.        Copenhagen Sprint     DEN
-OL,10,B16.06.-20.06. Tour de Suisse        SUI
-OL,11,G02.07.-25.07. Tour de France        FRA
-OL,12,B31.07.        Clasica San Sebastian ESP
-OL,13,G02.08.-08.08. Tour de Pologne       POL
-OL,14,B15.08.        Cyclassics Hamburg    GER
-OL,15,G18.08.-22.08. Benelux Tour
-OL,16,B22.08.        Bretagne Classic      FRA
-OL,17,G10.09.        GP Cycliste de Quebec CAN
-OL,18,B12.09.        GP Cycliste de Montr. CAN
-OL,19,G09.10.        Il Lombardia          ITA
-OL,20,B12.10.-17.10. Tour of Guangxi       CHN
+OL,8,B08.05.-30.05. Giro d'Italia         ITA
+OL,9,G06.06.-13.06. Tour Auvergne-Rhone-. FRA
+OL,10,B13.06.        Copenhagen Sprint     DEN
+OL,11,G16.06.-20.06. Tour de Suisse        SUI
+OL,12,B02.07.-25.07. Tour de France        FRA
+OL,13,G31.07.        Clasica San Sebastian ESP
+OL,14,B02.08.-08.08. Tour de Pologne       POL
+OL,15,G15.08.        Cyclassics Hamburg    GER
+OL,16,B18.08.-22.08. Benelux Tour
+OL,17,G22.08.        Bretagne Classic      FRA
+OL,18,B10.09.        GP Cycliste de Quebec CAN
+OL,19,G12.09.        GP Cycliste de Montr. CAN
+OL,20,B09.10.        Il Lombardia          ITA
+OL,21,G12.10.-17.10. Tour of Guangxi       CHN
 OL,23,D]G420 <- ]bersicht Tennis/Golf -> 430

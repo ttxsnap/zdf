@@ -1,31 +1,59 @@
 DE,ZDF HD
 PN,77501
+SC,0000
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D     Skispringen
+OL,2,D]G  Sport  D]G Vierschanzen - M{nner
+OL,3,
+OL,4,BWeltcup - Garmisch-Parten./GER (01.01.)
+OL,5,BGarmisch-Partenkirchen
+OL,6,BEndstand nach 1 Durchgang:
+OL,7,B                       1.DG  2.DG  Pkt.
+OL,8,G 1.G.Deschwand. SUI   151,5       151,5
+OL,9,G 2.J.H|rl       AUT   148,8       148,8
+OL,10,G 3.M.Lindvik    NOR   147,1       147,1
+OL,11,G 4.R.Nikaido    JPN   146,8       146,8
+OL,12,G 5.S.Embacher   AUT   146,7       146,7
+OL,13,G 5.N.Nakamura   JPN   146,7       146,7
+OL,14,C 7.A.Wellinger  GER   145,2       145,2
+OL,15,G 8.K.Tomasiak   POL   144,5       144,5
+OL,16,G 9.J.Steinberg. AUT   141,1       141,1
+OL,17,G10.C.Aigner     AUT   139,7       139,7
+OL,18,G  .
+OL,19,C12.L.Roth       GER   137,7       137,7
+OL,20,C13.L.Deimel     GER   136,0       136,0
+OL,21,C23.K.Geiger     GER   132,2       132,2
+OL,22,C25.P.Raimund    GER   132,0       132,0
+OL,23,D]G770 <-                    weiter ->
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,77502
 SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 1/3
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
-OL,4,BWeltcup - Garmisch-Parten./GER (31.12.)
-OL,5,BQuali Garmisch-Partenkirchen
+OL,4,BWeltcup - Garmisch-Parten./GER (01.01.)
+OL,5,BGarmisch-Partenkirchen
 OL,6,BEndstand nach 1 Durchgang:
-OL,7,B                                   Pkt.
-OL,8,G 1.D.Prevc      SLO               157,0
-OL,9,G 2.D.Tschofenig AUT               155,9
-OL,10,G 3.S.Embacher   AUT               154,6
-OL,11,G 4.M.Lindvik    NOR               152,4
-OL,12,G 5.R.Nikaido    JPN               146,6
-OL,13,G 6.K.Tomasiak   POL               146,1
-OL,14,G 7.R.Kobayashi  JPN               141,5
-OL,15,G 8.M.Ortner     AUT               140,9
-OL,16,G 9.J.Colby      USA               139,6
-OL,17,G10.P.Wasek      POL               138,6
-OL,18,G  .
-OL,19,C20.K.Geiger     GER               135,3
-OL,20,C28.P.Paschke    GER               126,6
-OL,21,C29.A.Wellinger  GER               126,1
-OL,22,C32.P.Raimund    GER               125,8
+OL,7,B                       1.DG  2.DG  Pkt.
+OL,8,C 1.K.Geiger     GER   132,2       132,2
+OL,9,C 2.P.Raimund    GER   132,0       132,0
+OL,10,G 3.J.Forfang    NOR   131,8       131,8
+OL,11,G 4.R.Imhof      SUI   131,2       131,2
+OL,12,C 5.J.Fai~t      GER   130,7       130,7
+OL,13,C 6.P.Paschke    GER   129,6       129,6
+OL,14,G 7.K.Bickner    USA   128,6       128,6
+OL,15,G 8.T.Frantz     USA   128,3       128,3
+OL,16,G 9.J.Colby      USA   127,9       127,9
+OL,17,G 9.V.Zografski  BUL   127,9       127,9
+OL,18,C16.F.Hoffmann   GER   120,1       120,1
+OL,19,C32.P.Paschke    GER   129,6       129,6
+OL,20,C46.F.Hoffmann   GER   120,1       120,1
 OL,23,D]G770 <-                    weiter ->
-PN,77502
+PN,77503
 SC,0002
 PS,8240
 CT,8,T
@@ -51,14 +79,14 @@ OL,20,C21.A.Wellinger  GER   109,2 133,5 242,7
 OL,21,C26.P.Raimund    GER   102,0 133,2 235,2
 OL,22,C32.L.Roth       GER   100,7     - 100,7
 OL,23,D]G770 <-                    weiter ->
-PN,77503
+PN,77504
 SC,0003
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 3/3
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
 OL,4,BVierschanzentournee
-OL,5,BGesamt nach 1.Springen (29.12.)
+OL,5,BGesamt nach 2.Springen (29.12.)
 OL,6,B
 OL,7,G 1.M.Lindvik    NOR               308,4
 OL,8,G 2.D.Prevc      SLO               294,5

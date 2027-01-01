@@ -1,19 +1,50 @@
 DE,ZDF HD
-PN,78600
-SC,0000
+PN,78601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D     Ski Langlauf
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - Premanon/FRA (01.01.)
 OL,5,BSprint
-OL,6,E(6 von 6)
+OL,6,BEndstand:
 OL,7,B                              Zeit/Min.
-OL,8,G 1.L.Svahn           SWE        4:06,59
-OL,9,G 2.C.Ganz            ITA          +0,38
-OL,10,C 2.V.Carl            GER          +0,38
-OL,11,G 4.F.Cassol          ITA          +0,42
-OL,12,G 5.J.Joensuu         FIN          +1,70
-OL,13,G 6.M.Andreassen      NOR            DSQ
+OL,8,G 1.M.Dahlqvist       SWE        4:13,34
+OL,9,G 2.L.Svahn           SWE          +0,25
+OL,10,G 3.K.Fosn{s          NOR          +0,42
+OL,11,C 4.L.Gimmler         GER          +0,78
+OL,12,G 5.I.de Martin Pin   ITA          +4,51
+OL,13,C 6.V.Carl            GER          +7,19
+OL,14,G 7.C.Ganz            ITA        4:06,97
+OL,15,G 8.F.Cassol          ITA        4:07,01
+OL,16,G 9.F.Karlsson        SWE        4:05,55
+OL,17,G10.J.Joensuu         FIN        4:08,29
+OL,18,G  .
+OL,19,C17.V.Veit            GER        3:54,84
 OL,23,D]G770 <-                    weiter ->
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,78602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/2
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BTour de Ski
+OL,5,BGesamt nach 1 Rennen (01.01.)
+OL,6,B
+OL,7,G 1.M.Dahlqvist       SWE        2:52,00
+OL,8,G 2.L.Svahn           SWE          +1,00
+OL,9,G 3.K.Fosn{s          NOR         +10,00
+OL,10,C 4.L.Gimmler         GER         +10,00
+OL,11,G 5.I.de Martin Pin   ITA         +12,00
+OL,12,C 6.V.Carl            GER         +17,00
+OL,13,G 7.F.Cassol          ITA         +21,00
+OL,14,G 8.C.Ganz            ITA         +22,00
+OL,15,G 9.F.Karlsson        SWE         +26,00
+OL,16,G10.J.Matintalo       FIN         +31,00
+OL,17,G  .
+OL,18,C20.V.Veit            GER         +51,00
+OL,19,C30.C.Rydzek          GER       +1:00,00
+OL,20,C35.T.F}rstenberg     GER       +1:06,00
+OL,21,C45.P.Fink            GER       +1:07,00
+OL,22,C47.K.Sauerbrey       GER       +1:07,00
+OL,23,D]G770 <-         Weltcupst{nde -> 787

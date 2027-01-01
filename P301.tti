@@ -15,11 +15,17 @@ OL,10, 10:15 Festlicher
 OL,11,       Neujahrsgottesdienst ........G308
 OL,12,       F}rchte dich nicht, denn ich bin
 OL,13,       mit dirCUT
-OL,14,C11:15 Neujahrskonzert der Wiener
-OL,15,      CPhilharmoniker 2027 .........C309
-OL,16,      CLive aus Wien UT 5.1
+OL,14,F11:15 Neujahrskonzert der Wiener
+OL,15,      FPhilharmoniker 2027 .........F309
+OL,16,      FLive aus WienCUT 5.1
 OL,17, 13:45 ZDFheuteCUT
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-       A]Gab 13:50 Uhr -> 302G
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF
