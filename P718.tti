@@ -3,66 +3,84 @@ PN,71801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/3
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 05:05  Jackass Presents: Bad Grandpa
-OL,5,        USA/2013C2K
-OL,6,C06:30  This Time Next Year
-OL,7,       CGB/2024 AD 5.1
-OL,8, 08:15  3 Engel f}r Charlie
-OL,9,        USA/2000CUT 2K
-OL,10,C09:45  Er ist wieder da
-OL,11,       CD/2015 UT AD
-OL,12, 11:35  Ghosts (1)
-OL,13,        Schweres ErbeCUT
-OL,14,C12:00  Ghosts (2)
-OL,15,       CL{stiger Spuk UT
-OL,16, 12:25  Ghosts (3)
-OL,17,        Verh{ngnisvolles DuellCUT
-OL,18,C12:45  Ghosts (4)
-OL,19,       CR{tselhafter Fall UT
-OL,23,D]G             A]Gab 13:10 Uhr -> 718/2
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 1/4
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 05:30  Liebe. Jetzt! Christmas Edition
+OL,5,        Happy New Year
+OL,6,C05:55  Terra Xplore
+OL,7,       CFeel-Good-Songs - Wie Musik
+OL,8,       CEmotionen weckt
+OL,9, 06:20  Rote Rosen (3741)CUT
+OL,10,C07:10  Rote Rosen (3742) UT
+OL,11, 08:00  Rote Rosen (3743)CUT
+OL,12,C08:50  Sturm der Liebe (3976) UT
+OL,13, 09:40  Sturm der Liebe (3977)CUT
+OL,14,C10:30  Sturm der Liebe (3978) UT
+OL,15, 11:20  Terra X
+OL,16,        Amazonien
+OL,17,        Expedition in den RegenwaldCUT
+OL,18,       CAD
+OL,23,D]G             A]Gab 12:05 Uhr -> 718/2
+OL,26,@oDLXOh
 PN,71802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/3
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 13:10  Ghosts (5)
-OL,5,        Verfluchte HochzeitCUT
-OL,6,C13:30  Ghosts (6)
-OL,7,       CVerf}hrerisches Angebot UT
-OL,8, 13:55  OSS 117 - Der Spion, der sich
-OL,9,        liebte
-OL,10,        FRA/2006CUT 5.1 2K
-OL,11,C15:25  OSS 117 - Er selbst ist sich
-OL,12,       Cgenug
-OL,13,       CFRA/2009 UT 5.1 2K
-OL,14, 17:00  OSS 117 - Liebesgr}~e aus Afrika
-OL,15,        FRA/BEL/2021CUT 5.1 2K
-OL,16,C18:50  Austin Powers
-OL,17,       CUSA/1997
-OL,18, 20:15  Inspector Barnaby
-OL,19,        Die Untoten von Barton Woods
-OL,20,        GB/2008CUT
-OL,23,D]G             A]Gab 21:50 Uhr -> 718/3
-OL,26,@vDHPOh
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 2/4
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 12:05  Terra X
+OL,5,        Buschflieger - Abenteuer am
+OL,6,        Himmel
+OL,7,        Film von Dominic Egizzi,
+OL,8,        Alexandra Hardorf u. Christian
+OL,9,        BockCUT
+OL,10,C12:50  Terra X
+OL,11,       CAbenteuer Freiheit
+OL,12,       CMit dem Fahrrad um die WeltCUT
+OL,13,       CAD
+OL,14, 13:35  Terra X
+OL,15,        Abenteuer Freiheit
+OL,16,        Auf Weltreise mit dem Segelboot
+OL,17,       CUT AD
+OL,18,C14:20  Terra X
+OL,19,       CAbenteuer Freiheit
+OL,20,       CVanlife in S}damerika UT AD
+OL,23,D]G             A]Gab 15:00 Uhr -> 718/3
 PN,71803
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/3
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 21:50  Tatort: Sch}tzenfest
-OL,5,        Fernsehfilm Deutschland 2025CUT
-OL,6,C23:15  James Bond 007 - GoldenEye
-OL,7,       CGB/1995 UT AD 5.1 2K
-OL,8, 01:20  James Bond 007 - Der Morgen
-OL,9,        stirbt nie
-OL,10,        GB/USA/1997CUT AD 5.1
-OL,11,C03:10  James Bond 007 - Die Welt ist
-OL,12,       Cnicht genug
-OL,13,       CUSA/GB/1999 UT AD 5.1
-OL,14, 05:10  Liebe. Jetzt! Christmas Edition
-OL,15,        Rosa
-OL,23,D]G             A]Gab 05:30 Uhr -> 719
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 3/4
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 15:00  Feuer & Flamme (1)CUT
+OL,5,C15:45  Feuer & Flamme (2) UT
+OL,6, 16:30  Feuer & Flamme (3)CUT
+OL,7,C17:15  Feuer & Flamme (4) UT
+OL,8, 18:00  Die glorreichen 10
+OL,9,        Die krassesten Kr{fte der
+OL,10,        Geschichte
+OL,11,C18:45  Die glorreichen 10
+OL,12,       CDie seltsamsten Spiele der
+OL,13,       CGeschichte
+OL,14, 19:25  Sketch History
+OL,15,        Neues von gesternCUT
+OL,16,C19:50  Sketch History
+OL,17,       CNeues von gestern UT
+OL,23,D]G             A]Gab 20:15 Uhr -> 718/4
+PN,71804
+SC,0004
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 4/4
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 20:15  White House Down
+OL,5,        USA/2013CUT 5.1 2K
+OL,6,C22:15  Pompeii
+OL,7,       CCAN/D/2014 UT
+OL,8, 23:50  Gamer
+OL,9,        USA/2009C5.1
+OL,10,C01:15  Verblendung
+OL,11,       CUSA/2011 UT 5.1
+OL,12, 03:40  Greenland
+OL,13,        USA/2020CUT 5.1
+OL,23,D]G             A]Gab 05:35 Uhr -> 719

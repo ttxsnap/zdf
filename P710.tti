@@ -4,16 +4,27 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  A]GINFO von ARD und ZDF
 OL,2,D]GZDFvision
+OL,3,
 OL,4,CJetzt in INFO von ARD und ZDF
-OL,6,  05:15  Das war die DDR
-OL,7,         Abschottung und Entspannung
-OL,8,  06:00  Das war die DDR
-OL,9,         Hoffnung und Niedergang (1973 -
+OL,5,
+OL,6,  10:40  Die Deutschen II
+OL,7,         Rosa Luxemburg und die Freiheit
+OL,8,  11:25  Die Deutschen II
+OL,9,         Thomas M}ntzer und der Krieg
+OL,10,
 OL,11,CProgramm
+OL,12,
 OL,13, Heute .............................C711
+OL,14,
 OL,15, Morgen ............................C713
+OL,16,
 OL,17, ]bermorgen ........................C714
+OL,18,
 OL,19, Jetzt inCneo von ARD und ZDFG......C715
+OL,20,
 OL,21, 3-Tage-Vorschau ...................C716
+OL,22,
 OL,23,D]G700 <-A             ]GWeiter -> 711
-OL,26,@}H`qi@njBIfJpJCIF@pKCIfb
+OL,24,
+OL,26,@}H`qi@nJHIF`pjHIfRpKIIFH
+FL,8FF,8FF,8FF,8FF,8FF,8FF

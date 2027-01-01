@@ -3,84 +3,88 @@ PN,71901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/4
-OL,2,D]GZDFvision  Samstag, 2. Januar
-OL,4, 05:30  Liebe. Jetzt! Christmas Edition
-OL,5,        Happy New Year
-OL,6,C05:55  Terra Xplore
-OL,7,       CFeel-Good-Songs - Wie Musik
-OL,8,       CEmotionen weckt
-OL,9, 06:20  Rote Rosen (3741)CUT
-OL,10,C07:10  Rote Rosen (3742) UT
-OL,11, 08:00  Rote Rosen (3743)CUT
-OL,12,C08:50  Sturm der Liebe (3976) UT
-OL,13, 09:40  Sturm der Liebe (3977)CUT
-OL,14,C10:30  Sturm der Liebe (3978) UT
-OL,15, 11:20  Terra X
-OL,16,        Amazonien
-OL,17,        Expedition in den RegenwaldCUT
-OL,18,       CAD
-OL,23,D]G             A]Gab 12:05 Uhr -> 719/2
-OL,26,@oDLXOh
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 1/4
+OL,2,D]GZDFvision  Sonntag, 3. Januar
+OL,4, 03:40  Greenland
+OL,5,        USA/2020CUT 5.1
+OL,6,C05:35  Dinge Erkl{rt - Kurzgesagt
+OL,7,       CRote Zwerge - Der letzte Stern
+OL,8,       Cim Universum
+OL,9, 05:40  Toll! Der satirische
+OL,10,        Jahresr}ckblick
+OL,11,        von Werner Doye und Andreas
+OL,12,        WiemersCUT
+OL,13,C06:15  Rote Rosen (3744) UT
+OL,14, 07:05  Rote Rosen (3745)CUT
+OL,15,C07:50  Rote Rosen (3746) UT
+OL,16, 08:40  Sturm der Liebe (3979)CUT
+OL,17,C09:30  Sturm der Liebe (3980) UT
+OL,18, 10:25  Sturm der Liebe (3981)CUT
+OL,23,D]G             A]Gab 11:15 Uhr -> 719/2
+OL,26,@sDKVrr
 PN,71902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/4
-OL,2,D]GZDFvision  Samstag, 2. Januar
-OL,4, 12:05  Terra X
-OL,5,        Buschflieger - Abenteuer am
-OL,6,        Himmel
-OL,7,        Film von Dominic Egizzi,
-OL,8,        Alexandra Hardorf u. Christian
-OL,9,        BockCUT
-OL,10,C12:50  Terra X
-OL,11,       CAbenteuer Freiheit
-OL,12,       CMit dem Fahrrad um die WeltCUT
-OL,13,       CAD
-OL,14, 13:35  Terra X
-OL,15,        Abenteuer Freiheit
-OL,16,        Auf Weltreise mit dem Segelboot
-OL,17,       CUT AD
-OL,18,C14:20  Terra X
-OL,19,       CAbenteuer Freiheit
-OL,20,       CVanlife in S}damerika UT AD
-OL,23,D]G             A]Gab 15:00 Uhr -> 719/3
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 2/4
+OL,2,D]GZDFvision  Sonntag, 3. Januar
+OL,4, 11:15  Terra X
+OL,5,        Die Geschichte der Deutschen
+OL,6,        Knochen und GeneCUT AD
+OL,7,C11:55  Terra X
+OL,8,       CDie Geschichte der Deutschen
+OL,9,       CR|mer und Germanen UT AD
+OL,10, 12:40  Terra X
+OL,11,        Die Geschichte der Deutschen
+OL,12,        Kreuz und KroneCUT AD
+OL,13,C13:25  Terra X
+OL,14,       CDie Geschichte der Deutschen
+OL,15,       CRitter und St{dte UT AD
+OL,16, 14:10  Terra X
+OL,17,        Die Geschichte der Deutschen
+OL,18,        Pest und ProfitCUT AD
+OL,23,D]G             A]Gab 14:55 Uhr -> 719/3
 PN,71903
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/4
-OL,2,D]GZDFvision  Samstag, 2. Januar
-OL,4, 15:00  Feuer & Flamme (1)CUT
-OL,5,C15:45  Feuer & Flamme (2) UT
-OL,6, 16:30  Feuer & Flamme (3)CUT
-OL,7,C17:15  Feuer & Flamme (4) UT
-OL,8, 18:00  Die glorreichen 10
-OL,9,        Die krassesten Kr{fte der
-OL,10,        Geschichte
-OL,11,C18:45  Die glorreichen 10
-OL,12,       CDie seltsamsten Spiele der
-OL,13,       CGeschichte
-OL,14, 19:25  Sketch History
-OL,15,        Neues von gesternCUT
-OL,16,C19:50  Sketch History
-OL,17,       CNeues von gestern UT
-OL,23,D]G             A]Gab 20:15 Uhr -> 719/4
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 3/4
+OL,2,D]GZDFvision  Sonntag, 3. Januar
+OL,4, 14:55  Feuer & Flamme (5)CUT
+OL,5,C15:40  Feuer & Flamme (6) UT
+OL,6, 16:25  Feuer & Flamme (7)CUT
+OL,7,C17:10  Feuer & Flamme (8) UT
+OL,8, 17:55  Sketch History
+OL,9,        Neues von gesternCUT
+OL,10,C18:20  Die glorreichen 10
+OL,11,       CDie krassesten Raubz}ge der
+OL,12,       CGeschichte
+OL,13, 19:00  Nicht nachmachen!
+OL,14,        mit Bernhard Hoecker und Wigald
+OL,15,        Boning
+OL,16,C19:45  MAITHINK X - Die Show
+OL,17,       CSo (un)verl{sslich ist KI UT
+OL,18, 20:15  Ghostbusters - Die Geisterj{ger
+OL,19,        USA/1984CUT AD 5.1
+OL,23,D]G             A]Gab 21:50 Uhr -> 719/4
+OL,26,@vdKWxr
 PN,71904
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 4/4
-OL,2,D]GZDFvision  Samstag, 2. Januar
-OL,4, 20:15  White House Down
-OL,5,        USA/2013CUT 5.1 2K
-OL,6,C22:15  Pompeii
-OL,7,       CCAN/D/2014 UT
-OL,8, 23:50  Gamer
-OL,9,        USA/2009C5.1
-OL,10,C01:15  Verblendung
-OL,11,       CUSA/2011 UT 5.1
-OL,12, 03:40  Greenland
-OL,13,        USA/2020CUT 5.1
-OL,23,D]G             A]Gab 05:35 Uhr -> 720
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 4/4
+OL,2,D]GZDFvision  Sonntag, 3. Januar
+OL,4, 21:50  Tatort: Im Nebel
+OL,5,        Fernsehfilm Deutschland 2027CUT
+OL,6,C23:20  Ghostbusters - Die Geisterj{ger
+OL,7,       CUSA/1984 UT 5.1
+OL,8, 01:00  Boris Herrmann - Segeln am Limit
+OL,9,        Film von Jan ZabellCUT
+OL,10,C01:40  Strangers (1) UT
+OL,11, 02:25  Strangers (2)CUT
+OL,12,C03:10  Strangers (3) UT
+OL,13, 03:55  Strangers (4)CUT
+OL,14,C04:35  Dinge Erkl{rt - Kurzgesagt
+OL,15,       CSkyhook
+OL,16, 04:45  Feuer & Flamme (4)CUT
+OL,23,D]G             A]Gab 05:30 Uhr -> 720

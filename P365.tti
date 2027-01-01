@@ -1,47 +1,31 @@
 DE,ZDF HD
-PN,36501
-SC,0001
+PN,36500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  23:20 - 01:00 Uhr          EXVPSX2320G
-OL,5,FFHolland
-OL,6,FFUSA/2025CUT AD 5.1 2K
-OL,8, In der malerischen Kleinstadt Holland
-OL,9, geht Nancy mit der Hilfe ihres Kollegen
-OL,10, Dave einer m|glichen Aff{re ihres Man-
-OL,11, nes Fred nach. Dabei kommen sich Nancy
-OL,12, und Dave n{her.
-OL,14,FBei ihrer Untersuchung der m|glichen
-OL,15,FUntreue von Fred machen Nancy und Dave
-OL,16,Feine schockierende Entdeckung. Als Fred
-OL,17,Ferkennt, dass sein Geheimnis gel}ftet
-OL,18,Fwurde, eskaliert die Situation auf ge-
-OL,19,Ff{hrliche Weise.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  08:35 - 08:50 Uhr          EXVPSX0835G
+OL,5,FFRobin Hood - Schlitzohr von Sherwood
+OL,6,CCUT 5.1
+OL,7,
+OL,8, Zu Robins gro~er Freude ist sein Mentor
+OL,9, William Langland im Dorf. Robin hat ihn
+OL,10, schon seit einer Ewigkeit nicht mehr
+OL,11, gesehen. William ist der Bogensch}tze,
+OL,12, der Robin das Schie~en beigebracht hat.
+OL,13,
+OL,14,FDoch leider ist William nur noch ein
+OL,15,FSchatten seiner selbst. Als Robins
+OL,16,FFreunde verhaftet werden und Robin sie
+OL,17,Fmit Williams Hilfe befreien m|chte,
+OL,18,Fstellt er fest, dass sein Held von
+OL,19,Feinst kein Selbstvertrauen mehr hat.
+OL,20,FWie k|nnte er ihn blo~ motivieren?
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  23:20 - 01:00 Uhr          EXVPSX2320G
-OL,5,FFHolland
-OL,6,FFUSA/2025CUT AD 5.1 2K
-OL,8, Nancy Vandergroot . Nicole Kidman
-OL,9, Dave Delgado ...... Gael Garcia Bernal
-OL,10, Fred Vandergroot .. Matthew Macfadyen
-OL,11, Harry Vandergroot . Jude Hill
-OL,12, Candy Deboer ...... Rachel Sennott
-OL,14,FRegie: Mimi Cave
-OL,15,FBuch/Autor: Andrew Sodroski
-OL,16,FKamera: Pawel Pogorzelski
-OL,17,FSchnitt: Martin Pensa
-OL,18,FMusik: Alex Somers
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@qDO^rt
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

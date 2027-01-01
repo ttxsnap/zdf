@@ -3,126 +3,131 @@ PN,71301
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/5
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 05:15  Das war die DDRCUT
-OL,5,        Abschottung und Entspannung
-OL,6,        (1961 - 1973)
-OL,7,C06:00  Das war die DDR UT
-OL,8,       CHoffnung und Niedergang (1973 -
-OL,9,       C1990)
-OL,10, 06:45  Meine D-MarkCUT
-OL,11,        Als die DDR das Westgeld bekam
-OL,12,C07:15  Mythos Enigma - Tauchgang in die
-OL,13,       CVergangenheit
-OL,14, 07:40  Terra X History
-OL,15,        J}discher Widerstand - Nicht wie
-OL,16,        L{mmer zur SchlachtbankCUT
-OL,17,C08:30  Terra X
-OL,18,       CEin Tag in Berlin 1943 UT AD
-OL,19,       CDer Passf{lscher Cioma Sch|nhaus
-OL,23,D]G             A]Gab 09:10 Uhr -> 713/2
-OL,26,@tDKVOh}H`qi@ljBHfJoJCHF@rJCHfbtjCHfJvjC
-OL,26,AHF`yJDHFXykDHFH
+OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 1/5
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 05:05  Die sieben Superkrieger der
+OL,5,        Geschichte
+OL,6,        Mythos und Wahrheit
+OL,7,C05:50  Alexander der Gro~e - Der
+OL,8,       CSuperstar der Antike
+OL,9, 06:25  Terra X
+OL,10,        Der Galapagos-KrimiCUT
+OL,11,        Ein Drama unter deutschen
+OL,12,        Aussteigern
+OL,13,C07:10  Ermittler! UT
+OL,14,       CWenn Gewalt eskaliert
+OL,15, 07:40  Mord im Hippie-ParadiesCUT
+OL,16,        Das Verschwinden
+OL,17,C08:25  Mord im Hippie-Paradies UT
+OL,18,       CDie Suche
+OL,19, 09:10  Mord im Hippie-ParadiesCUT
+OL,20,        Der Prozess
+OL,23,D]G             A]Gab 09:50 Uhr -> 713/2
+OL,26,@}H`qIAljBHfBojBHFhqJCHfRujCHFHwjCHF`yJD
+OL,26,AHfR{jDHFH{kDHFh
 PN,71302
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/5
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 09:10  Terra X History
-OL,5,        Die einsamen Helden.
-OL,6,        Lebensretter in Zeiten des Todes
-OL,7,       CUT
-OL,8,C09:55  Flucht vor den Nazis
-OL,9,       CWie der Leica-Fabrikant Juden
-OL,10,       Crettete
-OL,11, 10:40  Die Deutschen IICUT
-OL,12,        Rosa Luxemburg und die Freiheit
-OL,13,C11:25  Die Deutschen II UT
-OL,14,       CThomas M}ntzer und der Krieg der
-OL,15,       CBauern
-OL,16, 12:10  Die Deutschen IICUT
-OL,17,        Karl der Gro~e und die Sachsen
-OL,18,C12:50  Die Deutschen II UT
-OL,19,       CHildegard von Bingen und die
-OL,20,       CMacht der Frauen
-OL,23,D]G             A]Gab 13:35 Uhr -> 713/3
-OL,26,@}H`qi@ljDHFHpjDHfjsJHHF`ujHHfRxJIHFHzJI
-OL,26,AHFhzkIHfZ
+OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 2/5
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 09:50  Ermittler!CUT
+OL,5,        Femizid - Wenn M{nner t|ten
+OL,6,C10:35  Ermittler! UT
+OL,7,       CIm Netz der T{ter
+OL,8, 11:20  Ermittler!CUT
+OL,9,        Falsches Ehrgef}hl
+OL,10,C12:05  Ermittler! UT
+OL,11,       CJede Spur z{hlt
+OL,12, 12:50  Ermittler!CUT
+OL,13,        Weibliche Intuition
+OL,14,C13:35  XY Spuren des Verbrechens UT
+OL,15,       CEntf}hrt
+OL,16, 14:20  XY Spuren des VerbrechensCUT
+OL,17,        Vermisst
+OL,18,C15:05  XY Spuren des Verbrechens UT
+OL,19,       CSerienm|rder
+OL,20, 15:50  XY Spuren des VerbrechensCUT
+OL,21,        Verbrechen an Prostituierten
+OL,23,D]G             A]Gab 16:35 Uhr -> 713/3
+OL,26,@}H`qIAljDHFhnJHHfZpjHHFPrJIHfBtJIHFhvjI
+OL,26,AHfZxJJHFPzjJHfB|jJHFh|KKHfZ
 PN,71303
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 3/5
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 13:35  Die Deutschen IICUT
-OL,5,        Ludwig II. und die Bayern
-OL,6,C14:20  Terra X History
-OL,7,       CKampf um die Freiheit UT
-OL,8,       CF}nf Anl{ufe zur Demokratie
-OL,9, 15:50  Momente der Geschichte II
-OL,10,        Gro~e Gestalten: Von Hermann dem
-OL,11,        Cherusker bis Karl IV.
-OL,12,C16:35  Momente der Geschichte II
-OL,13,       CGro~e Gestalten: Von Heinrich
-OL,14,       CIV. bis Otto von Bismarck
-OL,15, 17:20  Entscheidung auf dem
-OL,16,        Schlachtfeld
-OL,17,        Arminius gegen die R|mer
-OL,18,C18:05  Entscheidung auf dem
-OL,19,       CSchlachtfeld
-OL,20,       CHannibal gegen Rom
-OL,23,D]G             A]Gab 18:45 Uhr -> 713/4
-OL,26,@}H`qi@ljIHfZnJJHFPqjJHFhtJKHfZwjKHFPzJL
-OL,26,AHfBzKLHfb
+OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 3/5
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 16:35  Doppelmord mit FentanylCUT
+OL,5,        R{tselhafter Tod
+OL,6,C17:20  Doppelmord mit Fentanyl UT
+OL,7,       CNetz aus L}gen
+OL,8, 18:00  ZDFzeit
+OL,9,        M|rderische WahrheitCUT
+OL,10,        Wenn T{ter unerkannt bleiben
+OL,11,C18:45  Schuld & S}hne mit Paulina Krasa
+OL,12,       CUT
+OL,13,       CDer vergessene Rentner
+OL,14, 19:30  Schuld & S}hne mit Paulina Krasa
+OL,15,       CUT
+OL,16,        Sch}sse aus der Finsternis
+OL,17,C20:15  Schuld & S}hne mit Paulina Krasa
+OL,18,       CUT
+OL,19,       CDas Skelett im Brunnen
+OL,23,D]G             A]Gab 21:00 Uhr -> 713/4
+OL,26,@}H`qIAlJKHfZnjKHFPpJLHF@sJLHfbvjLHFXyJP
+OL,26,AHfJykPHF@
 PN,71304
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 4/5
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 18:45  Legion{re - K{mpfer f}r RomCUT
-OL,5,        Die Ausbildung
-OL,6,C19:30  Legion{re - K{mpfer f}r RomCUT
-OL,7,       CAlltag im Lager
-OL,8, 20:15  Julius C{sar - Der DiktatorCUT
-OL,9,        Aufstieg
-OL,10,C21:00  Julius C{sar - Der DiktatorCUT
-OL,11,       CMacht
-OL,12, 21:45  Julius C{sar - Der DiktatorCUT
-OL,13,        Fall
-OL,14,C22:30  Kampf um Caesars Erbe
-OL,15,       CDie Schlacht von Actium
-OL,16, 23:10  Legend{re PiratenCUT
-OL,17,        Blackbeard
-OL,18,C23:55  Legend{re Piraten UT
-OL,19,       CGrace O'Malley
-OL,20, 00:40  Legend{re PiratenCUT
-OL,21,        Francis Drake
-OL,23,D]G             A]Gab 01:25 Uhr -> 713/5
-OL,26,@lDIROhnDIROh{dGOo\}H`qi@lJLHfbnjLHFXpJP
-OL,26,AHfJrjPHF@tjPHfbvJQHFXxjQHFHzjQHfjqIA|J@
-OL,26,BHF`|k@HfR
+OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 4/5
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 21:00  Schuld & S}hne mit Paulina Krasa
+OL,5,       CUT
+OL,6,        Ein Vater verschwindet
+OL,7,C21:40  Schuld & S}hne mit Paulina Krasa
+OL,8,       CUT
+OL,9,       CT|dliche Idylle
+OL,10, 22:30  Schuld & S}hneCUT
+OL,11,        Das verschwundene Ehepaar
+OL,12,C23:10  Schuld & S}hne mit Paulina Krasa
+OL,13,       CUT
+OL,14,       CDer m|rderische Patriarch
+OL,15, 23:55  Schuld & S}hne mit Paulina Krasa
+OL,16,       CUT
+OL,17,        Falle im Paradies
+OL,18,C00:40  Schuld & S}hne mit Paulina Krasa
+OL,19,       CUT
+OL,20,       CEin d}sterer Verdacht: Der Fall
+OL,21,       CDorota G.
+OL,23,D]G             A]Gab 01:20 Uhr -> 713/5
+OL,26,@}H`qIAljPHF@ojPHF`rJQHFXtjQHFHwjQHfjqiA
+OL,26,AzJ@HF`zk@HFP
 PN,71305
 SC,0005
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]G       ZDFinfo    G 5/5
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 01:25  Legend{re PiratenCUT
-OL,5,        Bartholomew Roberts
-OL,6,C02:10  Legend{re Piraten UT
-OL,7,       CWilliam Kidd
-OL,8, 02:55  Legend{re PiratenCUT
-OL,9,        John Ward
-OL,10,C03:35  Legend{re Piraten UT
-OL,11,       CHenry Morgan
-OL,12, 04:20  Terra X
-OL,13,        Die Schiffbr}chigenCUT
-OL,14,C05:05  Die sieben Superkrieger der
-OL,15,       CGeschichte
-OL,16,       CMythos und Wahrheit
-OL,23,D]G             A]Gab 05:50 Uhr -> 714
-OL,26,@}H`qIAlj@HfRnJAHFHpJAHfjrjAHfZtJBHFPvjB
-OL,26,AHfBvkBHFh
+OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 5/5
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 01:20  T|dliche Codes - Jagd auf den
+OL,5,        Zodiac-KillerCUT
+OL,6,        Die Herausforderung
+OL,7,C01:55  T|dliche Codes - Jagd auf den
+OL,8,       CZodiac-Killer UT
+OL,9,       CDie letzten Geheimnisse
+OL,10, 02:30  T|dliche Codes - Jagd auf den
+OL,11,        Zodiac-KillerCUT
+OL,12,        Die Spur in der Wildnis
+OL,13,C03:05  T|dliche Codes - Jagd auf den
+OL,14,       CZodiac-Killer UT
+OL,15,       CDie Ermittler am Limit
+OL,16, 03:40  The Box - Bilder der TotenCUT 2K
+OL,17,        Leiche im Schnee
+OL,18,C04:25  The Box - Bilder der Toten UT 2K
+OL,19,       CDunkles Geheimnis
+OL,20, 05:10  The Box - Bilder der TotenCUT 2K
+OL,21,        Freund und Helfer?
+OL,23,D]G             A]Gab 05:55 Uhr -> 714
+OL,26,@}H`qiAlj@HFPoj@HfjrJAHFXujAHfBxjAHF`zJB
+OL,26,AHfR|jBHFH|kBHFh

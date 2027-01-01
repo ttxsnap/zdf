@@ -1,39 +1,31 @@
 DE,ZDF HD
-PN,35801
-SC,0001
+PN,35800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  11:15 - 13:45 Uhr          EXVPSX1115G
-OL,5,FFNeujahrskonzert der Wiener
-OL,6,FFPhilharmoniker 2027
-OL,7,FFLive aus WienCUT 5.1
-OL,9, Das Neujahrskonzert der Wiener Philhar-
-OL,10, moniker ist das gr|~te klassische Musi-
-OL,11, kereignis der Welt. Das ZDF }bertr{gt
-OL,12, das Highlight live aus dem Goldenen
-OL,13, Saal des Wiener Musikvereins.
-OL,15,FDie Wiener Philharmoniker verstehen
-OL,16,Fsich seit vielen Jahrzehnten als musi-
-OL,17,Fkalischer Botschafter \sterreichs und
-OL,18,Fm|chten allen Menschen einen Gru~ im
-OL,19,FGeiste von Hoffnung, Freundschaft und
-OL,20,FFrieden }bermitteln.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  06:40 - 06:50 Uhr          EXVPSX0640G
+OL,5,FFMeine Freundin ConniCUT
+OL,6,
+OL,7, Conni w}nscht sich ein eigenes Fahrrad,
+OL,8, denn mit ihrem Roller ist Conni nur
+OL,9, halb so schnell wie Anna auf ihrem
+OL,10, Fahrrad. Die Freude ist gro~, als sie
+OL,11, endlich ein Rad geschenkt bekommt.
+OL,12,
+OL,13,FMit Mama und Papa }bt sie unerm}dlich,
+OL,14,Fin die Pedale zu treten und loszufah-
+OL,15,Fren. Sich auf dem Sattel zu halten, ist
+OL,16,Fschwieriger als gedacht. Wie lenkt und
+OL,17,Fstoppt man }berhaupt ein Rad, ohne hin-
+OL,18,Fzufallen? Einfach nicht aufgeben. Am
+OL,19,FEnde schafft Conni sogar Slalomfahren.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  11:15 - 13:45 Uhr          EXVPSX1115G
-OL,5,FFNeujahrskonzert der Wiener
-OL,6,FFPhilharmoniker 2027
-OL,7,FFLive aus WienCUT 5.1
-OL,9,FRegie: Michael Beyer
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

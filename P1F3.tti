@@ -3,10 +3,9 @@ PN,1F300
 SC,0000
 PS,8260
 PF,9,4
-OL,1,DG@@@@@@]bersicht 6 E@@@@@@@Service     
-OL,2,EEA@@@@@Religion    G@@@@@@@TV-Service  
-OL,3,GE@@@@@@]bersicht 1 GF@@@@@@]bersicht 2 
-OL,4,GG@@@@@@]bersicht 1 GGG@@@@@Untertitel  
-OL,5,GI@@@@@@]bersicht 2 H@@@@@@@HB-EM Frauen
-OL,6,HC@@@@@@]bersicht 2 HD@@@@@@]bersicht 3 
-OL,7,HHH@@@@@.           O@@@@@@@UUUUUUUUUUUU
+OL,1,DG@@@@@@]bersicht 6 G@@@@@@@TV-Service  
+OL,2,GE@@@@@@]bersicht 1 GF@@@@@@]bersicht 2 
+OL,3,GG@@@@@@]bersicht 1 GGG@@@@@Untertitel  
+OL,4,GI@@@@@@]bersicht 2 H@@@@@@@HB-EM Frauen
+OL,5,HC@@@@@@]bersicht 2 HD@@@@@@]bersicht 3 
+OL,6,HHH@@@@@.           O@@@@@@@UUUUUUUUUUUU

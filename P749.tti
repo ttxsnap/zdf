@@ -5,27 +5,26 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/15
 OL,2,D]G Programm          Untertitel
-OL,4,       CDonnerstag, 31. Dezember
-OL,5, 04:20  Bares f}r Rares -
-OL,6,        Lieblingsst}cke
-OL,7,        Die Tr|del-Show mit Horst
-OL,8,        Lichter
-OL,9,F05:15  Ronja, die R{ubertochter
-OL,10,       CFreitag, 1. Januar
-OL,11, 07:15  Pippi in Taka-Tuka-Land
-OL,12,F08:45  Michel muss mehr M{nnchen machen
-OL,13, 10:10  ZDFheute
-OL,14,F10:15  Festlicher Neujahrsgottesdienst
-OL,15,       FF}rchte dich nicht, denn ich bin
-OL,16,       Fmit dir
-OL,17, 11:15  Neujahrskonzert der Wiener
-OL,18,        Philharmoniker 2027
-OL,19,        Live aus Wien
-OL,20,F13:45  ZDFheute
+OL,4,       CFreitag, 1. Januar
+OL,5, 10:15  Festlicher Neujahrsgottesdienst
+OL,6,        F}rchte dich nicht, denn ich bin
+OL,7,        mit dir
+OL,8,F11:15  Neujahrskonzert der Wiener
+OL,9,       FPhilharmoniker 2027
+OL,10,       FLive aus Wien
+OL,11, 13:45  ZDFheute
+OL,12,F13:50  Bares f}r Rares -
+OL,13,       FLieblingsst}cke
+OL,14,       FDie Tr|del-Show mit Horst
+OL,15,       FLichter
+OL,16, 15:40  ZDFheute
+OL,17,F15:45  Die Helene Fischer-Show
+OL,18, 19:00  heute
+OL,19,        Wetter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mJBHFPqjBHfJsjCHfJtJDHfbuJHHFHvJH
-OL,26,AHfJyjHHfJ|jIHfb|kIHFh
+OL,26,@}Haqi@mJHHfJpjHHfJsjIHfbtjIHFhxjJHF`yjJ
+OL,26,AHfbzjLHF@zkLHfJ
 PN,74902
 SC,0002
 PS,8240
@@ -33,27 +32,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 2/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 1. Januar
-OL,5, 13:50  Bares f}r Rares -
-OL,6,        Lieblingsst}cke
-OL,7,        Die Tr|del-Show mit Horst
-OL,8,        Lichter
-OL,9,F15:40  ZDFheute
-OL,10, 15:45  Die Helene Fischer-Show
-OL,11,F19:00  heute
-OL,12,       FWetter
-OL,13, 19:15  Terra X
-OL,14,        Beethoven
-OL,15,        Mit Louis Philippson
-OL,16,F20:15  Das Traumschiff
-OL,17,       FVietnam: Phu Quoc
-OL,18,       FLiebesfilm D/2026
-OL,19, 21:45  Kreuzfahrt ins Gl}ck
-OL,20,        Hochzeitsreise nach Norwegen
-OL,21,        Liebesfilm D/2018
+OL,5, 19:15  Terra X
+OL,6,        Beethoven
+OL,7,        Mit Louis Philippson
+OL,8,F20:15  Das Traumschiff
+OL,9,       FVietnam: Phu Quoc
+OL,10,       FLiebesfilm D/2026
+OL,11, 21:45  Kreuzfahrt ins Gl}ck
+OL,12,        Hochzeitsreise nach Norwegen
+OL,13,        Liebesfilm D/2018
+OL,14,F23:15  ZDFheute
+OL,15, 23:20  Holland
+OL,16,        USA/2025
+OL,17,F01:00  Terra X
+OL,18,       FMythos Nordsee
+OL,19,       FWilde K}sten, G|tter und
+OL,20,       Fsegelnde Drachen
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mjIHFhqjJHF`rjJHfbsjLHF@ujLHfJxJP
-OL,26,AHfJ{jPHfb{kQHfJ
+OL,26,@}Haqi@mjLHfJpJPHfJsjPHfbvjQHfJwjQHFPqIA
+OL,26,Ayj@HF@yk@Hfb
 PN,74903
 SC,0003
 PS,8240
@@ -61,54 +59,54 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CFreitag, 1. Januar
-OL,5, 23:15  ZDFheute
-OL,6,F23:20  Holland
-OL,7,       FUSA/2025
-OL,8, 01:00  Terra X
-OL,9,        Mythos Nordsee
-OL,10,        Wilde K}sten, G|tter und
-OL,11,        segelnde Drachen
-OL,12,F01:45  Terra X
-OL,13,       FMythos Nordsee
-OL,14,       FGoldene Zeiten, Piraten und der
-OL,15,       FBlanke Hans
-OL,16, 02:30  Terra X
-OL,17,        Faszination Wasser
-OL,18,        St}rmische Nordsee
-OL,19,F03:15  Terra X
-OL,20,       FFaszination Wasser
-OL,21,       FGeheimnisvolle Ostsee
+OL,5, 01:45  Terra X
+OL,6,        Mythos Nordsee
+OL,7,        Goldene Zeiten, Piraten und der
+OL,8,        Blanke Hans
+OL,9,F02:30  Terra X
+OL,10,       FFaszination Wasser
+OL,11,       FSt}rmische Nordsee
+OL,12, 03:15  Terra X
+OL,13,        Faszination Wasser
+OL,14,        Geheimnisvolle Ostsee
+OL,15,F04:00  Terra X
+OL,16,       FBeethoven
+OL,17,       FMit Louis Philippson
+OL,18, 04:45  Bares f}r Rares -
+OL,19,        Lieblingsst}cke
+OL,20,        Die Tr|del-Show mit Horst
+OL,21,        Lichter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mjQHfJnjQHFPqIApj@HF@tj@HfbxJAHFX
-OL,26,A{jAHfJ{KBHF@
+OL,26,@}HaqIAmj@HfbqJAHFXtjAHfJwJBHF@zJBHfbzkB
+OL,26,AHFX
 PN,74904
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/15
 OL,2,D]G Programm          Untertitel
-OL,4,       CFreitag, 1. Januar
-OL,5, 04:00  Terra X
-OL,6,        Beethoven
-OL,7,        Mit Louis Philippson
-OL,8,F04:45  Bares f}r Rares -
-OL,9,       FLieblingsst}cke
-OL,10,       FDie Tr|del-Show mit Horst
-OL,11,       FLichter
-OL,12,       CSamstag, 2. Januar
-OL,13, 05:30  Malory Towers
-OL,14,        Der Brief
-OL,15,F05:55  Malory Towers
-OL,16,       FDas Ballkleid
-OL,17, 06:20  Petronella Apfelmus
-OL,18,        Der Oberhexenbesen
-OL,19,F06:30  Petronella Apfelmus
-OL,20,       FPapa ist geschrumpft
+OL,4,       CSamstag, 2. Januar
+OL,5, 05:55  Malory Towers
+OL,6,        Das Ballkleid
+OL,7,F06:20  Petronella Apfelmus
+OL,8,       FDer Oberhexenbesen
+OL,9, 06:30  Petronella Apfelmus
+OL,10,        Papa ist geschrumpft
+OL,11,F06:40  Meine Freundin Conni
+OL,12,       FConni lernt Rad fahren
+OL,13, 06:50  Meine Freundin Conni
+OL,14,        Conni bekommt eine Katze
+OL,15,F07:05  Die Biene Maja
+OL,16,       FGespenst in Not
+OL,17, 07:20  Die Biene Maja
+OL,18,        Der Zauberbirnensaft
+OL,19,F07:30  Bibi Blocksberg
+OL,20,       FDie Runzelwurzel-Schweinchen
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmJBHF@pJBHfbujBHFXwjBHfjyJCHFP{JC
-OL,26,AHFX{KCHF`
+OL,26,@}HaqIAmjBHfjoJCHFPqJCHFXsJCHF`uJCHFhwjC
+OL,26,AHfByjCHFP{jCHFX{kCHfj
 PN,74905
 SC,0005
 PS,8240
@@ -116,25 +114,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 5/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
-OL,5, 06:40  Meine Freundin Conni
-OL,6,        Conni lernt Rad fahren
-OL,7,F06:50  Meine Freundin Conni
-OL,8,       FConni bekommt eine Katze
-OL,9, 07:05  Die Biene Maja
-OL,10,        Gespenst in Not
-OL,11,F07:20  Die Biene Maja
-OL,12,       FDer Zauberbirnensaft
-OL,13, 07:30  Bibi Blocksberg
-OL,14,        Die Runzelwurzel-Schweinchen
-OL,15,F07:55  Bibi Blocksberg
-OL,16,       FDas Schabernaxel
-OL,17, 08:20  Robin Hood - Schlitzohr von
-OL,18,        Sherwood
-OL,19,        Prinzessin in Gefahr
+OL,5, 07:55  Bibi Blocksberg
+OL,6,        Das Schabernaxel
+OL,7,F08:20  Robin Hood - Schlitzohr von
+OL,8,       FSherwood
+OL,9,       FPrinzessin in Gefahr
+OL,10, 08:35  Robin Hood - Schlitzohr von
+OL,11,        Sherwood
+OL,12,        Der Mentor
+OL,13,F08:50  Robin Hood - Schlitzohr von
+OL,14,       FSherwood
+OL,15,       FDer Goldtransport
+OL,16, 09:00  Bibi und Tina
+OL,17,        Sabrina wird entf}hrt
+OL,18,F09:25  Bibi und Tina
+OL,19,       FDas Pferd in der Schule
+OL,20, 09:50  ZDFsportstudio live
+OL,21,        Wintersport
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmJCHF`oJCHFhqjCHfBsjCHFPujCHFXwjC
-OL,26,AHfjyJDHFPyKDHfZ
+OL,26,@}HaqIAmjCHfjoJDHFPrJDHfZuJDHFhxjDHF@zjD
+OL,26,AHfR|jDHFh|KIHFh
 PN,74906
 SC,0006
 PS,8240
@@ -142,25 +142,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 6/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
-OL,5, 08:35  Robin Hood - Schlitzohr von
-OL,6,        Sherwood
-OL,7,        Der Mentor
-OL,8,F08:50  Robin Hood - Schlitzohr von
-OL,9,       FSherwood
-OL,10,       FDer Goldtransport
-OL,11, 09:00  Bibi und Tina
-OL,12,        Sabrina wird entf}hrt
-OL,13,F09:25  Bibi und Tina
-OL,14,       FDas Pferd in der Schule
-OL,15, 09:50  ZDFsportstudio live
-OL,16,        Wintersport
-OL,17,F12:50  ZDFheute
-OL,18, 12:52  ZDFsportstudio live
-OL,19,        Wintersport
+OL,5, 12:50  ZDFheute
+OL,6,F12:52  ZDFsportstudio live
+OL,7,       FWintersport
+OL,8, 15:30  Bares f}r Rares -
+OL,9,        Lieblingsst}cke
+OL,10,        Die Tr|del-Show mit Horst
+OL,11,        Lichter
+OL,12,F16:10  Die Rosenheim-Cops
+OL,13,       FEiskalt abserviert
+OL,14, 17:00  ZDFheute
+OL,15,F17:05  Backstage - Die Rosenheim-Cops
+OL,16,       FWenn Sie bitte mitkommen m|chten
+OL,17, 17:35  ZDF.reportage
+OL,18,        Winter auf der Zugspitze
+OL,19,        Wenn der Berg erwacht
+OL,20,F18:05  SOKO Linz
+OL,21,       FDie Unsichtbaren
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmJDHfZpJDHFhsjDHF@ujDHfRwjDHFhyJI
-OL,26,AHFhzjDHFhzKIHFT
+OL,26,@}HaqIAmJIHFhnjDHFhnKIHFTpjJHFXtJKHFHvjK
+OL,26,AHF@wjKHfByjKHfZ|JLHfB|kLHF@
 PN,74907
 SC,0007
 PS,8240
@@ -168,26 +170,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 7/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
-OL,5, 17:05  Backstage - Die Rosenheim-Cops
-OL,6,        Wenn Sie bitte mitkommen m|chten
-OL,7,F17:35  ZDF.reportage
-OL,8,       FWinter auf der Zugspitze
-OL,9,       FWenn der Berg erwacht
-OL,10, 18:05  SOKO Linz
-OL,11,        Die Unsichtbaren
-OL,12,F19:00  heute
-OL,13, 19:20  Wetter
-OL,14,F19:25  Lena Lorenz - L}genbaby (2)
-OL,15,       FFamilienserie D/2023
-OL,16, 20:15  Ein starkes Team - Der K|nig vom
-OL,17,        Prenzlauer Berg
-OL,18,        Krimireihe D/2026
-OL,19,F21:45  Erzgebirgskrimi - Wintermord
-OL,20,       FKrimi D/2025
+OL,5, 19:00  heute
+OL,6,F19:20  Wetter
+OL,7, 19:25  Lena Lorenz - L}genbaby (2)
+OL,8,        Familienserie D/2023
+OL,9,F20:15  Ein starkes Team - Der K|nig vom
+OL,10,       FPrenzlauer Berg
+OL,11,       FKrimireihe D/2026
+OL,12, 21:45  Erzgebirgskrimi - Wintermord
+OL,13,        Krimi D/2025
+OL,14,F23:15  heute journal
+OL,15,       FWetter
+OL,16, 23:30  Ostfriesenh|lle
+OL,17,        Thriller nach dem gleichnamigen
+OL,18,        Roman von Klaus-Peter Wolf
+OL,19,F01:00  heute-show spezial - Das war
+OL,20,       F2026
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmjKHfBojKHfZrJLHfBtjLHF@ujLHFPvjL
-OL,26,AHfRxJPHfJ{jPHfb{kQHfJ
+OL,26,@}HaqIAmjLHF@njLHFPojLHfRqJPHfJtjPHfbvjQ
+OL,26,AHfJxjQHFXqiA{j@HF@{k@Hfb
 PN,74908
 SC,0008
 PS,8240
@@ -195,53 +197,52 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 8/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSamstag, 2. Januar
-OL,5, 19:25  Lena Lorenz - L}genbaby (2)
-OL,6,        Familienserie D/2023
-OL,7,F20:15  Ein starkes Team - Der K|nig vom
-OL,8,       FPrenzlauer Berg
-OL,9,       FKrimireihe D/2026
-OL,10, 21:45  Erzgebirgskrimi - Wintermord
-OL,11,        Krimi D/2025
-OL,12,F23:15  heute journal
-OL,13,       FWetter
-OL,14, 23:30  Ostfriesenh|lle
-OL,15,        Thriller nach dem gleichnamigen
-OL,16,        Roman von Klaus-Peter Wolf
-OL,17,F01:00  heute-show spezial - Das war
-OL,18,       F2026
-OL,19, 01:45  North Shore - Tod in Sydney
-OL,20,        Drummond Down Under
+OL,5, 01:00  heute-show spezial - Das war
+OL,6,        2026
+OL,7,F01:45  North Shore - Tod in Sydney
+OL,8,       FDrummond Down Under
+OL,9, 02:30  North Shore - Tod in Sydney
+OL,10,        Stanleygate
+OL,11,F03:15  North Shore - Tod in Sydney
+OL,12,       FSophies Laptop
+OL,13, 04:00  North Shore - Tod in Sydney
+OL,14,        Termingesch{fte
+OL,15,F04:40  SOKO Linz
+OL,16,       FDie Unsichtbaren
+OL,17, 05:25  einfach Mensch
+OL,18,        Jakob Dorn und Theresa Baumgart:
+OL,19,        Mein Zuhause, meine Wahl
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIAmjLHfRoJPHfJrjPHfbtjQHfJvjQHFXqiA
-OL,26,Ayj@HF@{j@Hfb{KAHFX
+OL,26,@}HaqiAmj@HF@oj@HfbqJAHFXsjAHfJuJBHF@wJB
+OL,26,AHF`yjBHfRykBHF`
 PN,74909
 SC,0009
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 9/15
 OL,2,D]G Programm          Untertitel
-OL,4,       CSamstag, 2. Januar
-OL,5, 02:30  North Shore - Tod in Sydney
-OL,6,        Stanleygate
-OL,7,F03:15  North Shore - Tod in Sydney
-OL,8,       FSophies Laptop
-OL,9, 04:00  North Shore - Tod in Sydney
-OL,10,        Termingesch{fte
-OL,11,F04:40  SOKO Linz
-OL,12,       FDie Unsichtbaren
-OL,13, 05:25  einfach Mensch
-OL,14,        Jakob Dorn und Theresa Baumgart:
-OL,15,        Mein Zuhause, meine Wahl
-OL,16,       CSonntag, 3. Januar
-OL,17,F05:40  Bares f}r Rares -
-OL,18,       FLieblingsst}cke
-OL,19,       FDie Tr|del-Show mit Horst
-OL,20,       FLichter
+OL,4,       CSonntag, 3. Januar
+OL,5, 05:40  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,F06:00  Pip und Posy
+OL,10,       FDas Geschenk
+OL,11, 06:10  Pip und Posy
+OL,12,        Psst!
+OL,13,F06:15  Zogg
+OL,14,       FDie gro~en Spiele
+OL,15, 06:25  Zogg
+OL,16,        Die spa~ige [rztin
+OL,17,F06:40  Pettersson und Findus
+OL,18,       FWie Findus zu Pettersson kam
+OL,19, 06:55  Magic Pranks
+OL,20,        Der crazy Fu~balldreh
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmJAHFXojAHfJqJBHF@sJBHF`ujBHfRyjB
-OL,26,AHF`yKCHF@
+OL,26,@}HaqiAmjBHF`qJCHF@sJCHFHuJCHfJwJCHfRyJC
+OL,26,AHF`{JCHfj{kCHFP
 PN,74910
 SC,0010
 PS,8240
@@ -249,26 +250,24 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G10/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 3. Januar
-OL,5, 06:00  Pip und Posy
-OL,6,        Das Geschenk
-OL,7,F06:10  Pip und Posy
-OL,8,       FPsst!
-OL,9, 06:15  Zogg
-OL,10,        Die gro~en Spiele
-OL,11,F06:25  Zogg
-OL,12,       FDie spa~ige [rztin
-OL,13, 06:40  Pettersson und Findus
-OL,14,        Wie Findus zu Pettersson kam
-OL,15,F06:55  Magic Pranks
-OL,16,       FDer crazy Fu~balldreh
-OL,17, 07:20  Bibi Blocksberg
-OL,18,        Der Eiswagen
-OL,19,F07:45  Bibi und Tina
-OL,20,       FWirbel um die Pferdegala
+OL,5, 07:20  Bibi Blocksberg
+OL,6,        Der Eiswagen
+OL,7,F07:45  Bibi und Tina
+OL,8,       FWirbel um die Pferdegala
+OL,9, 08:10  L|wenzahn
+OL,10,        M}ll - Kampf der vollen Tonne
+OL,11,F08:35  1, 2 oder 3
+OL,12,       FEcken und Zacken
+OL,13, 09:03  37`Leben
+OL,14,        Blasmusik und Tracht: Zwischen
+OL,15,        Tuba und TikTok
+OL,16,F09:30  Katholischer Gottesdienst
+OL,17,       FStern, der Licht und Segen
+OL,18,       Fschenkt
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmJCHF@oJCHFHqJCHfJsJCHfRuJCHF`wJC
-OL,26,AHfjyjCHFP{jCHfb{KDHFH
+OL,26,@}HaqiAmjCHFPojCHfbqJDHFHsJDHfZujDHfAxjD
+OL,26,AHFXxKHHfJ
 PN,74911
 SC,0011
 PS,8240
@@ -276,27 +275,27 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G11/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 3. Januar
-OL,5, 08:10  L|wenzahn
-OL,6,        M}ll - Kampf der vollen Tonne
-OL,7,F08:35  1, 2 oder 3
-OL,8,       FEcken und Zacken
-OL,9, 09:03  37`Leben
-OL,10,        Blasmusik und Tracht: Zwischen
-OL,11,        Tuba und TikTok
-OL,12,F09:30  Katholischer Gottesdienst
-OL,13,       FStern, der Licht und Segen
-OL,14,       Fschenkt
-OL,15, 10:15  Bares f}r Rares -
-OL,16,        Lieblingsst}cke
-OL,17,        Die Tr|del-Show mit Horst
-OL,18,        Lichter
-OL,19,F11:10  ZDFheute
-OL,20, 11:15  ZDFsportstudio live
-OL,21,        Wintersport
+OL,5, 10:15  Bares f}r Rares -
+OL,6,        Lieblingsst}cke
+OL,7,        Die Tr|del-Show mit Horst
+OL,8,        Lichter
+OL,9,F11:10  ZDFheute
+OL,10, 11:15  ZDFsportstudio live
+OL,11,        Wintersport
+OL,12,F14:00  ZDFheute
+OL,13, 14:02  ZDFsportstudio live
+OL,14,        Wintersport
+OL,15,F15:35  Orangen - Genuss mit
+OL,16,       FBeigeschmack
+OL,17,       FFilm von Ronja Bachofer, Yasser
+OL,18,       FSpeck und Andreas Ewels
+OL,19, 16:15  Die Rosenheim-Cops
+OL,20,        Mord in der Molkerei
+OL,21,F17:00  heute
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmJDHFHoJDHfZqjDHfAtjDHFXwJHHfJ{jH
-OL,26,AHFH|jHHfJ|KJHF@
+OL,26,@wDHPOh}HaqiAmJHHfJqjHHFHrjHHfJtJJHF@ujH
+OL,26,AHfJuKIHFdwjJHfZ{JKHfJ}jKHF@}kKHfJ
 PN,74912
 SC,0012
 PS,8240
@@ -304,26 +303,23 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G12/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 3. Januar
-OL,5, 14:00  ZDFheute
-OL,6,F14:02  ZDFsportstudio live
-OL,7,       FWintersport
-OL,8, 15:35  Orangen - Genuss mit
-OL,9,        Beigeschmack
-OL,10,        Film von Ronja Bachofer, Yasser
-OL,11,        Speck und Andreas Ewels
-OL,12,F16:15  Die Rosenheim-Cops
-OL,13,       FMord in der Molkerei
-OL,14, 17:00  heute
-OL,15,F17:15  Die Rosenheim-Cops
-OL,16,       FDer K|nig kommt
-OL,17, 18:00  Ein Fall f}r zwei
-OL,18,        Notwehr
-OL,19,F18:55  Aktion Mensch - Gl}ckszahlen der
-OL,20,       FWoche
+OL,5, 17:15  Die Rosenheim-Cops
+OL,6,        Der K|nig kommt
+OL,7,F18:00  Ein Fall f}r zwei
+OL,8,       FNotwehr
+OL,9, 18:55  Aktion Mensch - Gl}ckszahlen der
+OL,10,        Woche
+OL,11,F19:00  heute
+OL,12,       FWetter
+OL,13, 19:10  Backstage - Wilsberg
+OL,14,        Die Menschen hinter den F{llen
+OL,15,F19:30  Terra X
+OL,16,       FDie gro~en Fragen
+OL,17,       FWer bin ich?
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@pDHPOh}HaqiAmJJHF@njHHfJnKIHFdpjJHfZtJK
-OL,26,AHfJvjKHF@wjKHfJyJLHF@{JLHfj{kLHF@
+OL,26,@}HaqiAmjKHfJoJLHF@qJLHfjsjLHF@ujLHFHwjL
+OL,26,AHFXwKPHfJ
 PN,74913
 SC,0013
 PS,8240
@@ -331,27 +327,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G13/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 3. Januar
-OL,5, 19:00  heute
-OL,6,        Wetter
-OL,7,F19:10  Backstage - Wilsberg
-OL,8,       FDie Menschen hinter den F{llen
-OL,9, 19:30  Terra X
-OL,10,        Die gro~en Fragen
-OL,11,        Wer bin ich?
-OL,12,F20:15  Rosamunde Pilcher: F}r immer
-OL,13,       Fverborgen in Merren Cove
-OL,14,       FNach der Kurzgeschichte "Ghosts
-OL,15,       Fof the Past"
-OL,16,       FLiebesfilm D/2026
-OL,17, 21:45  heute journal
-OL,18,        Wetter
-OL,19,F22:15  Inspector Barnaby
-OL,20,       FDer Kuckuck ruft zum Tod
-OL,21,       FKrimireihe GB/2025
+OL,5, 20:15  Rosamunde Pilcher: F}r immer
+OL,6,        verborgen in Merren Cove
+OL,7,        Nach der Kurzgeschichte "Ghosts
+OL,8,        of the Past"
+OL,9,        Liebesfilm D/2026
+OL,10,F21:45  heute journal
+OL,11,       FWetter
+OL,12, 22:15  Inspector Barnaby
+OL,13,        Der Kuckuck ruft zum Tod
+OL,14,        Krimireihe GB/2025
+OL,15,F23:45  Terra X History
+OL,16,       FCrime Ladies - B|se Frauen
+OL,17, 00:30  ZDFheute
+OL,18,F00:35  Terra X History
+OL,19,       FMost wanted. Geld, Gier,
+OL,20,       FGr|~enwahn.
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmjLHF@ojLHFHqjLHFXtJPHfJyjPHfb{JQ
-OL,26,AHfJ{kQHfb
+OL,26,@}HaqiAmJPHfJrjPHfbtJQHfJwjQHfbqIByJ@HFX
+OL,26,AzJ@HfZzk@HFP
 PN,74914
 SC,0014
 PS,8240
@@ -359,25 +354,26 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G14/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 3. Januar
-OL,5, 23:45  Terra X History
-OL,6,        Crime Ladies - B|se Frauen
-OL,7,F00:30  ZDFheute
-OL,8, 00:35  Terra X History
-OL,9,        Most wanted. Geld, Gier,
-OL,10,        Gr|~enwahn.
-OL,11,F01:20  Terra X History
-OL,12,       FM|rderische Stars
-OL,13,       FReich, ber}hmt und kriminell
-OL,14, 02:05  Terra X History
-OL,15,        Gesetzlos - Die gro~en
-OL,16,        Verbrechen der Nachkriegszeit
-OL,17,F02:50  Terra X History
-OL,18,       FDas gro~e Grauen - Deutsche
-OL,19,       FSerienm|rder
+OL,5, 01:20  Terra X History
+OL,6,        M|rderische Stars
+OL,7,        Reich, ber}hmt und kriminell
+OL,8,F02:05  Terra X History
+OL,9,       FGesetzlos - Die gro~en
+OL,10,       FVerbrechen der Nachkriegszeit
+OL,11, 02:50  Terra X History
+OL,12,        Das gro~e Grauen - Deutsche
+OL,13,        Serienm|rder
+OL,14,F03:35  Terra X History
+OL,15,       FGeld her! - Die gro~en
+OL,16,       FBank}berf{lle
+OL,17, 04:20  Bares f}r Rares -
+OL,18,        Lieblingsst}cke
+OL,19,        Die Tr|del-Show mit Horst
+OL,20,        Lichter
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@wDIROh}HaqiAmjQHfbqIBoJ@HFXpJ@HfZsj@HFP
-OL,26,AvJAHfByJAHFhykAHfZ
+OL,26,@qDIROhwDIROh}HaqIBmj@HFPpJAHfBsJAHFhvjA
+OL,26,AHfZyJBHFPykBHF@
 PN,74915
 SC,0015
 PS,8240
@@ -385,13 +381,16 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G15/15
 OL,2,D]G Programm          Untertitel
 OL,4,       CSonntag, 3. Januar
-OL,5, 03:35  Terra X History
-OL,6,        Geld her! - Die gro~en
-OL,7,        Bank}berf{lle
-OL,8,F04:20  Bares f}r Rares -
-OL,9,       FLieblingsst}cke
-OL,10,       FDie Tr|del-Show mit Horst
-OL,11,       FLichter
+OL,5, 05:00  ZDF.reportage
+OL,6,        Winter auf der Zugspitze
+OL,7,        Wenn der Berg erwacht
+OL,8,       CMontag, 4. Januar
+OL,9,F05:30  ZDF-Morgenmagazin
+OL,10, 09:00  ZDFheute
+OL,11,F09:05  Volle Kanne - Service t{glich
+OL,12, 10:30  Notruf Hafenkante
+OL,13,        Pick-Up-Artist
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@nDIROh}HaqIBmjAHfZpJBHFPpkBHF@
+OL,26,@}HaqIBmjBHF@qjBHFXrjDHF@sjDHfBtJHHFXtkH
+OL,26,AHfJ

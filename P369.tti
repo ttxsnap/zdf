@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,36900
-SC,0000
+PN,36901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Freitag, 1. Januar
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Samstag, 2. Januar
 OL,3,                       EX1D102X020127Xss
-OL,4,  03:15 - 04:00 Uhr          EXVPSX0315G
-OL,5,FFTerra X
-OL,6,FFFaszination Wasser
-OL,7,FFGeheimnisvolle OstseeCUT
-OL,8,
-OL,9, An und in der Ostsee gibt es viele Ge-
-OL,10, heimnisse: Seegraswiesen, die so viel
-OL,11, CO2 binden wie der Regenwald, Singv|gel
-OL,12, mit noch unbekannten Flugrouten und ge-
-OL,13, f{hrliche Geisternetze vor R}gen.
-OL,14,
-OL,15,FDer Meeresbiologe und Forschungstaucher
-OL,16,FUli Kunz geht f}r "Terra X" auf Entde-
-OL,17,Fckungsreise. Die Ostsee ist einerseits
-OL,18,Fgef{hrdet: Ihr geht der Sauerstoff aus.
-OL,19,FAndererseits geben k}nstliche Riffe
-OL,20,FHoffnung, an denen sich Miesmuscheln
-OL,21,Fund viele andere Arten wohlf}hlen.
-OL,22,
+OL,4,  09:50 - 15:30 Uhr          EXVPSX0950G
+OL,5,FFZDFsportstudio liveCUT 5.1
+OL,7,P00000FAlpiner Ski-Weltcup
+OL,8,      FRiesenslalom M{nner, 1. Lauf
+OL,9,       ]bertragung aus
+OL,10,       Kranjska Gora/Slowenien
+OL,12,C10:35FLanglauf-Weltcup: Tour de Ski
+OL,13,      F20 km Massenstart Frauen
+OL,14,       ]bertragung aus
+OL,15,       Les Rousses/Frankreich
+OL,17,C11:25FBiathlon-Weltcup
+OL,18,      F4 x 7,5 km Staffel M{nner
+OL,19,       ]bertragung aus
+OL,20,       Pokljuka/Slowenien
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  09:50 - 15:30 Uhr          EXVPSX0950G
+OL,5,FFZDFsportstudio liveCUT 5.1
+OL,7,C12:55FAlpiner Ski-Weltcup
+OL,8,      FRiesenslalom M{nner, 2. Lauf
+OL,9,       ]bertragung aus
+OL,10,       Kranjska Gora/Slowenien
+OL,12,C14:05FBiathlon-Weltcup
+OL,13,      F4 x 6 km Staffel Frauen
+OL,14,       ]bertragung aus
+OL,15,       Pokljuka/Slowenien
+OL,17, Tour de Ski bei ZDFsportstudio.de:
+OL,18, Langlauf-Weltcup, 20 km Massenstart
+OL,19, M{nner aus Les Rousses/Frankreich mit
+OL,20, Kommentator Heiko Klasen ab 14.15 Uhr
+OL,21, im Livestream
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

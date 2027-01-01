@@ -2,15 +2,15 @@ DE,ZDF HD
 PN,71500
 SC,0000
 PS,8240
-OL,1,D]G ZDFtext  A]G       zdf_neo
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDF
 OL,2,D]GZDFvision
 OL,3,
-OL,4,CJetzt in ZDFneo
+OL,4,CJetzt in neo von ARD und ZDF
 OL,5,
-OL,6, 05:05  Jackass Presents: Bad Grandpa
-OL,7,        USA/2013
-OL,8, 06:30  This Time Next Year
-OL,9,        GB/2024
+OL,6, 09:45  Er ist wieder da
+OL,7,        D/2015
+OL,8, 11:35  Ghosts (1)
+OL,9,        Schweres Erbe
 OL,10,
 OL,11,CProgramm
 OL,12,
@@ -19,8 +19,12 @@ OL,14,
 OL,15, Morgen ............................C718
 OL,16,
 OL,17, ]bermorgen ........................C719
-OL,19, Jetzt inCZDFinfoG..................C710
+OL,18,
+OL,19, Jetzt inCINFO von ARD und ZDFG.....C710
+OL,20,
 OL,21, 3-Tage-Vorschau ...................C711
+OL,22,
 OL,23,D]G700 <-A             ]GWeiter -> 716
-OL,26,@}H`qi@njBHfBpJCHFXpKDHfJ
+OL,24,
+OL,26,@}H`qi@njDHfbpjHHfZpKIHF@
 FL,8FF,8FF,8FF,8FF,8FF,8FF

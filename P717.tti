@@ -1,45 +1,30 @@
 DE,ZDF HD
-PN,71701
-SC,0001
+PN,71700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
-OL,2,D]GZDFvision  Donnerstag, 31. Dezember
-OL,4, 00:10  Nicht nachmachen
-OL,5,        mit Mai Thi Nguyen-Kim, Lutz van
-OL,6,        der Horst und Fabian K|ster
-OL,7,C00:15  Nicht nachmachen!
-OL,8,       Cmit Bernhard Hoecker und Wigald
-OL,9,       CBoning
-OL,10, 00:55  Nicht nachmachen!
-OL,11,        mit Bernhard Hoecker und Wigald
-OL,12,        Boning
-OL,13,C01:40  Nicht nachmachen!
-OL,14,       Cmit Bernhard Hoecker und Wigald
-OL,15,       CBoning
-OL,16, 02:25  Nicht nachmachen!
-OL,17,        mit Bernhard Hoecker und Wigald
-OL,18,        Boning
-OL,19,C03:10  Nicht nachmachen!
-OL,20,       Cmit Mai Thi Nguyen-Kim, Lutz van
-OL,21,       Cder Horst und Fabian K|sterCUT
-OL,23,D]G             A]Gab 03:40 Uhr -> 717/2
-OL,26,@pdKWxrsdKWxrvdKWxrydKWxr
-PN,71702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
-OL,2,D]GZDFvision  Donnerstag, 31. Dezember
-OL,4, 03:40  Nicht nachmachen!
-OL,5,        mit Mai Thi Nguyen-Kim, Lutz van
-OL,6,        der Horst und Fabian K|sterCUT
-OL,7,C04:10  Nicht nachmachen!
-OL,8,       Cmit Mai Thi Nguyen-Kim, Lutz van
-OL,9,       Cder Horst und Fabian K|sterCUT
-OL,10, 04:35  Nicht nachmachen!
-OL,11,        mit Mai Thi Nguyen-Kim, Lutz van
-OL,12,        der Horst und Fabian K|sterCUT
-OL,13,C05:05  Jackass Presents: Bad Grandpa
-OL,14,       CUSA/2013 2K
-OL,23,D]G             A]Gab 06:30 Uhr -> 718
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDF
+OL,2,D]GZDFvision  Freitag, 1. Januar
+OL,3,
+OL,4, 21:50  Tatort: Sch}tzenfest
+OL,5,        Fernsehfilm Deutschland 2025CUT
+OL,6,C23:15  James Bond 007 - GoldenEye
+OL,7,       CGB/1995 UT AD 5.1 2K
+OL,8, 01:20  James Bond 007 - Der Morgen
+OL,9,        stirbt nie
+OL,10,        GB/USA/1997CUT AD 5.1
+OL,11,C03:10  James Bond 007 - Die Welt ist
+OL,12,       Cnicht genug
+OL,13,       CUSA/GB/1999 UT AD 5.1
+OL,14, 05:10  Liebe. Jetzt! Christmas Edition
+OL,15,        Rosa
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]G             A]Gab 05:30 Uhr -> 718
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

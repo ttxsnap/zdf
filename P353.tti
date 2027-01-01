@@ -1,31 +1,35 @@
 DE,ZDF HD
-PN,35300
-SC,0000
+PN,35301
+SC,0001
 PS,8240
-OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,
-OL,4, 03:15 Terra X
-OL,5,       Faszination Wasser ..........G369
-OL,6,       Geheimnisvolle OstseeCUT
-OL,7,F04:00 Terra X
-OL,8,      FBeethoven ...................F362
-OL,9,      FMit Louis PhilippsonCUT AD
-OL,10, 04:45 Bares f}r Rares -
-OL,11,       Lieblingsst}cke .............G359
-OL,12,       Die Tr|del-Show mit Horst Lichter
-OL,13,      CUT
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 1/2
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,4, 23:30 Ostfriesenh|lle .............G380
+OL,5,       Thriller nach dem gleichnamigen
+OL,6,       Roman von Klaus-Peter WolfCUT AD
+OL,7,F01:00 heute-show spezial - Das war 2026
+OL,8,      CUTF..........................F381
+OL,9, 01:45 North Shore - Tod in Sydney  G382
+OL,10,       Drummond Down UnderCUT AD 5.1 2K
+OL,11,F02:30 North Shore - Tod in Sydney  F383
+OL,12,      FStanleygateCUT AD 5.1 2K
+OL,13, 03:15 North Shore - Tod in Sydney  G384
+OL,14,       Sophies LaptopCUT AD 5.1 2K
+OL,15,F04:00 North Shore - Tod in Sydney  F385
+OL,16,      FTermingesch{fteCUT AD 5.1 2K
+OL,17, 04:40 SOKO Linz ...................G374
+OL,18,       Die UnsichtbarenCUT AD
 OL,23,D]G300 <-       A]G             -> 354G
-OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35302
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 2/2
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,4, 05:25 einfach Mensch ..............G386
+OL,5,       Jakob Dorn und Theresa Baumgart:
+OL,6,       Mein Zuhause, meine WahlCUT AD
+OL,23,D]G300 <-       A]G             -> 354G
+OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

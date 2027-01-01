@@ -1,51 +1,31 @@
 DE,ZDF HD
-PN,36301
-SC,0001
+PN,36300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
-OL,5,FFDas Traumschiff
-OL,6,FFVietnam: Phu Quoc
-OL,7,FFLiebesfilm D/2026CUT AD
-OL,9, Das Schiff nimmt Kurs auf Phu Quoc, ei-
-OL,10, ne vietnamesische Insel, die mit ihrer
-OL,11, tropischen Sch|nheit und jahrhunderte-
-OL,12, alten Kultur nicht nur die Herzen der
-OL,13, Passagiere h|her schlagen l{sst.
-OL,15,FDoch noch bevor das Schiff ablegt, ste-
-OL,16,Fhen Hanna Liebhold und ihr Kollege Mal-
-OL,17,Fte Hofer vor der ersten Herausforde-
-OL,18,Frung. F}r die Suite 701 liegt eine Dop-
-OL,19,Fpelbuchung vor und keine der Urlaube-
-OL,20,Frinnen ist bereit, auf diese zu ver-
-OL,21,Fzichten.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  07:55 - 08:20 Uhr          EXVPSX0755G
+OL,5,FFBibi BlocksbergCUT
+OL,6,
+OL,7, Tante Mania sagt die Hexspruch}bungen
+OL,8, ab und schickt Bibi, Schubia und Flaui-
+OL,9, paui aus dem Finsterwald, ohne eine
+OL,10, weitere Erkl{rung. Die Junghexen wit-
+OL,11, tern ein Geheimnis und bleiben.
+OL,12,
+OL,13,FEin Fangnetz und eine merkw}rdige Be-
+OL,14,Fgegnung mit Runzia, f}hren sie auf die
+OL,15,FSpur eines Schabernaxels. Doch dieses
+OL,16,FSpukwesen entpuppt sich als etwas ganz
+OL,17,Fanderes. Die Wahrheit, die Runzia mit
+OL,18,Faller Macht verschweigen wollte, kommt
+OL,19,Fans Licht.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  20:15 - 21:45 Uhr          EXVPSX2015G
-OL,5,FFDas Traumschiff
-OL,6,FFVietnam: Phu Quoc
-OL,7,FFLiebesfilm D/2026CUT AD
-OL,9, Kapit{n Max Parger  Florian Silbereisen
-OL,10, Hanna Liebhold .... Barbara Wussow
-OL,11, S. M. Grimm ....... Daniel Morgenroth
-OL,12, Dr. Jessica Delgado C. M. Fernandes
-OL,13, Rosamunde Schmidt . Uschi Glas
-OL,14, Rosalie Schmidt ... Barbara Schnitzler
-OL,16,FRegie: Esther Wenger
-OL,17,FBuch/Autor: Mascha Schlubach, Natalie
-OL,18,FZoghbi
-OL,19,FKamera: Florian Licht
-OL,20,FSchnitt: Tobias Peper
-OL,21,FMusik: Hans G}nter Wagener
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

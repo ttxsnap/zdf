@@ -6,7 +6,7 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 1/5
 OL,2,D]G  Sport  D]G    NFL - Ergebnisse
 OL,3,B31.12.
-OL,4,GCincin.Bengals-GBaltimore Ra.    E30:30
+OL,4,GCincin.Bengals-GBaltimore Ra. BnVG37:30
 OL,5,B02.01.
 OL,6,GJacksonville .-GWashington
 OL,7,GLA Chargers   -GKansas C.Chi.
@@ -32,7 +32,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 2/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 1.Januar
 OL,6,BAFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GBuffalo Bills    15  13  2  0   448:329
@@ -41,10 +41,10 @@ OL,10,GN.Y.Jets         15   6  9  0   335:328
 OL,11,GMiami Dolphins   15   1 14  0   229:393
 OL,13,BAFC North
 OL,14,F                 Sp   S  N  U    Punkte
-OL,15,GCincin.Bengals   16  10  5  1   448:369
+OL,15,GCincin.Bengals   16  11  5  0   455:369
 OL,16,GPittsburgh St.   15   8  6  1   282:272
 OL,17,GCleveland B.     15   8  7  0   288:303
-OL,18,GBaltimore Ravs   16   5  9  2   363:416
+OL,18,GBaltimore Ravs   16   5 10  1   363:423
 OL,23,D]G420 <-                    weiter ->
 PN,42503
 SC,0003
@@ -52,7 +52,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 3/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 1.Januar
 OL,6,BAFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GJacksonville J.  15  11  4  0   406:257
@@ -72,7 +72,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 4/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 1.Januar
 OL,6,BNFC East
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GN.Y.Giants       15   8  6  1   324:345
@@ -92,7 +92,7 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     US-Sport     D 5/5
 OL,2,D]G  Sport  D]G     NFL - Tabellen
-OL,4,BStand: 29.Dezember
+OL,4,BStand: 1.Januar
 OL,6,BNFC South
 OL,7,F                 Sp   S  N  U    Punkte
 OL,8,GCarolina Panth.  15   9  6  0   422:380
