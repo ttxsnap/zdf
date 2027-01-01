@@ -17,23 +17,25 @@ OL,13,F 8 Bares f}r Rares    15:05  2,064 19,9
 OL,14,G 9 heute              16:59  1,982 16,4
 OL,15,F10 besseresser: Die T 19:28  1,793  8,8
 OL,22,CQuelle:GAGF/GfK, vorl{ufige Daten
-OL,23,D]        A]GTop 5 ZDFneo & ZDFinfo ->
+OL,23,D]              A]GTop 5 neo & INFO ->
 PN,44502
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G   EinschaltquotenG 2/2
 OL,2,D]G Programm
-OL,4,CTop 5 ZDFneoG30.12.2026     CMio.  MA %
-OL,6,G1 Edgar Wallace: ...  18:45  0,582  3,0
-OL,7,F2 Edgar Wallace: ...  12:52  0,562  7,5
-OL,8,G3 Der WiXXer          20:14  0,519  2,2
-OL,9,F4 Edgar Wallace: ...  14:18  0,485  5,1
-OL,10,G5 Neues vom Wixxer    21:36  0,458  2,3
-OL,12,CTop 5 ZDFinfoG30.12.2026
-OL,14,G1 Terra X             22:25  0,379  2,1
-OL,15,F2 Terra X             23:09  0,357  2,5
-OL,16,G3 Terra X             21:41  0,357  1,7
-OL,17,F4 Terra X             23:53  0,327  3,5
-OL,18,G5 Terra X             20:57  0,317  1,4
+OL,4,CTop 5G30.12.2026            CMio.  MA %
+OL,5,Cneo von ARD und ZDF
+OL,7,F1 Edgar Wallace: ...  18:45  0,582  3,0
+OL,8,G2 Edgar Wallace: ...  12:52  0,562  7,5
+OL,9,F3 Der WiXXer          20:14  0,519  2,2
+OL,10,G4 Edgar Wallace: ...  14:18  0,485  5,1
+OL,11,F5 Neues vom Wixxer    21:36  0,458  2,3
+OL,13,CTop 5G30.12.2026
+OL,14,CINFO von ARD und ZDF
+OL,16,G1 Terra X             22:25  0,379  2,1
+OL,17,F2 Terra X             23:09  0,357  2,5
+OL,18,G3 Terra X             21:41  0,357  1,7
+OL,19,F4 Terra X             23:53  0,327  3,5
+OL,20,G5 Terra X             20:57  0,317  1,4
 OL,23,D]    A]GMarktanteile Vormittag -> 446

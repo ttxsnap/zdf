@@ -3,64 +3,34 @@ PN,76901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Formel E     D 1/3
-OL,2,D]G  Sport  D]G     Fahrer-Wertung
-OL,4,BStand - 17 von 17 Rennen (16.08.)
-OL,5,BFahrer
-OL,7,C 1.P.Wehrlein      GER/Porsche      169
-OL,8,G 2.J.Dennis        GBR/Andretti     164
-OL,9,G 3.M.Evans         NZL/Jaguar TCS   160
-OL,10,G 4.O.Rowland       GBR/Nissan       137
-OL,11,G 5.E.Mortara       SUI/Mahindra Rac.137
-OL,12,G 6.A.da Costa      POR/Jaguar TCS   128
-OL,13,G 7.N.de Vries      NED/Mahindra Rac.115
-OL,14,G 8.N.Cassidy       NZL/Citroen      114
-OL,15,G 9.N.M}ller        SUI/Porsche      102
-OL,16,G10.S.Buemi         SUI/Envision Rac. 97
-OL,17,G  .
-OL,18,C18.M.G}nther       GER/DS Penske     23
-OL,23,D]G760 <-                      Team ->
+OL,1,D]G ZDFtext  B]D     Formel E     D 1/2
+OL,2,D]G  Sport  D]G    WM-Kalender 2027
+OL,4,B16.01.GMexiko-City Autodromo Hermanos .
+OL,5,B06.02.GAustin      Circ.of the Americas
+OL,6,B20.02.GMiami       Miami Street Circuit
+OL,7,B13.03.GSao Paulo   Sao Paulo Street Ci.
+OL,8,B03.04.GSanya       Sanya Street Circuit
+OL,9,B16.04.GJeddah      Jeddah Street Circu.
+OL,10,B17.04.GJeddah      Jeddah Street Circu.
+OL,11,B01.05.GMonte Carlo Circuit de Monaco
+OL,12,B02.05.GMonte Carlo Circuit de Monaco
+OL,13,B08.05.GBerlin      Flughafen Tempelhof
+OL,14,B09.05.GBerlin      Flughafen Tempelhof
+OL,15,B29.05.GBrands HatchBrands Hatch Circuit
+OL,16,B30.05.GBrands HatchBrands Hatch Circuit
+OL,17,B18.06.GZandvoort   Circuit Park Zandvo.
+OL,18,B19.06.GZandvoort   Circuit Park Zandvo.
+OL,19,B26.06.GMadrid      Circuito de Madring
+OL,20,B27.06.GMadrid      Circuito de Madring
+OL,21,B10.07.GShanghai    Shanghai Int.Circuit
+OL,23,D]G760 <-                    weiter ->
 PN,76902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D     Formel E     D 2/3
-OL,2,D]G  Sport  D]G      Team-Wertung
-OL,4,BStand - 17 von 17 Rennen (16.08.)
-OL,5,BTeam
-OL,7,G 1.Jaguar TCS Racing                288
-OL,8,C 2.Porsche Formula E Team           271
-OL,9,G 3.Mahindra Racing                  252
-OL,10,G 4.Andretti Formula E               229
-OL,11,G 5.Citroen Racing                   182
-OL,12,G 6.Nissan Formula E Team            157
-OL,13,G 7.Envision Racing                  152
-OL,14,G 8.Cupra Kiro                       128
-OL,15,G 9.DS Penske                         91
-OL,16,C10.Lola Yamaha ABT Formula E .       35
-OL,23,D]G760 <-                  Kalender ->
-PN,76903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Formel E     D 3/3
-OL,2,D]G  Sport  D]G    WM-Kalender 2026
-OL,4,B               Sieger
-OL,5,BSao Paulo     GJ.Dennis    GBR/Andretti
-OL,6,BMexiko-City   GN.Cassidy   NZL/Citroen
-OL,7,BMiami         GM.Evans     NZL/Jaguar .
-OL,8,BJeddah        CP.Wehrlein  GER/Porsche
-OL,9,BJeddah        GA.da Costa  POR/Jaguar .
-OL,10,BMadrid        GA.da Costa  POR/Jaguar .
-OL,11,BBerlin        GN.M}ller    SUI/Porsche
-OL,12,BBerlin        GM.Evans     NZL/Jaguar .
-OL,13,BMonte Carlo   GN.de Vries  NED/Mahindr.
-OL,14,BMonte Carlo   GO.Rowland   GBR/Nissan
-OL,15,BSanya         GJ.Dennis    GBR/Andretti
-OL,16,BShanghai      CP.Wehrlein  GER/Porsche
-OL,17,BShanghai      GL.Di Grassi BRA/Lola Ya.
-OL,18,BTokio         GD.Ticktum   GBR/Cupra K.
-OL,19,BTokio         GN.de Vries  NED/Mahindr.
-OL,20,BLondon        CP.Wehrlein  GER/Porsche
-OL,21,BLondon        GT.Barnard   GBR/DS Pens.
+OL,1,D]G ZDFtext  B]D     Formel E     D 2/2
+OL,2,D]G  Sport  D]G    WM-Kalender 2027
+OL,4,B11.07.GShanghai    Shanghai Int.Circuit
+OL,5,B24.07.GTokio       Tokyo Street Circuit
+OL,6,B25.07.GTokio       Tokyo Street Circuit
 OL,23,D]G760 <-          Eishockey-WM -> 770

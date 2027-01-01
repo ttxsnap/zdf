@@ -1,40 +1,10 @@
 DE,ZDF HD
-PN,17701
+PN,17700
 SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Samstag
-OL,3,
-OL,4,GAm Samstag im Osten bedeckt und im
-OL,5,GVormittagsverlauf nordostw{rts
-OL,6,Gabziehende Regen- oder Schneef{lle.
-OL,7,GSonst wechselnd bis stark bew|lkt und
-OL,8,Geinzelne Schnee-, Graupel- oder
-OL,9,GRegenschauer. Am Alpenrand von S}den
-OL,10,Gaufkommender leichter Schneefall. Im
-OL,11,GOsten anfangs noch steife bis
-OL,12,Gst}rmische B|en, im Bergland
-OL,13,GSturmb|en, rasch nachlassend. Sonst
-OL,14,Gschwacher bis m{~iger S}dwest- bis
-OL,15,GWestwind. H|chstwerte 1 bis 7 Grad, in
-OL,16,GHochlagen leichter Frost.  In der
-OL,17,GNacht zum Sonntag viele Wolken und
-OL,18,Ggebietsweise etwas Schnee, im
-OL,19,Gn|rdlichen Tiefland teils auch
-OL,20,GSchneeregen oder Regen. Tiefstwerte +2
-OL,21,Gbis -4 Grad. Gl{ttegefahr.
-OL,22,
-OL,23,D]G170 <-        ]DN{chster Tag -> 178
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,17702
-SC,0000
-PS,8240
-CT,8,T
 OL,1,D]G ZDFtext  ]D     Aussichten
 OL,2,D]G Wetter      Vorhersage Sonntag
+OL,3,
 OL,4,GAm Sonntag wechselnd bis stark bew|lkt
 OL,5,Gund gebietsweise etwas Schnee, im
 OL,6,GNorden teilweise auch Regen. An den
@@ -49,4 +19,12 @@ OL,14,Gweiterhin etwas Schneefall, sonst nur
 OL,15,Gganz vereinzelt Schneeschauer.
 OL,16,GTiefsttemperatur zwischen 0 und -5
 OL,17,GGrad. Gl{ttegefahr.
-OL,23,D]G170 <-          ]DPollenflug -> 179
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]G170 <-        ]DN{chster Tag -> 178
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

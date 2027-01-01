@@ -1,42 +1,30 @@
 DE,ZDF HD
-PN,17601
-SC,0001
+PN,17600
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
-OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GAm Freitag (Neujahr) bei zun{chst
-OL,5,Gwechselnder Bew|lkung einzelne Regen-
-OL,6,Goder Schneeregenschauer, im Bergland
-OL,7,GSchneeschauer. Im S}dosten l{ngere
-OL,8,Gsonnige Abschnitte und meist trocken.
-OL,9,GIm Vormittagsverlauf von Westen
-OL,10,Gaufziehende starke Bew|lkung und
-OL,11,Gnachfolgend im Westen, S}dwesten und
-OL,12,Gin der Mitte aufkommende
-OL,13,GNiederschl{ge, teils Schnee, teils
-OL,14,GRegen, im Bergland mitunter kr{ftige
-OL,15,GSchneef{lle, vor allem in Staulagen
-OL,16,Gteilweise Mengen }ber 10 cm binnen
-OL,17,Gweniger Stunden. H|chstwerte 3 bis 9
-OL,18,GGrad.
+OL,1,D]G ZDFtext  ]D     Aussichten
+OL,2,D]G Wetter      Vorhersage Samstag
+OL,3,
+OL,4,GAm Samstag im Osten bedeckt und im
+OL,5,GVormittagsverlauf nordostw{rts
+OL,6,Gabziehende Regen- oder Schneef{lle.
+OL,7,GSonst wechselnd bis stark bew|lkt und
+OL,8,Geinzelne Schnee-, Graupel- oder
+OL,9,GRegenschauer. Am Alpenrand von S}den
+OL,10,Gaufkommender leichter Schneefall. Im
+OL,11,GOsten anfangs noch steife bis
+OL,12,Gst}rmische B|en, im Bergland
+OL,13,GSturmb|en, rasch nachlassend. Sonst
+OL,14,Gschwacher bis m{~iger S}dwest- bis
+OL,15,GWestwind. H|chstwerte 1 bis 7 Grad, in
+OL,16,GHochlagen leichter Frost.  In der
+OL,17,GNacht zum Sonntag viele Wolken und
+OL,18,Ggebietsweise etwas Schnee, im
+OL,19,Gn|rdlichen Tiefland teils auch
+OL,20,GSchneeregen oder Regen. Tiefstwerte +2
+OL,21,Gbis -4 Grad. Gl{ttegefahr.
+OL,22,
 OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
-PN,17602
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Freitag
-OL,4,GAuffrischender Wind aus S}dost bis
-OL,5,GS}d, in der S}dh{lfte am Abend
-OL,6,GS}dweststurm, im Bergland schwerer
-OL,7,GSturm, im Hochschwarzwald und auf
-OL,8,GAlpengipfeln Orkan.  In der Nacht zum
-OL,9,GSamstag verbreitet teils kr{ftige
-OL,10,GNiederschl{ge, in der Nordh{lfte und
-OL,11,Gim Bergland Schnee, im S}den
-OL,12,Gvor}bergehend bis ins h|here Bergland
-OL,13,GRegen. In der S}dh{lfte Sturm, auf den
-OL,14,GBergen Orkan. Tiefstwerte +4 bis -3
-OL,15,GGrad. Gl{ttegefahr!
-OL,23,D]G170 <-]DVorhersage }bermorgen -> 177
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

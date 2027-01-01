@@ -3,7 +3,7 @@ PN,41901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Triathlon     D 1/4
+OL,1,D]G ZDFtext  B]D    Triathlon     D 1/2
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWM-Rennen - Pontevedra/ESP (26.09.)
 OL,5,BOlympische Distanz
@@ -28,25 +28,7 @@ PN,41902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D    Triathlon     D 2/4
-OL,2,D]G  Sport  D]G WM-Rangliste - Frauen
-OL,4,BFrauen
-OL,6,G 1.C.Beaugrand          FRA        5250
-OL,7,G 2.B.Potter             GBR        4764
-OL,8,G 3.G.Taylor-Brown       GBR        4302
-OL,9,C 4.L.Tertsch            GER        4231
-OL,10,G 5.L.Periault           FRA        4113
-OL,11,G 6.T.Mansson            SWE        3879
-OL,12,G 7.J.Lehair             FRA        3601
-OL,13,G 8.T.Spivey             USA        3601
-OL,14,G 9.E.Lombardi           FRA        3205
-OL,15,G10.D.Isakova                       3118
-OL,23,D]G400 <-                    M{nner ->
-PN,41903
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D    Triathlon     D 3/4
+OL,1,D]G ZDFtext  B]D    Triathlon     D 2/2
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWM-Rennen - Pontevedra/ESP (27.09.)
 OL,5,BOlympische Distanz
@@ -68,21 +50,3 @@ OL,20,C47.E.Diener          GER          +7:06
 OL,21,C53.V.Wernz           GER            DNF
 OL,22,C53.T.Hellwig         GER            DNF
 OL,23,D]G400 <-             Gesamtwertung ->
-PN,41904
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D    Triathlon     D 4/4
-OL,2,D]G  Sport  D]G WM-Rangliste - M{nner
-OL,4,BM{nner
-OL,6,G 1.V.Vilaca             POR        5006
-OL,7,G 2.M.Hauser             AUS        4745
-OL,8,G 3.R.Batista            POR        4071
-OL,9,G 4.D.Coninx             FRA        3865
-OL,10,G 5.M.Hidalgo            BRA        3152
-OL,11,G 6.A.Yee                GBR        3089
-OL,12,G 7.A.Gonzalez Garcia    ESP        2771
-OL,13,G 8.L.Willian            AUS        2743
-OL,14,G 9.C.Lehmann            HUN        2495
-OL,15,G10.T.Richard            FRA        2494
-OL,23,D]G400 <-      ]bersicht US/Rad -> 420

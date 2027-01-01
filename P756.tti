@@ -3,23 +3,23 @@ PN,75600
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D      Rallye-WM
-OL,2,D]G  Sport  D]G    WM-Kalender 2026
+OL,2,D]G  Sport  D]G    WM-Kalender 2027
 OL,3,
-OL,4,B               Sieger
-OL,5,BMonte-Carlo   GO.Solberg   SWE/Toyota
-OL,6,BSchweden      GE.Evans     GBR/Toyota
-OL,7,BKenia         GT.Katsuta   JPN/Toyota
-OL,8,BKroatien      GT.Katsuta   JPN/Toyota
-OL,9,BIslas Canar.  GS.Ogier     FRA/Toyota
-OL,10,BPortugal      GT.Neuville  BEL/Hyundai.
-OL,11,BJapan         GE.Evans     GBR/Toyota
-OL,12,BGriechenland  GS.Ogier     FRA/Toyota
-OL,13,BEstland       GS.Pajari    FIN/Toyota .
-OL,14,BFinnland      GS.Pajari    FIN/Toyota .
-OL,15,BParaguay      GS.Pajari    FIN/Toyota .
-OL,16,BChile         GO.Solberg   SWE/Toyota
-OL,17,BItalien       GO.Solberg   SWE/Toyota
-OL,18,
+OL,4,B24.01.GMonte-Carlo
+OL,5,B21.02.GSchweden
+OL,6,B21.03.GKenia
+OL,7,B11.04.GKroatien
+OL,8,B09.05.GIslas Canar.
+OL,9,B06.06.GJapan
+OL,10,B27.06.GGriechenland
+OL,11,B11.07.GItalien
+OL,12,B25.07.GEstland
+OL,13,B01.08.GFinnland
+OL,14,B29.08.GRallye USA
+OL,15,B03.10.GRallye Scho.
+OL,16,B24.10.GParaguay
+OL,17,B07.11.GChile
+OL,18,B27.11.GSaudi-Arabi.
 OL,19,
 OL,20,
 OL,21,

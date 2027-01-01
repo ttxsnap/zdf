@@ -4,11 +4,9 @@ SC,0000
 PS,8260
 PF,9,4
 OL,1,DG@@@@@@]bersicht 6 E@@@@@@@Service     
-OL,2,EEA@@@@@Religion    EEE@@@@@Gewinnzahlen
-OL,3,G@@@@@@@TV-Service  GA@@@@@@ZDFinfo     
-OL,4,GAE@@@@@ZDFneo      GE@@@@@@]bersicht 1 
-OL,5,GF@@@@@@]bersicht 2 GG@@@@@@]bersicht 1 
-OL,6,GGG@@@@@Untertitel  GI@@@@@@]bersicht 2 
-OL,7,H@@@@@@@HB-EM FrauenHC@@@@@@]bersicht 2 
-OL,8,HD@@@@@@]bersicht 3 HHH@@@@@.           
-OL,9,N@@@@@@@UUUUUUUUUUUUO@@@@@@@UUUUUUUUUUUU
+OL,2,EEA@@@@@Religion    G@@@@@@@TV-Service  
+OL,3,GE@@@@@@]bersicht 1 GF@@@@@@]bersicht 2 
+OL,4,GG@@@@@@]bersicht 1 GGG@@@@@Untertitel  
+OL,5,GI@@@@@@]bersicht 2 H@@@@@@@HB-EM Frauen
+OL,6,HC@@@@@@]bersicht 2 HD@@@@@@]bersicht 3 
+OL,7,HHH@@@@@.           O@@@@@@@UUUUUUUUUUUU

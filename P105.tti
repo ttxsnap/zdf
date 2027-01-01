@@ -5,21 +5,21 @@ PS,8240
 OL,1,D]G ZDFtext  G]D        A - Z
 OL,2,D]G Inhalt
 OL,3,
-OL,4,D]GSD               \]GT
-OL,5, Satelliten-         Toto:
-OL,6,  frequenzen ... 725  Auswahlwette . 558
-OL,7, Schlagzeilen .. 111  Ergebniswette  559
-OL,8, SKL ........... 562 TriathlonC*G... 419
-OL,9, Spendenkonten . 890
-OL,10, Sport ......... 200D]GU
-OL,11, Spielfilme .... 747 Untertitel (UT) 777
-OL,12, Ski AlpinC*G... 780 UT-Vorschau ... 749
-OL,13, SkispringenC*G. 775 US-Sport ...... 420
-OL,14,                     UV-Index ...... 180
-OL,15,D]GTD               \
-OL,16, Tennis ........ 430D]GV
-OL,17, Tischtennis ... 414 Volleyball .... 400
-OL,18,
+OL,4,D]GSD               \]GU
+OL,5, Satelliten-         Untertitel (UT) 777
+OL,6,  frequenzen ... 725 UT-Vorschau ... 749
+OL,7, Schlagzeilen .. 111 US-Sport ...... 420
+OL,8, Spendenkonten . 890 UV-Index ...... 180
+OL,9, Sport ......... 200
+OL,10, Spielfilme .... 747D]GV
+OL,11, Ski AlpinC*G... 780 Volleyball .... 400
+OL,12, SkispringenC*G. 775
+OL,13,                    D]GW
+OL,14,D]GTG               \Wetter ........ 170
+OL,15, Tennis ........ 430  Deutschland .. 171
+OL,16, Tischtennis ... 414  Europa ....... 181
+OL,17, TriathlonC*G... 419  Weltwetter ... 182
+OL,18,                     WintersportC*G  770
 OL,19,
 OL,20,
 OL,21,

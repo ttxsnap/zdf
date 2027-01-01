@@ -3,25 +3,25 @@ PN,75900
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D         DTM
-OL,2,D]G  Sport  D]G    WM-Kalender 2026
+OL,2,D]G  Sport  D]G    WM-Kalender 2027
 OL,3,
-OL,4,B               Sieger
-OL,5,BSpielberg     GT.Preining  AUT/Manthey
-OL,6,BSpielberg     CM.Engel     GER/Team Ma.
-OL,7,BZandvoort     GM.Cairoli   ITA/Emil Fr.
-OL,8,BZandvoort     GK.van der . RSA/Schubert
-OL,9,BLausitzring   CB.D|rr      GER/D|rr Mo.
-OL,10,BLausitzring   GM.Cairoli   ITA/Emil Fr.
-OL,11,BNorisring     GN.Thiim     DEN/Comtoyo.
-OL,12,BNorisring     GN.Thiim     DEN/Comtoyo.
-OL,13,BOschersleben  GT.Preining  AUT/Manthey
-OL,14,BOschersleben  CM.Engel     GER/Team Ma.
-OL,15,BN}rburgring   GM.Cairoli   ITA/Emil Fr.
-OL,16,BN}rburgring   CM.Wittmann  GER/Schubert
-OL,17,BSachsenring   CM.Wittmann  GER/Schubert
-OL,18,BSachsenring   CB.D|rr      GER/D|rr Mo.
-OL,19,BHockenheim    GL.Auer      AUT/Team La.
-OL,20,BHockenheim    CM.Engel     GER/Team Ma.
+OL,4,B24.04.GSpielberg   Red Bull Ring
+OL,5,B25.04.GSpielberg   Red Bull Ring
+OL,6,B08.05.GOscherslebenMotorsport Arena Os.
+OL,7,B09.05.GOscherslebenMotorsport Arena Os.
+OL,8,B19.06.GLausitzring Lausitzring
+OL,9,B20.06.GLausitzring Lausitzring
+OL,10,B03.07.GNorisring   Norisring
+OL,11,B04.07.GNorisring   Norisring
+OL,12,B07.08.GZandvoort   Circuit Zandvoort
+OL,13,B08.08.GZandvoort   Circuit Zandvoort
+OL,14,B21.08.GN}rburgring N}rburgring
+OL,15,B22.08.GN}rburgring N}rburgring
+OL,16,B25.09.GSachsenring Sachsenring
+OL,17,B26.09.GSachsenring Sachsenring
+OL,18,B09.10.GHockenheim  Hockenheimring
+OL,19,B10.10.GHockenheim  Hockenheimring
+OL,20,
 OL,21,
 OL,22,
 OL,23,D]G750 <-         Motorsport II -> 760

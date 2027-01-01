@@ -6,14 +6,14 @@ OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NBA - Ergebnisse
 OL,3,B31.12.
 OL,4,GCharl.Hornets -GS.Antonio Sp.  G 93:115
-OL,5,GCleveland C.  -GL.A.Clippers   E135:123
+OL,5,GCleveland C.  -GL.A.Clippers   G135:123
 OL,6,GAtlanta Hawks -GMilwauk.Bucks  G128:111
-OL,7,GIndiana Pac.  -GOrlando Magic  E101:131
-OL,8,GMinn.Timberw. -GDenver Nugge.  E 53:53
-OL,9,GSacramento K. -GBrooklyn Nets
-OL,10,GN.Orleans P.  -GL.A.Lakers
-OL,11,GOklahoma Th.  -GMiami Heat
-OL,12,GPhoenix Suns  -GN.Y.Knicks
+OL,7,GIndiana Pac.  -GOrlando Magic  G110:135
+OL,8,GMinn.Timberw. -GDenver Nugge.  G114:123
+OL,9,GSacramento K. -GBrooklyn Nets  G105:129
+OL,10,GN.Orleans P.  -GL.A.Lakers     G111:116
+OL,11,GOklahoma Th.  -GMiami Heat     G114:109
+OL,12,GPhoenix Suns  -GN.Y.Knicks     E100:88
 OL,13,B01.01.
 OL,14,GWashington W. -GS.Antonio Sp.
 OL,15,GToronto Rapt. -GL.A.Clippers
@@ -22,4 +22,5 @@ OL,17,GMilwauk.Bucks -GPhilad.76ers
 OL,18,GHouston Rock. -GDallas Mavs
 OL,19,GUtah Jazz     -GBoston Celt.
 OL,23,D]G420 <-              Tabellen -> 422
+OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

@@ -4,36 +4,34 @@ SC,0001
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 1/2
-OL,2,D]G  Sport  D]G     Kalender 2026
-OL,3,B    Moto3       Moto2       MotoGP
-OL,4,BTHABD.Almansa  GM.Gonzalez BM.Bezzecchi
-OL,5,BBRABM.Quiles   GD.Holgado  BM.Bezzecchi
-OL,6,BUSABG.Pini     GS.Agius    BM.Bezzecchi
-OL,7,BESPBM.Quiles   GS.Agius    BA.Marquez
-OL,8,BFRABM.Quiles   GI.Guevara  BJ.Martin
-OL,9,BESPBM.Quiles   GM.Gonzalez BF.Di Giann.
-OL,10,BITABB.Uriarte  GM.Gonzalez BM.Bezzecchi
-OL,11,BHUNBM.Quiles   GM.Gonzalez BM.Marquez
-OL,12,BCZEBH.Danish   GI.Ortola   BM.Marquez
-OL,13,BNEDBM.Quiles   GD.Alonso   BA.Ogura
-OL,14,BGERBB.Uriarte  GI.Ortola   BM.Marquez
-OL,15,BENGBD.Almansa  GF.Salac    BR.Fernandez
-OL,16,BESPBM.Quiles   GA.Lopez    BM.Marquez
-OL,17,BITABM.Quiles   GM.Gonzalez BM.Marquez
-OL,18,BAUTBM.Quiles   GI.Guevara  BP.Acosta
-OL,19,BJPNBD.Almansa  GI.Guevara  BM.Marquez
-OL,20,BIDNBM.Quiles   GI.Guevara  BM.Bezzecchi
-OL,21,BAUSB.          G.          B.
-OL,22,BMASBM.Quiles   GD.Alonso   BM.Marquez
+OL,2,D]G  Sport  D]G     Kalender 2027
+OL,3,B07.03.GBuriram/Thailand
+OL,4,B14.03.GDoha/Katar
+OL,5,B04.04.GGoiania, GO/Brasilien
+OL,6,B11.04.GTermas de Rio Hondo./Argentinien
+OL,7,B25.04.GAustin, TX/USA
+OL,8,B09.05.GJerez de la Frontera/Spanien
+OL,9,B16.05.GLe Mans/Frankreich
+OL,10,B30.05.GScarperia Firenze/Italien
+OL,11,B13.06.GBarcelona/Spanien
+OL,12,B27.06.GAssen/Niederlande
+OL,13,B11.07.GHohenstein-Ernstthal/Deutschland
+OL,14,B18.07.GBrno/Tschechien
+OL,15,B15.08.GSilverstone/England
+OL,16,B29.08.GSpielberg/\sterreich
+OL,17,B12.09.GMisano Adriatico/Italien
+OL,18,B19.09.GAlcaniz/Spanien
+OL,19,B03.10.GPortimao/Portugal
+OL,20,B17.10.GMotegi/Japan
+OL,21,B24.10.GSepang/Malaysia
+OL,22,B31.10.GMandalika/Indonesien
 OL,23,D]G760 <-                    weiter ->
 PN,76702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Motorrad-WM    D 2/2
-OL,2,D]G  Sport  D]G     Kalender 2026
-OL,3,B    Moto3       Moto2       MotoGP
-OL,4,BQATBD.Almansa  GD.Holgado  BM.Bezzecchi
-OL,5,BPORBM.Quiles   GD.Munoz    BM.Bezzecchi
-OL,6,BESPBD.Almansa  GS.Agius    BR.Fernandez
+OL,2,D]G  Sport  D]G     Kalender 2027
+OL,3,B14.11.GPhillip Island/Australien
+OL,4,B28.11.GValencia/Spanien
 OL,23,D]G760 <-              Formel E -> 768

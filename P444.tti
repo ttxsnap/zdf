@@ -7,18 +7,18 @@ OL,2,D]G Programm
 OL,3,
 OL,4,CMarktanteileG30.12.2026Cin Prozent ab
 OL,5,Cdrei Jahren
-OL,6,C               Tag      Monat    Jahr
-OL,7,FZDF .......... 14,6     14,7     15,4
-OL,8, ARD .......... 14,1     12,5     12,9
-OL,9, RTL ..........  6,0      7,3      7,7
-OL,10, SAT1 .........  3,7      4,5      4,5
-OL,11, PRO7 .........  2,5      2,6      2,5
-OL,12, VOX ..........  4,4      4,4      4,2
+OL,6,                       CTag   Monat Jahr
+OL,7,FZDF .................. 14,6  14,7  15,4
+OL,8, ARD .................. 14,1  12,5  12,9
+OL,9, RTL ..................  6,0   7,3   7,7
+OL,10, SAT1 .................  3,7   4,5   4,5
+OL,11, PRO7 .................  2,5   2,6   2,5
+OL,12, VOX ..................  4,4   4,4   4,2
 OL,13,
-OL,14,FZDFneo .......  3,1      2,6      2,8
-OL,15,FZDFinfo ......  1,8      1,8      1,7
+OL,14,Fneo von ARD und ZDF ..  3,1   2,6   2,8
+OL,15,FINFO von ARD und ZDF .  1,8   1,8   1,7
 OL,16,
-OL,17,GTop 10 ZDF & Top 5 ZDFneo & ZDFinfoC445
+OL,17,GTop 10 ZDF & Top 5 neo und INFO ...C445
 OL,18, Marktanteile Vormittag ............C446
 OL,19,GMarktanteile Nachmittag ...........C447
 OL,20, Marktanteile Abend ................C448

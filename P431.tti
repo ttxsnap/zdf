@@ -1,0 +1,49 @@
+DE,ZDF HD
+PN,43101
+SC,0001
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 1/2
+OL,2,D]G  Sport  D]G     ATP - Brisbane
+OL,4,B1.Runde
+OL,6,CA.Zverev      GER -
+OL,7,GA.Vallejo     PAR
+OL,8,B               -
+OL,9,B
+OL,10,G               -
+OL,11,G
+OL,12,BU.Humbert     FRA -
+OL,13,BI.Buse        PER
+OL,14,GT.Fritz       USA -
+OL,15,GA.Popyrin     AUS
+OL,16,CD.Dedura      GER -
+OL,17,BJ.Faria       POR
+OL,18,GQ.Halys       FRA -
+OL,19,GA.Rinderknech FRA
+OL,20,BT.Machac      CZE -
+OL,21,BL.Tien        USA
+OL,23,D]G430 <-                    weiter ->
+PN,43102
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 2/2
+OL,2,D]G  Sport  D]G     ATP - Brisbane
+OL,4,B1.Runde
+OL,6,G               -
+OL,7,G
+OL,8,B               -
+OL,9,B
+OL,10,GF.Diaz Acosta ARG -
+OL,11,GA.Mannarino   FRA
+OL,12,BT.Tirante     ARG -
+OL,13,BA.de Minaur   AUS
+OL,14,GB.Nakashima   USA -
+OL,15,GJ.Duckworth   AUS
+OL,16,BN.Borges      POR -
+OL,17,BS.Baez        ARG
+OL,18,G               -
+OL,19,G
+OL,20,BD.Shapovalov  CAN -
+OL,21,BD.Medvedev
+OL,23,D]G430 <-            Tennis WTA -> 434
