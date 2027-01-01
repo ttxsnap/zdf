@@ -3,7 +3,7 @@ PN,71601
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 1/2
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/2
 OL,2,D]GZDFvision  Freitag, 1. Januar
 OL,4, 05:05  Jackass Presents: Bad Grandpa
 OL,5,        USA/2013C2K
@@ -26,7 +26,7 @@ PN,71602
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 2/2
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/2
 OL,2,D]GZDFvision  Freitag, 1. Januar
 OL,4, 13:10  Ghosts (5)
 OL,5,        Verfluchte HochzeitCUT

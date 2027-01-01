@@ -3,7 +3,7 @@ PN,71901
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 1/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/4
 OL,2,D]GZDFvision  Sonntag, 3. Januar
 OL,4, 03:40  Greenland
 OL,5,        USA/2020CUT 5.1
@@ -26,7 +26,7 @@ PN,71902
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 2/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/4
 OL,2,D]GZDFvision  Sonntag, 3. Januar
 OL,4, 11:15  Terra X
 OL,5,        Die Geschichte der Deutschen
@@ -48,7 +48,7 @@ PN,71903
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 3/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/4
 OL,2,D]GZDFvision  Sonntag, 3. Januar
 OL,4, 14:55  Feuer & Flamme (5)CUT
 OL,5,C15:40  Feuer & Flamme (6) UT
@@ -72,7 +72,7 @@ PN,71904
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 4/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 4/4
 OL,2,D]GZDFvision  Sonntag, 3. Januar
 OL,4, 21:50  Tatort: Im Nebel
 OL,5,        Fernsehfilm Deutschland 2027CUT

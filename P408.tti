@@ -9,17 +9,15 @@ OL,4,B7.Spieltag
 OL,6,BMontag, 4.Januar
 OL,7,GTrier         -GM}nchen      B20:00 Uhr
 OL,9,B14.Spieltag
-OL,11,BMontag, 28.Dezember
-OL,12,GM}nchen       -GLudwigsburg    G 96:90
-OL,13,BDienstag, 29.Dezember
-OL,14,GTrier         -GMitteld.BC     G106:84
-OL,15,GW}rzburg      -GJena           G 83:85
-OL,16,BMittwoch, 30.Dezember
-OL,17,GBraunschweig  -GHamburg        G 74:91
-OL,18,GBonn          -GHagen          G 90:74
-OL,19,GVechta        -GOldenburg      G105:86
-OL,20,BDonnerstag, 31.Dezember
-OL,21,GALBA Berlin   -GRostock        G 86:97
+OL,11,BDienstag, 29.Dezember
+OL,12,GTrier         -GMitteld.BC     G106:84
+OL,13,GW}rzburg      -GJena           G 83:85
+OL,14,BMittwoch, 30.Dezember
+OL,15,GBraunschweig  -GHamburg        G 74:91
+OL,16,GBonn          -GHagen          G 90:74
+OL,17,GVechta        -GOldenburg      G105:86
+OL,18,BDonnerstag, 31.Dezember
+OL,19,GALBA Berlin   -GRostock        G 86:97
 OL,23,D]G400 <-                    weiter ->
 PN,40802
 SC,0002

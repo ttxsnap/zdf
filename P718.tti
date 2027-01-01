@@ -3,7 +3,7 @@ PN,71801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 1/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 1/4
 OL,2,D]GZDFvision  Samstag, 2. Januar
 OL,4, 05:30  Liebe. Jetzt! Christmas Edition
 OL,5,        Happy New Year
@@ -26,7 +26,7 @@ PN,71802
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 2/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 2/4
 OL,2,D]GZDFvision  Samstag, 2. Januar
 OL,4, 12:05  Terra X
 OL,5,        Buschflieger - Abenteuer am
@@ -50,7 +50,7 @@ PN,71803
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 3/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 3/4
 OL,2,D]GZDFvision  Samstag, 2. Januar
 OL,4, 15:00  Feuer & Flamme (1)CUT
 OL,5,C15:45  Feuer & Flamme (2) UT
@@ -71,7 +71,7 @@ PN,71804
 SC,0004
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDG 4/4
+OL,1,D]G ZDFtext  A]G       zdf_neo    G 4/4
 OL,2,D]GZDFvision  Samstag, 2. Januar
 OL,4, 20:15  White House Down
 OL,5,        USA/2013CUT 5.1 2K
