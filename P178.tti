@@ -1,35 +1,30 @@
 DE,ZDF HD
-PN,17801
-SC,0001
+PN,17800
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,1,D]G ZDFtext  ]D     Aussichten
 OL,2,D]G Wetter      Vorhersage Dienstag
+OL,3,
 OL,4,GAm Dienstag zun{chst meist
-OL,5,Gaufgelockert. Im Laufe des Nachmittags
-OL,6,Gim Westen Bew|lkungsverdichtung und
+OL,5,Gaufgelockert. Im Laufe des Vormittags
+OL,6,Gvon Westen Bew|lkungsverdichtung und
 OL,7,Gnachfolgend zum Abend im {u~ersten
-OL,8,GWesten aus dichten Wolken etwas Regen,
-OL,9,Gim Bergland Schnee. H|chstwerte 0 bis
-OL,10,G5 Grad, im Bergland leichter
-OL,11,GDauerfrost. Schwacher, im Westen und
-OL,12,GNorden m{~iger Wind aus S}d, im
-OL,13,GS}dosten und Osten anfangs aus West.
-OL,14,GAn der Nordsee und in Gipfellagen
-OL,15,Gsteife bis st}rmische B|en.  In der
-OL,16,GNacht zum Mittwoch von West nach Ost
-OL,17,GWolkenverdichtung und in der
-OL,18,GWesth{lfte gebietsweise Regen, teils
-OL,19,Ggefrierend, vor allem im Bergland
-OL,20,Ganfangs auch kurzzeitig Schnee.
+OL,8,GWesten etwas Regen, im Bergland
+OL,9,GSchnee. H|chstwerte 0 bis 5 Grad, im
+OL,10,GBergland leichter Dauerfrost.
+OL,11,GSchwacher, im Westen und Norden
+OL,12,Gm{~iger Wind aus S}d, im S}dosten und
+OL,13,GOsten anfangs aus West. An der Nordsee
+OL,14,Gund in Gipfellagen steife bis
+OL,15,Gst}rmische B|en.  In der Nacht zum
+OL,16,GMittwoch meist bedeckt und in der
+OL,17,GWesth{lfte gebietsweise Regen, teils
+OL,18,Ggefrierend, insbesondere im Bergland
+OL,19,Ganfangs auch als Schnee. Tiefstwerte
+OL,20,G+3 bis -5 Grad, am Alpenrand und im
+OL,21,GBayerwald bis -7 Grad. Gl{ttegefahr.
+OL,22,
 OL,23,D]G170 <-          ]DPollenflug -> 179
-PN,17802
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
-OL,2,D]G Wetter      Vorhersage Dienstag
-OL,4,GTiefstwerte +3 bis -5 Grad, am
-OL,5,GAlpenrand und im Bayerwald bis -7
-OL,6,GGrad.
-OL,23,D]G170 <-          ]DPollenflug -> 179
+OL,24,
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF

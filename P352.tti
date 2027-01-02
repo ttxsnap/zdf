@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,35200
-SC,0000
+PN,35201
+SC,0001
 PS,8240
-OL,1,D] GZDFtext  A]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,
-OL,4, 17:35 ZDF.reportage
-OL,5,       Winter auf der Zugspitze ....G373
-OL,6,       Wenn der Berg erwachtCUT
-OL,7,F18:05 SOKO Linz ...................F374
-OL,8,      FDie UnsichtbarenCUT AD
-OL,9, 19:00 heuteCUTG....................G375
-OL,10,F19:20 WetterCUT
-OL,11, 19:25 Lena Lorenz - L}genbaby (2)  G376
-OL,12,       Familienserie D/2023CUT AD
-OL,13,F20:15 Ein starkes Team - Der K|nig vom
-OL,14,      FPrenzlauer Berg .............F377
-OL,15,      FKrimireihe D/2026CUT AD
-OL,16, 21:45 Erzgebirgskrimi - Wintermord G378
-OL,17,       Krimi D/2025CUT AD
-OL,18,F23:15 heute journal ...............F379
-OL,19,      FWetterCUT
-OL,20,
-OL,21,
-OL,22,
-OL,23,D]G300 <-       A]Gab 23:30 Uhr -> 353G
-OL,24,
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,4, 19:10 Backstage - Wilsberg ........G375
+OL,5,       Die Menschen hinter den F{llenCUT
+OL,6,F19:30 Terra X
+OL,7,      FDie gro~en Fragen ...........F376
+OL,8,      FWer bin ich?CUT AD
+OL,9, 20:15 Rosamunde Pilcher: F}r immer
+OL,10,       verborgen in Merren Cove ....G377
+OL,11,       Nach der Kurzgeschichte "Ghosts
+OL,12,       of the Past"
+OL,13,       Liebesfilm D/2026CUT AD
+OL,14,F21:45 heute journal ...............F378
+OL,15,      FWetterCUT
+OL,16, 22:15 Inspector Barnaby ...........G379
+OL,17,       Der Kuckuck ruft zum Tod
+OL,18,       Krimireihe GB/2025CUT AD 5.1 2K
+OL,23,D]G300 <-       A]Gab 23:45 Uhr -> 352/2
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D] GZDFtext  A]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,4, 23:45 Terra X History
+OL,5,       Crime Ladies - B|se FrauenCUTG380
+OL,6,F00:30 ZDFheuteCUT
+OL,7, 00:35 Terra X History
+OL,8,       Most wanted. Geld, Gier,
+OL,9,       Gr|~enwahn.CUTG..............G381
+OL,10,F01:20 Terra X History
+OL,11,      FM|rderische Stars ...........F382
+OL,12,      FReich, ber}hmt und kriminellCUT
+OL,13, 02:05 Terra X History
+OL,14,       Gesetzlos - Die gro~en Verbrechen
+OL,15,       der NachkriegszeitCUTG.......G383
+OL,16,F02:50 Terra X History
+OL,17,      FDas gro~e Grauen - Deutsche
+OL,18,      FSerienm|rderCUTF.............F384
+OL,23,D]G300 <-       A]Gab 03:35 Uhr -> 353G
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@vdHQOh

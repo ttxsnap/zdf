@@ -1,43 +1,31 @@
 DE,ZDF HD
-PN,35501
-SC,0001
+PN,35500
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  05:55 - 06:20 Uhr          EXVPSX0555G
-OL,5,FFMalory TowersCUT 5.1
-OL,7, Als ein Paket mit einem Ballkleid in
-OL,8, "Malory Towers" eintrifft, sind alle
-OL,9, M{dchen neugierig, welche Sch}lerin zur
-OL,10, neuen Deb}tantin auserkoren wurde. Dar-
-OL,11, rell und Gwen gehen auf Spurensuche.
-OL,13,FAls Darrell erf{hrt, dass Vertrauens-
-OL,14,Fsch}lerin Pamela die neue Deb}tantin
-OL,15,Fist und die Schule verlassen wird, ver-
-OL,16,Fsucht sie, Pamela von ihren Pl{nen ab-
-OL,17,Fzubringen. Nach einem Streit erkennt
-OL,18,FDarrell, dass nicht alle M{dchen eigen-
-OL,19,Fst{ndige Lebenswege begehen k|nnen.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  05:40 - 06:00 Uhr          EXVPSX0540G
+OL,5,FFBares f}r Rares - Lieblingsst}cke
+OL,6,FFDie Tr|del-Show mit Horst LichterCUT
+OL,7,
+OL,8, Horst Lichter, seine Experten und H{nd-
+OL,9, ler pr{sentieren und kommentieren ihre
+OL,10, "Lieblingsst}cke" aus den vergangenen
+OL,11, Sendungen.
+OL,12,
+OL,13,FOb antikes Rollsiegel oder skurriler
+OL,14,FSperrm}llfund: Die drei Experten von
+OL,15,F"Bares f}r Rares" bewerten alle Objekte
+OL,16,Fmit Sachverstand und Liebe zum Detail.
+OL,17,FDie sch|nsten und skurrilsten Exponate
+OL,18,Fstellen sie jetzt noch einmal vor.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35502
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  05:55 - 06:20 Uhr          EXVPSX0555G
-OL,5,FFMalory TowersCUT 5.1
-OL,7, Darrell Rivers .... Ella Bright
-OL,8, Miss Potts ........ Imali Perera
-OL,9, Alicia Johns ...... Zoey Siewert
-OL,10, Irene ............. Natasha Raphael
-OL,11, Sally Hope ........ Sienna Arif-Knights
-OL,12, Gwendoline M. Lacey Danya Griver
-OL,14,FRegie: Bruce McDonald
-OL,15,FBuch/Autor: Richie Conroy, Sasha Hails
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

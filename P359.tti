@@ -1,31 +1,41 @@
 DE,ZDF HD
-PN,35900
-SC,0000
+PN,35901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  06:50 - 07:05 Uhr          EXVPSX0650G
-OL,5,FFMeine Freundin ConniCUT
-OL,6,
-OL,7, Conni findet im Garten einen kleinen
-OL,8, Kater, der sich ins Haus schleicht und
-OL,9, versteckt. Conni nennt das K{tzchen Ka-
-OL,10, ter Mau und m|chte es am liebsten als
-OL,11, Haustier behalten.
-OL,12,
-OL,13,FMama und Papa sind skeptisch. Conni
-OL,14,Fverspricht, Verantwortung zu }bernehmen
-OL,15,Fund gut f}r Mau zu sorgen. Die Eltern
-OL,16,Flassen sich }berzeugen. Conni ist }ber-
-OL,17,Fgl}cklich. Gemeinsam mit Mau gehen sie
-OL,18,Fzum Tierarzt, und mit Opas Hilfe baut
-OL,19,FConni Mau einen Katzenbaum.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  06:25 - 06:40 Uhr          EXVPSX0625G
+OL,5,FFZoggCUT 5.1
+OL,7, Als Zogg, Perle und Schlagedrein bei
+OL,8, Mara in der Bucht sind, h|ren sie, wie
+OL,9, Mara sie beschreibt: Schlagedrein, der
+OL,10, dramatische Arzt, Zogg, der Einf}hlsa-
+OL,11, me, Perle, die vern}nftige [rztin.
+OL,13,FDas mag Perle nicht h|ren. Sie nimmt
+OL,14,FMara mit zu den Patienten und sorgt da-
+OL,15,Fbei f}r viel Spa~. Sie vernachl{ssigt
+OL,16,Fdabei aber ihre Pflicht als [rztin. Als
+OL,17,Fsich dadurch jede Behandlung zum
+OL,18,FSchlechteren wendet, sieht Perle ein,
+OL,19,Fdass auch Vernunft sinnvoll sein kann.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  06:25 - 06:40 Uhr          EXVPSX0625G
+OL,5,FFZoggCUT 5.1
+OL,7,FRegie: Sarah Scrimgeour, Vicki Haworth
+OL,8,FBuch/Autor: Matt Baker, Tasha Dhanraj
+OL,9,FSchnitt: Jamie Harris, Steven Bloomer
+OL,10,FMusik: Nathan Klein, Rene Aubry, Harry
+OL,11,FBrokensha
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@rdLYrr

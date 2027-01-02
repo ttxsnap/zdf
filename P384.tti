@@ -1,48 +1,31 @@
 DE,ZDF HD
-PN,38401
-SC,0001
+PN,38400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X030127Xss
-OL,4,  03:15 - 04:00 Uhr          EXVPSX0315G
-OL,5,FFNorth Shore - Tod in Sydney
-OL,6,FFSophies LaptopCUT AD 5.1 2K
-OL,8, Erica }bergibt Max den Laptop von So-
-OL,9, phie, auf dem brisante Informationen
-OL,10, enthalten sein sollen. Die Ermittler
-OL,11, sto~en auf ein kompliziertes Firmenge-
-OL,12, flecht des Unternehmers Lloyd Macklin.
-OL,14,FSophie hatte f}r Lloyd, der auch der
-OL,15,FVater ihres Freundes Tom ist, als Prak-
-OL,16,Ftikantin gearbeitet. Wusste sie zu
-OL,17,Fviel? Meg und Max suchen Marjorie Ab-
-OL,18,Fbott auf, die angeblich im Vorstand al-
-OL,19,Fler Firmen des Unternehmers sitzt. Doch
-OL,20,Fdas stimmt nur auf dem Papier.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X040127Xss
+OL,4,  02:50 - 03:35 Uhr          EXVPSX0250G
+OL,5,FFTerra X History
+OL,6,FFDas gro~e Grauen - Deutsche
+OL,7,FFSerienm|rderCUT
+OL,8,
+OL,9, Ob "St. Pauli-Killer", "Ruhrkannibale"
+OL,10, oder "Todesmutter": Serienm|rder lassen
+OL,11, die Menschen erschaudern. Ihr realer
+OL,12, Horror besch{ftigt Fahnder ebenso wie
+OL,13, Autoren von Filmen und Romanen.
+OL,14,
+OL,15,FFilmreif ist auch die Geschichte von
+OL,16,FFritz Haarmann: In Hannover t|tet er in
+OL,17,Fden 1920er-Jahren 24 junge M{nner und
+OL,18,Fzerteilt anschlie~end ihre Leichen. Der
+OL,19,Fgruselige Fall liefert die Vorlage f}r
+OL,20,FFritz Langs Film "M - eine Stadt sucht
+OL,21,Feinen M|rder".
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,38402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X030127Xss
-OL,4,  03:15 - 04:00 Uhr          EXVPSX0315G
-OL,5,FFNorth Shore - Tod in Sydney
-OL,6,FFSophies LaptopCUT AD 5.1 2K
-OL,8, DS Max Drummond ... John Bradley
-OL,9, Abigail Crawford .. Joanne Froggatt
-OL,10, DS Meg Driscoll ... Kirsty Sturgess
-OL,11, Simon Chalcott .... Dan Spielman
-OL,12, Lloyd Macklin ..... Rob Carlton
-OL,13, Greg Hardy ........ Matt Passmore
-OL,15,FRegie: Gregor Jordan
-OL,16,FBuch/Autor: Mike Bullen, Marcia Gardner
-OL,17,FKamera: Geoffrey Hall
-OL,18,FSchnitt: Nicole La Macchia
-OL,19,FMusik: Stephen Rae
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@|dJUOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

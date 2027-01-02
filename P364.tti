@@ -1,31 +1,39 @@
 DE,ZDF HD
-PN,36400
-SC,0000
+PN,36401
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  08:20 - 08:35 Uhr          EXVPSX0820G
-OL,5,FFRobin Hood - Schlitzohr von Sherwood
-OL,6,CCUT 5.1
-OL,7,
-OL,8, Marian ist zum Gro~en Rat der Lords
-OL,9, eingeladen und soll dort sprechen. Sie
-OL,10, hat einige neue Ideen, die Prinz John
-OL,11, }berhaupt nicht gefallen. Pl|tzlich
-OL,12, wird ein Anschlag auf Marian ver}bt.
-OL,13,
-OL,14,FPrinz John }berschl{gt sich in Sorge um
-OL,15,Fdie Cousine und besteht darauf, an Ma-
-OL,16,Frians Stelle zum Gro~en Rat zu fahren.
-OL,17,FMarian wird zu ihrer Sicherheit einge-
-OL,18,Fsperrt. Scarlett gelingt es, sie zu be-
-OL,19,Ffreien. Mit Robins Hilfe machen sich
-OL,20,Fdie M{dchen auf den Weg zum Gro~en Rat.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  08:10 - 08:35 Uhr          EXVPSX0810G
+OL,5,FFL|wenzahnCUT AD
+OL,7, Die M}llabfuhr streikt. Die Tonnen
+OL,8, quellen }ber, es stinkt erb{rmlich.
+OL,9, Fritz Fuchs wei~ Abhilfe: einfach mal
+OL,10, keinen M}ll produzieren. Das kann doch
+OL,11, nicht so schwer sein. Oder?
+OL,13,FNiemals schafft Fritz das, wettet Nach-
+OL,14,Fbar Paschulke. Sieben ungew|hnliche Ta-
+OL,15,Fge warten so auf Fritz: Was kann er
+OL,16,F}berhaupt noch einkaufen, was passiert
+OL,17,Fmit der Hundefutterdose, der leeren
+OL,18,FPET-Flasche und der kaputten Kaffeema-
+OL,19,Fschine? Fritz muss kreativ werden.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36402
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  08:10 - 08:35 Uhr          EXVPSX0810G
+OL,5,FFL|wenzahnCUT AD
+OL,7, Fritz Fuchs ....... Guido Hammesfahr
+OL,8, Nachbar Paschulke . Helmut Krauss
+OL,10,FRegie: Klaus Gietinger
+OL,11,FBuch/Autor: J}rgen Michel, Marc Meyer
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

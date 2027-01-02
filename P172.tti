@@ -3,24 +3,24 @@ PN,17200
 SC,0000
 PS,8240
 OL,1,D]G ZDFtext  ]DDeutschland Vorhersage
-OL,2,D]G Wetter     Sa 02.01.27 05:00 Uhr
+OL,2,D]G Wetter     Sa 02.01.27 11:00 Uhr
 OL,3,
-OL,4,FWetter heute Nachmittag und H|chstwerte
+OL,4,FWetter heute Nacht und Tiefstwerte
 OL,5,
-OL,6,                    GNorden    1` -   7`
-OL,7,Z^V    l|4 0 Vh0    GOsten     0` -   5`
-OL,8,Z^V    zV}V|~=    GS}den     1` -   6`
-OL,9,Z^V "oVVVVVVVVV4   GWesten    1` -   6`
+OL,6,                    GNorden   -1` -   6`
+OL,7,Z^V    l|4 0 Vh0    GOsten    -1` -   3`
+OL,8,Z^V    zR}V|~=    GS}den     0` -   3`
+OL,9,Z^V "oVVVVVVVVV4   GWesten    0` -   4`
 OL,10,Z^V  ~VVVVVVVVV1
-OL,11,Z^V bVVVVVVVVVV}  _V|GSchneeschauer,
-OL,12,Z^Vh~VVVVVVVVVVV0    GRegenschauer,
-OL,13,Z^VzVVVVVVRRRVV?5    GSchneefall
-OL,14,Z^VkVVVVVVVVV/' ! _R|Gwolkig
-OL,15,Z^V*VVVVVVRV}
-OL,16,Z^V"RVRVVVVVVt0
-OL,17,Z^V   VRVVVVVV}
-OL,18,Z^R  `VVVVVVV?%
-OL,19,Z^R  j/VVVV/o0
+OL,11,Z^R bVVRVVVVVVV}  _V|GRegenschauer,
+OL,12,Z^Rh~VVVVRRVVVVR0    GSchneefall,
+OL,13,Z^RzVVVVVRRRVRV?5    GSchneeregen
+OL,14,Z^VkVRVVVVVVV/' ! _R|Gwolkig
+OL,15,Z^V*VVVVVVRR}
+OL,16,Z^V"RVVVVVVRRt0
+OL,17,Z^V   VRVVVVRV}
+OL,18,Z^V  `VVVVVVV?%
+OL,19,Z^V  j/VVVV/o0
 OL,20,Z^V      "!
 OL,21,
 OL,22,

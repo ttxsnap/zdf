@@ -1,31 +1,40 @@
 DE,ZDF HD
-PN,36800
-SC,0000
+PN,36801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  09:25 - 09:50 Uhr          EXVPSX0925G
-OL,5,FFBibi und TinaCUT
-OL,6,
-OL,7, Weil Bibi in Neustadt schon Ferien hat,
-OL,8, kann sie Tina und Alexander am letzten
-OL,9, Schultag in die Schule in Falkenstein
-OL,10, begleiten - mit den Pferden. Aber Leh-
-OL,11, rer Kr{hwinkel hat Angst vor Pferden.
-OL,12,
-OL,13,FUm dem Lehrer seine Angst zu nehmen,
-OL,14,Fhext Bibi Sabrina ins Klassenzimmer.
-OL,15,FAu~erdem hext sie ihm eine Pferdem{hne
-OL,16,Fund das Wiehern an. Dummerweise kann
-OL,17,Fsie den letzten Hexspruch nicht r}ck-
-OL,18,Fg{ngig machen und muss dem wiehernden
-OL,19,FLehrer helfen, sich zu verstecken.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  11:15 - 15:35 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT 5.1
+OL,7,P00000FBiathlon-Weltcup
+OL,8,      F10 km Sprint M{nner
+OL,9,       ]bertragung aus
+OL,10,       Pokljuka/Slowenien
+OL,12,C13:00FAlpiner Ski-Weltcup
+OL,13,      FSlalom M{nner, 2. Lauf
+OL,14,       ]bertragung aus
+OL,15,       Kranjska Gora/Slowenien
+OL,17,C14:05FBiathlon-Weltcup
+OL,18,      F7,5 km Sprint Frauen
+OL,19,       ]bertragung aus
+OL,20,       Pokljuka/Slowenien
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@rdEKOh
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,36802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  11:15 - 15:35 Uhr          EXVPSX1115G
+OL,5,FFZDFsportstudio liveCUT 5.1
+OL,7, Alpiner Ski-Weltcup bei ZDFsportstu-
+OL,8, dio.de: Slalom M{nner, 1. Lauf aus
+OL,9, Kranjska Gora/Slowenien mit Kommentator
+OL,10, Fabian Meseberg und Co-Kommentator Mar-
+OL,11, co B}chel ab 10.00 Uhr im Livestream
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

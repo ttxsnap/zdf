@@ -1,42 +1,31 @@
 DE,ZDF HD
-PN,30701
-SC,0001
+PN,30700
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  08:45 - 10:10 Uhr          EXVPSX0845G
-OL,5,FFMichel muss mehr M{nnchen machenCUT AD
-OL,7, Michel lebt mit seinen Eltern, der
-OL,8, Kr|sa-Maja, der Magd Lina und Alfred,
-OL,9, dem Knecht, der sein besonderer Freund
-OL,10, ist, auf dem Katthult-Hof im schwedi-
-OL,11, schen L|nneberga.
-OL,13,FEigentlich will Michel lieb und artig
-OL,14,Fsein, aber das gelingt nicht immer. Mal
-OL,15,Fist es ein Ungeschick, mal ein dummer
-OL,16,FZufall, meistens aber Michels unge-
-OL,17,Fbremste Neugier. Zur Strafe sperrt ihn
-OL,18,Fder Vater dann in den Schuppen, wo Mi-
-OL,19,Fchel eifrig Holzm{nnchen schnitzt.
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  06:20 - 06:30 Uhr          EXVPSX0620G
+OL,5,FFPetronella ApfelmusCUT
+OL,6,
+OL,7, Petronella Apfelmus ist eine Apfelhexe,
+OL,8, die mit einer Schar von magischen
+OL,9, Freunden in einem Garten wohnt. Und nur
+OL,10, die Nachbars-Zwillinge Lea und Luis
+OL,11, kennen das Geheimnis dieses Gartens.
+OL,12,
+OL,13,FLea und Luis lernen eine zauberhafte
+OL,14,FWelt kennen. Nicht so zauberhaft nett
+OL,15,Fist die Oberhexe Pestilla. Sie findet,
+OL,16,Fdass Menschenkinder in der Zauberwelt
+OL,17,Fnichts verloren haben. Und ausgerechnet
+OL,18,FLuis macht bei einem Testflug den Besen
+OL,19,Fder Oberhexe kaputt.
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30702
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  08:45 - 10:10 Uhr          EXVPSX0845G
-OL,5,FFMichel muss mehr M{nnchen machenCUT AD
-OL,7, Michel ............ Jan Ohlsson
-OL,8, Ida ............... Lena Wisborg
-OL,9, Vater Anton ....... Allan Edwall
-OL,10, Mutter Alma ....... Emy Storm
-OL,11, Alfred ............ Bj|rn Gustafson
-OL,12, Lina .............. Maud Hansson
-OL,14,FRegie: Olle Hellbom
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

@@ -1,31 +1,42 @@
 DE,ZDF HD
-PN,35800
-SC,0000
+PN,35801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  06:40 - 06:50 Uhr          EXVPSX0640G
-OL,5,FFMeine Freundin ConniCUT
-OL,6,
-OL,7, Conni w}nscht sich ein eigenes Fahrrad,
-OL,8, denn mit ihrem Roller ist Conni nur
-OL,9, halb so schnell wie Anna auf ihrem
-OL,10, Fahrrad. Die Freude ist gro~, als sie
-OL,11, endlich ein Rad geschenkt bekommt.
-OL,12,
-OL,13,FMit Mama und Papa }bt sie unerm}dlich,
-OL,14,Fin die Pedale zu treten und loszufah-
-OL,15,Fren. Sich auf dem Sattel zu halten, ist
-OL,16,Fschwieriger als gedacht. Wie lenkt und
-OL,17,Fstoppt man }berhaupt ein Rad, ohne hin-
-OL,18,Fzufallen? Einfach nicht aufgeben. Am
-OL,19,FEnde schafft Conni sogar Slalomfahren.
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  06:15 - 06:25 Uhr          EXVPSX0615G
+OL,5,FFZoggCUT 5.1
+OL,7, Die Gnom-Spiele stehen bevor, die in
+OL,8, den vergangenen 799 Jahren die Gro~e
+OL,9, Gnomen-Oma gewonnen hat. So soll es
+OL,10, auch dieses Jahr sein. Allerdings sp}rt
+OL,11, sie nun die Zipperlein des Alters.
+OL,13,FSie ist nicht mehr so stark und so
+OL,14,Fschnell wie fr}her und nimmt deshalb
+OL,15,Fdie Hilfe von Perle, Schlagedrein und
+OL,16,FZogg in Anspruch. Sie trainieren zusam-
+OL,17,Fmen und finden einen Weg, wie die Gro~e
+OL,18,FGnomen-Oma in einigen Disziplinen ge-
+OL,19,Fwinnen kann.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,35802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  06:15 - 06:25 Uhr          EXVPSX0615G
+OL,5,FFZoggCUT 5.1
+OL,7,FRegie: Sarah Scrimgeour, Vicki Haworth
+OL,8,FBuch/Autor: Matt Baker, Tajinder Singh-
+OL,9,FHayer
+OL,10,FSchnitt: Jamie Harris, Graham Silcock
+OL,11,FMusik: Nathan Klein, Rene Aubry, Harry
+OL,12,FBrokensha
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@sdLYrr

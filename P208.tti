@@ -1,8 +1,7 @@
 DE,ZDF HD
-PN,20801
+PN,20800
 SC,0000
 PS,8240
-CT,8,T
 OL,1,D]G ZDFtext  B]D   Champions League
 OL,2,D]G  Sport  D]G       7.Spieltag
 OL,3,
@@ -28,16 +27,4 @@ OL,22,BZ:G__.___   BSR:G ()
 OL,23,D]G204 <-             Real-LASK -> 209
 OL,24,
 OL,26,@
-PN,20802
-SC,0000
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Champions League
-OL,2,D]G  Sport  D]G       7.Spieltag
-OL,4,BReal - LASK             GDi., 21:00 Uhr
-OL,5,                                 FMadrid
-OL,8,BAufstellungen:
-OL,11,BNoch keine Aufstellungen verf}gbar
-OL,22,BZ:G__.___   BSR:G ()
-OL,23,D]G204 <-       Inter-Liverpool -> 210
 FL,5FF,5FF,5FF,5FF,5FF,5FF

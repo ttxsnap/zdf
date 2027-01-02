@@ -1,35 +1,31 @@
 DE,ZDF HD
-PN,35301
-SC,0001
+PN,35300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,4, 23:30 Ostfriesenh|lle .............G380
-OL,5,       Thriller nach dem gleichnamigen
-OL,6,       Roman von Klaus-Peter WolfCUT AD
-OL,7,F01:00 heute-show spezial - Das war 2026
-OL,8,      CUTF..........................F381
-OL,9, 01:45 North Shore - Tod in Sydney  G382
-OL,10,       Drummond Down UnderCUT AD 5.1 2K
-OL,11,F02:30 North Shore - Tod in Sydney  F383
-OL,12,      FStanleygateCUT AD 5.1 2K
-OL,13, 03:15 North Shore - Tod in Sydney  G384
-OL,14,       Sophies LaptopCUT AD 5.1 2K
-OL,15,F04:00 North Shore - Tod in Sydney  F385
-OL,16,      FTermingesch{fteCUT AD 5.1 2K
-OL,17, 04:40 SOKO Linz ...................G374
-OL,18,       Die UnsichtbarenCUT AD
+OL,1,D] GZDFtext  A]G        Morgen
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,
+OL,4, 03:35 Terra X History
+OL,5,       Geld her! - Die gro~en
+OL,6,       Bank}berf{lleCUTG............G385
+OL,7,F04:20 Bares f}r Rares -
+OL,8,      FLieblingsst}cke .............F355
+OL,9,      FDie Tr|del-Show mit Horst Lichter
+OL,10,      CUT
+OL,11, 05:00 ZDF.reportage
+OL,12,       Winter auf der Zugspitze ....G386
+OL,13,       Wenn der Berg erwachtCUT
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-       A]G             -> 354G
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,35302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,4, 05:25 einfach Mensch ..............G386
-OL,5,       Jakob Dorn und Theresa Baumgart:
-OL,6,       Mein Zuhause, meine WahlCUT AD
-OL,23,D]G300 <-       A]G             -> 354G
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@mdHQOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

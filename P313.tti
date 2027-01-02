@@ -1,47 +1,31 @@
 DE,ZDF HD
-PN,31301
-SC,0001
+PN,31300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
-OL,5,FFKreuzfahrt ins Gl}ck
-OL,6,FFHochzeitsreise nach Norwegen
-OL,7,FFLiebesfilm D/2018CUT
-OL,9, Die sch|nste Reise des Lebens f}hrt die
-OL,10, beiden Hochzeitspaare, begleitet von
-OL,11, den Hochzeitsplanern Laura und Tom,
-OL,12, diesmal nach Norwegen.
-OL,14,FStefanie von Erlen entstammt dem
-OL,15,FHochadel und hat sich eigentlich mit
-OL,16,Fihrer Familie }berworfen. Trotzdem will
-OL,17,Fsie ihrer Mutter beweisen, dass auch
-OL,18,Fsie es verdient, "geheiratet zu wer-
-OL,19,Fden".
+OL,1,D]G ZDFtextA  ]G        Heute
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  07:20 - 07:30 Uhr          EXVPSX0720G
+OL,5,FFDie Biene MajaCUT
+OL,6,
+OL,7, Die Wespen sind sich sicher: Im Birnen-
+OL,8, saft steckt Zauberkraft. Das muss Maja
+OL,9, ausprobieren. Ob die Wespen ausnahms-
+OL,10, weise schlauer sind als Maja?
+OL,11,
+OL,12,FDa Flip m}de ist und Zaubersaft n|tig
+OL,13,Fh{tte, geht Maja der Sache nach. Leider
+OL,14,Fkann sie weder in Birnen bei~en, noch
+OL,15,Ff{llt eine reife Frucht vom Baum. Je
+OL,16,Fmehr sich Maja anstrengt, Birnensaft
+OL,17,Ftrinken zu k|nnen, desto mehr glaubt
+OL,18,Fsie an dessen Zauberkraft.
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,31302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
-OL,2,D]G Programm  Freitag, 1. Januar
-OL,3,                       EX1D102X010127Xss
-OL,4,  21:45 - 23:15 Uhr          EXVPSX2145G
-OL,5,FFKreuzfahrt ins Gl}ck
-OL,6,FFHochzeitsreise nach Norwegen
-OL,7,FFLiebesfilm D/2018CUT
-OL,9, Laura Russo ....... Amy Mu~ul
-OL,10, Tom ............... Jan Hartmann
-OL,11, Kapit{n V. Burger . Sascha Hehn
-OL,12, Dr. Sander ........ Nick Wilder
-OL,13, Marlene Reiter .... Christine Schorn
-OL,14, Stefanie von Erlen  Hilde Dalik
-OL,16,FRegie: Stefan B}hling
-OL,17,FBuch/Autor: Barbara Engelke
-OL,18,FKamera: Holger Grei~
-OL,19,FMusik: Hans G}nter Wagener
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

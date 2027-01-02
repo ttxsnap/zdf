@@ -1,50 +1,31 @@
 DE,ZDF HD
-PN,38001
-SC,0001
+PN,38000
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  23:30 - 01:00 Uhr          EXVPSX2330G
-OL,5,FFOstfriesenh|lle
-OL,6,FFThriller nach dem gleichnamigen Roman
-OL,7,FFvon Klaus-Peter WolfCUT AD
-OL,9, Am Langeooger Strand stirbt der 15-j{h-
-OL,10, rige Cosmo in den Armen seiner Mutter,
-OL,11, Sabine Schnell. Sie beschuldigt Marvin,
-OL,12, den besten Freund ihre Sohnes, Cosmo
-OL,13, vergiftet zu haben.
-OL,15,FAuf ihrem Rachefeldzug greift Sabine
-OL,16,FMarvin an. Die Kripo findet Sabine sp{-
-OL,17,Fter erstochen in einer Sauna. Von Mar-
-OL,18,Fvin keine Spur. Daraufhin erh{lt der
-OL,19,FGro~vater von Marvin, der nieders{chsi-
-OL,20,Fsche Innenminister, einen erpresseri-
-OL,21,Fschen Anruf von einer unbekannten Frau.
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  23:45 - 00:30 Uhr          EXVPSX2345G
+OL,5,FFTerra X History
+OL,6,FFCrime Ladies - B|se FrauenCUT
+OL,7,
+OL,8, Kriminelle Frauen: Sie betr}gen, steh-
+OL,9, len und spionieren, tun alles, um ihr
+OL,10, Ziel zu erreichen. "Terra X History"
+OL,11, zeigt f}nf "Crime Ladies - B|se Frauen"
+OL,12, und ihre Verbrechen.
+OL,13,
+OL,14,FOb die "Wilde Wanda", Zuh{lterin aus
+OL,15,FWien, Zenta Hausner, die Schmuggel-
+OL,16,FQueen von Garmisch-Partenkirchen, die
+OL,17,FJuwelendiebin Doris Payne, die Millio-
+OL,18,Fnenbetr}gerin Adele Spitzeder oder T{n-
+OL,19,Fzerin und Doppelspionin Mata Hari: ihre
+OL,20,FTaten werden zu ihrem Verh{ngnis.
+OL,21,
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,38002
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  23:30 - 01:00 Uhr          EXVPSX2330G
-OL,5,FFOstfriesenh|lle
-OL,6,FFThriller nach dem gleichnamigen Roman
-OL,7,FFvon Klaus-Peter WolfCUT AD
-OL,9, Ann Kathrin Klaasen Picco von Groote
-OL,10, Frank Weller ...... Tom Radisch
-OL,11, Rupert ............ Barnaby Metschurat
-OL,12, Marion Wolters .... Marie Sch|neburg
-OL,13, Martin B}scher .... Wolf Bachofner
-OL,14, Holger Bloem ...... Christian Ahlers
-OL,16,FRegie: Katrin Schmidt
-OL,17,FBuch/Autor: Carola M. Lowitz
-OL,18,FKamera: Simon Schmejkal
-OL,19,FSchnitt: Martin Rahner
-OL,20,FMusik: Jessica de Rooij
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@sDMZOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

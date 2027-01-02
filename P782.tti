@@ -1,51 +1,27 @@
 DE,ZDF HD
-PN,78201
-SC,0001
+PN,78200
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D    Ski Alpin     D 1/2
+OL,1,D]G ZDFtext  B]D      Ski Alpin
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Bormio/ITA (29.12.)
-OL,5,BSuper-G
-OL,6,BEndstand:
+OL,4,BWeltcup - Kranjska Gora/SLO (02.01.)
+OL,5,BRiesenslalom
+OL,6,E1. Lauf (58 von 69)
 OL,7,B                              Zeit/Min.
-OL,8,G 1.R.Haaser          AUT        1:27,65
-OL,9,G 2.S.Rogentin        SUI          +0,33
-OL,10,G 3.L.H{chler         SUI          +0,35
-OL,11,G 3.M.Odermatt        SUI          +0,35
-OL,12,G 5.J.Read            CAN          +0,55
-OL,13,G 6.A.Monney          SUI          +0,84
-OL,14,G 7.S.Eichberger      AUT          +0,92
-OL,15,G 8.G.Franzoni        ITA          +0,96
-OL,16,G 9.F.M|ller          NOR          +1,07
-OL,17,G10.M.Casse           ITA          +1,13
+OL,8,G 1.L.Meillard        SUI          57,35
+OL,9,G 2.H.Kristoffersen   NOR          57,46
+OL,10,G 3.F.Vitale          FRA          57,48
+OL,11,G 4.A.McGrath         NOR          57,55
+OL,12,G 4.M.Schwarz         AUT          57,55
+OL,13,G 6.S.Maes            BEL          57,57
+OL,14,C 6.F.Gratz           GER          57,57
+OL,15,G 8.L.Aerni           SUI          57,62
+OL,16,G 9.T.Favrot          FRA          57,64
+OL,17,C10.A.Grammel         GER          57,65
 OL,18,G  .
-OL,19,C21.S.Jocher          GER          +1,72
-OL,20,C47.L.Vogt            GER            DNF
-OL,21,C47.F.R|sle           GER            DNF
-OL,23,D]G770 <-                    weiter ->
-PN,78202
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D    Ski Alpin     D 2/2
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Bormio/ITA (28.12.)
-OL,5,BAbfahrt
-OL,6,BEndstand:
-OL,7,B                              Zeit/Min.
-OL,8,G 1.M.Odermatt        SUI        1:53,24
-OL,9,G 2.C.Alexander       CAN          +0,33
-OL,10,G 3.A.Monney          SUI          +0,50
-OL,11,G 4.R.Haaser          AUT          +0,69
-OL,12,G 5.V.Kriechmayr      AUT          +0,78
-OL,13,G 6.M.Hrobat          SLO          +0,97
-OL,14,G 7.M.Casse           ITA          +1,38
-OL,15,G 8.A.Sejersted       NOR          +1,40
-OL,16,G 9.B.Giezendanner    FRA          +1,46
-OL,17,G10.F.von Allmen      SUI          +1,48
-OL,18,G  .
-OL,19,C11.S.Jocher          GER          +1,64
-OL,20,C28.L.Vogt            GER          +2,87
-OL,21,C45.F.R|sle           GER          +4,32
+OL,19,C11.J.Stockinger      GER          57,69
+OL,20,C25.A.Schmid          GER          58,16
+OL,21,C52.N.Palamaras       GER        1:00,14
 OL,23,D]G770 <-         Weltcupst{nde -> 783
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

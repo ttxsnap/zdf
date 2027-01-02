@@ -1,79 +1,30 @@
 DE,ZDF HD
-PN,77301
-SC,0001
+PN,77300
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Biathlon     D 1/3
+OL,1,D]G ZDFtext  B]D       Biathlon
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Annecy/FRA (13.12.)
-OL,5,B15km Massenstart
-OL,6,BEndstand:
-OL,7,B                           Zeit/Min. FS
-OL,8,G 1.M.Uldal           NOR    34:46,10  1
-OL,9,G 2.J.Botn            NOR       +2,50  0
-OL,10,G 3.E.Claude          FRA      +12,50  0
-OL,11,G 4.C.Wright          USA      +16,00  1
-OL,12,G 5.E.Perrot          FRA      +17,40  2
-OL,13,G 6.M.Krcmar          CZE      +17,80  0
-OL,14,G 7.S.Laegreid        NOR      +20,90  1
-OL,15,G 8.G.Paturel         FRA      +25,90  1
-OL,16,G 9.S.Samuelsson      SWE      +26,60  2
-OL,17,G10.V.Christiansen    NOR      +35,30  2
-OL,18,G  .
-OL,19,C12.P.Horn            GER      +36,70  2
-OL,20,C17.J.Strelow         GER      +58,10  2
-OL,21,C25.P.Nawrath         GER    +1:48,90  3
-OL,22,FFS = Fehlsch}sse
-OL,23,D]G770 <-                    weiter ->
-PN,77302
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Biathlon     D 2/3
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Annecy/FRA (12.12.)
-OL,5,B12.5km Verfolgung
-OL,6,BEndstand:
-OL,7,B                           Zeit/Min. FS
-OL,8,G 1.S.Laegreid        NOR    29:53,90  0
-OL,9,G 2.T.Giacomel        ITA       +6,80  1
-OL,10,G 3.S.Samuelsson      SWE       +7,90  3
-OL,11,G 4.E.Perrot          FRA       +7,80  1
-OL,12,G 5.M.Ponsiluoma      SWE       +9,00  2
-OL,13,G 6.J.Botn            NOR      +11,10  3
-OL,14,G 7.C.Wright          USA      +43,40  3
-OL,15,G 8.I.Frey            NOR      +55,20  2
-OL,16,G 9.V.Christiansen    NOR      +55,50  1
-OL,17,G10.O.Lombardot       FRA      +59,70  1
-OL,18,G  .
-OL,19,C11.P.Nawrath         GER    +1:00,90  2
-OL,20,C14.J.Strelow         GER    +1:23,90  2
-OL,21,C22.P.Horn            GER    +1:48,10  3
-OL,22,FFS = Fehlsch}sse
-OL,23,D]G770 <-                    weiter ->
-PN,77303
-SC,0003
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D     Biathlon     D 3/3
-OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
-OL,4,BWeltcup - Annecy/FRA (11.12.)
-OL,5,B10km Sprint
-OL,6,BEndstand:
-OL,7,B                           Zeit/Min. FS
-OL,8,G 1.S.Samuelsson      SWE    22:55,40  0
-OL,9,G 2.C.Wright          USA       +0,80  0
-OL,10,G 3.M.Ponsiluoma      SWE      +12,70  0
-OL,11,G 4.J.Botn            NOR      +14,20  0
-OL,12,G 5.S.Laegreid        NOR      +20,20  0
-OL,13,G 6.E.Perrot          FRA      +32,90  1
-OL,14,G 7.M.Krcmar          CZE      +38,60  0
-OL,15,G 8.V.Brandt          SWE      +44,00  1
-OL,16,G 9.T.Giacomel        ITA      +44,90  2
-OL,17,C10.P.Nawrath         GER      +45,60  0
-OL,18,G  .
-OL,19,C15.J.Strelow         GER    +1:01,20  1
-OL,20,C27.P.Horn            GER    +1:14,50  2
-OL,21,C28.R.Rees            GER    +1:19,10  0
-OL,22,FFS = Fehlsch}sse
+OL,3,
+OL,4,BWeltcup - Pokljuka/SLO (02.01.)
+OL,5,BStaffel 4x7.5km
+OL,6,
+OL,7,BStart um 11:30 Uhr
+OL,8,
+OL,9,
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,FSR = Strafrunden/FS = Fehlsch}sse
 OL,23,D]G770 <-         Weltcupst{nde -> 774
+OL,24,
+OL,26,@
+FL,8FF,8FF,8FF,8FF,8FF,8FF

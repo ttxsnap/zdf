@@ -3,45 +3,49 @@ PN,71201
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 1/2
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 18:45  Legion{re - K{mpfer f}r RomCUT
-OL,5,        Die Ausbildung
-OL,6,C19:30  Legion{re - K{mpfer f}r RomCUT
-OL,7,       CAlltag im Lager
-OL,8, 20:15  Julius C{sar - Der DiktatorCUT
-OL,9,        Aufstieg
-OL,10,C21:00  Julius C{sar - Der DiktatorCUT
-OL,11,       CMacht
-OL,12, 21:45  Julius C{sar - Der DiktatorCUT
-OL,13,        Fall
-OL,14,C22:30  Kampf um Caesars Erbe
-OL,15,       CDie Schlacht von Actium
-OL,16, 23:10  Legend{re PiratenCUT
-OL,17,        Blackbeard
-OL,18,C23:55  Legend{re Piraten UT
-OL,19,       CGrace O'Malley
-OL,20, 00:40  Legend{re PiratenCUT
-OL,21,        Francis Drake
-OL,23,D]G             A]Gab 01:25 Uhr -> 712/2
-OL,26,@lDIROhnDIROh{dGOo\
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 1/2
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 21:00  Schuld & S}hne mit Paulina Krasa
+OL,5,       CUT
+OL,6,        Ein Vater verschwindet
+OL,7,C21:40  Schuld & S}hne mit Paulina Krasa
+OL,8,       CUT
+OL,9,       CT|dliche Idylle
+OL,10, 22:30  Schuld & S}hneCUT
+OL,11,        Das verschwundene Ehepaar
+OL,12,C23:10  Schuld & S}hne mit Paulina Krasa
+OL,13,       CUT
+OL,14,       CDer m|rderische Patriarch
+OL,15, 23:55  Schuld & S}hne mit Paulina Krasa
+OL,16,       CUT
+OL,17,        Falle im Paradies
+OL,18,C00:40  Schuld & S}hne mit Paulina Krasa
+OL,19,       CUT
+OL,20,       CEin d}sterer Verdacht: Der Fall
+OL,21,       CDorota G.
+OL,23,D]G             A]Gab 01:20 Uhr -> 712/2
 PN,71202
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  A]GINFO von ARD und ZG 2/2
-OL,2,D]GZDFvision  Freitag, 1. Januar
-OL,4, 01:25  Legend{re PiratenCUT
-OL,5,        Bartholomew Roberts
-OL,6,C02:10  Legend{re Piraten UT
-OL,7,       CWilliam Kidd
-OL,8, 02:55  Legend{re PiratenCUT
-OL,9,        John Ward
-OL,10,C03:35  Legend{re Piraten UT
-OL,11,       CHenry Morgan
-OL,12, 04:20  Terra X
-OL,13,        Die Schiffbr}chigenCUT
-OL,14,C05:05  Die sieben Superkrieger der
-OL,15,       CGeschichte
-OL,16,       CMythos und Wahrheit
-OL,23,D]G             A]Gab 05:50 Uhr -> 713
+OL,1,D]G ZDFtext  A]G       ZDFinfo    G 2/2
+OL,2,D]GZDFvision  Samstag, 2. Januar
+OL,4, 01:20  T|dliche Codes - Jagd auf den
+OL,5,        Zodiac-KillerCUT
+OL,6,        Die Herausforderung
+OL,7,C01:55  T|dliche Codes - Jagd auf den
+OL,8,       CZodiac-Killer UT
+OL,9,       CDie letzten Geheimnisse
+OL,10, 02:30  T|dliche Codes - Jagd auf den
+OL,11,        Zodiac-KillerCUT
+OL,12,        Die Spur in der Wildnis
+OL,13,C03:05  T|dliche Codes - Jagd auf den
+OL,14,       CZodiac-Killer UT
+OL,15,       CDie Ermittler am Limit
+OL,16, 03:40  The Box - Bilder der TotenCUT 2K
+OL,17,        Leiche im Schnee
+OL,18,C04:25  The Box - Bilder der Toten UT 2K
+OL,19,       CDunkles Geheimnis
+OL,20, 05:10  The Box - Bilder der TotenCUT 2K
+OL,21,        Freund und Helfer?
+OL,23,D]G             A]Gab 05:55 Uhr -> 713

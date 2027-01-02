@@ -1,48 +1,31 @@
 DE,ZDF HD
-PN,36901
-SC,0001
+PN,36900
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  09:50 - 15:30 Uhr          EXVPSX0950G
-OL,5,FFZDFsportstudio liveCUT 5.1
-OL,7,P00000FAlpiner Ski-Weltcup
-OL,8,      FRiesenslalom M{nner, 1. Lauf
-OL,9,       ]bertragung aus
-OL,10,       Kranjska Gora/Slowenien
-OL,12,C10:35FLanglauf-Weltcup: Tour de Ski
-OL,13,      F20 km Massenstart Frauen
-OL,14,       ]bertragung aus
-OL,15,       Les Rousses/Frankreich
-OL,17,C11:25FBiathlon-Weltcup
-OL,18,      F4 x 7,5 km Staffel M{nner
-OL,19,       ]bertragung aus
-OL,20,       Pokljuka/Slowenien
+OL,1,D]G ZDFtextA  ]G        Morgen
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  15:35 - 16:15 Uhr          EXVPSX1535G
+OL,5,FFOrangen - Genuss mit Beigeschmack
+OL,6,FFFilm von Ronja Bachofer, Yasser Speck
+OL,7,FFund Andreas EwelsCUT
+OL,8,
+OL,9, Orangensaft zum Fr}hst}ck, Orangen in
+OL,10, der Winterzeit: Zitrusfr}chte sind kaum
+OL,11, mehr aus unserer Ern{hrung wegzudenken.
+OL,12, Doch eine Krankheit bedroht die Ernte,
+OL,13, der Preisdruck steigt.
+OL,14,
+OL,15,FUnter den S{ften rangiert O-Saft hier-
+OL,16,Fzulande auf Platz eins. Was aber kaum
+OL,17,Fjemand wei~: Das Konzentrat daf}r kommt
+OL,18,Faus Brasilien. Dort gef{hrdet das soge-
+OL,19,Fnannte Citrus Greening, eine um sich
+OL,20,Fgreifende Krankheit, die Produktion -
+OL,21,Fmit Folgen f}r die Arbeitsbedingungen.
+OL,22,
 OL,23,D]G300 <-                           ->
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,36902
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  09:50 - 15:30 Uhr          EXVPSX0950G
-OL,5,FFZDFsportstudio liveCUT 5.1
-OL,7,C12:55FAlpiner Ski-Weltcup
-OL,8,      FRiesenslalom M{nner, 2. Lauf
-OL,9,       ]bertragung aus
-OL,10,       Kranjska Gora/Slowenien
-OL,12,C14:05FBiathlon-Weltcup
-OL,13,      F4 x 6 km Staffel Frauen
-OL,14,       ]bertragung aus
-OL,15,       Pokljuka/Slowenien
-OL,17, Tour de Ski bei ZDFsportstudio.de:
-OL,18, Langlauf-Weltcup, 20 km Massenstart
-OL,19, M{nner aus Les Rousses/Frankreich mit
-OL,20, Kommentator Heiko Klasen ab 14.15 Uhr
-OL,21, im Livestream
-OL,23,D]G300 <-                           ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@mDEJOh|dReOh
+FL,4FF,4FF,4FF,4FF,4FF,4FF

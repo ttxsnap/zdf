@@ -1,31 +1,48 @@
 DE,ZDF HD
-PN,37200
-SC,0000
+PN,37201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  17:05 - 17:35 Uhr          EXVPSX1705G
-OL,5,FFBackstage - Die Rosenheim-Cops
-OL,6,FFWenn Sie bitte mitkommen m|chtenCUT
-OL,7,
-OL,8, Was passiert hinter den Kulissen der
-OL,9, "Rosenheim-Cops"? Max M}ller und seine
-OL,10, Kollegen l}ften Geheimnisse und zeigen,
-OL,11, warum vieles anders ist, als es auf den
-OL,12, ersten Blick scheint.
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  18:00 - 18:55 Uhr          EXVPSX1800G
+OL,5,FFEin Fall f}r zwei
+OL,6,FFNotwehrCUT AD
+OL,8, Claudia Strauss wird f}r den Mord an
+OL,9, einem angeblich korrupten Polizisten
+OL,10, verhaftet. Benni und Leo geben alles,
+OL,11, um ihre Unschuld zu beweisen. Dabei be-
+OL,12, wegen sie sich in gef{hrlichen Kreisen.
+OL,14,FW{hrend Leo sich undercover in den
+OL,15,F"Aquila Club" einschleust, um Beweise
+OL,16,Ff}r die zwielichtigen Gesch{fte des
+OL,17,FChefs Kowalski zu finden, k{mpft Benni
+OL,18,Fbei der Staatsanw{ltin L|rensen f}r
+OL,19,FClaudia. Doch wegen der erdr}ckenden
+OL,20,FBeweislast sind der die H{nde gebunden.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  18:00 - 18:55 Uhr          EXVPSX1800G
+OL,5,FFEin Fall f}r zwei
+OL,6,FFNotwehrCUT AD
+OL,8, Leo Oswald ........ Wanja Mues
+OL,9, Benjamin Hornberg . Antoine Monot, Jr.
+OL,10, Claudia Strauss ... Bettina Zimmermann
+OL,11, Michaela L|rensen . Barbara Philipp
+OL,12, Holger Kowalski ... Mike Hoffmann
+OL,13, Simone Madlener ... Jele Br}ckner
+OL,15,FRegie: Bettina Braun
+OL,16,FBuch/Autor: Markus Staender
+OL,17,FKamera: Felix Be~ner
+OL,18,FSchnitt: Barbara Hiltmann
+OL,19,FMusik: Dirk Leupolz
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

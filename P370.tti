@@ -1,31 +1,45 @@
 DE,ZDF HD
-PN,37000
-SC,0000
+PN,37001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  15:30 - 16:10 Uhr          EXVPSX1530G
-OL,5,FFBares f}r Rares - Lieblingsst}cke
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Horst Lichter, seine Experten und H{nd-
-OL,9, ler pr{sentieren und kommentieren ihre
-OL,10, "Lieblingsst}cke" aus den vergangenen
-OL,11, Sendungen.
-OL,12,
-OL,13,FOb antikes Rollsiegel oder skurriler
-OL,14,FSperrm}llfund: Die drei Experten von
-OL,15,F"Bares f}r Rares" bewerten alle Objekte
-OL,16,Fmit Sachverstand und Liebe zum Detail.
-OL,17,FDie sch|nsten und skurrilsten Exponate
-OL,18,Fstellen sie jetzt noch einmal vor.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  16:15 - 17:00 Uhr          EXVPSX1615G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFMord in der MolkereiCUT AD
+OL,8, In der Gro~molkerei Kugler macht Sekre-
+OL,9, t{rin Bettina Schmiedbauer eine
+OL,10, schreckliche Entdeckung: Molkereichef
+OL,11, Heinrich Kugler wurde erschossen. So-
+OL,12, fort beginnen die Cops, zu ermitteln.
+OL,14,FKugler lag im Clinch mit Milchbauer Si-
+OL,15,Fmon Attensberger. Nach dessen Ansicht
+OL,16,Fzahlte Kugler seinen Milchlieferanten
+OL,17,Fkeinen angemessenen Preis f}r deren Wa-
+OL,18,Fre. Dass es dar}ber zum t|dlichen
+OL,19,FStreit kam, trauen die Cops dem j{hzor-
+OL,20,Fnigen Milchbauern zu.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  16:15 - 17:00 Uhr          EXVPSX1615G
+OL,5,FFDie Rosenheim-Cops
+OL,6,FFMord in der MolkereiCUT AD
+OL,8, Sven Hansen ....... Igor Jeftic
+OL,9, Tobias Hartl ...... Michael A. Grimm
+OL,10, Michael Mohr ...... Max M}ller
+OL,11, Miriam Stockl ..... Marisa Burger
+OL,12, Marie Hofer ....... Karin Thaler
+OL,13, Patrizia Ortmann .. Diana Staehly
+OL,15,FRegie: J|rg Schneider
+OL,16,FBuch/Autor: Claudia Leins
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

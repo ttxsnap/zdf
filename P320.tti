@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,32000
-SC,0000
+PN,32001
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Heute
-OL,2,D]G Programm  Freitag, 1. Januar
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 1/2
+OL,2,D]G Programm  Samstag, 2. Januar
 OL,3,                       EX1D102X020127Xss
-OL,4,  04:45 - 05:30 Uhr          EXVPSX0445G
-OL,5,FFBares f}r Rares - Lieblingsst}cke
-OL,6,FFDie Tr|del-Show mit Horst LichterCUT
-OL,7,
-OL,8, Horst Lichter, seine Experten und H{nd-
-OL,9, ler pr{sentieren und kommentieren ihre
-OL,10, "Lieblingsst}cke" aus den vergangenen
-OL,11, Sendungen.
-OL,12,
-OL,13,FOb antikes Rollsiegel oder skurriler
-OL,14,FSperrm}llfund: Die drei Experten von
-OL,15,F"Bares f}r Rares" bewerten alle Objekte
-OL,16,Fmit Sachverstand und Liebe zum Detail.
-OL,17,FDie sch|nsten und skurrilsten Exponate
-OL,18,Fstellen sie jetzt noch einmal vor.
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+OL,4,  09:50 - 15:30 Uhr          EXVPSX0950G
+OL,5,FFZDFsportstudio live
+OL,6,FFWintersportCUT 5.1
+OL,8,P00000FAlpiner Ski-Weltcup
+OL,9,      FRiesenslalom M{nner, 1. Lauf
+OL,10,       ]bertragung aus
+OL,11,       Kranjska Gora/Slowenien
+OL,13,C10:35FLanglauf-Weltcup: Tour de Ski
+OL,14,      F20 km Massenstart Frauen
+OL,15,       ]bertragung aus
+OL,16,       Les Rousses/Frankreich
+OL,18,C11:25FBiathlon-Weltcup
+OL,19,      F4 x 7,5 km Staffel M{nner
+OL,20,       ]bertragung aus
+OL,21,       Pokljuka/Slowenien
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,32002
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Heute     G 2/2
+OL,2,D]G Programm  Samstag, 2. Januar
+OL,3,                       EX1D102X020127Xss
+OL,4,  09:50 - 15:30 Uhr          EXVPSX0950G
+OL,5,FFZDFsportstudio live
+OL,6,FFWintersportCUT 5.1
+OL,8,C13:05FAlpiner Ski-Weltcup
+OL,9,      FRiesenslalom M{nner, 2. Lauf
+OL,10,       ]bertragung aus
+OL,11,       Kranjska Gora/Slowenien
+OL,13,C14:05FBiathlon-Weltcup
+OL,14,      F4 x 6 km Staffel Frauen
+OL,15,       ]bertragung aus
+OL,16,       Pokljuka/Slowenien
+OL,18, Tour de Ski bei ZDFsportstudio.de:
+OL,19, Langlauf-Weltcup, 20 km Massenstart
+OL,20, M{nner aus Les Rousses/Frankreich mit
+OL,21, Kommentator Heiko Klasen ab 14.15 Uhr
+OL,22, im Livestream
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

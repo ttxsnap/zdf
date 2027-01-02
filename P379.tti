@@ -1,31 +1,50 @@
 DE,ZDF HD
-PN,37900
-SC,0000
+PN,37901
+SC,0001
 PS,8240
-OL,1,D]G ZDFtextA  ]G        Morgen
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,3,                       EX1D102X020127Xss
-OL,4,  23:15 - 23:30 Uhr          EXVPSX2315G
-OL,5,FFheute journal
-OL,6,FFWetterCUT
-OL,7,
-OL,8, Informativ, hintergr}ndig, analytisch:
-OL,9, die Nachrichten des Tages aus Deutsch-
-OL,10, land und der Welt. Mit Berichten, Re-
-OL,11, portagen und Interviews aus Politik,
-OL,12, Gesellschaft und Kultur.
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 1/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  22:15 - 23:45 Uhr          EXVPSX2215G
+OL,5,FFInspector Barnaby
+OL,6,FFDer Kuckuck ruft zum Tod
+OL,7,FFKrimireihe GB/2025CUT AD 5.1 2K
+OL,9, In Godley Buzzard ger{t Sir Alan Bruces
+OL,10, Blumenfestival ins Wanken: Geldnot und
+OL,11, Boykott drohen, w{hrend im Herrenhaus
+OL,12, eine Verlobung gefeiert wird, der kaum
+OL,13, jemand traut.
+OL,15,FDoch als Br{utigam Brad nachts vom ma-
+OL,16,Fnipulierten Vogel einer Kuckucksuhr zu
+OL,17,FTode gepickt wird, bl}hen im Dorf nur
+OL,18,Fnoch Verd{chtigungen. DCI Barnaby
+OL,19,Ftrifft auf Halbwahrheiten, alte Schuld-
+OL,20,Fgef}hle und erstaunlich viele Menschen,
+OL,21,Fdie }ber Brads Tod nicht traurig sind.
 OL,23,D]G300 <-                           ->
-OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,4FF,4FF,4FF,4FF,4FF,4FF
+PN,37902
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtextA  ]G        Morgen    G 2/2
+OL,2,D]G Programm  Sonntag, 3. Januar
+OL,3,                       EX1D102X030127Xss
+OL,4,  22:15 - 23:45 Uhr          EXVPSX2215G
+OL,5,FFInspector Barnaby
+OL,6,FFDer Kuckuck ruft zum Tod
+OL,7,FFKrimireihe GB/2025CUT AD 5.1 2K
+OL,9, DCI John Barnaby .. Neil Dudgeon
+OL,10, DSt Jamie Winter .. Nick Hendrix
+OL,11, Fleur Perkins ..... Annette Badland
+OL,12, Sylvia Bruce ...... Emily Barber
+OL,13, Nessie Copeland ... Elizabeth Bower
+OL,14, Noah Conoboy ...... Joe Dixon
+OL,16,FRegie: Darcia Martin
+OL,17,FBuch/Autor: Jeff Povey
+OL,18,FKamera: Al Beech
+OL,19,FSchnitt: Louise Pearson
+OL,20,FMusik: Evan Jolly
+OL,23,D]G300 <-                           ->
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

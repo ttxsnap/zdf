@@ -5,17 +5,17 @@ PS,8240
 OL,1,D]G ZDFtext  A]G   Einschaltquoten
 OL,2,D]G Programm
 OL,3,
-OL,4,CAbend       G31.12.2026     CMio.  MA %
+OL,4,CAbend       G01.01.2027     CMio.  MA %
 OL,5,
-OL,6,G18:59 heute                  2,563 16,7
-OL,7,F19:15 Wetter                 2,399 15,8
-OL,8,G19:17 Neujahrsansprache des  1,950 12,9
-OL,9,F19:27 heute-show spezial - D 1,517  9,6
-OL,10,G20:15 Der Quiz-Champion      2,414 14,3
-OL,11,F23:50 Countdown 2027         3,439 19,2
-OL,12,G00:17 ZDFheute               2,297 14,5
-OL,13,F00:23 Die ZDF-Kultnacht      0,783  7,4
-OL,14,G02:22 Die ZDF-Kultnacht      0,449  7,7
+OL,6,G18:59 heute / Wetter         3,466 17,9
+OL,7,F19:15 Terra X                1,907  9,1
+OL,8,G20:14 Das Traumschiff        4,896 19,2
+OL,9,F21:42 Kreuzfahrt ins Gl}ck   3,337 16,7
+OL,10,G23:12 ZDFheute               1,803 11,6
+OL,11,F23:18 Holland                0,508  5,2
+OL,12,G00:57 Terra X                0,159  3,0
+OL,13,F01:41 Terra X                0,160  4,1
+OL,14,G02:25 Terra X                0,131  4,4
 OL,15,
 OL,16,
 OL,17,
