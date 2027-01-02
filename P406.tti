@@ -7,7 +7,7 @@ OL,1,D]G ZDFtext  B]D     Handball     D 1/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
 OL,4,B11.Spieltag
 OL,6,BSamstag, 2.Januar
-OL,7,GBuxtehude     -GSachsen Zwic.B16:00 Uhr
+OL,7,GBuxtehude     -GSachsen Zwic.    E29:26
 OL,9,GBensheim-Auer.-GLeipzig      B18:00 Uhr
 OL,10,GNeckarsulm    -GHalle-Neusta.B18:00 Uhr
 OL,12,BSonntag, 3.Januar
@@ -21,17 +21,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Handball     D 2/2
 OL,2,D]G  Sport  D]G 1.Bundesliga - Frauen
-OL,4,BStand: 30.Dezember
+OL,4,ELive-Tabelle
 OL,5,B 1.Th}ringer HC     10  362:289   19:1
 OL,6,B 2.Blomberg-Lippe   10  321:260   18:2
 OL,7,B 3.Dortmund         10  333:277   16:4
 OL,8,B 4.Oldenburg        10  298:289   13:7
 OL,9,G 5.TuS Metzingen    10  319:331   11:9
 OL,10,G 6.Bensheim-Auerb.   9  291:277   10:8
-OL,11,G 7.Buxtehude        10  267:287    8:12
+OL,11,G 7.Buxtehude        11  296:313   10:12
 OL,12,G 8.Neckarsulm       10  282:314    7:13
 OL,13,B 9.Halle-Neustadt   10  285:300    6:14
 OL,14,B10.G|ppingen        10  288:304    6:14
-OL,15,B11.Sachsen Zwickau   9  223:274    2:16
+OL,15,B11.Sachsen Zwickau  10  249:303    2:18
 OL,16,B12.Leipzig          10  260:327    2:18
 OL,23,D]G400 <-      Champions League -> 407

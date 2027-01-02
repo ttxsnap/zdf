@@ -1,12 +1,59 @@
 DE,ZDF HD
-PN,43200
-SC,0000
+PN,43201
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D        Tennis
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 1/3
 OL,2,D]G  Sport  D]G     ATP - Hongkong
-OL,3,
+OL,4,B1.Runde
+OL,6,GC.Ruud        NOR -GFreilos
+OL,7,G
+OL,8,B               -
+OL,9,B
+OL,10,GC.Wong        HKG -
+OL,11,GM.Landaluce   ESP
+OL,12,BT.Atmane      FRA -
+OL,13,BL.Musetti     ITA
+OL,14,GK.Khachanov       -GFreilos
+OL,15,G
+OL,16,BS.Korda       USA -
+OL,17,BB.Van De Zan. NED
+OL,18,GM.Kecmanovic  SRB -
+OL,19,GJ.Munar       ESP
+OL,20,BA.Molcan      SVK -
+OL,21,BV.Vacherot    MON
+OL,23,D]G430 <-                    weiter ->
+PN,43202
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 2/3
+OL,2,D]G  Sport  D]G     ATP - Hongkong
+OL,4,B1.Runde
+OL,6,GA.Michelsen   USA -
+OL,7,GT.Griekspoor  NED
+OL,8,B               -
+OL,9,B
+OL,10,GZ.Zhang       CHN -
+OL,11,GJ.Shang       CHN
+OL,12,BA.Bublik      KAZ -BFreilos
+OL,13,B
+OL,14,G               -
+OL,15,G
+OL,16,B               -
+OL,17,B
+OL,18,GZ.Bergs       BEL -
+OL,19,GR.Safiullin
+OL,20,BA.Rublev          -BFreilos
+OL,21,B
+OL,23,D]G430 <-                    weiter ->
+PN,43203
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D      Tennis      D 3/3
+OL,2,D]G  Sport  D]G     ATP - Hongkong
 OL,4,BAchtelfinale
-OL,5,
 OL,6,GC.Ruud        NOR -
 OL,7,G
 OL,8,B               -
@@ -23,8 +70,4 @@ OL,18,G               -
 OL,19,G
 OL,20,B               -
 OL,21,BA.Rublev
-OL,22,
 OL,23,D]G430 <-            Tennis WTA -> 434
-OL,24,
-OL,26,@
-FL,3FF,3FF,3FF,3FF,3FF,3FF

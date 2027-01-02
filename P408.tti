@@ -27,7 +27,7 @@ OL,1,D]G ZDFtext  B]D    Basketball    D 2/3
 OL,2,D]G  Sport  D]G          BBL
 OL,4,B15.Spieltag
 OL,6,BSamstag, 2.Januar
-OL,7,GM}nchen       -GUlm          B15:00 Uhr
+OL,7,GM}nchen       -GUlm            G 85:68
 OL,8,GW}rzburg      -GTrier        B18:30 Uhr
 OL,9,GRostock       -GBonn         B18:30 Uhr
 OL,10,GHamburg       -GBamberg      B18:30 Uhr
@@ -44,8 +44,8 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D    Basketball    D 3/3
 OL,2,D]G  Sport  D]G     BBL - Tabelle
-OL,4,BStand: 31.Dezember
-OL,5,G 1.M}nchen        14 12  2 1311:1021 24
+OL,4,BStand: 2.Januar
+OL,5,G 1.M}nchen        15 13  2 1396:1089 26
 OL,6,G 2.Rostock        14 10  4 1275:1156 20
 OL,7,G 3.Trier          13  9  4 1233:1126 18
 OL,8,G 4.Ludwigsburg    14  9  5 1217:1181 18
@@ -56,7 +56,7 @@ OL,12,B 8.Bamberg        13  7  6 1132:1110 14
 OL,13,B 9.Vechta         14  7  7 1248:1271 14
 OL,14,B10.Mitteld.BC     14  7  7 1168:1195 14
 OL,15,G11.Chemnitz       13  6  7 1167:1114 12
-OL,16,G12.Ulm            13  6  7 1083:1112 12
+OL,16,G12.Ulm            14  6  8 1151:1197 12
 OL,17,G13.Hamburg        14  6  8 1207:1273 12
 OL,18,G14.W}rzburg       14  5  9 1184:1205 10
 OL,19,G15.Hagen          14  4 10 1172:1278  8

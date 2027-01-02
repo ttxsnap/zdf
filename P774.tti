@@ -65,11 +65,11 @@ OL,10,G  .
 OL,11,C 6.P.Horn               GER          45
 OL,12,C12.F.Kaskel             GER          29
 OL,14,BNationen (M)
-OL,15,G 1.Norwegen                        2476
-OL,16,C 2.Deutschland                     2315
-OL,17,G 3.Frankreich                      2304
-OL,18,G 4.Schweden                        2195
-OL,19,G 5.Italien                         2009
+OL,15,G 1.Norwegen                        2836
+OL,16,G 2.Frankreich                      2694
+OL,17,C 3.Deutschland                     2645
+OL,18,G 4.Schweden                        2505
+OL,19,G 5.Italien                         2299
 OL,23,D]G770 <-                    weiter ->
 PN,77404
 SC,0004
@@ -78,11 +78,13 @@ CT,8,T
 OL,1,D]G ZDFtext  B]D     Biathlon     D 4/6
 OL,2,D]G  Sport  D]G Weltcupst{nde - M{nner
 OL,4,BStaffel (M)
-OL,5,G 1.Norwegen                          90
-OL,6,G 2.Italien                           75
-OL,7,G 3.Schweden                          65
-OL,8,C 4.Deutschland                       55
-OL,9,G 5.Frankreich                        50
+OL,5,G 1.Norwegen                         155
+OL,6,G 2.Frankreich                       125
+OL,7,G 3.Tschechien                       120
+OL,8,G 4.Italien                          120
+OL,9,G 5.Schweden                         115
+OL,10,G  .
+OL,11,C 6.Deutschland                      110
 OL,23,D]G770 <-                   Termine ->
 PN,77405
 SC,0005
@@ -90,25 +92,25 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Biathlon     D 5/6
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,B02.01. Pokljuka/SLO     Staffel 4x7.5.
-OL,5,G03.01. Pokljuka/SLO     10km Sprint
-OL,6,B07.01. Ruhpolding/GER   Staffel 4x7.5.
-OL,7,G09.01. Ruhpolding/GER   10km Sprint
-OL,8,B10.01. Ruhpolding/GER   12.5km Verfol.
-OL,9,G14.01. Antholz/ITA      20km Einzel
-OL,10,B16.01. Antholz/ITA      Staffel Sgl-M.
-OL,11,G16.01. Antholz/ITA      Staffel Mixed
-OL,12,B17.01. Antholz/ITA      15km Massenst.
-OL,13,G22.01. Nove Mesto/CZE   10km Sprint
-OL,14,B23.01. Nove Mesto/CZE   Staffel 4x7.5.
-OL,15,G24.01. Nove Mesto/CZE   15km Massenst.
-OL,16,B10.02. WM/EST           Staffel Mixed
-OL,17,G12.02. WM/EST           10km Sprint
-OL,18,B14.02. WM/EST           12.5km Verfol.
-OL,19,G16.02. WM/EST           Staffel Sgl-M.
-OL,20,B17.02. WM/EST           20km Einzel
-OL,21,G19.02. WM/EST           Staffel 4x7.5.
-OL,22,B21.02. WM/EST           15km Massenst.
+OL,4,B03.01. Pokljuka/SLO     10km Sprint
+OL,5,G07.01. Ruhpolding/GER   Staffel 4x7.5.
+OL,6,B09.01. Ruhpolding/GER   10km Sprint
+OL,7,G10.01. Ruhpolding/GER   12.5km Verfol.
+OL,8,B14.01. Antholz/ITA      20km Einzel
+OL,9,G16.01. Antholz/ITA      Staffel Sgl-M.
+OL,10,B16.01. Antholz/ITA      Staffel Mixed
+OL,11,G17.01. Antholz/ITA      15km Massenst.
+OL,12,B22.01. Nove Mesto/CZE   10km Sprint
+OL,13,G23.01. Nove Mesto/CZE   Staffel 4x7.5.
+OL,14,B24.01. Nove Mesto/CZE   15km Massenst.
+OL,15,G10.02. WM/EST           Staffel Mixed
+OL,16,B12.02. WM/EST           10km Sprint
+OL,17,G14.02. WM/EST           12.5km Verfol.
+OL,18,B16.02. WM/EST           Staffel Sgl-M.
+OL,19,G17.02. WM/EST           20km Einzel
+OL,20,B19.02. WM/EST           Staffel 4x7.5.
+OL,21,G21.02. WM/EST           15km Massenst.
+OL,22,B04.03. Oberhof/GER      10km Sprint
 OL,23,D]G770 <-                    weiter ->
 PN,77406
 SC,0006
@@ -116,14 +118,13 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Biathlon     D 6/6
 OL,2,D]G  Sport  D]G    Termine - M{nner
-OL,4,G04.03. Oberhof/GER      10km Sprint
-OL,5,B06.03. Oberhof/GER      12.5km Verfol.
-OL,6,G07.03. Oberhof/GER      Staffel 4x7.5.
-OL,7,B12.03. \stersund/SWE    20km Einzel
-OL,8,G13.03. \stersund/SWE    Staffel Sgl-M.
-OL,9,B13.03. \stersund/SWE    Staffel Mixed
-OL,10,G14.03. \stersund/SWE    15km Massenst.
-OL,11,B18.03. Oslo/NOR         10km Sprint
-OL,12,G20.03. Oslo/NOR         12.5km Verfol.
-OL,13,B21.03. Oslo/NOR         15km Massenst.
+OL,4,G06.03. Oberhof/GER      12.5km Verfol.
+OL,5,B07.03. Oberhof/GER      Staffel 4x7.5.
+OL,6,G12.03. \stersund/SWE    20km Einzel
+OL,7,B13.03. \stersund/SWE    Staffel Sgl-M.
+OL,8,G13.03. \stersund/SWE    Staffel Mixed
+OL,9,B14.03. \stersund/SWE    15km Massenst.
+OL,10,G18.03. Oslo/NOR         10km Sprint
+OL,11,B20.03. Oslo/NOR         12.5km Verfol.
+OL,12,G21.03. Oslo/NOR         15km Massenst.
 OL,23,D]G770 <-           Skispringen -> 775

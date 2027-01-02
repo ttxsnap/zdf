@@ -22,8 +22,8 @@ OL,16,
 OL,17,
 OL,18,
 OL,19,
-OL,20,CKK"d-you"-App: Digitale Brieftasche
-OL,21,CKKstartet
+OL,20,CKKEnde der Neujahrs-Waffenruhe:
+OL,21,CKKWieder Luftalarm in der Ukraine
 OL,22,CKK                                  126
 OL,23,
 OL,24,
@@ -31,6 +31,37 @@ OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
 PN,11102
+SC,0000
+PS,8241
+CT,8,T
+OL,1,
+OL,2,
+OL,3,
+OL,4,
+OL,5,
+OL,6,
+OL,7,
+OL,8,
+OL,9,
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,CKK"d-you"-App: Digitale Brieftasche
+OL,21,CKKstartet
+OL,22,CKK                                  129
+OL,23,
+OL,24,
+OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,11103
 SC,0000
 PS,8241
 CT,8,T
@@ -61,7 +92,7 @@ OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,11103
+PN,11104
 SC,0000
 PS,8241
 CT,8,T
@@ -87,37 +118,6 @@ OL,19,
 OL,20,CKKAngriffe der USA und Israel: Iran
 OL,21,CKKmeldet Gegenangriffe
 OL,22,CKK                                  121
-OL,23,
-OL,24,
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
-PN,11104
-SC,0000
-PS,8241
-CT,8,T
-OL,1,
-OL,2,
-OL,3,
-OL,4,
-OL,5,
-OL,6,
-OL,7,
-OL,8,
-OL,9,
-OL,10,
-OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,CKKEnde der Neujahrs-Waffenruhe:
-OL,21,CKKWieder Luftalarm in der Ukraine
-OL,22,CKK                                  124
 OL,23,
 OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@

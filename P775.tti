@@ -3,7 +3,17 @@ PN,77501
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 1/2
+OL,1,D]G ZDFtext  B]D   Skispringen    D 1/3
+OL,2,D]G  Sport  D]G Vierschanzen - M{nner
+OL,4,BWeltcup - Innsbruck/AUT (02.01.)
+OL,5,BQuali Innsbruck
+OL,7,BStart um 17:45 Uhr
+OL,23,D]G770 <-                    weiter ->
+PN,77502
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Skispringen    D 2/3
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
 OL,4,BWeltcup - Garmisch-Parten./GER (01.01.)
 OL,5,BGarmisch-Partenkirchen
@@ -25,11 +35,11 @@ OL,20,C13.L.Deimel     GER   136,0       136,0
 OL,21,C31.K.Geiger     GER   132,2       132,2
 OL,22,C32.P.Raimund    GER   132,0       132,0
 OL,23,D]G770 <-                    weiter ->
-PN,77502
-SC,0002
+PN,77503
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Skispringen    D 2/2
+OL,1,D]G ZDFtext  B]D   Skispringen    D 3/3
 OL,2,D]G  Sport  D]G Vierschanzen - M{nner
 OL,4,BWeltcup - Oberstdorf/GER (29.12.)
 OL,5,BOberstdorf

@@ -7,7 +7,7 @@ OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]G  Frankreich - Ligue 1
 OL,4,B15.Spieltag
 OL,6,BSamstag, 2.Januar
-OL,7,GStade Brest   -GMarseille    B17:00 Uhr
+OL,7,GStade Brest   -GMarseille    E0:0
 OL,8,GAS Monaco     -GOGC Nizza    B21:00 Uhr
 OL,9,GESTAC Troyes  -GStade RennaisB21:00 Uhr
 OL,10,GLorient       -GAuxerre      B21:00 Uhr
@@ -24,16 +24,16 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]G  Frankreich - Ligue 1
-OL,4,BStand: 13.Dezember
+OL,4,ELive-Tabelle
 OL,5,G 1.Paris SG      14 11  2  1  31:12  35
-OL,6,G 2.Marseille     14  9  0  5  29:18  27
+OL,6,G 2.Marseille     15  9  1  5  29:18  28
 OL,7,G 3.Paris FC      14  7  3  4  21:13  24
 OL,8,B 4.Olymp.Lyon    14  7  2  5  20:15  23
 OL,9,G 5.AS Monaco     14  6  5  3  21:18  23
 OL,10,B 6.Stade Rennais 14  7  2  5  32:30  23
-OL,11,G 7.OSC Lille     14  6  4  4  16:13  22
-OL,12,G 8.Lorient       14  6  4  4  14:11  22
-OL,13,G 9.Stade Brest   14  6  3  5  23:17  21
+OL,11,G 7.Stade Brest   15  6  4  5  23:17  22
+OL,12,G 8.OSC Lille     14  6  4  4  16:13  22
+OL,13,G 9.Lorient       14  6  4  4  14:11  22
 OL,14,G10.RC Lens       14  6  2  6  25:20  20
 OL,15,G11.OGC Nizza     14  6  2  6  22:19  20
 OL,16,G12.Toulouse FC   14  4  6  4  20:20  18

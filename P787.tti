@@ -3,32 +3,32 @@ PN,78701
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/4
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/3
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BGesamt (F)
-OL,5,G 1.L.Svahn              SWE         890
-OL,6,G 2.F.Karlsson           SWE         544
-OL,7,G 3.M.Ilar               SWE         531
-OL,8,G 4.G.Del Rio            AND         456
-OL,9,G 5.K.Fosn{s             NOR         445
+OL,5,G 1.L.Svahn              SWE         940
+OL,6,G 2.F.Karlsson           SWE         591
+OL,7,G 3.M.Ilar               SWE         551
+OL,8,G 4.K.Fosn{s             NOR         477
+OL,9,G 5.G.Del Rio            AND         469
 OL,10,G  .
-OL,11,C 7.V.Carl               GER         420
-OL,12,C15.H.Hoffmann           GER         316
+OL,11,C 6.V.Carl               GER         464
+OL,12,C14.P.Fink               GER         327
 OL,14,BDistanz (F)
-OL,15,G 1.L.Svahn              SWE         499
-OL,16,G 2.F.Karlsson           SWE         408
-OL,17,G 3.K.Fosn{s             NOR         401
-OL,18,G 4.E.Andersson          SWE         384
-OL,19,G 5.M.Ilar               SWE         383
+OL,15,G 1.L.Svahn              SWE         549
+OL,16,G 2.F.Karlsson           SWE         455
+OL,17,G 3.K.Fosn{s             NOR         433
+OL,18,G 4.E.Andersson          SWE         412
+OL,19,G 5.M.Ilar               SWE         403
 OL,20,G  .
-OL,21,C 7.V.Carl               GER         267
-OL,22,C 8.H.Hoffmann           GER         262
+OL,21,C 7.V.Carl               GER         311
+OL,22,C 8.P.Fink               GER         281
 OL,23,D]G770 <-                    weiter ->
 PN,78702
 SC,0002
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/4
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/3
 OL,2,D]G  Sport  D]G Weltcupst{nde - Frauen
 OL,4,BSprint (F)
 OL,5,G 1.L.Svahn              SWE         391
@@ -40,43 +40,35 @@ OL,10,G  .
 OL,11,C 9.L.Gimmler            GER         174
 OL,12,C11.V.Carl               GER         153
 OL,14,BNationen (F)
-OL,15,G 1.Schweden                        2622
-OL,16,G 2.Norwegen                        1860
-OL,17,C 3.Deutschland                     1601
-OL,18,G 4.Italien                         1201
-OL,19,G 5.Finnland                        1200
+OL,15,G 1.Schweden                        2747
+OL,16,G 2.Norwegen                        1963
+OL,17,C 3.Deutschland                     1680
+OL,18,G 4.Italien                         1227
+OL,19,G 5.Finnland                        1216
 OL,23,D]G770 <-                   Termine ->
 PN,78703
 SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/4
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/3
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B02.01. Tour de Ski/FRA  20km Massenst.
-OL,5,G03.01. Tour de Ski/FRA  15km Verfolg.
-OL,6,B05.01. Tour de Ski/GER  15km Massenst.
-OL,7,G06.01. Tour de Ski/GER  5km Massenst.
-OL,8,B08.01. Tour de Ski/ITA  15km Skiathlon
-OL,9,G09.01. Tour de Ski/ITA  Sprint
-OL,10,B10.01. Tour de Ski/ITA  10km Massenst.
-OL,11,G23.01. Engadin/SUI      Sprint Freist.
-OL,12,B24.01. Engadin/SUI      20km Massenst.
-OL,13,G29.01. Toblach/ITA      10km Freistil
-OL,14,B30.01. Toblach/ITA      Sprint Freist.
-OL,15,G31.01. Toblach/ITA      20km Massenst.
-OL,16,B12.02. Lahti/FIN        Sprint klassi.
-OL,17,G13.02. Lahti/FIN        20km Skiathlon
-OL,18,B14.02. Lahti/FIN        10km klassisch
-OL,19,G14.03. Oslo/NOR         50km Massenst.
-OL,20,B16.03. Drammen/NOR      Sprint klassi.
-OL,21,G19.03. Ulricehamn/SWE   10km Freistil
-OL,22,B20.03. Ulricehamn/SWE   Sprint Freist.
-OL,23,D]G770 <-                    weiter ->
-PN,78704
-SC,0004
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 4/4
-OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G21.03. Ulricehamn/SWE   20km Massenst.
+OL,4,B03.01. Tour de Ski/FRA  15km Verfolg.
+OL,5,G05.01. Tour de Ski/GER  15km Massenst.
+OL,6,B06.01. Tour de Ski/GER  5km Massenst.
+OL,7,G08.01. Tour de Ski/ITA  15km Skiathlon
+OL,8,B09.01. Tour de Ski/ITA  Sprint
+OL,9,G10.01. Tour de Ski/ITA  10km Massenst.
+OL,10,B23.01. Engadin/SUI      Sprint Freist.
+OL,11,G24.01. Engadin/SUI      20km Massenst.
+OL,12,B29.01. Toblach/ITA      10km Freistil
+OL,13,G30.01. Toblach/ITA      Sprint Freist.
+OL,14,B31.01. Toblach/ITA      20km Massenst.
+OL,15,G12.02. Lahti/FIN        Sprint klassi.
+OL,16,B13.02. Lahti/FIN        20km Skiathlon
+OL,17,G14.02. Lahti/FIN        10km klassisch
+OL,18,B14.03. Oslo/NOR         50km Massenst.
+OL,19,G16.03. Drammen/NOR      Sprint klassi.
+OL,20,B19.03. Ulricehamn/SWE   10km Freistil
+OL,21,G20.03. Ulricehamn/SWE   Sprint Freist.
+OL,22,B21.03. Ulricehamn/SWE   20km Massenst.
 OL,23,D]G770 <-                M{nner -> 788

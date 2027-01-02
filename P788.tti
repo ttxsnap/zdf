@@ -3,7 +3,33 @@ PN,78801
 SC,0001
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/2
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/3
+OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
+OL,4,BWeltcup - Premanon/FRA (02.01.)
+OL,5,B20km Massenst.
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.J.H.Kl{bo         NOR       53:05,60
+OL,9,G 2.A.Ree             NOR          +0,60
+OL,10,G 3.L.Johansson       SWE          +8,60
+OL,11,G 4.S.Korostelev      AIN         +10,70
+OL,12,G 5.T.Schely          FRA         +19,20
+OL,13,G 6.R.Bourdin         FRA         +21,40
+OL,14,G 7.H.\.Amundsen      NOR         +22,20
+OL,15,G 8.D.Graz            ITA         +22,40
+OL,16,G 9.M.Stenshagen      NOR         +25,90
+OL,17,G10.I.Semikov         AIN         +31,10
+OL,18,G  .
+OL,19,C12.F.Notz            GER         +32,90
+OL,20,C47.F.Moch            GER       +2:24,40
+OL,21,C49.J.Moch            GER       +2:26,40
+OL,22,C69.A.Sossau-Dauber   GER       +3:19,40
+OL,23,D]G770 <-                    weiter ->
+PN,78802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BWeltcup - Premanon/FRA (01.01.)
 OL,5,BSprint
@@ -22,29 +48,29 @@ OL,17,G10.V.Grond           SUI        3:36,64
 OL,18,G  .
 OL,19,C19.J.St|lben         GER        3:32,65
 OL,23,D]G770 <-                    weiter ->
-PN,78802
-SC,0002
+PN,78803
+SC,0003
 PS,8240
 CT,8,T
-OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/2
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/3
 OL,2,D]G  Sport  D]G  Ergebnisse - M{nner
 OL,4,BTour de Ski
-OL,5,BGesamt nach 1 Rennen (01.01.)
+OL,5,BGesamt nach 2 Rennen (01.01.)
 OL,6,B
-OL,7,G 1.J.H.Kl{bo         NOR        2:17,00
-OL,8,G 2.E.Valnes          NOR          +8,00
-OL,9,G 3.J.Chappaz         FRA         +16,00
-OL,10,G 4.E.Barp            ITA         +17,00
-OL,11,G 5.L.Heggen          NOR         +18,00
-OL,12,G 6.B.Ogden           USA         +21,00
-OL,13,G 7.M.Stenshagen      NOR         +33,00
-OL,14,G 8.A.Grahn           SWE         +34,00
-OL,15,G 9.D.Graz            ITA         +34,00
-OL,16,G10.V.Grond           SUI         +38,00
+OL,7,G 1.J.H.Kl{bo         NOR       55:22,00
+OL,8,G 2.E.Barp            ITA         +49,00
+OL,9,G 3.D.Graz            ITA         +57,00
+OL,10,G 4.M.Stenshagen      NOR         +59,00
+OL,11,G 5.H.\.Amundsen      NOR       +1:00,00
+OL,12,G 6.A.Ree             NOR       +1:01,00
+OL,13,G 7.L.Heggen          NOR       +1:09,00
+OL,14,G 8.T.Schely          FRA       +1:19,00
+OL,15,G 8.L.Johansson       SWE       +1:19,00
+OL,16,G10.S.Korostelev      AIN       +1:21,00
 OL,17,G  .
-OL,18,C19.J.St|lben         GER         +58,00
-OL,19,C38.A.Sossau-Dauber   GER       +1:09,00
-OL,20,C42.S.Jung            GER       +1:09,00
-OL,21,C64.F.Moch            GER       +1:12,00
-OL,22,C65.J.Brugger         GER       +1:13,00
+OL,18,C14.F.Notz            GER       +1:56,00
+OL,19,C49.F.Moch            GER       +3:37,00
+OL,20,C53.J.Moch            GER       +3:45,00
+OL,21,C72.A.Sossau-Dauber   GER       +4:29,00
+OL,22,C81.J.Grimmecke       GER       +5:16,00
 OL,23,D]G770 <-         Weltcupst{nde -> 789

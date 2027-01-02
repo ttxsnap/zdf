@@ -1,19 +1,76 @@
 DE,ZDF HD
-PN,78600
-SC,0000
+PN,78601
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  B]D     Ski Langlauf
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 1/3
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
 OL,4,BWeltcup - Premanon/FRA (02.01.)
 OL,5,B20km Massenst.
-OL,6,E(6 von 86)
+OL,6,BEndstand:
 OL,7,B                              Zeit/Min.
-OL,8,G 1.F.Karlsson        SWE       49:11,70
-OL,9,G 2.L.Svahn           SWE       49:12,10
-OL,10,G 3.N.McCabe          USA            DNS
-OL,11,G 3.N.K{lin           SUI            DNS
-OL,12,C 3.C.Rydzek          GER            DNS
-OL,13,G 3.H.Haugen          NOR            DNF
+OL,8,G 1.L.Svahn           SWE       57:55,10
+OL,9,G 2.F.Karlsson        SWE          +2,50
+OL,10,C 3.V.Carl            GER         +20,60
+OL,11,G 4.H.Weng            NOR         +21,00
+OL,12,G 5.T.Stadlober       AUT         +23,30
+OL,13,G 6.A.Pekletsova      AIN         +26,00
+OL,14,G 7.K.Fosn{s          NOR         +30,50
+OL,15,G 8.K.Groetting       NOR         +31,50
+OL,16,G 9.E.Andersson       SWE         +33,80
+OL,17,G10.N.Terenteva       AIN         +55,90
+OL,18,G  .
+OL,19,C11.P.Fink            GER       +1:11,50
+OL,20,C20.L.Gimmler         GER       +1:27,80
+OL,21,C24.K.Hennig Dotzle   GER       +1:30,60
+OL,22,C25.K.Sauerbrey       GER       +1:31,30
 OL,23,D]G770 <-                    weiter ->
-OL,26,@
-FL,8FF,8FF,8FF,8FF,8FF,8FF
+PN,78602
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 2/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BTour de Ski
+OL,5,BGesamt nach 2 Rennen (02.01.)
+OL,6,B
+OL,7,G 1.L.Svahn           SWE     1:00:48,00
+OL,8,G 2.F.Karlsson        SWE         +27,00
+OL,9,C 3.V.Carl            GER         +36,00
+OL,10,G 4.K.Fosn{s          NOR         +39,00
+OL,11,G 5.H.Weng            NOR       +1:11,00
+OL,12,G 6.T.Stadlober       AUT       +1:28,00
+OL,13,G 7.K.Groetting       NOR       +1:29,00
+OL,14,G 8.N.Terenteva       AIN       +1:30,00
+OL,15,G 9.C.Ganz            ITA       +1:32,00
+OL,16,G10.M.Dahlqvist       SWE       +1:34,00
+OL,17,G  .
+OL,18,C11.L.Gimmler         GER       +1:36,00
+OL,19,C19.P.Fink            GER       +2:17,00
+OL,20,C28.K.Sauerbrey       GER       +2:37,00
+OL,21,C30.K.Hennig Dotzle   GER       +2:39,00
+OL,22,C36.T.F}rstenberg     GER       +4:09,00
+OL,23,D]G770 <-                    weiter ->
+PN,78603
+SC,0003
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  B]D   Ski Langlauf   D 3/3
+OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
+OL,4,BWeltcup - Premanon/FRA (01.01.)
+OL,5,BSprint
+OL,6,BEndstand:
+OL,7,B                              Zeit/Min.
+OL,8,G 1.M.Dahlqvist       SWE        4:13,34
+OL,9,G 2.L.Svahn           SWE          +0,25
+OL,10,G 3.K.Fosn{s          NOR          +0,42
+OL,11,C 4.L.Gimmler         GER          +0,78
+OL,12,G 5.I.de Martin Pin   ITA          +4,51
+OL,13,C 6.V.Carl            GER          +7,19
+OL,14,G 7.C.Ganz            ITA        4:06,97
+OL,15,G 8.F.Cassol          ITA        4:07,01
+OL,16,G 9.F.Karlsson        SWE        4:05,55
+OL,17,G10.J.Joensuu         FIN        4:08,29
+OL,18,G  .
+OL,19,C17.V.Veit            GER        3:54,84
+OL,23,D]G770 <-         Weltcupst{nde -> 787

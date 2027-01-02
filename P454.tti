@@ -4,27 +4,26 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]GEngland - Premier League
-OL,3,BStand: 1.Januar
-OL,4,G 1.FC Arsenal    18 12  5  1  31:16  41
-OL,5,G 2.Manchester C. 18 10  5  3  34:22  35
-OL,6,G 3.Brighton      18 10  4  4  37:12  34
+OL,3,ELive-Tabelle
+OL,4,G 1.FC Arsenal    19 13  5  1  32:16  44
+OL,5,G 2.Brighton      19 11  4  4  41:14  37
+OL,6,G 3.Manchester C. 18 10  5  3  34:22  35
 OL,7,G 4.Leeds Utd     19  9  6  4  30:15  33
-OL,8,B 5.FC Liverpool  18  9  6  3  29:19  33
-OL,9,G 6.Brentford     18  7  8  3  32:18  29
+OL,8,B 5.FC Liverpool  19  9  6  4  29:20  33
+OL,9,G 6.Brentford     19  7  8  4  33:20  29
 OL,10,G 7.FC Chelsea    18  9  2  7  37:30  29
 OL,11,G 8.Aston Villa   18  7  7  4  33:28  28
-OL,12,G 9.Newcastle Utd 18  7  5  6  28:25  26
-OL,13,G10.Bournemouth   18  7  5  6  24:23  26
-OL,14,G11.Hull City     18  6  7  5  23:22  25
+OL,12,G 9.Hull City     19  7  7  5  24:22  28
+OL,13,G10.Newcastle Utd 18  7  5  6  28:25  26
+OL,14,G11.Bournemouth   18  7  5  6  24:23  26
 OL,15,G12.Tottenham     18  6  6  6  19:18  24
-OL,16,G13.Nott'm Forest 18  4  7  7  19:25  19
+OL,16,G13.Nott'm Forest 19  4  8  7  19:25  20
 OL,17,G14.Everton       19  4  7  8  19:28  19
-OL,18,G15.Manchester U. 18  4  5  9  25:35  17
-OL,19,G16.Sunderland    18  4  5  9  16:27  17
-OL,20,G17.Coventry      18  5  1 12  19:40  16
-OL,21,B18.Fulham        18  2  7  9  16:29  13
-OL,22,B19.Crystal Pal.  18  3  4 11  23:41  13
-OL,23,B20.Ipswich       18  3  4 11  18:39  13
-OL,24,
+OL,18,G15.Coventry      19  6  1 12  20:40  19
+OL,19,G16.Manchester U. 19  4  5 10  27:39  17
+OL,20,G17.Sunderland    19  4  5 10  16:28  17
+OL,21,B18.Crystal Pal.  19  4  4 11  25:42  16
+OL,22,B19.Fulham        19  2  8  9  16:29  14
+OL,23,B20.Ipswich       19  3  4 12  18:40  13
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

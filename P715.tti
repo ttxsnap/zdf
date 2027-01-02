@@ -2,29 +2,20 @@ DE,ZDF HD
 PN,71500
 SC,0000
 PS,8240
-OL,1,D]G ZDFtext  A]Gneo von ARD und ZDF
+OL,1,D]G ZDFtext  A]G       zdf_neo
 OL,2,D]GZDFvision
 OL,3,
-OL,4,CJetzt in neo von ARD und ZDF
+OL,4,CJetzt in ZDFneo
 OL,5,
-OL,6, 10:30  Sturm der Liebe (3978)
-OL,7, 11:20  Terra X
-OL,8,        Amazonien
-OL,9,
-OL,10,
+OL,6, 17:15  Feuer & Flamme (4)
+OL,7, 18:00  Die glorreichen 10
+OL,8,        Die krassesten Kr{fte der
 OL,11,CProgramm
-OL,12,
 OL,13, Heute .............................C716
-OL,14,
 OL,15, Morgen ............................C718
-OL,16,
 OL,17, ]bermorgen ........................C719
-OL,18,
-OL,19, Jetzt inCINFO von ARD und ZDFG.....C710
-OL,20,
+OL,19, Jetzt inCZDFinfoG..................C710
 OL,21, 3-Tage-Vorschau ...................C711
-OL,22,
 OL,23,D]G700 <-A             ]GWeiter -> 716
-OL,24,
-OL,26,@}H`qIAnJHHFXojHHFPoKIHfB
+OL,26,@}H`qIAnjKHfJoJLHF@oKLHfb
 FL,8FF,8FF,8FF,8FF,8FF,8FF

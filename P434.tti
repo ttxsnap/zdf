@@ -32,18 +32,18 @@ OL,2,D]G  Sport  D]G     WTA - Brisbane
 OL,4,B1.Runde
 OL,6,GA.Sabalenka       -GFreilos
 OL,7,G
-OL,8,B               -
-OL,9,B
+OL,8,BK.Day         USA -
+OL,9,BT.Preston     AUS
 OL,10,GJ.Paolini     ITA -
 OL,11,GA.Kalinina    UKR
 OL,12,BM.Bouzkova    CZE -BFreilos
 OL,13,B
 OL,14,GQ.Zheng       CHN -GFreilos
 OL,15,G
-OL,16,B               -
-OL,17,B
-OL,18,G               -
-OL,19,G
+OL,16,BS.Zhang       CHN -
+OL,17,BL.Tagger      AUT
+OL,18,GJ.Starodubts. UKR -
+OL,19,GL.Bronzetti   ITA
 OL,20,BD.Shnaider        -BFreilos
 OL,21,B
 OL,23,D]G430 <-                    weiter ->
@@ -56,8 +56,8 @@ OL,2,D]G  Sport  D]G     WTA - Brisbane
 OL,4,B1.Runde
 OL,6,GI.Swiatek     POL -GFreilos
 OL,7,G
-OL,8,B               -
-OL,9,B
+OL,8,BA.Potapova    AUT -
+OL,9,CN.Noha Akugue GER
 OL,10,GN.Bartunkova  CZE -
 OL,11,GM.Frech       POL
 OL,12,BL.Fernandez   CAN -BFreilos
@@ -66,8 +66,8 @@ OL,14,GJ.Ostapenko   LAT -GFreilos
 OL,15,G
 OL,16,BK.Rakhimova   UZB -
 OL,17,BD.Kasatkina   AUS
-OL,18,G               -
-OL,19,G
+OL,18,GM.Joint       AUS -
+OL,19,GA.Sasnovich
 OL,20,BJ.Pegula      USA -BFreilos
 OL,21,B
 OL,23,D]G430 <-                    weiter ->
@@ -88,8 +88,8 @@ OL,12,BA.Anisimova   USA -BFreilos
 OL,13,B
 OL,14,GE.Navarro     USA -GFreilos
 OL,15,G
-OL,16,B               -
-OL,17,B
+OL,16,BJ.Teichmann   SUI -
+OL,17,BD.Snigur      UKR
 OL,18,GA.Krueger     USA -
 OL,19,GK.Birrell     AUS
 OL,20,BM.Andreeva        -BFreilos

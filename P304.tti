@@ -1,35 +1,31 @@
 DE,ZDF HD
-PN,30401
-SC,0001
+PN,30400
+SC,0000
 PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Heute     G 1/2
+OL,1,D] GZDFtext  A]G        Heute
 OL,2,D]G Programm  Samstag, 2. Januar
-OL,4, 23:30 Ostfriesenh|lle .............G331
-OL,5,       Thriller nach dem gleichnamigen
-OL,6,       Roman von Klaus-Peter WolfCUT AD
-OL,7,F01:00 heute-show spezial - Das war 2026
-OL,8,      CUTF..........................F332
-OL,9, 01:45 North Shore - Tod in Sydney  G334
-OL,10,       Drummond Down UnderCUT AD 5.1 2K
-OL,11,F02:30 North Shore - Tod in Sydney  F335
-OL,12,      FStanleygateCUT AD 5.1 2K
-OL,13, 03:15 North Shore - Tod in Sydney  G336
-OL,14,       Sophies LaptopCUT AD 5.1 2K
-OL,15,F04:00 North Shore - Tod in Sydney  F337
-OL,16,      FTermingesch{fteCUT AD 5.1 2K
-OL,17, 04:40 SOKO Linz ...................G327
-OL,18,       Die UnsichtbarenCUT AD
+OL,3,
+OL,4, 02:30 North Shore - Tod in Sydney  G335
+OL,5,       StanleygateCUT AD 5.1 2K
+OL,6,F03:15 North Shore - Tod in Sydney  F336
+OL,7,      FSophies LaptopCUT AD 5.1 2K
+OL,8, 04:00 North Shore - Tod in Sydney  G337
+OL,9,       Termingesch{fteCUT AD 5.1 2K
+OL,10,F04:40 SOKO Linz ...................F327
+OL,11,      FDie UnsichtbarenCUT AD
+OL,12, 05:25 einfach Mensch ..............G338
+OL,13,       Jakob Dorn und Theresa Baumgart:
+OL,14,       Mein Zuhause, meine WahlCUT AD
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
 OL,23,D]G300 <-       A]G             -> 305G
+OL,24,
 OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-PN,30402
-SC,0002
-PS,8240
-CT,8,T
-OL,1,D] GZDFtext  A]G        Heute     G 2/2
-OL,2,D]G Programm  Samstag, 2. Januar
-OL,4, 05:25 einfach Mensch ..............G338
-OL,5,       Jakob Dorn und Theresa Baumgart:
-OL,6,       Mein Zuhause, meine WahlCUT AD
-OL,23,D]G300 <-       A]G             -> 305G
-OL,28,@@BD`pCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
+OL,26,@
+FL,4FF,4FF,4FF,4FF,4FF,4FF

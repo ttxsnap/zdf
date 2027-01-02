@@ -7,10 +7,10 @@ OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GSchottland - Premiership
 OL,4,B22.Spieltag
 OL,6,BSamstag, 2.Januar
-OL,7,GDundee FC     -GDundee Utd   B13:30 Uhr
-OL,9,GFalkirk       -GHibernian FC B16:00 Uhr
-OL,10,GHearts FC     -GKilmarnock   B16:00 Uhr
-OL,11,GMotherwell    -GSt.Johnstone B16:00 Uhr
+OL,7,GDundee FC     -GDundee Utd   G2:2G(1:1)
+OL,9,GFalkirk       -GHibernian FC E0:1G(0:1)
+OL,10,GHearts FC     -GKilmarnock   E1:0G(1:0)
+OL,11,GMotherwell    -GSt.Johnstone E1:0G(0:0)
 OL,13,BSonntag, 3.Januar
 OL,14,GRangers FC    -GCel.Glasgow  B13:00 Uhr
 OL,16,GSt.Mirren     -GAberdeen     B15:30 Uhr
@@ -21,17 +21,17 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 2/2
 OL,2,D]G  Sport  D]GSchottland - Premiership
-OL,4,BStand: 30.Dezember
+OL,4,ELive-Tabelle
 OL,5,G 1.Rangers FC    20 16  3  1  44:16  51
 OL,6,G 2.Cel.Glasgow   20 15  2  3  47:18  47
-OL,7,G 3.Hearts FC     20 12  3  5  51:28  39
-OL,8,G 4.Dundee Utd    20  8  5  7  28:32  29
-OL,9,G 5.Falkirk       21  7  6  8  27:24  27
-OL,10,G 6.Dundee FC     21  7  2 12  25:40  23
-OL,11,B 7.Motherwell    21  5  7  9  24:30  22
-OL,12,B 8.St.Johnstone  20  5  7  8  31:38  22
-OL,13,B 9.Aberdeen      21  6  4 11  26:35  22
-OL,14,B10.Hibernian FC  20  6  3 11  23:31  21
-OL,15,B11.Kilmarnock    21  6  3 12  27:43  21
+OL,7,G 3.Hearts FC     21 13  3  5  52:28  42
+OL,8,G 4.Dundee Utd    21  8  6  7  30:34  30
+OL,9,G 5.Falkirk       22  7  6  9  27:25  27
+OL,10,G 6.Motherwell    22  6  7  9  25:30  25
+OL,11,B 7.Hibernian FC  21  7  3 11  24:31  24
+OL,12,B 8.Dundee FC     22  7  3 12  27:42  24
+OL,13,B 9.St.Johnstone  21  5  7  9  31:39  22
+OL,14,B10.Aberdeen      21  6  4 11  26:35  22
+OL,15,B11.Kilmarnock    22  6  3 13  27:44  21
 OL,16,B12.St.Mirren     21  6  3 12  24:42  21
 OL,23,D]G450 <-               Belgien -> 461

@@ -5,22 +5,22 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 1/6
 OL,2,D]G  Sport  D]G  Ergebnisse - Frauen
-OL,4,BWeltcup - Garmisch-Parten./GER (31.12.)
-OL,5,BGarmisch-Partenkirchen
+OL,4,BWeltcup - Innsbruck/AUT (02.01.)
+OL,5,BInnsbruck
 OL,6,BEndstand nach 2 Durchg{ngen:
 OL,7,B                       1.DG  2.DG  Pkt.
-OL,8,G 1.A.Str|m      NOR   136,2 132,5 268,7
-OL,9,G 2.N.Prevc      SLO   140,5 124,7 265,2
-OL,10,C 3.A.Scharfenb. GER   124,1 138,6 262,7
-OL,11,G 4.F.Westman    SWE   125,3 135,9 261,2
-OL,12,C 5.A.Reisch     GER   124,8 135,6 260,4
-OL,13,G 6.J.Pagnier    FRA   136,0 124,2 260,2
-OL,14,G 7.S.Mattila    FIN   123,6 134,6 258,2
-OL,15,G 8.A.Loutitt    CAN   122,1 134,7 256,8
-OL,16,G 9.N.Maruyama   JPN   127,7 127,2 254,9
-OL,17,G10.Y.Ito        JPN   127,5 125,3 252,8
+OL,8,G 1.N.Maruyama   JPN   117,4 116,8 234,2
+OL,9,G 2.P.Zeng       CHN   109,8 115,7 225,5
+OL,10,G 3.N.Prevc      SLO   107,8 116,7 224,5
+OL,11,G 4.J.Pagnier    FRA   110,9 107,9 218,8
+OL,12,G 5.F.Westman    SWE   108,9 109,7 218,6
+OL,13,G 6.Y.Ito        JPN   102,2 111,0 213,2
+OL,14,G 7.A.Loutitt    CAN    95,0 116,5 211,5
+OL,15,C 8.A.Scharfenb. GER   109,2 101,3 210,5
+OL,16,G 9.S.Mattila    FIN   106,8 101,2 208,0
+OL,17,G10.A.Str|m      NOR    90,0 117,5 207,5
 OL,18,G  .
-OL,19,C20.S.Freitag    GER   114,6  99,5 214,1
+OL,19,C12.A.Reisch     GER   103,8 102,5 206,3
 OL,23,D]G770 <-                     Mixed ->
 PN,77802
 SC,0002
@@ -90,25 +90,25 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 5/6
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,B02.01. 4S-Tournee/AUT   Quali Innsbru.
-OL,5,G02.01. 4S-Tournee/AUT   Innsbruck
-OL,6,B05.01. 4S-Tournee/AUT   Quali Bischof.
-OL,7,G05.01. 4S-Tournee/AUT   Bischofshofen
-OL,8,B09.01. Ljubno/SLO       HS 94 Einzel
-OL,9,G10.01. Ljubno/SLO       HS 94 Einzel
-OL,10,B15.01. Zhangjiakou/CHN  HS 140 Einzel
-OL,11,G16.01. Zhangjiakou/CHN  HS 140 Einzel
-OL,12,B19.01. Zao/JPN          HS 102 Einzel
-OL,13,G20.01. Zao/JPN          HS 102 Einzel
-OL,14,B22.01. Sapporo/JPN      HS 137 Einzel
-OL,15,G23.01. Sapporo/JPN      HS 137 Team
-OL,16,B29.01. Willingen/GER    HS 147 Team
-OL,17,G30.01. Willingen/GER    HS 147 Einzel
-OL,18,B31.01. Willingen/GER    HS 147 Einzel
-OL,19,G05.02. Lake Placid/USA  HS 128 Einzel
-OL,20,B07.02. Lake Placid/USA  HS 128 Team
-OL,21,G11.02. Lahti/FIN        HS 130 Einzel
-OL,22,B12.02. Lahti/FIN        HS 130 Einzel
+OL,4,B05.01. 4S-Tournee/AUT   Quali Bischof.
+OL,5,G05.01. 4S-Tournee/AUT   Bischofshofen
+OL,6,B09.01. Ljubno/SLO       HS 94 Einzel
+OL,7,G10.01. Ljubno/SLO       HS 94 Einzel
+OL,8,B15.01. Zhangjiakou/CHN  HS 140 Einzel
+OL,9,G16.01. Zhangjiakou/CHN  HS 140 Einzel
+OL,10,B19.01. Zao/JPN          HS 102 Einzel
+OL,11,G20.01. Zao/JPN          HS 102 Einzel
+OL,12,B22.01. Sapporo/JPN      HS 137 Einzel
+OL,13,G23.01. Sapporo/JPN      HS 137 Team
+OL,14,B29.01. Willingen/GER    HS 147 Team
+OL,15,G30.01. Willingen/GER    HS 147 Einzel
+OL,16,B31.01. Willingen/GER    HS 147 Einzel
+OL,17,G05.02. Lake Placid/USA  HS 128 Einzel
+OL,18,B07.02. Lake Placid/USA  HS 128 Team
+OL,19,G11.02. Lahti/FIN        HS 130 Einzel
+OL,20,B12.02. Lahti/FIN        HS 130 Einzel
+OL,21,G18.02. Vikersund/NOR    HS 240 Einzel
+OL,22,B20.02. Villach/AUT      HS 98 Einzel
 OL,23,D]G770 <-                    weiter ->
 PN,77806
 SC,0006
@@ -116,10 +116,8 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D   Skispringen    D 6/6
 OL,2,D]G  Sport  D]G    Termine - Frauen
-OL,4,G18.02. Vikersund/NOR    HS 240 Einzel
-OL,5,B20.02. Villach/AUT      HS 98 Einzel
-OL,6,G21.02. Villach/AUT      HS 98 Einzel
-OL,7,B13.03. Oslo/NOR         HS 134 Einzel
-OL,8,G14.03. Oslo/NOR         HS 134 Einzel
-OL,9,B20.03. Planica/SLO      HS 240 Einzel
+OL,4,G21.02. Villach/AUT      HS 98 Einzel
+OL,5,B13.03. Oslo/NOR         HS 134 Einzel
+OL,6,G14.03. Oslo/NOR         HS 134 Einzel
+OL,7,B20.03. Planica/SLO      HS 240 Einzel
 OL,23,D]G770 <-     Nord. Kombination -> 779

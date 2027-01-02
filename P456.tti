@@ -4,8 +4,8 @@ SC,0000
 PS,8240
 OL,1,D]G ZDFtext  B]D       Fu~ball
 OL,2,D]G  Sport  D]G   Italien - Serie A
-OL,3,BStand: 20.Dezember
-OL,4,B 1.Lazio Rom     16 13  3  0  40:15  42
+OL,3,BStand: 2.Januar
+OL,4,B 1.Lazio Rom     17 13  3  1  42:20  42
 OL,5,B 2.Inter Mailand 16 11  4  1  48:25  37
 OL,6,B 3.AC Mailand    16 10  5  1  32:16  35
 OL,7,B 4.AS Rom        16 10  3  3  41:17  33
@@ -14,17 +14,17 @@ OL,9,B 6.Juv.Turin     16  8  3  5  27:17  27
 OL,10,G 7.Frosinone     16  8  3  5  37:32  27
 OL,11,G 8.Bologna       16  7  4  5  22:18  25
 OL,12,G 9.Atal.Bergamo  16  6  5  5  30:29  23
-OL,13,G10.SSC Neapel    16  5  6  5  22:18  21
-OL,14,G11.FC Turin      16  5  4  7  22:25  19
-OL,15,G12.AC Monza      16  6  1  9  26:31  19
-OL,16,G13.Cagliari      16  5  2  9  11:22  17
-OL,17,G14.FC Genua 1893 16  5  2  9  15:27  17
-OL,18,G15.Sassuolo      16  4  3  9  22:34  15
-OL,19,G16.Lecce         16  4  1 11  15:33  13
-OL,20,G17.AC Florenz    16  3  3 10  21:34  12
+OL,13,G10.FC Turin      17  6  4  7  24:26  22
+OL,14,G11.SSC Neapel    16  5  6  5  22:18  21
+OL,15,G12.Cagliari      17  6  2  9  13:23  20
+OL,16,G13.AC Monza      16  6  1  9  26:31  19
+OL,17,G14.FC Genua 1893 17  5  2 10  16:29  17
+OL,18,G15.AC Florenz    17  4  3 10  26:36  15
+OL,19,G16.Sassuolo      16  4  3  9  22:34  15
+OL,20,G17.Lecce         16  4  1 11  15:33  13
 OL,21,B18.Udinese       16  3  3 10  18:33  12
-OL,22,B19.Venezia FC    16  3  2 11  11:28  11
-OL,23,B20.Parma         16  3  2 11  12:30  11
+OL,22,B19.Parma         16  3  2 11  12:30  11
+OL,23,B19.Venezia FC    17  3  2 12  12:30  11
 OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF
