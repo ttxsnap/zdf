@@ -1,30 +1,35 @@
 DE,ZDF HD
-PN,17800
-SC,0000
+PN,17801
+SC,0001
 PS,8240
-OL,1,D]G ZDFtext  ]D     Aussichten
-OL,2,D]G Wetter      Vorhersage Montag
-OL,3,
-OL,4,GAm Montag an den Alpen und teils am
-OL,5,GErzgebirge leichter Schneefall, sonst
-OL,6,Gbei meist starker Bew|lkung nur noch
-OL,7,Gselten etwas Schnee oder Schneeregen.
-OL,8,GH|chstwerte nur noch 0 bis 4 Grad, im
-OL,9,Gh|heren Bergland und Alpenvorland
-OL,10,Gleichter Dauerfrost. Schwacher, nach
-OL,11,GS}dosten hin auch m{~iger Wind aus
-OL,12,GWest bis Nordwest.  In der Nacht zum
-OL,13,GDienstag an den Alpen und am
-OL,14,GErzgebirge nachlassender Schneefall,
-OL,15,Gsonst meist niederschlagsfrei und von
-OL,16,GWesten und Nordwesten her weitere
-OL,17,GWolkenauflockerungen. Leichter Frost
-OL,18,Gbei 0 bis -5 Grad, im s}dlichen
-OL,19,GBergland m{~iger Frost bis -8 Grad.
-OL,20,GGl{ttegefahr.
-OL,21,
-OL,22,
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 1/2
+OL,2,D]G Wetter      Vorhersage Dienstag
+OL,4,GAm Dienstag zun{chst meist
+OL,5,Gaufgelockert. Im Laufe des Nachmittags
+OL,6,Gim Westen Bew|lkungsverdichtung und
+OL,7,Gnachfolgend zum Abend im {u~ersten
+OL,8,GWesten aus dichten Wolken etwas Regen,
+OL,9,Gim Bergland Schnee. H|chstwerte 0 bis
+OL,10,G5 Grad, im Bergland leichter
+OL,11,GDauerfrost. Schwacher, im Westen und
+OL,12,GNorden m{~iger Wind aus S}d, im
+OL,13,GS}dosten und Osten anfangs aus West.
+OL,14,GAn der Nordsee und in Gipfellagen
+OL,15,Gsteife bis st}rmische B|en.  In der
+OL,16,GNacht zum Mittwoch von West nach Ost
+OL,17,GWolkenverdichtung und in der
+OL,18,GWesth{lfte gebietsweise Regen, teils
+OL,19,Ggefrierend, vor allem im Bergland
+OL,20,Ganfangs auch kurzzeitig Schnee.
 OL,23,D]G170 <-          ]DPollenflug -> 179
-OL,24,
-OL,26,@
-FL,6FF,6FF,6FF,6FF,6FF,6FF
+PN,17802
+SC,0002
+PS,8240
+CT,8,T
+OL,1,D]G ZDFtext  ]D     Aussichten    D 2/2
+OL,2,D]G Wetter      Vorhersage Dienstag
+OL,4,GTiefstwerte +3 bis -5 Grad, am
+OL,5,GAlpenrand und im Bayerwald bis -7
+OL,6,GGrad.
+OL,23,D]G170 <-          ]DPollenflug -> 179

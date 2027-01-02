@@ -5,11 +5,11 @@ PS,8240
 OL,1,D]G ZDFtext  B]D       US-Sport
 OL,2,D]G  Sport  D]G    NHL - Ergebnisse
 OL,3,B01.01.
-OL,4,GNashville Pre.-GFlorida Pant.   BnPG3:3
-OL,5,GChicago Black.-GBoston Bruins      E3:2
-OL,6,GAnaheim Ducks -GN.J.Devils         E0:0
-OL,7,GSan Jose Shar.-GPhiladelphia.      E0:1
-OL,8,GPittsburgh Pe.-GMinnesota Wi.
+OL,4,GNashville Pre.-GFlorida Pant.   BnPG4:3
+OL,5,GChicago Black.-GBoston Bruins      G3:2
+OL,6,GAnaheim Ducks -GN.J.Devils         G3:1
+OL,7,GSan Jose Shar.-GPhiladelphia.      G1:2
+OL,8,GPittsburgh Pe.-GMinnesota Wi.      G2:5
 OL,9,B02.01.
 OL,10,GFlorida Panth.-GMontreal Can.
 OL,11,GDetroit Red W.-GEdmonton Oil.
@@ -23,6 +23,8 @@ OL,18,GWashington Ca.-GOttawa Senat.
 OL,19,GDallas Stars  -GChicago Blac.
 OL,20,GL.A.Kings     -GN.J.Devils
 OL,21,GSeattle Kraken-GN.Y.Islanders
+OL,22,
 OL,23,D]G420 <-              Tabellen -> 424
+OL,24,
 OL,26,@
 FL,3FF,3FF,3FF,3FF,3FF,3FF

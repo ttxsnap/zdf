@@ -2,21 +2,25 @@ DE,ZDF HD
 PN,71500
 SC,0000
 PS,8240
-OL,1,D]G ZDFtext  A]G       zdf_neo
+OL,1,D]G ZDFtext  A]Gneo von ARD und ZDF
 OL,2,D]GZDFvision
 OL,3,
-OL,4,CJetzt in ZDFneo
+OL,4,CJetzt in neo von ARD und ZDF
 OL,5,
-OL,6, 23:15  James Bond 007 - GoldenEye
-OL,7,        GB/1995
-OL,8, 01:20  James Bond 007 - Der Morgen
-OL,9,        stirbt nie
+OL,6, 05:10  Liebe. Jetzt! Christmas Edition
+OL,7,        Rosa
+OL,8, 05:30  Liebe. Jetzt! Christmas Edition
+OL,9,        Happy New Year
+OL,10,
 OL,11,CProgramm
+OL,12,
 OL,13, Heute .............................C716
+OL,14,
 OL,15, Morgen ............................C718
+OL,16,
 OL,17, ]bermorgen ........................C719
-OL,19, Jetzt inCZDFinfoG..................C710
+OL,19, Jetzt inCINFO von ARD und ZDFG.....C710
 OL,21, 3-Tage-Vorschau ...................C711
 OL,23,D]G700 <-A             ]GWeiter -> 716
-OL,26,@}H`qi@njQHfJqIApj@HFPpkAHFH
+OL,26,@}H`qIAnjBHFHpjBHFXpkBHfj
 FL,8FF,8FF,8FF,8FF,8FF,8FF

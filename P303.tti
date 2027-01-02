@@ -8,7 +8,7 @@ OL,3,
 OL,4, 21:45 Kreuzfahrt ins Gl}ck ........G313
 OL,5,       Hochzeitsreise nach Norwegen
 OL,6,       Liebesfilm D/2018CUT
-OL,7,C23:15 ZDFheute UT
+OL,7,F23:15 ZDFheuteCUT
 OL,8, 23:20 Holland .....................G314
 OL,9,       USA/2025CUT AD 5.1 2K
 OL,10,F01:00 Terra X
@@ -22,7 +22,10 @@ OL,17,       Blanke HansCUT
 OL,18,F02:30 Terra X
 OL,19,      FFaszination Wasser ..........F317
 OL,20,      FSt}rmische NordseeCUT
+OL,21,
+OL,22,
 OL,23,D]G300 <-       A]Gab 03:15 Uhr -> 304G
+OL,24,
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,26,@
 FL,4FF,4FF,4FF,4FF,4FF,4FF

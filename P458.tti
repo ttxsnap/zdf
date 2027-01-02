@@ -5,19 +5,12 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  B]D     Fu~ball      D 1/2
 OL,2,D]G  Sport  D]GPortugal - Primeira Liga
-OL,4,B17.Spieltag
-OL,6,BSamstag, 2.Januar
-OL,7,GSp.Lissabon   -GSanta Clara  B21:30 Uhr
-OL,9,BSonntag, 10.Januar
-OL,10,GFC Alverca    -GM.Funchal    B16:30 Uhr
-OL,11,GCD Nacional   -GGil Vicente  B16:30 Uhr
-OL,12,GAcademico Vis.-GCasa Pia AC  B19:00 Uhr
-OL,13,GFC Arouca     -GSL Benfica   B19:00 Uhr
-OL,14,GRio Ave FC    -GMoreirense   B19:00 Uhr
-OL,15,GSp.Braga      -GFC Porto     B21:30 Uhr
-OL,17,BMontag, 11.Januar
-OL,18,GFC Famalicao  -GVit.GuimaraesB19:45 Uhr
-OL,19,GAmadora       -GEstoril      B21:15 Uhr
+OL,4,B16.Spieltag
+OL,6,BSonntag, 3.Januar
+OL,7,GMoreirense    -GAcademico Vi.B16:30 Uhr
+OL,9,B17.Spieltag
+OL,11,BSamstag, 2.Januar
+OL,12,GSp.Lissabon   -GSanta Clara  B21:30 Uhr
 OL,23,D]G450 <-                   Tabelle ->
 PN,45802
 SC,0002

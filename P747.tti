@@ -5,53 +5,53 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 1/4
 OL,2,D]G Programm           Spielfilm
-OL,4,       CFreitag, 1. Januar
-OL,5, 23:20  Holland
-OL,6,        USA/2025
-OL,7,       CSamstag, 2. Januar
-OL,8,F19:25  Lena Lorenz - L}genbaby (2)
-OL,9,       FFamilienserie D/2023
-OL,10, 20:15  Ein starkes Team - Der K|nig vom
-OL,11,        Prenzlauer Berg
-OL,12,        Krimireihe D/2026
-OL,13,F21:45  Erzgebirgskrimi - Wintermord
-OL,14,       FKrimi D/2025
-OL,15,       CSonntag, 3. Januar
-OL,16, 20:15  Rosamunde Pilcher: F}r immer
-OL,17,        verborgen in Merren Cove
-OL,18,        Nach der Kurzgeschichte "Ghosts
-OL,19,        of the Past"
-OL,20,        Liebesfilm D/2026
+OL,4,       CSamstag, 2. Januar
+OL,5, 19:25  Lena Lorenz - L}genbaby (2)
+OL,6,        Familienserie D/2023
+OL,7,F20:15  Ein starkes Team - Der K|nig vom
+OL,8,       FPrenzlauer Berg
+OL,9,       FKrimireihe D/2026
+OL,10, 21:45  Erzgebirgskrimi - Wintermord
+OL,11,        Krimi D/2025
+OL,12,       CSonntag, 3. Januar
+OL,13,F20:15  Rosamunde Pilcher: F}r immer
+OL,14,       Fverborgen in Merren Cove
+OL,15,       FNach der Kurzgeschichte "Ghosts
+OL,16,       Fof the Past"
+OL,17,       FLiebesfilm D/2026
+OL,18, 22:15  Inspector Barnaby
+OL,19,        Der Kuckuck ruft zum Tod
+OL,20,        Krimireihe GB/2025
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}Haqi@mjQHFPmk@HF@qIApjLHfRrJPHfJujPHfb
-OL,26,AqiAxJPHfJxkPHfb
+OL,26,@}HaqIAmjLHfRoJPHfJrjPHfbqiAuJPHfJzJQHfJ
+OL,26,AzkQHfb
 PN,74702
 SC,0002
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 2/4
 OL,2,D]G Programm           Spielfilm
-OL,4,       CSonntag, 3. Januar
-OL,5, 22:15  Inspector Barnaby
-OL,6,        Der Kuckuck ruft zum Tod
-OL,7,        Krimireihe GB/2025
-OL,8,       CMontag, 4. Januar
-OL,9,F20:15  Nord Nord Mord - Sievers und das
-OL,10,       Fperfekte Dinner
-OL,11,       FKrimireihe D/2027
-OL,12, 22:15  The Equalizer 3 - The Final
-OL,13,        Chapter
-OL,14,        USA/2023
-OL,15,F00:10  Sterne }ber uns
-OL,16,       FGesellschaftsdrama D/2020
-OL,17, 01:45  The Equalizer 3 - The Final
-OL,18,        Chapter
-OL,19,        USA/2023
+OL,4,       CMontag, 4. Januar
+OL,5, 20:15  Nord Nord Mord - Sievers und das
+OL,6,        perfekte Dinner
+OL,7,        Krimireihe D/2027
+OL,8,F22:15  The Equalizer 3 - The Final
+OL,9,       FChapter
+OL,10,       FUSA/2023
+OL,11, 00:10  Sterne }ber uns
+OL,12,        Gesellschaftsdrama D/2020
+OL,13,F01:45  The Equalizer 3 - The Final
+OL,14,       FChapter
+OL,15,       FUSA/2023
+OL,16,       CSamstag, 9. Januar
+OL,17, 12:15  Venus im vierten Haus
+OL,18,        Liebeskom|die
+OL,19,        Liebeskom|die D/2018
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiAmJQHfJqIBqJPHfJtJQHfJqiBwJ@HFHyj@
-OL,26,AHfbykAHfR
+OL,26,@}HaqIBmJPHfJpJQHfJqiBsJ@HFHuj@HfbukAHfR
+OL,26,AqiDyJIHfJykIHF`
 PN,74703
 SC,0003
 PS,8240
@@ -59,24 +59,25 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 3/4
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSamstag, 9. Januar
-OL,5, 12:15  Venus im vierten Haus
-OL,6,        Liebeskom|die
-OL,7,        Liebeskom|die D/2018
-OL,8,F13:40  Rosamunde Pilcher: Liebe ist
-OL,9,       Funberechenbar
-OL,10,       FNach der Kurzgeschichte: "The
-OL,11,       FDashing White Sergeant"
-OL,12,       FLiebesfilm D/2022
-OL,13, 19:25  Lena Lorenz - Schicksalsschlag
-OL,14,        (1)
-OL,15,        Familienserie D/2023
-OL,16,F20:15  Ein starkes Team - Gute Menschen
-OL,17,       F}berall
-OL,18,       FKrimireihe D/2026
+OL,5, 13:40  Rosamunde Pilcher: Liebe ist
+OL,6,        unberechenbar
+OL,7,        Nach der Kurzgeschichte: "The
+OL,8,        Dashing White Sergeant"
+OL,9,        Liebesfilm D/2022
+OL,10,F19:25  Lena Lorenz - Schicksalsschlag
+OL,11,       F(1)
+OL,12,       FFamilienserie D/2023
+OL,13, 20:15  Ein starkes Team - Gute Menschen
+OL,14,        }berall
+OL,15,        Krimireihe D/2026
+OL,16,       CSonntag, 10. Januar
+OL,17,F20:15  Fr}hling - Verliebt, verlobt,
+OL,18,       Fverschwunden
+OL,19,       FFamilienfilm D/2027
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqiDmJIHfJpjIHF`pkJHFHujLHfRxJPHfJxkP
-OL,26,AHfb
+OL,26,@}HaqiDmjIHF`mkJHFHrjLHfRuJPHfJqIHyJPHfJ
+OL,26,AykPHfb
 PN,74704
 SC,0004
 PS,8240
@@ -84,35 +85,19 @@ CT,8,T
 OL,1,D]G ZDFtext A ]G       Vorschau   G 4/4
 OL,2,D]G Programm           Spielfilm
 OL,4,       CSonntag, 10. Januar
-OL,5, 20:15  Fr}hling - Verliebt, verlobt,
-OL,6,        verschwunden
-OL,7,        Familienfilm D/2027
-OL,8,F22:15  Inspector Barnaby
-OL,9,       FEine Klasse f}r sich
-OL,10,       FKrimireihe GB/2025
-OL,11,       CMontag, 11. Januar
-OL,12, 20:15  Unter anderen Umst{nden -
-OL,13,        Geister der Vergangenheit
-OL,14,        Krimi D/2026
-OL,15,F22:15  The Beekeeper
-OL,16,       FGB/USA/2024
-OL,17, 01:15  James Bond 007 - Leben und
-OL,18,        sterben lassen
-OL,19,        GB/USA/1973
+OL,5, 22:15  Inspector Barnaby
+OL,6,        Eine Klasse f}r sich
+OL,7,        Krimireihe GB/2025
+OL,8,       CMontag, 11. Januar
+OL,9,F20:15  Unter anderen Umst{nden -
+OL,10,       FGeister der Vergangenheit
+OL,11,       FKrimi D/2026
+OL,12, 22:15  The Beekeeper
+OL,13,        GB/USA/2024
+OL,14,F01:15  James Bond 007 - Leben und
+OL,15,       Fsterben lassen
+OL,16,       FGB/USA/1973
 OL,23,D]G775 <-                 A]GWeiter ->
 OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIHmJPHfJpJQHfJqiHtJPHfJwJQHfJqIIyj@
-OL,26,AHfJykAHFH
-PN,74705
-SC,0005
-PS,8240
-CT,8,T
-OL,1,D]G ZDFtext A ]G       Vorschau   G 5/5
-OL,2,D]G Programm           Spielfilm
-OL,4,       CMontag, 11. Januar
-OL,5, 01:15  James Bond 007 - Leben und
-OL,6,        sterben lassen
-OL,7,        GB/USA/1973
-OL,23,D]G775 <-                 A]GWeiter ->
-OL,28,@@B|gpCu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
-OL,26,@}HaqIImj@HfJmkAHFH
+OL,26,@}HaqIHmJQHfJqiHqJPHfJtJQHfJqIIvj@HfJvkA
+OL,26,AHFH

@@ -5,28 +5,26 @@ PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 1/11
 OL,2,D]G Programm
-OL,4,       CFreitag, 1. Januar
-OL,5, 23:20  Holland
-OL,6,        USA/2025
-OL,7,F04:00  Terra X
-OL,8,       FBeethoven
-OL,9,       FMit Louis Philippson
-OL,10,       CSamstag, 2. Januar
-OL,11, 16:10  Die Rosenheim-Cops
-OL,12,        Eiskalt abserviert
-OL,13,F18:05  SOKO Linz
-OL,14,       FDie Unsichtbaren
-OL,15, 19:25  Lena Lorenz - L}genbaby (2)
-OL,16,        Familienserie D/2023
-OL,17,F20:15  Ein starkes Team - Der K|nig vom
-OL,18,       FPrenzlauer Berg
-OL,19,       FKrimireihe D/2026
-OL,20, 21:45  Erzgebirgskrimi - Wintermord
-OL,21,        Krimi D/2025
+OL,4,       CSamstag, 2. Januar
+OL,5, 16:10  Die Rosenheim-Cops
+OL,6,        Eiskalt abserviert
+OL,7,F18:05  SOKO Linz
+OL,8,       FDie Unsichtbaren
+OL,9, 19:25  Lena Lorenz - L}genbaby (2)
+OL,10,        Familienserie D/2023
+OL,11,F20:15  Ein starkes Team - Der K|nig vom
+OL,12,       FPrenzlauer Berg
+OL,13,       FKrimireihe D/2026
+OL,14, 21:45  Erzgebirgskrimi - Wintermord
+OL,15,        Krimi D/2025
+OL,16,F23:30  Ostfriesenh|lle
+OL,17,       FThriller nach dem gleichnamigen
+OL,18,       FRoman von Klaus-Peter Wolf
+OL,19, 01:45  North Shore - Tod in Sydney
+OL,20,        Drummond Down Under
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}Haqi@mjQHFPmk@HF@qIAoJBHF@oKBHfbsJKHFH
-OL,26,AskKHF@uJLHfBwjLHfRyJPHfJ|jPHfb|kQHfJ
-OL,26,B
+OL,26,@}HaqIAmJKHFHmkKHF@oJLHfBqjLHfRsJPHfJvjP
+OL,26,AHfbxjQHFXqiA{j@Hfb{KAHFX
 PN,74802
 SC,0002
 PS,8240
@@ -34,25 +32,25 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 2/11
 OL,2,D]G Programm
 OL,4,       CSamstag, 2. Januar
-OL,5, 23:30  Ostfriesenh|lle
-OL,6,        Thriller nach dem gleichnamigen
-OL,7,        Roman von Klaus-Peter Wolf
-OL,8,F01:45  North Shore - Tod in Sydney
-OL,9,       FDrummond Down Under
-OL,10, 02:30  North Shore - Tod in Sydney
-OL,11,        Stanleygate
-OL,12,F03:15  North Shore - Tod in Sydney
-OL,13,       FSophies Laptop
-OL,14, 04:00  North Shore - Tod in Sydney
-OL,15,        Termingesch{fte
-OL,16,F04:40  SOKO Linz
-OL,17,       FDie Unsichtbaren
-OL,18, 05:25  einfach Mensch
-OL,19,        Jakob Dorn und Theresa Baumgart:
-OL,20,        Mein Zuhause, meine Wahl
+OL,5, 02:30  North Shore - Tod in Sydney
+OL,6,        Stanleygate
+OL,7,F03:15  North Shore - Tod in Sydney
+OL,8,       FSophies Laptop
+OL,9, 04:00  North Shore - Tod in Sydney
+OL,10,        Termingesch{fte
+OL,11,F04:40  SOKO Linz
+OL,12,       FDie Unsichtbaren
+OL,13, 05:25  einfach Mensch
+OL,14,        Jakob Dorn und Theresa Baumgart:
+OL,15,        Mein Zuhause, meine Wahl
+OL,16,       CSonntag, 3. Januar
+OL,17,F06:40  Pettersson und Findus
+OL,18,       FWie Findus zu Pettersson kam
+OL,19, 08:10  L|wenzahn
+OL,20,        M}ll - Kampf der vollen Tonne
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqIAmjQHFXqiApj@HfbrJAHFXtjAHfJvJBHF@
-OL,26,AxJBHF`zjBHfRzkBHF`
+OL,26,@}HaqiAmJAHFXojAHfJqJBHF@sJBHF`ujBHfRukB
+OL,26,AHF`yJCHF`yKCHfj{JDHFH{KDHfZ
 PN,74803
 SC,0003
 PS,8240
@@ -60,103 +58,106 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 3/11
 OL,2,D]G Programm
 OL,4,       CSonntag, 3. Januar
-OL,5, 06:40  Pettersson und Findus
-OL,6,        Wie Findus zu Pettersson kam
-OL,7,F08:10  L|wenzahn
-OL,8,       FM}ll - Kampf der vollen Tonne
-OL,9, 16:15  Die Rosenheim-Cops
-OL,10,        Mord in der Molkerei
-OL,11,F17:15  Die Rosenheim-Cops
-OL,12,       FDer K|nig kommt
-OL,13, 18:00  Ein Fall f}r zwei
-OL,14,        Notwehr
-OL,15,F19:30  Terra X
-OL,16,       FDie gro~en Fragen
-OL,17,       FWer bin ich?
+OL,5, 16:15  Die Rosenheim-Cops
+OL,6,        Mord in der Molkerei
+OL,7,F17:15  Die Rosenheim-Cops
+OL,8,       FDer K|nig kommt
+OL,9, 18:00  Ein Fall f}r zwei
+OL,10,        Notwehr
+OL,11,F19:30  Terra X
+OL,12,       FDie gro~en Fragen
+OL,13,       FWer bin ich?
+OL,14, 20:15  Rosamunde Pilcher: F}r immer
+OL,15,        verborgen in Merren Cove
+OL,16,        Nach der Kurzgeschichte "Ghosts
+OL,17,        of the Past"
+OL,18,        Liebesfilm D/2026
+OL,19,F22:15  Inspector Barnaby
+OL,20,       FDer Kuckuck ruft zum Tod
+OL,21,       FKrimireihe GB/2025
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqiAmJCHF`mKCHfjoJDHFHoKDHfZqJKHfJsjK
-OL,26,AHfJuJLHF@wjLHFXwKPHfJ
+OL,26,@}HaqiAmJKHfJojKHfJqJLHF@sjLHFXvJPHfJ{JQ
+OL,26,AHfJ{kQHfb
 PN,74804
 SC,0004
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 4/11
 OL,2,D]G Programm
-OL,4,       CSonntag, 3. Januar
-OL,5, 20:15  Rosamunde Pilcher: F}r immer
-OL,6,        verborgen in Merren Cove
-OL,7,        Nach der Kurzgeschichte "Ghosts
-OL,8,        of the Past"
-OL,9,        Liebesfilm D/2026
-OL,10,F22:15  Inspector Barnaby
-OL,11,       FDer Kuckuck ruft zum Tod
-OL,12,       FKrimireihe GB/2025
-OL,13,       CMontag, 4. Januar
-OL,14, 10:30  Notruf Hafenkante
-OL,15,        Pick-Up-Artist
-OL,16,F11:15  SOKO Wismar
-OL,17,       FStadt, Land, Tod
-OL,18, 16:10  Die Rosenheim-Cops
-OL,19,        Ein Abgang mit Blubb
-OL,20,F18:00  SOKO Potsdam
-OL,21,       FDie letzte Vorstellung
+OL,4,       CMontag, 4. Januar
+OL,5, 10:30  Notruf Hafenkante
+OL,6,        Pick-Up-Artist
+OL,7,F11:15  SOKO Wismar
+OL,8,       FStadt, Land, Tod
+OL,9, 16:10  Die Rosenheim-Cops
+OL,10,        Ein Abgang mit Blubb
+OL,11,F18:00  SOKO Potsdam
+OL,12,       FDie letzte Vorstellung
+OL,13, 20:15  Nord Nord Mord - Sievers und das
+OL,14,        perfekte Dinner
+OL,15,        Krimireihe D/2027
+OL,16,F22:15  The Equalizer 3 - The Final
+OL,17,       FChapter
+OL,18,       FUSA/2023
+OL,19, 01:45  The Equalizer 3 - The Final
+OL,20,        Chapter
+OL,21,        USA/2023
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqiAmJPHfJrJQHfJqIBvJHHFXxjHHfJxKIHF@
-OL,26,AzJKHFHzkKHF@|JLHF@|kLHF@
+OL,26,@}HaqIBmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
+OL,26,AHF@skLHF@uJPHfJxJQHfJqiB{j@Hfb{kAHfR
+OL,26,B
 PN,74805
 SC,0005
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 5/11
 OL,2,D]G Programm
-OL,4,       CMontag, 4. Januar
-OL,5, 20:15  Nord Nord Mord - Sievers und das
-OL,6,        perfekte Dinner
-OL,7,        Krimireihe D/2027
-OL,8,F22:15  The Equalizer 3 - The Final
-OL,9,       FChapter
-OL,10,       FUSA/2023
-OL,11, 01:45  The Equalizer 3 - The Final
-OL,12,        Chapter
-OL,13,        USA/2023
-OL,14,       CDienstag, 5. Januar
-OL,15,F10:30  Notruf Hafenkante
-OL,16,       FSchluss mit lustig!
-OL,17, 11:15  SOKO Wismar
-OL,18,        Ein Zipfel vom Gl}ck
-OL,19,F18:00  SOKO K|ln
-OL,20,       FDie Unsichtbaren
+OL,4,       CDienstag, 5. Januar
+OL,5, 10:30  Notruf Hafenkante
+OL,6,        Schluss mit lustig!
+OL,7,F11:15  SOKO Wismar
+OL,8,       FEin Zipfel vom Gl}ck
+OL,9, 18:00  SOKO K|ln
+OL,10,        Die Unsichtbaren
+OL,11,F19:25  Die Rosenheim-Cops
+OL,12,       FDas R{tsel um Frau Well
+OL,13, 20:15  Marie Brand und die S}nden der
+OL,14,        Anderen
+OL,15,F22:15  37`
+OL,16,       FM{nner unter sich: Alte Wunden
+OL,17,       FFilm von Vera Weber und Benjamin
+OL,18,       FKahlmeyer
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqIBmJPHfJpJQHfJqiBsj@HfbskAHfRwJHHFX
-OL,26,AyjHHfJykHHFl{JLHF@{kLHF@
+OL,26,@}HaqiBmJHHFXojHHfJokHHFlqJLHF@sjLHfRuJP
+OL,26,AHfJwJQHfJwKQHfb
 PN,74806
 SC,0006
 PS,8240
 CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 6/11
 OL,2,D]G Programm
-OL,4,       CDienstag, 5. Januar
-OL,5, 19:25  Die Rosenheim-Cops
-OL,6,        Das R{tsel um Frau Well
-OL,7,F20:15  Marie Brand und die S}nden der
-OL,8,       FAnderen
-OL,9, 22:15  37`
-OL,10,        M{nner unter sich: Alte Wunden
-OL,11,        Film von Vera Weber und Benjamin
-OL,12,        Kahlmeyer
-OL,13,       CMittwoch, 6. Januar
+OL,4,       CMittwoch, 6. Januar
+OL,5, 10:30  Notruf Hafenkante
+OL,6,        Immer am Limit
+OL,7,F11:15  SOKO Wismar
+OL,8,       FBeste Freunde
+OL,9, 16:10  ZDFsportstudio live
+OL,10,F17:35  ZDFsportstudio live
+OL,11, 20:15  Die Rosenheim-Cops
+OL,12,        Vier Cops und ein Todesfall
+OL,13,       CDonnerstag, 7. Januar
 OL,14,F10:30  Notruf Hafenkante
-OL,15,       FImmer am Limit
+OL,15,       FPokerprinzessin
 OL,16, 11:15  SOKO Wismar
-OL,17,        Beste Freunde
-OL,18,F16:10  ZDFsportstudio live
-OL,19, 17:35  ZDFsportstudio live
-OL,20,F20:15  Die Rosenheim-Cops
-OL,21,       FVier Cops und ein Todesfall
+OL,17,        Der stille Herr Heisenberg
+OL,18,F16:10  Die Rosenheim-Cops
+OL,19,       FZu Tode gesteigert
+OL,20, 18:00  SOKO Stuttgart
+OL,21,        Anarchie in \l
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqiBmjLHfRoJPHfJqJQHfJqICvJHHFXxjHHfJ
-OL,26,AxKIHF@zJKHFH{JKHFH{kKHfT|JPHfJ|kPHfb
-OL,26,B
+OL,26,@}HaqICmJHHFXojHHfJoKIHF@qJKHFHrJKHFHrkK
+OL,26,AHfTsJPHfJqiCvJHHFXxjHHfJxKIHF@zJKHFHzkK
+OL,26,BHF@|JLHF@|kLHF@
 PN,74807
 SC,0007
 PS,8240
@@ -164,27 +165,24 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 7/11
 OL,2,D]G Programm
 OL,4,       CDonnerstag, 7. Januar
-OL,5, 10:30  Notruf Hafenkante
-OL,6,        Pokerprinzessin
-OL,7,F11:15  SOKO Wismar
-OL,8,       FDer stille Herr Heisenberg
-OL,9, 16:10  Die Rosenheim-Cops
-OL,10,        Zu Tode gesteigert
-OL,11,F18:00  SOKO Stuttgart
-OL,12,       FAnarchie in \l
-OL,13, 19:25  Notruf Hafenkante
-OL,14,        Hilflos
-OL,15,F20:15  Der Bergdoktor
-OL,16,       FWeil du mich siehst
-OL,17,       CFreitag, 8. Januar
-OL,18, 10:30  Notruf Hafenkante
-OL,19,        Aus f}r Eva
-OL,20,F11:15  SOKO Wismar
-OL,21,       FAbpfiff
+OL,5, 19:25  Notruf Hafenkante
+OL,6,        Hilflos
+OL,7,F20:15  Der Bergdoktor
+OL,8,       FWeil du mich siehst
+OL,9,       CFreitag, 8. Januar
+OL,10, 10:30  Notruf Hafenkante
+OL,11,        Aus f}r Eva
+OL,12,F11:15  SOKO Wismar
+OL,13,       FAbpfiff
+OL,14, 16:10  Die Rosenheim-Cops
+OL,15,        Tot im Netz
+OL,16,F18:00  SOKO Wien
+OL,17,       FReine Routine
+OL,18, 19:25  Bettys Diagnose
+OL,19,        Kalter Hund
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqiCmJHHFXojHHfJoKIHF@qJKHFHqkKHF@sJL
-OL,26,AHF@ujLHfRwJPHfJqIDzJHHFX|jHHfJ|KIHF@
-OL,26,B
+OL,26,@}HaqiCmjLHfRoJPHfJqIDrJHHFXtjHHfJtKIHF@
+OL,26,AvJKHFHvkKHF@xJLHF@zjLHfRzKPHfJ
 PN,74808
 SC,0008
 PS,8240
@@ -192,26 +190,23 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 8/11
 OL,2,D]G Programm
 OL,4,       CFreitag, 8. Januar
-OL,5, 16:10  Die Rosenheim-Cops
-OL,6,        Tot im Netz
-OL,7,F18:00  SOKO Wien
-OL,8,       FReine Routine
-OL,9, 19:25  Bettys Diagnose
-OL,10,        Kalter Hund
-OL,11,F20:15  Die Chefin
-OL,12,       FKaliber Mord
-OL,13, 21:15  SOKO Leipzig
-OL,14,        Jenseits der Angst
-OL,15,       CSamstag, 9. Januar
-OL,16,F10:25  Notruf Hafenkante
-OL,17,       FSchicksalstag
-OL,18, 11:10  SOKO Wismar
-OL,19,        Stummer Zeuge
-OL,20,F12:00  einfach Mensch
-OL,21,       FMoritz: So will ich leben!
+OL,5, 20:15  Die Chefin
+OL,6,        Kaliber Mord
+OL,7,F21:15  SOKO Leipzig
+OL,8,       FJenseits der Angst
+OL,9,       CSamstag, 9. Januar
+OL,10, 10:25  Notruf Hafenkante
+OL,11,        Schicksalstag
+OL,12,F11:10  SOKO Wismar
+OL,13,       FStummer Zeuge
+OL,14, 12:00  einfach Mensch
+OL,15,        Moritz: So will ich leben!
+OL,16,F12:15  Venus im vierten Haus
+OL,17,       FLiebeskom|die
+OL,18,       FLiebeskom|die D/2018
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqIDmJKHFHmkKHF@oJLHF@qjLHfRsJPHfJujP
-OL,26,AHfJqiDxJHHfRzjHHFH|JIHF@|KIHfJ
+OL,26,@}HaqIDmJPHfJojPHfJqiDrJHHfRtjHHFHvJIHF@
+OL,26,AxJIHfJxkIHF`
 PN,74809
 SC,0009
 PS,8240
@@ -219,24 +214,26 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G 9/11
 OL,2,D]G Programm
 OL,4,       CSamstag, 9. Januar
-OL,5, 12:15  Venus im vierten Haus
-OL,6,        Liebeskom|die
-OL,7,        Liebeskom|die D/2018
-OL,8,F13:40  Rosamunde Pilcher: Liebe ist
-OL,9,       Funberechenbar
-OL,10,       FNach der Kurzgeschichte: "The
-OL,11,       FDashing White Sergeant"
-OL,12,       FLiebesfilm D/2022
-OL,13, 16:10  Die Rosenheim-Cops
-OL,14,        Der Tod schreibt mit
-OL,15,F18:05  SOKO Linz
-OL,16,       FDa Capo
-OL,17, 19:25  Lena Lorenz - Schicksalsschlag
-OL,18,        (1)
-OL,19,        Familienserie D/2023
+OL,5, 13:40  Rosamunde Pilcher: Liebe ist
+OL,6,        unberechenbar
+OL,7,        Nach der Kurzgeschichte: "The
+OL,8,        Dashing White Sergeant"
+OL,9,        Liebesfilm D/2022
+OL,10,F16:10  Die Rosenheim-Cops
+OL,11,       FDer Tod schreibt mit
+OL,12, 18:05  SOKO Linz
+OL,13,        Da Capo
+OL,14,F19:25  Lena Lorenz - Schicksalsschlag
+OL,15,       F(1)
+OL,16,       FFamilienserie D/2023
+OL,17, 20:15  Ein starkes Team - Gute Menschen
+OL,18,        }berall
+OL,19,        Krimireihe D/2026
+OL,20,F22:00  Der Staatsanwalt
+OL,21,       FUnter Druck
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqiDmJIHfJpjIHF`pkJHFHuJKHFHukKHF@wJL
-OL,26,AHfByjLHfRyKPHfJ
+OL,26,@}HaqiDmjIHF`mkJHFHrJKHFHrkKHF@tJLHfBvjL
+OL,26,AHfRyJPHfJ|JQHF@|kQHF@
 PN,74810
 SC,0010
 PS,8240
@@ -244,11 +241,21 @@ CT,8,T
 OL,1,D]G ZDFtext  A]G       H|rfilme   G10/11
 OL,2,D]G Programm
 OL,4,       CSamstag, 9. Januar
-OL,5, 20:15  Ein starkes Team - Gute Menschen
-OL,6,        }berall
-OL,7,        Krimireihe D/2026
+OL,5, 01:30  North Shore - Tod in Sydney
+OL,6,        Die Spur des Blutes
+OL,7,F02:15  North Shore - Tod in Sydney
+OL,8,       F]berraschung
+OL,9, 03:00  Harry Wild - M|rderjagd in
+OL,10,        Dublin
+OL,11,        Familienangelegenheiten
+OL,12,F03:50  Harry Wild - M|rderjagd in
+OL,13,       FDublin
+OL,14,       FEin teuflischer Plan
+OL,15, 04:35  SOKO Linz
+OL,16,        Da Capo
 OL,23,D]A       ]GUntertitel-Vorschau -> 749
-OL,26,@}HaqiDmJPHfJmkPHfb
+OL,26,@}HaqIHmj@HFXoJAHfJqjAHF@tjAHFhwJBHfZwkB
+OL,26,AHFP
 PN,74811
 SC,0011
 PS,8240
